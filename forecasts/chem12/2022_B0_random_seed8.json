@@ -1,0 +1,362 @@
+{
+ "target_exam": "CBSE chem12 2022 (main)",
+ "method": "B0_random_seed8",
+ "forecast_timestamp": "2026-11-30T12:02:38",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "087a6603c05f5283",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 12,
+  "frozen_before": null,
+  "seed": 8,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1234,
+ "family_probabilities": {
+  "H03.CELLS_NERNST|short": [
+   0.4936,
+   0.1635,
+   0.1594
+  ],
+  "H03.CELLS_NERNST|case": [
+   0.4349,
+   0.3943,
+   0.1955
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|short": [
+   0.2189,
+   0.1864,
+   0.0535
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|case": [
+   0.2395,
+   0.1286,
+   0.1207
+  ],
+  "H04.RATE_LAW_ORDER|short": [
+   0.4069,
+   0.0969,
+   0.0924
+  ],
+  "H04.RATE_LAW_ORDER|case": [
+   0.2955,
+   0.2115,
+   0.128
+  ],
+  "H04.ARRHENIUS|short": [
+   0.4557,
+   0.3234,
+   0.3021
+  ],
+  "H04.ARRHENIUS|case": [
+   0.1857,
+   0.1423,
+   0.0751
+  ],
+  "H05.SURFACE|short": [
+   0.1973,
+   0.0908,
+   0.0084
+  ],
+  "H05.SURFACE|case": [
+   0.3084,
+   0.2261,
+   0.1967
+  ],
+  "H08.D_BLOCK|short": [
+   0.3037,
+   0.1115,
+   0.067
+  ],
+  "H08.D_BLOCK|case": [
+   0.1829,
+   0.1646,
+   0.0481
+  ],
+  "H08.F_BLOCK|short": [
+   0.4335,
+   0.3595,
+   0.2301
+  ],
+  "H08.F_BLOCK|case": [
+   0.478,
+   0.3601,
+   0.0259
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|short": [
+   0.4944,
+   0.1875,
+   0.0594
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|case": [
+   0.3736,
+   0.2511,
+   0.1555
+  ],
+  "H09.COORD_BONDING|short": [
+   0.225,
+   0.2246,
+   0.1381
+  ],
+  "H09.COORD_BONDING|case": [
+   0.3521,
+   0.2825,
+   0.255
+  ],
+  "H12.ALDEHYDES_KETONES|short": [
+   0.3152,
+   0.1209,
+   0.0451
+  ],
+  "H12.ALDEHYDES_KETONES|case": [
+   0.3055,
+   0.2295,
+   0.0674
+  ],
+  "H12.CARBOXYLIC_ACIDS|short": [
+   0.1862,
+   0.1283,
+   0.0324
+  ],
+  "H12.CARBOXYLIC_ACIDS|case": [
+   0.2444,
+   0.2019,
+   0.0349
+  ],
+  "H13.AMINES|short": [
+   0.3578,
+   0.1595,
+   0.1409
+  ],
+  "H13.AMINES|case": [
+   0.4457,
+   0.3293,
+   0.3006
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|short",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4944,
+   "candidate_text": "(a) (b) (c) 56/3 (a) Write the formula of the following coordination compound : Iron(III) hexacyanoferrate(II) (b) What type of isomerism is exhibited by the complex (c) Write the hybridisation and number of unpaired electrons in the",
+   "candidate_source": "2018_main_56-3_Q19",
+   "evidence_ids": [
+    "2018_main_56-3_Q19",
+    "2018_main_56-2_Q14",
+    "2018_main_56-1_Q22",
+    "2019_main_56-2-3_Q10",
+    "2019_main_56-2-2_Q10"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "H03.CELLS_NERNST|short",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4936,
+   "candidate_text": "For an electrochemical cell Cu2+ (aq) + Ni (s) Ni2+ (aq) + Cu (s), give the cell representation. Also write the Nernst equation for the above cell at 25 C.",
+   "candidate_source": "2020_main_56-2-2_Q26",
+   "evidence_ids": [
+    "2020_main_56-2-2_Q26",
+    "2020_main_56-2-3_Q22",
+    "2020_main_56-2-1_Q26",
+    "2020_main_56-5-1_Q29",
+    "2020_main_56-5-3_Q32"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "H08.F_BLOCK|case",
+   "topic_id": "H08.F_BLOCK",
+   "chapter_id": "H08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.478,
+   "candidate_text": "1 3=3 (a) (b) (c) AWdm 1 3=3 (a) (b) (c) Give reasons for the following : (a) The only oxidation state shown by Scandium is +3. (b) (c) MnO is basic while Mn2O7 is acidic. OR 56/5/3 Answer the following : (a) What is the general electronic configuration of lanthanoids ? (b) What are the common oxidation states of Cerium (At. no. 58) ? (c) Why do actinoids show a wide range of oxidation states ?",
+   "candidate_source": "2019_main_56-5-3_Q17",
+   "evidence_ids": [
+    "2019_main_56-5-3_Q17",
+    "2019_main_56-5-2_Q17",
+    "2019_main_56-5-1_Q18",
+    "2020_comptt_56-C-1_Q13",
+    "2020_comptt_56-C-3_Q14"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "H04.ARRHENIUS|short",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4557,
+   "candidate_text": "Write the major product(s) of the following reactions :",
+   "candidate_source": "2020_main_56-3-2_Q30",
+   "evidence_ids": [
+    "2020_main_56-3-2_Q30",
+    "2020_main_56-3-3_Q29",
+    "2020_main_56-3-1_Q31",
+    "2018_main_56-3_Q09",
+    "2018_main_56-2_Q06"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "H13.AMINES|case",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4457,
+   "candidate_text": "Account for the following : 1 3=3 (a) Aniline is a weaker base compared to ethanamine. (b) Aniline does not undergo Friedel-Crafts reaction. (c) Only aliphatic primary amines can be prepared by Gabriel Phthalimide synthesis.",
+   "candidate_source": "2020_main_56-2-3_Q32",
+   "evidence_ids": [
+    "2020_main_56-2-3_Q32",
+    "2020_main_56-2-1_Q29",
+    "2020_main_56-2-2_Q31",
+    "2018_main_56-1_Q26",
+    "2018_main_56-3_Q24"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "H03.CELLS_NERNST|case",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4349,
+   "candidate_text": "For an electrochemical cell give the cell representation. Also write the Nernst equation for the above cell at 25 C.",
+   "candidate_source": "2020_main_56-2-3_Q22",
+   "evidence_ids": [
+    "2020_main_56-2-3_Q22",
+    "2020_main_56-2-2_Q26",
+    "2020_main_56-2-1_Q26",
+    "2020_main_56-5-1_Q29",
+    "2020_main_56-5-2_Q31"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "H08.F_BLOCK|short",
+   "topic_id": "H08.F_BLOCK",
+   "chapter_id": "H08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4335,
+   "candidate_text": "(ii) (iii) Give reasons for the following : The transition metals generally form coloured compounds. (ii) (iii) The chemistry of actinoids elements is not so smooth as that of the lanthanoids.",
+   "candidate_source": "2019_main_56-1-3_Q18",
+   "evidence_ids": [
+    "2019_main_56-5-1_Q18",
+    "2019_main_56-5-3_Q17",
+    "2019_main_56-5-2_Q17",
+    "2019_main_56-1-3_Q18",
+    "2019_main_56-1-1_Q18"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "H04.RATE_LAW_ORDER|short",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4069,
+   "candidate_text": "A first order reaction is 40% complete in 80 minutes. Calculate the value of rate constant (k). In what time will the reaction be 90% completed ? .56/3/2",
+   "candidate_source": "2020_main_56-3-2_Q28",
+   "evidence_ids": [
+    "2020_main_56-3-2_Q28",
+    "2019_main_56-2-3_Q13",
+    "2019_main_56-2-1_Q13",
+    "2020_main_56-3-1_Q29",
+    "2020_main_56-3-3_Q31"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "H03.CELLS_NERNST|case",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "case",
+   "instance": 2,
+   "prob": 0.3943,
+   "candidate_text": "For an electrochemical cell Mg (s) + Ag+ (aq) Ag (s) + Mg2+ (aq), give the cell representation. Also write the Nernst equation for the above cell at 25 C.",
+   "candidate_source": "2020_main_56-2-1_Q26",
+   "evidence_ids": [
+    "2020_main_56-2-3_Q22",
+    "2020_main_56-2-2_Q26",
+    "2020_main_56-2-1_Q26",
+    "2020_main_56-5-1_Q29",
+    "2020_main_56-5-2_Q31"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|case",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.3736,
+   "candidate_text": "(a) (b) (c) 56/2 (a) Write the formula of the following coordination compound : Iron(III) hexacyanoferrate(II) (b) What type of isomerism is exhibited by the complex (c) Write the hybridisation and number of unpaired electrons in the",
+   "candidate_source": "2018_main_56-2_Q14",
+   "evidence_ids": [
+    "2018_main_56-3_Q19",
+    "2018_main_56-2_Q14",
+    "2018_main_56-1_Q22",
+    "2019_main_56-3-1_Q01",
+    "2019_main_56-3-3_Q01"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "H08.F_BLOCK|case",
+   "topic_id": "H08.F_BLOCK",
+   "chapter_id": "H08",
+   "band": "case",
+   "instance": 2,
+   "prob": 0.3601,
+   "candidate_text": "All the lanthanoids show + 3 as the common oxidation state, yet Ce shows + 4 state because (A) it has a tendency to attain noble gas configuration. (B) it has a variable ionization enthalpy. (C) it has a tendency to gain 1 more electron. (D) it has an unpaired electron in 6s.",
+   "candidate_source": "2020_comptt_56-C-1_Q13",
+   "evidence_ids": [
+    "2019_main_56-5-3_Q17",
+    "2019_main_56-5-2_Q17",
+    "2019_main_56-5-1_Q18",
+    "2020_comptt_56-C-1_Q13",
+    "2020_comptt_56-C-3_Q14"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "H08.F_BLOCK|short",
+   "topic_id": "H08.F_BLOCK",
+   "chapter_id": "H08",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.3595,
+   "candidate_text": "(ii) (iii) Give reasons for the following : Transition elements and their compounds act as catalysts. (ii) (iii) Actinoids show irregularities in their electronic configuration.",
+   "candidate_source": "2019_main_56-1-1_Q18",
+   "evidence_ids": [
+    "2019_main_56-5-1_Q18",
+    "2019_main_56-5-3_Q17",
+    "2019_main_56-5-2_Q17",
+    "2019_main_56-1-3_Q18",
+    "2019_main_56-1-1_Q18"
+   ]
+  }
+ ],
+ "record_sha256": "20568e6bffd3fe7dca59dd89e03c4b231c145912b5edf2f5c97b062d40e136db"
+}

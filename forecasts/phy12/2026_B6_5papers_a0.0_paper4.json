@@ -1,0 +1,514 @@
+{
+ "target_exam": "CBSE phy12 2026 (main)",
+ "method": "B6_5papers_a0.0_paper4",
+ "forecast_timestamp": "2026-11-30T12:03:11",
+ "information_cutoff": "papers with exam year < 2026 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "013de154cc579be5",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "a": 0.0,
+  "paper": 4,
+  "K": 33
+ },
+ "n_history_questions": 3569,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "P13.NUCLEI|objective",
+   "topic_id": "P13.NUCLEI",
+   "chapter_id": "P13",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7066,
+   "value": 0.2895,
+   "candidate_text": "Assertion (A) : During formation of a nucleus, the mass defect produced is the source of the binding energy of the nucleus. Reason (R) : For all nuclei, the value of binding energy per nucleon increases with mass number. 55/5/1",
+   "candidate_source": "2025_main_55-5-1_Q14",
+   "evidence_ids": [
+    "2025_main_55-5-1_Q14"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "P01.GAUSS|objective",
+   "topic_id": "P01.GAUSS",
+   "chapter_id": "P01",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.2824,
+   "value": 0.2824,
+   "candidate_text": "A charge Q is enclosed by a spherical Gaussian surface of radius R. If the radius is doubled, then the total electric flux through the surface : (A) becomes four times (B) remains the same (C) becomes half (D) becomes twice",
+   "candidate_source": "2025_comptt_55-S-2_Q04",
+   "evidence_ids": [
+    "2025_comptt_55-S-2_Q04"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "P09.REFLECTION_REFRACTION|objective",
+   "topic_id": "P09.REFLECTION_REFRACTION",
+   "chapter_id": "P09",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4988,
+   "value": 0.1094,
+   "candidate_text": "Assertion (A) : A convex lens, when immersed in a liquid, disappears. Reason (R) : The refractive indices of material of the lens and the liquid are equal.",
+   "candidate_source": "2024_main_55-3-3_Q16",
+   "evidence_ids": [
+    "2024_main_55-3-3_Q16"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "P11.DE_BROGLIE|short",
+   "topic_id": "P11.DE_BROGLIE",
+   "chapter_id": "P11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2685,
+   "value": 0.0582,
+   "candidate_text": "Find the ratio of the de Broglie wavelengths associated with an alpha particle and a proton, if both (a) have the same speeds, (b) have the same kinetic energy, (c) are accelerated through the same potential difference.",
+   "candidate_source": "2022_main_55-2-1_Q10",
+   "evidence_ids": [
+    "2022_main_55-2-1_Q10"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "P09.INSTRUMENTS|objective",
+   "topic_id": "P09.INSTRUMENTS",
+   "chapter_id": "P09",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.2501,
+   "value": 0.0491,
+   "candidate_text": "Assertion (A) : The magnifying power of a compound microscope is negative. Reason (R) : The final image formed is erect with respect to the object.",
+   "candidate_source": "2024_main_55-2-1_Q16",
+   "evidence_ids": [
+    "2024_main_55-2-1_Q16"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "P04.FORCE_TORQUE|long",
+   "topic_id": "P04.FORCE_TORQUE",
+   "chapter_id": "P04",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.1994,
+   "value": 0.0288,
+   "candidate_text": "(a) With the help of a labelled diagram, explain the principle of working of a moving coil galvanometer. Write the purpose of using (i) radial magnetic field, and (ii) soft iron core, in it. (ii) current sensitivity may not necessarily increase the voltage OR (b) and explain the terms used. (II) As the current carrying solenoid is made longer, the magnetic field produced outside it approaches zero. Why ? (III) A flexible loop of irregular shape carrying current when located in an external magnetic field, changes to a circular shape. Give reason. (ii) A galvanometer of resistance G is converted into a voltmeter to measure up to V volts, by connecting a resistance R1 in series with the coil. If R1 is replaced by R2, then it can only measure up to volt. Find the value of the resistance R3 (in terms of R1 and R2) needed to convert it into a voltmeter that can read up to 2 V. 55/7/1",
+   "candidate_source": "2025_main_55-7-1_Q32",
+   "evidence_ids": [
+    "2025_main_55-7-1_Q32"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8698,
+   "value": 0.0267,
+   "candidate_text": "Draw the circuit diagram of a p-n junction diode in (i) forward biasing and (ii) reverse biasing. Also draw its I-V characteristics in the two cases. 2",
+   "candidate_source": "2024_main_55-4-1_Q17",
+   "evidence_ids": [
+    "2024_main_55-4-1_Q17"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "P02.CAPACITORS|short",
+   "topic_id": "P02.CAPACITORS",
+   "chapter_id": "P02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4027,
+   "value": 0.0206,
+   "candidate_text": "A parallel plate capacitor has plate area A and plate separation d. Half of the space between the plates is filled with a material of dielectric constant K in two ways as shown in the figure. (a) (b) Find the values of the capacitance of the capacitors in the two cases.",
+   "candidate_source": "2025_main_55-5-1_Q23",
+   "evidence_ids": [
+    "2025_main_55-5-1_Q23"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|objective",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7831,
+   "value": 0.0157,
+   "candidate_text": "A p-n junction diode is forward biased. As a result, (A) both the potential barrier height and the width of depletion layer decrease. (B) both the potential barrier height and the width of depletion layer increase. (C) the potential barrier height decreases and the width of depletion layer increases. (D) the potential barrier height increases and the width of depletion layer decreases. 55/7/2 (A) (A) (A), (B), (C) (D) (A) (A) (A) (B) (A) , (A) (C) (A) , (D) (A)",
+   "candidate_source": "2025_main_55-7-2_Q12",
+   "evidence_ids": [
+    "2025_main_55-7-2_Q12"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "P06.INDUCTANCE|short",
+   "topic_id": "P06.INDUCTANCE",
+   "chapter_id": "P06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2809,
+   "value": 0.0138,
+   "candidate_text": "(a) passing through its end M perpendicular to its length, with a constant angular velocity in a uniform magnetic field parallel to the axis. Obtain an expression for emf induced between its ends. OR (b) - self-inductance of a long solenoid of cross-sectional area A and length l, having n turns per unit length.",
+   "candidate_source": "2025_main_55-6-2_Q23",
+   "evidence_ids": [
+    "2025_main_55-6-2_Q23"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "P06.FARADAY_LENZ|short",
+   "topic_id": "P06.FARADAY_LENZ",
+   "chapter_id": "P06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2383,
+   "value": 0.0136,
+   "candidate_text": "(a) (i) State Lenz’s Law. In a closed circuit, the induced current opposes the change in magnetic flux that produced it as per the law of conservation of energy. Justify. (ii) A metal rod of length 2 m is rotated with a frequency 60 rev/s about an axis passing through its centre and perpendicular to its length. A uniform magnetic field of 2T perpendicular to its plane of rotation is switched-on in the region. Calculate the e.m.f. induced between the centre and the end of the rod. OR",
+   "candidate_source": "2024_main_55-5-1_Q24",
+   "evidence_ids": [
+    "2024_main_55-5-1_Q24"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "P09.REFLECTION_REFRACTION|short",
+   "topic_id": "P09.REFLECTION_REFRACTION",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7346,
+   "value": 0.0126,
+   "candidate_text": "( ( , 55/6/3 (b) A point source of light in air is kept at a distance of 12 cm in front of a convex spherical surface of glass of refractive index 1·5 and radius of curvature 30 cm. Find the nature and position of the image formed.",
+   "candidate_source": "2025_main_55-6-3_Q23",
+   "evidence_ids": [
+    "2025_main_55-6-3_Q23"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "P02.POTENTIAL|short",
+   "topic_id": "P02.POTENTIAL",
+   "chapter_id": "P02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2172,
+   "value": 0.0102,
+   "candidate_text": "Two point charges of 10 mC and 20 mC are located at points (– 4 cm, 0, 0) and (5 cm, 0, 0) respectively, in a region with electric field E = A , where A = 2 ´ 106 NC–1 m2 and r®is the position vector of the point under consideration. Calculate the electrostatic potential energy of the system.",
+   "candidate_source": "2024_comptt_55-S-3_Q23",
+   "evidence_ids": [
+    "2024_comptt_55-S-3_Q23"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "P01.GAUSS|short",
+   "topic_id": "P01.GAUSS",
+   "chapter_id": "P01",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2589,
+   "value": 0.0093,
+   "candidate_text": "An electric field given by : = 100 for x > 0 = 100 for x < 0 exists in a region. A right circular cylinder of length 10 cm and radius 2 cm, is placed in the region such that its axis coincides with x-axis and its two faces are at x = 5 cm and x = 5 cm. Calculate : (a) the net outward flux through the cylinder, and (b) the net charge inside the cylinder. 55/7/3",
+   "candidate_source": "2025_main_55-7-3_Q23",
+   "evidence_ids": [
+    "2025_main_55-7-3_Q23"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "P10.HUYGENS_INTERFERENCE|short",
+   "topic_id": "P10.HUYGENS_INTERFERENCE",
+   "chapter_id": "P10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6257,
+   "value": 0.009,
+   "candidate_text": "(I) A beam of light consisting of two wavelengths, 4000 Å and 6000 Å, is used to obtain interference fringes in a Young’s double-slit experiment. What is the least distance from the central maximum where the dark fringe is obtained? OR (II) In Young’s double-slit experiment using monochromatic light of wavelength λ, the intensities of two sources are I. What is the intensity of light at a point where path difference between wavefronts is λ/4?",
+   "candidate_source": "2025_sqp_Q18",
+   "evidence_ids": [
+    "2025_sqp_Q18"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "P09.PRISM|short",
+   "topic_id": "P09.PRISM",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3035,
+   "value": 0.0084,
+   "candidate_text": "A ray of light passes through a prism of refractive index $\\sqrt{2}$ as shown in the figure. Find : 3 drawing: A diagram of a prism with vertices A, B, and C, and internal points M and N. The prism has an apex angle of 60 degrees at vertex A. The refractive index is given as μ = √2. Light enters at face AB, reflects at face AC, and exits at face AC. Angles of incidence and refraction are labeled as r1 and r2. (ii) The angle of minimum deviation for this prism.",
+   "candidate_source": "2022_main_55-5-2_Q08",
+   "evidence_ids": [
+    "2022_main_55-5-2_Q08"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "P07.TRANSFORMER|short",
+   "topic_id": "P07.TRANSFORMER",
+   "chapter_id": "P07",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.1273,
+   "value": 0.008,
+   "candidate_text": "(a) Write the principle of working of an ac generator. Derive the expression for the induced emf generated in it. (b) Write the function of slip rings in an ac generator. OR In a step-up voltage transformer, explain giving reasons, the following facts : (a) The output current is less than the input current. (b) The iron core is laminated. (c) The input power is more than the output power.",
+   "candidate_source": "2020_comptt_55-C-3_Q33",
+   "evidence_ids": [
+    "2020_comptt_55-C-3_Q33"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "P03.OHM_DRIFT|short",
+   "topic_id": "P03.OHM_DRIFT",
+   "chapter_id": "P03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5568,
+   "value": 0.0077,
+   "candidate_text": "A cylindrical conductor of length l and cross-section area A is connected to a DC source. Under the influence of electric field set up due to source, the free electrons begin to drift in the opposite direction of the electric field. (I) Draw the curve showing the dependency of drift velocity on relaxation time. (II) If the DC source is replaced by a source whose current changes its magnitude with time such that I = Io sin 2πνt , where ν is the frequency of variation of current, then determine the average drift velocity of the free electrons over one complete cycle. [",
+   "candidate_source": "2025_sqp_Q21",
+   "evidence_ids": [
+    "2025_sqp_Q21"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "P03.CELLS_KIRCHHOFF|short",
+   "topic_id": "P03.CELLS_KIRCHHOFF",
+   "chapter_id": "P03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5704,
+   "value": 0.0075,
+   "candidate_text": "The figure shows a network of resistors connected across a battery. Find the current supplied by the battery of emf 5 V and internal resistance .",
+   "candidate_source": "2025_comptt_55-S-2_Q20",
+   "evidence_ids": [
+    "2025_comptt_55-S-2_Q20"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "P03.COMBINATION_POWER|short",
+   "topic_id": "P03.COMBINATION_POWER",
+   "chapter_id": "P03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.417,
+   "value": 0.0068,
+   "candidate_text": "A wire of uniform cross-section and resistance 4 ohm is bent in the shape of square ABCD. Point A is connected to a point P on DC by a wire AP of resistance 1 ohm. When a potential difference is applied between A and C, the points B and P are seen to be at the same potential. What is the resistance of the part DP?",
+   "candidate_source": "2024_sqp_Q25",
+   "evidence_ids": [
+    "2024_sqp_Q25"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "P09.INSTRUMENTS|short",
+   "topic_id": "P09.INSTRUMENTS",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4025,
+   "value": 0.0064,
+   "candidate_text": "(a) Draw a labelled ray diagram showing the formation of the image at infinity by an astronomical telescope. (ii) A telescope consists of an objective of focal length 150 cm and an eyepiece of focal length 6·0 cm. If the final image is formed at infinity, then calculate : the length of the tube in this adjustment, and (II) the magnification produced. OR (b) Draw a labelled ray diagram showing the formation of the image at least distance of distinct vision by a compound microscope. (ii) A small object is placed at a distance of 3·0 cm from a magnifier of focal length 4·0 cm. Find : the position of the image formed, and (II) the linear magnification produced. .55/4/3",
+   "candidate_source": "2022_main_55-4-3_Q07",
+   "evidence_ids": [
+    "2022_main_55-4-3_Q07"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "P10.DIFFRACTION_POLARISATION|short",
+   "topic_id": "P10.DIFFRACTION_POLARISATION",
+   "chapter_id": "P10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3877,
+   "value": 0.0049,
+   "candidate_text": "(a) (b) Light of wavelength 750 nm is incident normally on a slit of width 1·5 mm. Diffraction pattern is obtained on a screen 1·0 m away from the slit. Find the distance of the nearest point from the central maxima at which the intensity is zero.",
+   "candidate_source": "2025_main_55-5-3_Q23",
+   "evidence_ids": [
+    "2025_main_55-5-3_Q23"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "P05.MAGNETISM|short",
+   "topic_id": "P05.MAGNETISM",
+   "chapter_id": "P05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.1274,
+   "value": 0.0019,
+   "candidate_text": "Two identical bars, one of paramagnetic material and other of diamagnetic material are kept in a uniform external magnetic field parallel to it. Draw diagrammatically the modifications in the magnetic field pattern in each case.",
+   "candidate_source": "2020_main_55-3-1_Q22",
+   "evidence_ids": [
+    "2020_main_55-3-1_Q22"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "P04.BIOT_AMPERE|short",
+   "topic_id": "P04.BIOT_AMPERE",
+   "chapter_id": "P04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5276,
+   "value": 0.0018,
+   "candidate_text": "A rectangular loop (4 cm 5 cm) of wire carrying current of 0·25 A is placed in a magnetic field B Calculate : (a) the magnetic moment m of the loop, and (b) the torque → acting on the loop. Questions number 29 and 30 are case study-based questions. Read the following paragraphs and answer the questions that follow.",
+   "candidate_source": "2025_comptt_55-S-1_Q28",
+   "evidence_ids": [
+    "2025_comptt_55-S-1_Q28"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "P04.FORCE_TORQUE|short",
+   "topic_id": "P04.FORCE_TORQUE",
+   "chapter_id": "P04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4861,
+   "value": 0.0006,
+   "candidate_text": "(a) Write an expression of magnetic moment associated with a current (I) carrying circular coil of radius r having N turns. (b) Consider the above mentioned coil placed in YZ plane with its centre at the origin. Derive expression for the value of magnetic field due to it at point (x, 0, 0). OR (a) Define current sensitivity of a galvanometer. Write its expression. (b) A galvanometer has resistance G and shows full scale deflection for current Ig. How can it be converted into an ammeter to measure current up to I0 (I0 > Ig) ? (ii) What is the effective resistance of this ammeter ?",
+   "candidate_source": "2020_main_55-1-1_Q29",
+   "evidence_ids": [
+    "2020_main_55-1-1_Q29"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "P05.MAGNETISM|short",
+   "topic_id": "P05.MAGNETISM",
+   "chapter_id": "P05",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.0294,
+   "value": 0.0006,
+   "candidate_text": "Two identical bars, one of paramagnetic material and other of diamagnetic material are kept in a uniform external magnetic field parallel to it. Draw diagrammatically the modifications in the magnetic field pattern in each case.",
+   "candidate_source": "2020_main_55-3-2_Q25",
+   "evidence_ids": [
+    "2020_main_55-3-2_Q25"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "P08.EM_WAVES|short",
+   "topic_id": "P08.EM_WAVES",
+   "chapter_id": "P08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6831,
+   "value": 0.0002,
+   "candidate_text": "(a) Depict a plane electromagnetic wave propagating along the x-axis. Write the expressions for its oscillating electric and magnetic fields. (ii) Write three characteristics of electromagnetic waves. OR (b) Name the electromagnetic waves which are produced by the following : Radioactive decays of nucleus (ii) Welding arcs (iii) Hot bodies Write one use each of these waves. .55/2/3",
+   "candidate_source": "2022_main_55-2-3_Q08",
+   "evidence_ids": [
+    "2022_main_55-2-3_Q08"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "P13.NUCLEI|short",
+   "topic_id": "P13.NUCLEI",
+   "chapter_id": "P13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.803,
+   "value": 0.0001,
+   "candidate_text": "Binding energy per nucleon vs mass number curve for nuclei is shown in the figure. W, X, Y and Z are four nuclei indicated on the curve. Identify which of the following nuclei is most likely to undergo (i) Nuclear Fission (ii) Nuclear Fusion. Justify your answer. (for V.I. Candidates) Binding energy per nucleon and mass number of the following nuclei are given in the below table Nuclei Binding energy per nucleon (MeV) Mass number W 7.5 190 X 8.0 90 Y 8.5 60 Z 5.0 30 Identify which of the following nuclei is most likely to undergo (i) Nuclear Fission (ii) Nuclear Fusion. Justify your answer.",
+   "candidate_source": "2025_sqp_Q20",
+   "evidence_ids": [
+    "2025_sqp_Q20"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "P08.EM_WAVES|short",
+   "topic_id": "P08.EM_WAVES",
+   "chapter_id": "P08",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.1118,
+   "value": 0.0001,
+   "candidate_text": "How are electromagnetic waves produced ? Write their two characteristics. 2",
+   "candidate_source": "2023_main_55-5-3_Q21",
+   "evidence_ids": [
+    "2023_main_55-5-3_Q21"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "P12.ATOM_MODELS|short",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6534,
+   "value": 0.0,
+   "candidate_text": "Find the ratio of minimum to maximum wavelength of radiations emitted when electron jumps from higher energy state into ground state of hydrogen atom.",
+   "candidate_source": "2025_main_55-4-2_Q20",
+   "evidence_ids": [
+    "2025_main_55-4-2_Q20"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "P13.NUCLEI|short",
+   "topic_id": "P13.NUCLEI",
+   "chapter_id": "P13",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.2097,
+   "value": 0.0,
+   "candidate_text": "(a) (i) Distinguish between nuclear fission and fusion giving an example of each. (ii) Explain the release of energy in nuclear fission and fusion on the basis of binding energy per nucleon curve. OR (b) (i) How is the size of a nucleus found experimentally ? Write the relation between the radius and mass number of a nucleus. (ii) Prove that the density of a nucleus is independent of its mass number.",
+   "candidate_source": "2023_main_55-2-1_Q30",
+   "evidence_ids": [
+    "2023_main_55-2-1_Q30"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "P12.ATOM_MODELS|short",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.2008,
+   "value": 0.0,
+   "candidate_text": "Write the three postulates of Bohr model of hydrogen atom. Show that, in this model, the frequency of revolution of an electron in its nth orbit is proportional to .",
+   "candidate_source": "2025_comptt_55-S-1_Q24",
+   "evidence_ids": [
+    "2025_comptt_55-S-1_Q24"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "P13.NUCLEI|short",
+   "topic_id": "P13.NUCLEI",
+   "chapter_id": "P13",
+   "band": "short",
+   "instance": 3,
+   "prob": 0.0355,
+   "value": 0.0,
+   "candidate_text": "(a) Consider the so- - -Tritium reaction). In a thermonuclear fusion reactor, the following nuclear reaction occurs : Find the amount of energy released in the reaction. Given : = 2 014102 n = 1 008665 u 1 u = 931 MeV/c2 (b) Show that the nuclear density is independent of mass number. 55/6/1 -",
+   "candidate_source": "2025_main_55-6-1_Q28",
+   "evidence_ids": [
+    "2025_main_55-6-1_Q28"
+   ]
+  }
+ ],
+ "record_sha256": "a7f7785d330dce69854a9d8c0ada3edccdc9ab9b3342abe57aff8df4322ad135"
+}

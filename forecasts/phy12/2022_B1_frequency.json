@@ -1,0 +1,407 @@
+{
+ "target_exam": "CBSE phy12 2022 (main)",
+ "method": "B1_frequency",
+ "forecast_timestamp": "2026-11-30T12:02:47",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "d83ed1557aa41d39",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 12,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1267,
+ "family_probabilities": {
+  "P08.EM_WAVES|short": [
+   0.7641,
+   0.037,
+   0.0
+  ],
+  "P08.EM_WAVES|case": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "P08.EM_WAVES|long": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "P09.REFLECTION_REFRACTION|short": [
+   0.8558,
+   0.1111,
+   0.0
+  ],
+  "P09.REFLECTION_REFRACTION|case": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "P09.REFLECTION_REFRACTION|long": [
+   0.2135,
+   0.0175,
+   0.0
+  ],
+  "P09.PRISM|short": [
+   0.1832,
+   0.0185,
+   0.0185
+  ],
+  "P09.PRISM|case": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "P09.PRISM|long": [
+   0.0526,
+   0.0,
+   0.0
+  ],
+  "P09.INSTRUMENTS|short": [
+   0.4133,
+   0.0,
+   0.0
+  ],
+  "P09.INSTRUMENTS|case": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "P09.INSTRUMENTS|long": [
+   0.4591,
+   0.0,
+   0.0
+  ],
+  "P10.HUYGENS_INTERFERENCE|short": [
+   0.5517,
+   0.0,
+   0.0
+  ],
+  "P10.HUYGENS_INTERFERENCE|case": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "P10.HUYGENS_INTERFERENCE|long": [
+   0.1637,
+   0.0,
+   0.0
+  ],
+  "P10.DIFFRACTION_POLARISATION|short": [
+   0.6053,
+   0.1267,
+   0.0
+  ],
+  "P10.DIFFRACTION_POLARISATION|case": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "P10.DIFFRACTION_POLARISATION|long": [
+   0.0556,
+   0.0,
+   0.0
+  ],
+  "P11.PHOTOELECTRIC|short": [
+   0.8382,
+   0.0351,
+   0.0
+  ],
+  "P11.PHOTOELECTRIC|case": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "P11.PHOTOELECTRIC|long": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "P11.DE_BROGLIE|short": [
+   0.1832,
+   0.0351,
+   0.0
+  ],
+  "P11.DE_BROGLIE|case": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "P11.DE_BROGLIE|long": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "P12.ATOM_MODELS|short": [
+   0.8596,
+   0.2173,
+   0.0361
+  ],
+  "P12.ATOM_MODELS|case": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "P12.ATOM_MODELS|long": [
+   0.0526,
+   0.0,
+   0.0
+  ],
+  "P13.NUCLEI|short": [
+   0.8733,
+   0.231,
+   0.0175
+  ],
+  "P13.NUCLEI|case": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "P13.NUCLEI|long": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "P14.SEMICONDUCTORS_DIODES|short": [
+   0.6111,
+   0.3363,
+   0.0526
+  ],
+  "P14.SEMICONDUCTORS_DIODES|case": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "P14.SEMICONDUCTORS_DIODES|long": [
+   0.0556,
+   0.0,
+   0.0
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "P13.NUCLEI|short",
+   "topic_id": "P13.NUCLEI",
+   "chapter_id": "P13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8733,
+   "candidate_text": "(a) (b) (a) Explain the processes of nuclear fission and nuclear fusion by using the plot of binding energy per nucleon (BE/A) versus the mass number A. (b) A radioactive isotope has a half-life of 10 years. How long will it take for the activity to reduce to 3·125% ?",
+   "candidate_source": "2018_main_55-1_Q19",
+   "evidence_ids": [
+    "2018_main_55-1_Q19",
+    "2018_main_55-2_Q21",
+    "2018_main_55-3_Q13",
+    "2019_main_55-4-3_Q15",
+    "2020_main_55-2-2_Q26"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "P12.ATOM_MODELS|short",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8596,
+   "candidate_text": "Calculate the de-Broglie wavelength associated with the electron revolving in the first excited state of hydrogen atom. The ground state energy of the hydrogen atom is –13.6 eV.",
+   "candidate_source": "2020_main_55-5-2_Q31",
+   "evidence_ids": [
+    "2020_main_55-5-2_Q31",
+    "2020_main_55-5-1_Q29",
+    "2019_comptt_55-1-2_Q08",
+    "2019_comptt_55-1-3_Q07",
+    "2019_comptt_55-1-1_Q09"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "P09.REFLECTION_REFRACTION|short",
+   "topic_id": "P09.REFLECTION_REFRACTION",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8558,
+   "candidate_text": "An object is placed in front of a concave mirror of focal length of 12 cm. There are two possible positions of the object for which the image formed is three times the size of the object. (a) Draw the ray diagram for the each case, and (b) Find the distance between the two positions of the object.",
+   "candidate_source": "2020_main_55-4-2_Q33",
+   "evidence_ids": [
+    "2020_main_55-4-2_Q33",
+    "2020_comptt_55-C-3_Q30",
+    "2020_main_55-2-3_Q25",
+    "2019_main_55-4-2_Q06",
+    "2019_main_55-4-1_Q09"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "P11.PHOTOELECTRIC|short",
+   "topic_id": "P11.PHOTOELECTRIC",
+   "chapter_id": "P11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8382,
+   "candidate_text": "(a) (b) AWdm 55/3/2 (a) (b) (c) (a) Plot a graph to show the variation of stopping potential with frequency of incident radiation in relation to photoelectric effect. (b) Use Einstein’s photoelectric equation to show how from this graph, (i) Threshold frequency, and (ii) Planck’s constant can be determined. OR (a) How does one explain the emission of electrons from a photosensitive surface with the help of Einstein’s photoelectric equation ? (b) Work function of aluminium is 4·2 eV. If two photons each of energy 2·5 eV are incident on its surface, will the emission of electrons take place ? Justify your answer. (c) The stopping potential in an experiment on photoelectric effect is 1·5 V. What is the maximum kinetic energy of the photoelectrons emitted ? Calculate in Joules.",
+   "candidate_source": "2019_main_55-3-2_Q19",
+   "evidence_ids": [
+    "2019_main_55-3-2_Q19",
+    "2019_main_55-3-1_Q22",
+    "2019_main_55-3-3_Q15",
+    "2020_comptt_55-C-3_Q34",
+    "2020_comptt_55-C-1_Q33"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "P08.EM_WAVES|short",
+   "topic_id": "P08.EM_WAVES",
+   "chapter_id": "P08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7641,
+   "candidate_text": "How does an oscillating charge radiate an electromagnetic wave ? Give the relation between the frequency of radiated wave and the frequency of oscillating charge. OR (a) Explain briefly the fact that electromagnetic waves carry energy. (b) Why do we not feel the pressure due to sunshine ? .55/3/2 IÊS> J",
+   "candidate_source": "2020_main_55-3-2_Q27",
+   "evidence_ids": [
+    "2020_main_55-3-2_Q27",
+    "2020_main_55-3-1_Q24",
+    "2020_main_55-3-3_Q25",
+    "2020_main_55-1-1_Q32",
+    "2020_main_55-1-2_Q31"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6111,
+   "candidate_text": "Explain the formation of potential barrier and depletion region in a p-n junction diode. What is effect of applying forward bias on the width of depletion region ? OR What is photo diode ? Briefly explain its working and draw its V-I characteristics.",
+   "candidate_source": "2020_main_55-5-3_Q29",
+   "evidence_ids": [
+    "2020_main_55-5-3_Q29",
+    "2020_comptt_55-C-2_Q21",
+    "2020_comptt_55-C-1_Q27",
+    "2020_comptt_55-C-3_Q25",
+    "2019_main_55-5-1_Q23"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "P10.DIFFRACTION_POLARISATION|short",
+   "topic_id": "P10.DIFFRACTION_POLARISATION",
+   "chapter_id": "P10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6053,
+   "candidate_text": "Light from a sodium lamp (S) passes through two polaroid sheets P1 and P2 as shown in fig. What will be the effect on the intensity of the light transmitted (i) by P1 and (ii) by P2 on rotating polaroid P1 about the direction of propagation of light ? Justify your answer in both cases. OR Define the term ‘wave front of light’. A plane wave front AB propagating from denser medium (1) into a rarer medium (2) is incident on the surface P1P2 separating the two media as shown in fig. Using Huygen’s principle, draw the secondary wavelets and obtain the refracted wave front in the diagram. .55/5/3.",
+   "candidate_source": "2020_main_55-5-3_Q23",
+   "evidence_ids": [
+    "2020_main_55-5-3_Q23",
+    "2019_main_55-3-3_Q16",
+    "2019_main_55-3-1_Q21",
+    "2019_main_55-3-2_Q24",
+    "2020_main_55-5-1_Q23"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "P10.HUYGENS_INTERFERENCE|short",
+   "topic_id": "P10.HUYGENS_INTERFERENCE",
+   "chapter_id": "P10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5517,
+   "candidate_text": "(a) (b) 55/4/1 The figure shows a modified Young’s double slit experimental set-up. (a) Write the condition for constructive interference. (b) Obtain an expression for the fringe width.",
+   "candidate_source": "2019_main_55-4-1_Q11",
+   "evidence_ids": [
+    "2019_main_55-4-1_Q11",
+    "2019_main_55-4-2_Q12",
+    "2019_main_55-4-3_Q12",
+    "2020_main_55-4-3_Q28",
+    "2020_main_55-4-1_Q33"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "P09.INSTRUMENTS|long",
+   "topic_id": "P09.INSTRUMENTS",
+   "chapter_id": "P09",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4591,
+   "candidate_text": "(a) Draw the ray diagram of an astronomical telescope when the final image is formed at infinity. Write the expression for the resolving power of the telescope. (b) An astronomical telescope has an objective lens of focal length 20 m and eyepiece of focal length 1 cm. Find the angular magnification of the telescope. (ii) If this telescope is used to view the Moon, find the diameter of the image formed by the objective lens. Given the diameter of the Moon is 3·5 106 m and radius of lunar orbit is 3·8 108 m. OR .55/1/1 (a) (b) .55/1/1 (a) An object is placed in front of a concave mirror. It is observed that a virtual image is formed. Draw the ray diagram to show the image formation and hence derive the mirror equation . (b) An object is placed 30 cm in front of a plano-convex lens with its spherical surface of radius of curvature 20 cm. If the refractive index of the material of the lens is 1·5, find the position and nature of the image formed.",
+   "candidate_source": "2020_main_55-1-1_Q37",
+   "evidence_ids": [
+    "2020_main_55-1-1_Q37",
+    "2020_main_55-1-3_Q35",
+    "2019_main_55-5-3_Q26",
+    "2019_main_55-5-2_Q25",
+    "2019_main_55-5-1_Q27"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "P09.INSTRUMENTS|short",
+   "topic_id": "P09.INSTRUMENTS",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4133,
+   "candidate_text": "An optical instrument uses a lens of power 100 D for objective lens and 50 D for its eyepiece. When the tube length is kept at 25 cm. the final image is formed at infinity. (a) Identify the optical instrument (b) Calculate the magnification produced by the instrument.",
+   "candidate_source": "2020_main_55-5-1_Q32",
+   "evidence_ids": [
+    "2020_main_55-5-1_Q32",
+    "2020_main_55-5-3_Q33",
+    "2020_main_55-5-2_Q34",
+    "2020_comptt_55-C-1_Q32",
+    "2020_comptt_55-C-2_Q34"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.3363,
+   "candidate_text": "Give reasons for the following facts : (a) The zener diode is fabricated using heavily doped p-side and n-side of the junction. (b) A photodiode used as a detector of optical signals, is operated under reverse bias. OR With the help of the circuit diagram, explain the working of a silicon p-n junction diode in forward biasing and draw its I – V characteristics.",
+   "candidate_source": "2020_comptt_55-C-2_Q21",
+   "evidence_ids": [
+    "2020_main_55-5-3_Q29",
+    "2020_comptt_55-C-2_Q21",
+    "2020_comptt_55-C-1_Q27",
+    "2020_comptt_55-C-3_Q25",
+    "2019_main_55-5-1_Q23"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "P13.NUCLEI|short",
+   "topic_id": "P13.NUCLEI",
+   "chapter_id": "P13",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.231,
+   "candidate_text": "Plot a graph showing the variation of number of undecayed nuclei in a radioisotope as a function of time. Hence define half life of a nucleus and obtain its relation with average life. d d 55/4/3",
+   "candidate_source": "2019_main_55-4-3_Q15",
+   "evidence_ids": [
+    "2018_main_55-1_Q19",
+    "2018_main_55-2_Q21",
+    "2018_main_55-3_Q13",
+    "2019_main_55-4-3_Q15",
+    "2020_main_55-2-2_Q26"
+   ]
+  }
+ ],
+ "record_sha256": "cd683c0e5cb3978a96348a33ae5708222ce341a662824c8c8d1f4730232aa4a2"
+}

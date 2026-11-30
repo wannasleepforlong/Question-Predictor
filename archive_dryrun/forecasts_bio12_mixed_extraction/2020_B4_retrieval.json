@@ -1,0 +1,403 @@
+{
+ "target_exam": "CBSE bio12 2020 (main)",
+ "method": "B4_retrieval",
+ "forecast_timestamp": "2026-11-30T01:37:14",
+ "information_cutoff": "papers with exam year < 2020 (main + compartment)",
+ "syllabus_version": "full-2018",
+ "data_snapshot_hash": "0bd597a3766e42b0",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 27,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 486,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "B08.DISEASES_IMMUNITY|long",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "a.) What is mutation breeding? Give an example of a crop and disease to which resistance was induced by mutation. Primary effluent is passed into large aeration tank Effluent passed into settling tank to form the sediment 7 b.) Differentiate between pisci culture and aquaculture. OR a.) If a patient is advised anti-retroviral drug, which infection is he suffering from? Name the causative organism. b.) How do vaccines prevent subsequent microbial infections? c.) How a cancerous cell differs from the normal cell? d.) Many microbial pathogens enter the gut of humans along with food. Name the physiological barrier that protects the body from such pathogens.",
+   "candidate_source": "2020_sqp_Q26",
+   "evidence_ids": [
+    "2020_sqp_Q26"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "B16.ENVIRONMENTAL_ISSUES|long",
+   "topic_id": "B16.ENVIRONMENTAL_ISSUES",
+   "chapter_id": "B16",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "“Indiscriminate human activities have strengthened the greenhouse effect resulting in Global Warming.” Give the relative contribution of various Green House Gases in the form of a pie chart and explain the fate of the energy of sunlight reaching the earth’s surface contributing towards Global Warming. OR Given below is a table depicting population interactions between species A and species B. Type of interaction Species A Species B (a) (-) (+) (b) (+) (-) Name the two types of population interactions (a) and (b) depicted in the above table. Justify giving three reason, how the type of interaction (b) is important in an ecological context. xxxxxxxxxx",
+   "candidate_source": "2020_sqp_Q27",
+   "evidence_ids": [
+    "2020_sqp_Q27"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "B07.EVOLUTION|short",
+   "topic_id": "B07.EVOLUTION",
+   "chapter_id": "B07",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "a.) State the hypothesis which S.L. Miller tried to prove in the laboratory with the help of the set up given above. b.) Name the organic compound observed by him in the liquid water after running the above experiment. c.) A scientist simulated a similar set up and added CH4, NH3 and water vapour at 800 ℃. Which important component is missing in his experiment?",
+   "candidate_source": "2020_sqp_Q16",
+   "evidence_ids": [
+    "2020_sqp_Q16"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "B01.ORGANISM_REPRODUCTION|short",
+   "topic_id": "B01.ORGANISM_REPRODUCTION",
+   "chapter_id": "B01",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "How does an encysted Amoeba reproduce on return of favourable conditions? OR What are gemmules and conidia? Name one organism each in which these are formed?",
+   "candidate_source": "2020_sqp_Q06",
+   "evidence_ids": [
+    "2020_sqp_Q06"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "B06.TRANSCRIPTION_TRANSLATION|short",
+   "topic_id": "B06.TRANSCRIPTION_TRANSLATION",
+   "chapter_id": "B06",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Carefully examine structures A and B of pentose sugar given below. Which one is more reactive? Give reasons. A B",
+   "candidate_source": "2020_sqp_Q09",
+   "evidence_ids": [
+    "2020_sqp_Q09"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "B04.REPRODUCTIVE_HEALTH|short",
+   "topic_id": "B04.REPRODUCTIVE_HEALTH",
+   "chapter_id": "B04",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Name any two copper related IUD’s. Explain how it acts as a contraceptive?",
+   "candidate_source": "2020_sqp_Q07",
+   "evidence_ids": [
+    "2020_sqp_Q07"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "B05.MENDELIAN|short",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Why is it not possible to study the inheritance pattern of traits in human beings, the same way as it is done in pea plant? Name the alternate method employed for such an analysis of human traits.",
+   "candidate_source": "2020_sqp_Q08",
+   "evidence_ids": [
+    "2020_sqp_Q08"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "B06.TRANSCRIPTION_TRANSLATION|short",
+   "topic_id": "B06.TRANSCRIPTION_TRANSLATION",
+   "chapter_id": "B06",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "a.) FILL IN THE BLANKS PROVIDED Amino acid Phe Val DNA Code in Gene AAA CAC Codon in mRNA (i) (ii) Anticodon in tRNA (iii) (iv) b.) A polypeptide consists of 14 different amino acids. i) How many base pairs must be there in the processed mRNA that codes for this polypeptide? ii) How many different types of tRNA are needed for the synthesis of this polypeptide?",
+   "candidate_source": "2020_sqp_Q17",
+   "evidence_ids": [
+    "2020_sqp_Q17"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "B03.HUMAN_REPRODUCTION|case",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "With reference to the above schematic diagram of Spermatogenesis (a) and Oogenesis(b), answer the following questions a.) About 300 million spermatozoa may be present in a human male ejaculation at one time. Calculate how many spermatocytes will be involved to produce this number of spermatozoa. b.) How many spermatids will be formed? c.) How many chromatids are found during Oogenesis in Primary oocyte and First polar body in a human female? (1+1+1)",
+   "candidate_source": "2020_sqp_Q22",
+   "evidence_ids": [
+    "2020_sqp_Q22"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "B10.MICROBES|case",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Large quantities of sewage is generated everyday in cities and towns, which is treated in Sewage Treatment Plants (STPs) to make it less polluting. Given below is the flow diagram of one of the stages of STP. Observe the given flow diagram and answer the questions accordingly. (1+1+1) 6 a.) Why primary effluent is passed into large aeration tanks? b.) What is the scientific term used for the sediment formed? Mention its significance. c.) Explain the final step resulting in the formation of biogas in the large tank before the treated effluent is released into water bodies.",
+   "candidate_source": "2020_sqp_Q23",
+   "evidence_ids": [
+    "2020_sqp_Q23"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "B16.ENVIRONMENTAL_ISSUES|case",
+   "topic_id": "B16.ENVIRONMENTAL_ISSUES",
+   "chapter_id": "B16",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Observe the diagram of the catalytic converter and answer the questions which follow. a.) Name any two metals used as catalyst in the catalytic converter. b.) Name the gases released after passing the exhaust hydrocarbons through the catalytic converter. c.) Which other poisonous gas is missing in the exhaust pollutant of an automobile in the above diagram? (1+1+1)",
+   "candidate_source": "2020_sqp_Q24",
+   "evidence_ids": [
+    "2020_sqp_Q24"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "B05.MENDELIAN|long",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Certain phenotypes in human population are spread over a gradient and reflect the contribution of more than two genes. What is the term used for the types of inheritance? Describe it with the help of an example in human population. OR Summarize the process by which the sequence of DNA bases in Human Genome Project was determined using the method developed by Frederick Sanger. Name a free living non-pathogenic nematode who’s DNA has been sequenced.",
+   "candidate_source": "2020_sqp_Q25",
+   "evidence_ids": [
+    "2020_sqp_Q25"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "B09.FOOD_PRODUCTION|short",
+   "topic_id": "B09.FOOD_PRODUCTION",
+   "chapter_id": "B09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "How can inbreeding be both advantageous and disadvantageous in cattle breeding programme? (Mention any two advantages and two disadvantages )",
+   "candidate_source": "2020_sqp_Q18",
+   "evidence_ids": [
+    "2020_sqp_Q18"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "B12.BIOTECH_APPLICATIONS|short",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "“Specific Bt Toxin gene is incorporated into cotton plant so as to control infestation of Bollworm”. Mention the organism from which the gene was isolated and explain its mode of action.",
+   "candidate_source": "2020_sqp_Q19",
+   "evidence_ids": [
+    "2020_sqp_Q19"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "B15.BIODIVERSITY|short",
+   "topic_id": "B15.BIODIVERSITY",
+   "chapter_id": "B15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "State any two criteria for determining biodiversity hotspots. Name any two hotspots designated in India. OR Differentiate between in-situ and ex-situ approaches for conserving biodiversity. Give an example for each.",
+   "candidate_source": "2020_sqp_Q20",
+   "evidence_ids": [
+    "2020_sqp_Q20"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "B11.BIOTECH_TOOLS|short",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "When the gene product is required in large amounts, so transformed bacteria with the plasmid inside the bacteria are cultured on a large scale in an industrial fermenter which then synthesizes its protein. This product is extracted from the fermenter for commercial use. a.) Why is the used medium drained out from one side while fresh medium is added from the other? b.) List any four optimum conditions for achieving the desired product in a bioreactor.",
+   "candidate_source": "2020_sqp_Q21",
+   "evidence_ids": [
+    "2020_sqp_Q21"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "B06.DNA_STRUCTURE_REPLICATION|short",
+   "topic_id": "B06.DNA_STRUCTURE_REPLICATION",
+   "chapter_id": "B06",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "How does gain or loss of chromosome(s) takes place in humans? Describe one example each of chromosomal disorder along with the symptoms involving an autosome and a sex chromosome. OR A small stretch of DNA that codes for a polypeptide is given below 3'--- --- --- --- CAT CAT AGA TGA AAC--- --- --- --- 5' a.) Which type of mutation could have occurred in each type resulting in the following mistakes during replication of the above original sequence? i. 3`… … … …CAT CAT AGA TGA ATC… … …5` ii. 3`… … … …CAT ATA GAT GAA AC… … … 5` b.) How many amino acids will be translated in each of the above two cases?",
+   "candidate_source": "2020_sqp_Q14",
+   "evidence_ids": [
+    "2020_sqp_Q14"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "B01.ORGANISM_REPRODUCTION|short",
+   "topic_id": "B01.ORGANISM_REPRODUCTION",
+   "chapter_id": "B01",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "“Apomixes is a form of asexual reproduction that mimics sexual reproduction in plants”. Explain with the help of a suitable example.",
+   "candidate_source": "2020_sqp_Q15",
+   "evidence_ids": [
+    "2020_sqp_Q15"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "B11.BIOTECH_TOOLS|objective",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A biotechnologist wanted to create a colony of E.coli possessing the plasmid pBR322, sensitive to Tetracycline. Which one of the following restriction sites would he use to ligate a foreign DNA? a.) Sal I b.) Pvu I c.) EcoRI d.) Hind III",
+   "candidate_source": "2020_sqp_Q04",
+   "evidence_ids": [
+    "2020_sqp_Q04"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "B15.BIODIVERSITY|objective",
+   "topic_id": "B15.BIODIVERSITY",
+   "chapter_id": "B15",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Most important cause of biodiversity loss is: a.) Over exploitation of economic species b.) Habitat loss and fragmentation c.) Invasive species d.) Breakdown of plant-pollinator relationships",
+   "candidate_source": "2020_sqp_Q05",
+   "evidence_ids": [
+    "2020_sqp_Q05"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "B03.HUMAN_REPRODUCTION|objective",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Androgens are synthesized by: a.) Sertoli Cells b.) Leydig cells c.) Seminal vesicles d.) Bulbourethral gland OR A procedure that finds use in testing for genetic disorders, but is also misused for foeticide is: a.) Lactational amenorrhea b.) Amniocentesis c.) Artificial insemination d.) Parturition",
+   "candidate_source": "2020_sqp_Q01",
+   "evidence_ids": [
+    "2020_sqp_Q01"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "B14.ECOSYSTEM|short",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Construct a pyramid of biomass starting with phytoplankton. Label three trophic levels. Is the pyramid upright or inverted? Justify your answer.",
+   "candidate_source": "2020_sqp_Q12",
+   "evidence_ids": [
+    "2020_sqp_Q12"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "B11.BIOTECH_TOOLS|short",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Explain the events that occur in the host cell on introduction of nematode- resistant gene into the tobacco plant by using Agrobacterium vectors.",
+   "candidate_source": "2020_sqp_Q11",
+   "evidence_ids": [
+    "2020_sqp_Q11"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "B05.MENDELIAN|short",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Draw a well labelled diagram of L.S of a pistil showing the passage of growing of pollen tube up to its destination.",
+   "candidate_source": "2020_sqp_Q13",
+   "evidence_ids": [
+    "2020_sqp_Q13"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "B08.DISEASES_IMMUNITY|objective",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Transplantation of tissues/organs to save certain patients often fails due to rejection of such tissues/organs in the patient’s body. Which type of immune response is responsible for such rejection? a.) auto-immune response b.) humoral immune response c.) physiological immune response d.) cell-mediated immune response OR Which of the following are the correct reasons for Rheumatoid arthritis? i.) Lymphocytes become more active ii.) Body attacks self cells iii.) More antibodies are produced in the body iv.) The ability to differentiate pathogens or foreign molecules from self cells is lost Choose the correct answer from the options given below: a.) i and ii b.) iii and iv c.) i and iii d.) ii and iv",
+   "candidate_source": "2020_sqp_Q02",
+   "evidence_ids": [
+    "2020_sqp_Q02"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "B06.TRANSCRIPTION_TRANSLATION|objective",
+   "topic_id": "B06.TRANSCRIPTION_TRANSLATION",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Name the enzymes 'P' and 'Q' that carry out the following processes a.) Enzyme P-Exonuclease and Enzyme Q-Permease b.) Enzyme P-Exonuclease and Enzyme Q- Ligase c.) Enzyme P-Endonuclease and Enzyme Q- Permease d.) Enzyme P-Endonuclease and Enzyme Q-Ligase",
+   "candidate_source": "2020_sqp_Q03",
+   "evidence_ids": [
+    "2020_sqp_Q03"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "B12.BIOTECH_APPLICATIONS|short",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Name the technology and the procedure involved which can help a scientist recover virus free sugarcane plants from diseased canes for his crop breeding experiments.",
+   "candidate_source": "2020_sqp_Q10",
+   "evidence_ids": [
+    "2020_sqp_Q10"
+   ]
+  }
+ ],
+ "record_sha256": "201e63b167ab234254efdcdba7d089c9bf8e2795e6d6698078b6a8d35ca943c0"
+}

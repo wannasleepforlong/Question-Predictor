@@ -1,0 +1,362 @@
+{
+ "target_exam": "CBSE chem12 2022 (main)",
+ "method": "B0_random_seed1",
+ "forecast_timestamp": "2026-11-30T12:02:38",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "087a6603c05f5283",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 12,
+  "frozen_before": null,
+  "seed": 1,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1234,
+ "family_probabilities": {
+  "H03.CELLS_NERNST|short": [
+   0.4752,
+   0.2559,
+   0.0721
+  ],
+  "H03.CELLS_NERNST|case": [
+   0.4743,
+   0.2117,
+   0.1559
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|short": [
+   0.4139,
+   0.2748,
+   0.2046
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|case": [
+   0.3768,
+   0.2691,
+   0.0138
+  ],
+  "H04.RATE_LAW_ORDER|short": [
+   0.3942,
+   0.1649,
+   0.1516
+  ],
+  "H04.RATE_LAW_ORDER|case": [
+   0.2267,
+   0.2016,
+   0.067
+  ],
+  "H04.ARRHENIUS|short": [
+   0.3752,
+   0.1312,
+   0.1017
+  ],
+  "H04.ARRHENIUS|case": [
+   0.4904,
+   0.2426,
+   0.1402
+  ],
+  "H05.SURFACE|short": [
+   0.4808,
+   0.3624,
+   0.2706
+  ],
+  "H05.SURFACE|case": [
+   0.485,
+   0.1384,
+   0.0803
+  ],
+  "H08.D_BLOCK|short": [
+   0.3117,
+   0.258,
+   0.0579
+  ],
+  "H08.D_BLOCK|case": [
+   0.4586,
+   0.3883,
+   0.3065
+  ],
+  "H08.F_BLOCK|short": [
+   0.2643,
+   0.2297,
+   0.0198
+  ],
+  "H08.F_BLOCK|case": [
+   0.4263,
+   0.3207,
+   0.0312
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|short": [
+   0.4199,
+   0.2965,
+   0.13
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|case": [
+   0.3765,
+   0.2554,
+   0.2547
+  ],
+  "H09.COORD_BONDING|short": [
+   0.4098,
+   0.3416,
+   0.074
+  ],
+  "H09.COORD_BONDING|case": [
+   0.4012,
+   0.3935,
+   0.0958
+  ],
+  "H12.ALDEHYDES_KETONES|short": [
+   0.4276,
+   0.0957,
+   0.0408
+  ],
+  "H12.ALDEHYDES_KETONES|case": [
+   0.4383,
+   0.4306,
+   0.236
+  ],
+  "H12.CARBOXYLIC_ACIDS|short": [
+   0.3229,
+   0.137,
+   0.0035
+  ],
+  "H12.CARBOXYLIC_ACIDS|case": [
+   0.4178,
+   0.36,
+   0.1409
+  ],
+  "H13.AMINES|short": [
+   0.4025,
+   0.3197,
+   0.1076
+  ],
+  "H13.AMINES|case": [
+   0.4818,
+   0.2411,
+   0.0753
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "H04.ARRHENIUS|case",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4904,
+   "candidate_text": "Write the major product(s) of the following reactions :",
+   "candidate_source": "2020_main_56-3-2_Q30",
+   "evidence_ids": [
+    "2020_main_56-3-2_Q30",
+    "2020_main_56-3-3_Q29",
+    "2020_main_56-3-1_Q31",
+    "2018_main_56-3_Q12",
+    "2018_main_56-2_Q20"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "H05.SURFACE|case",
+   "topic_id": "H05.SURFACE",
+   "chapter_id": "H05",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.485,
+   "candidate_text": "(a) (b) (c) (a) Write the dispersed phase and dispersion medium of butter. (b) Why does physisorption decrease with increase in temperature ? 56/2/3 (c) A colloidal sol is prepared by the method given in the figure. What is the charge on AgI colloidal particles formed in the test tube ? How is this sol represented ?",
+   "candidate_source": "2019_main_56-2-3_Q14",
+   "evidence_ids": [
+    "2019_main_56-2-3_Q14",
+    "2020_main_56-3-1_Q23",
+    "2020_main_56-3-2_Q24",
+    "2020_main_56-3-3_Q22",
+    "2020_main_56-5-1_Q34"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "H13.AMINES|case",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4818,
+   "candidate_text": "Account for the following : 1 3=3 (a) Aniline is a weaker base compared to ethanamine. (b) Aniline does not undergo Friedel-Crafts reaction. (c) Only aliphatic primary amines can be prepared by Gabriel Phthalimide synthesis.",
+   "candidate_source": "2020_main_56-2-3_Q32",
+   "evidence_ids": [
+    "2020_main_56-2-3_Q32",
+    "2020_main_56-2-1_Q29",
+    "2020_main_56-2-2_Q31",
+    "2018_main_56-1_Q26",
+    "2018_main_56-3_Q24"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "H05.SURFACE|short",
+   "topic_id": "H05.SURFACE",
+   "chapter_id": "H05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4808,
+   "candidate_text": "Write two differences between physisorption and chemisorption. OR Define the following terms with a suitable example of each : Associated colloids (ii) O/W emulsion .56/3/3",
+   "candidate_source": "2020_main_56-3-3_Q22",
+   "evidence_ids": [
+    "2020_main_56-3-3_Q22",
+    "2020_main_56-3-2_Q24",
+    "2020_main_56-3-1_Q23",
+    "2020_main_56-1-2_Q33",
+    "2020_main_56-1-3_Q34"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "H03.CELLS_NERNST|short",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4752,
+   "candidate_text": "For an electrochemical cell Cu2+ (aq) + Ni (s) Ni2+ (aq) + Cu (s), give the cell representation. Also write the Nernst equation for the above cell at 25 C.",
+   "candidate_source": "2020_main_56-2-2_Q26",
+   "evidence_ids": [
+    "2020_main_56-2-2_Q26",
+    "2020_main_56-2-3_Q22",
+    "2020_main_56-2-1_Q26",
+    "2020_main_56-5-1_Q29",
+    "2020_main_56-5-3_Q32"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "H03.CELLS_NERNST|case",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4743,
+   "candidate_text": "For an electrochemical cell give the cell representation. Also write the Nernst equation for the above cell at 25 C.",
+   "candidate_source": "2020_main_56-2-3_Q22",
+   "evidence_ids": [
+    "2020_main_56-2-3_Q22",
+    "2020_main_56-2-2_Q26",
+    "2020_main_56-2-1_Q26",
+    "2020_main_56-5-1_Q29",
+    "2020_main_56-5-2_Q31"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "H08.D_BLOCK|case",
+   "topic_id": "H08.D_BLOCK",
+   "chapter_id": "H08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4586,
+   "candidate_text": "(a) Give reasons : Transition metals and their compounds show catalytic activities. (ii) Separation of a mixture of Lanthanoid elements is difficult. (iii) Zn, Cd and Hg are soft and have low melting point. (b) Write the preparation of the following : (ii) K2MnO4 from MnO2 3 + 2 = 5 OR .56/5/2. (a) Ti3+ Sc3+ (ii) Cr2+ (b) (c) MnO 2 + 2 + 1 = 5",
+   "candidate_source": "2020_main_56-5-2_Q36",
+   "evidence_ids": [
+    "2020_main_56-5-2_Q36",
+    "2019_main_56-3-2_Q25",
+    "2019_main_56-2-2_Q16",
+    "2019_main_56-3-3_Q26",
+    "2019_main_56-3-1_Q27"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "H12.ALDEHYDES_KETONES|case",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4383,
+   "candidate_text": "(a) An organic compound (A) having molecular formula C4H8O gives orange red precipitate with 2, 4-DNP reagent. It does not reduce Tollens’ reagent but gives yellow precipitate of iodoform on heating with NaOH and I2. Compound (A) on reduction with NaBH4 gives compound (B) which undergoes dehydration reaction on heating with conc. H2SO4 to form compound (C). Compound (C) on Ozonolysis gives two molecules of ethanal. Identify (A), (B) and (C) and write their structures. Write the reactions of compound (A) with (i) NaOH/I2 and (ii) NaBH4. (b) Give reasons : Oxidation of propanal is easier than propanone. (ii) -hydrogen of aldehydes and ketones is acidic in nature. 3 + 2 = 5 OR (a) Draw structures of the following derivatives : Cyanohydrin of cyclobutanone (ii) Hemiacetal of ethanal (b) Write the major product(s) in the following : CH3–CH=CH–CH2–CN (i) DIBAL–H (ii) H3O+ (ii) CH3–CH2–OH CrO3 (c) How can you distinguish between propanal and propanone ? 2 + 2 + 1 = 5 .56/4/2.",
+   "candidate_source": "2020_main_56-4-2_Q37",
+   "evidence_ids": [
+    "2020_main_56-4-2_Q37",
+    "2020_main_56-4-3_Q35",
+    "2020_main_56-4-1_Q36",
+    "2019_main_56-3-2_Q27",
+    "2020_main_56-2-1_Q37"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "H12.ALDEHYDES_KETONES|case",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "case",
+   "instance": 2,
+   "prob": 0.4306,
+   "candidate_text": "(a) (c) AWdm (a) (ii) VZw NaOH (iii) (b) Aåbr` bjU (ii) 56/3/2 (a) Predict the main product of the following reactions : (b) Give a simple chemical test to distinguish between (c) Why is alpha ( ) hydrogen of carbonyl compounds acidic in nature ? OR (a) Write the main product formed when propanal reacts with the following reagents : 2 moles of CH3OH in presence of dry HCl (ii) Dilute NaOH (iii) H2N – NH2 followed by heating with KOH in ethylene glycol (b) Arrange the following compounds in increasing order of their property as indicated : character (ii) Acetone, Acetaldehyde, Benzaldehyde, Acetophenone — reactivity towards addition of HCN",
+   "candidate_source": "2019_main_56-3-2_Q27",
+   "evidence_ids": [
+    "2020_main_56-4-2_Q37",
+    "2020_main_56-4-3_Q35",
+    "2020_main_56-4-1_Q36",
+    "2019_main_56-3-2_Q27",
+    "2020_main_56-2-1_Q37"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "H12.ALDEHYDES_KETONES|short",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4276,
+   "candidate_text": "NaCN/HCl (ii) (C6H5CH2)2Cd + 2CH3COCl –– (iii) CH3 CH3 (ii) H2O : Ba(OH)2 (iii) Pd/BaSO4 56/1/1 Complete the following reactions : NaCN/HCl (ii) (C6H5CH2)2Cd + 2CH3COCl –– (iii) CH3 CH3 (ii) H2O OR Write chemical equations for the following reactions : Propanone is treated with dilute Ba(OH)2. (ii) Acetophenone is treated with Zn(Hg)/Conc. HCl (iii) Benzoyl chloride is hydrogenated in presence of Pd/BaSO4.",
+   "candidate_source": "2019_main_56-1-1_Q23",
+   "evidence_ids": [
+    "2019_main_56-1-1_Q23",
+    "2019_main_56-1-3_Q13",
+    "2019_main_56-2-3_Q24",
+    "2019_main_56-1-2_Q24",
+    "2020_main_56-1-1_Q26"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "H08.F_BLOCK|case",
+   "topic_id": "H08.F_BLOCK",
+   "chapter_id": "H08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4263,
+   "candidate_text": "1 3=3 (a) (b) (c) AWdm 1 3=3 (a) (b) (c) Give reasons for the following : (a) The only oxidation state shown by Scandium is +3. (b) (c) MnO is basic while Mn2O7 is acidic. OR 56/5/3 Answer the following : (a) What is the general electronic configuration of lanthanoids ? (b) What are the common oxidation states of Cerium (At. no. 58) ? (c) Why do actinoids show a wide range of oxidation states ?",
+   "candidate_source": "2019_main_56-5-3_Q17",
+   "evidence_ids": [
+    "2019_main_56-5-3_Q17",
+    "2019_main_56-5-2_Q17",
+    "2019_main_56-5-1_Q18",
+    "2020_comptt_56-C-1_Q13",
+    "2020_comptt_56-C-3_Q14"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|short",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4199,
+   "candidate_text": "(a) (b) (c) 56/3 (a) Write the formula of the following coordination compound : Iron(III) hexacyanoferrate(II) (b) What type of isomerism is exhibited by the complex (c) Write the hybridisation and number of unpaired electrons in the",
+   "candidate_source": "2018_main_56-3_Q19",
+   "evidence_ids": [
+    "2018_main_56-3_Q19",
+    "2018_main_56-2_Q14",
+    "2018_main_56-1_Q22",
+    "2019_main_56-2-3_Q10",
+    "2019_main_56-2-2_Q10"
+   ]
+  }
+ ],
+ "record_sha256": "41c8f6d8b6b6a5d1a38348a89406347eb3e16fe04e8d74bb9416867b0531a068"
+}

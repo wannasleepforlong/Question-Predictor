@@ -1,0 +1,1752 @@
+{
+ "target_exam": "CBSE sci10 2026 (main)",
+ "method": "B0_random_seed6",
+ "forecast_timestamp": "2026-11-30T01:54:52",
+ "information_cutoff": "papers with exam year < 2026 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "1e55814f41ffd362",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 39,
+  "frozen_before": null,
+  "seed": 6,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 3739,
+ "family_probabilities": {
+  "C01.BALANCING|objective": [
+   0.2691,
+   0.1845,
+   0.1716
+  ],
+  "C01.BALANCING|short": [
+   0.4937,
+   0.3164,
+   0.1872
+  ],
+  "C01.BALANCING|long": [
+   0.34,
+   0.3372,
+   0.165
+  ],
+  "C01.BALANCING|case": [
+   0.4251,
+   0.0615,
+   0.0259
+  ],
+  "C01.REACTION_TYPES|objective": [
+   0.4894,
+   0.4135,
+   0.0044
+  ],
+  "C01.REACTION_TYPES|short": [
+   0.3926,
+   0.1037,
+   0.024
+  ],
+  "C01.REACTION_TYPES|long": [
+   0.4249,
+   0.3137,
+   0.2162
+  ],
+  "C01.REACTION_TYPES|case": [
+   0.2486,
+   0.0932,
+   0.0611
+  ],
+  "C01.REDOX|objective": [
+   0.3797,
+   0.2699,
+   0.0534
+  ],
+  "C01.REDOX|short": [
+   0.4331,
+   0.2198,
+   0.0698
+  ],
+  "C01.REDOX|long": [
+   0.2934,
+   0.209,
+   0.1596
+  ],
+  "C01.REDOX|case": [
+   0.4435,
+   0.2696,
+   0.2271
+  ],
+  "C01.CORROSION_RANCIDITY|objective": [
+   0.4852,
+   0.4474,
+   0.138
+  ],
+  "C01.CORROSION_RANCIDITY|short": [
+   0.4406,
+   0.1809,
+   0.156
+  ],
+  "C01.CORROSION_RANCIDITY|long": [
+   0.4333,
+   0.4139,
+   0.0327
+  ],
+  "C01.CORROSION_RANCIDITY|case": [
+   0.4474,
+   0.1194,
+   0.0299
+  ],
+  "C02.INDICATORS_PROPERTIES|objective": [
+   0.3876,
+   0.2184,
+   0.0027
+  ],
+  "C02.INDICATORS_PROPERTIES|short": [
+   0.4868,
+   0.3999,
+   0.3463
+  ],
+  "C02.INDICATORS_PROPERTIES|long": [
+   0.4207,
+   0.126,
+   0.0753
+  ],
+  "C02.INDICATORS_PROPERTIES|case": [
+   0.2259,
+   0.1371,
+   0.0459
+  ],
+  "C02.PH|objective": [
+   0.4343,
+   0.2714,
+   0.2092
+  ],
+  "C02.PH|short": [
+   0.327,
+   0.3156,
+   0.2961
+  ],
+  "C02.PH|long": [
+   0.4938,
+   0.2248,
+   0.1054
+  ],
+  "C02.PH|case": [
+   0.4546,
+   0.3837,
+   0.2668
+  ],
+  "C02.SALTS|objective": [
+   0.4344,
+   0.3154,
+   0.1988
+  ],
+  "C02.SALTS|short": [
+   0.2864,
+   0.2632,
+   0.0993
+  ],
+  "C02.SALTS|long": [
+   0.4138,
+   0.3907,
+   0.1568
+  ],
+  "C02.SALTS|case": [
+   0.4969,
+   0.4175,
+   0.0296
+  ],
+  "C03.PROPERTIES|objective": [
+   0.4361,
+   0.4041,
+   0.3622
+  ],
+  "C03.PROPERTIES|short": [
+   0.2654,
+   0.2458,
+   0.238
+  ],
+  "C03.PROPERTIES|long": [
+   0.4935,
+   0.4785,
+   0.0775
+  ],
+  "C03.PROPERTIES|case": [
+   0.4787,
+   0.1315,
+   0.1041
+  ],
+  "C03.REACTIVITY_SERIES|objective": [
+   0.4082,
+   0.3661,
+   0.0424
+  ],
+  "C03.REACTIVITY_SERIES|short": [
+   0.4769,
+   0.1999,
+   0.0999
+  ],
+  "C03.REACTIVITY_SERIES|long": [
+   0.1503,
+   0.0929,
+   0.0564
+  ],
+  "C03.REACTIVITY_SERIES|case": [
+   0.3859,
+   0.3466,
+   0.1427
+  ],
+  "C03.IONIC_COMPOUNDS|objective": [
+   0.2936,
+   0.2305,
+   0.0625
+  ],
+  "C03.IONIC_COMPOUNDS|short": [
+   0.4836,
+   0.4813,
+   0.0924
+  ],
+  "C03.IONIC_COMPOUNDS|long": [
+   0.2882,
+   0.0868,
+   0.059
+  ],
+  "C03.IONIC_COMPOUNDS|case": [
+   0.498,
+   0.4359,
+   0.2749
+  ],
+  "C03.METALLURGY|objective": [
+   0.3538,
+   0.2243,
+   0.1298
+  ],
+  "C03.METALLURGY|short": [
+   0.4426,
+   0.4361,
+   0.392
+  ],
+  "C03.METALLURGY|long": [
+   0.4034,
+   0.1095,
+   0.0209
+  ],
+  "C03.METALLURGY|case": [
+   0.2951,
+   0.2773,
+   0.0393
+  ],
+  "C03.CORROSION_ALLOYS|objective": [
+   0.4736,
+   0.3452,
+   0.1769
+  ],
+  "C03.CORROSION_ALLOYS|short": [
+   0.4482,
+   0.3982,
+   0.1009
+  ],
+  "C03.CORROSION_ALLOYS|long": [
+   0.4076,
+   0.2204,
+   0.1741
+  ],
+  "C03.CORROSION_ALLOYS|case": [
+   0.4519,
+   0.424,
+   0.0419
+  ],
+  "C04.BONDING_ALLOTROPES|objective": [
+   0.3821,
+   0.2792,
+   0.1139
+  ],
+  "C04.BONDING_ALLOTROPES|short": [
+   0.378,
+   0.3645,
+   0.1249
+  ],
+  "C04.BONDING_ALLOTROPES|long": [
+   0.1923,
+   0.1191,
+   0.006
+  ],
+  "C04.BONDING_ALLOTROPES|case": [
+   0.4593,
+   0.1297,
+   0.0202
+  ],
+  "C04.NOMENCLATURE_SERIES|objective": [
+   0.3334,
+   0.1513,
+   0.0582
+  ],
+  "C04.NOMENCLATURE_SERIES|short": [
+   0.4616,
+   0.3861,
+   0.1724
+  ],
+  "C04.NOMENCLATURE_SERIES|long": [
+   0.4483,
+   0.3486,
+   0.2688
+  ],
+  "C04.NOMENCLATURE_SERIES|case": [
+   0.4045,
+   0.3021,
+   0.1256
+  ],
+  "C04.CHEM_PROPERTIES|objective": [
+   0.4484,
+   0.3103,
+   0.2612
+  ],
+  "C04.CHEM_PROPERTIES|short": [
+   0.4694,
+   0.2634,
+   0.0307
+  ],
+  "C04.CHEM_PROPERTIES|long": [
+   0.4686,
+   0.3769,
+   0.2155
+  ],
+  "C04.CHEM_PROPERTIES|case": [
+   0.4356,
+   0.1149,
+   0.0872
+  ],
+  "C04.ETHANOL_ETHANOIC|objective": [
+   0.1309,
+   0.1229,
+   0.071
+  ],
+  "C04.ETHANOL_ETHANOIC|short": [
+   0.4214,
+   0.3347,
+   0.0788
+  ],
+  "C04.ETHANOL_ETHANOIC|long": [
+   0.1987,
+   0.1504,
+   0.0996
+  ],
+  "C04.ETHANOL_ETHANOIC|case": [
+   0.319,
+   0.2913,
+   0.0585
+  ],
+  "C04.SOAPS|objective": [
+   0.2518,
+   0.2241,
+   0.0587
+  ],
+  "C04.SOAPS|short": [
+   0.1874,
+   0.1629,
+   0.0337
+  ],
+  "C04.SOAPS|long": [
+   0.4763,
+   0.4376,
+   0.3213
+  ],
+  "C04.SOAPS|case": [
+   0.3683,
+   0.2041,
+   0.0744
+  ],
+  "C06.NUTRITION_PLANTS|objective": [
+   0.4306,
+   0.3416,
+   0.2866
+  ],
+  "C06.NUTRITION_PLANTS|short": [
+   0.3284,
+   0.1281,
+   0.0467
+  ],
+  "C06.NUTRITION_PLANTS|long": [
+   0.4027,
+   0.2156,
+   0.1548
+  ],
+  "C06.NUTRITION_PLANTS|case": [
+   0.493,
+   0.3094,
+   0.1739
+  ],
+  "C06.NUTRITION_HUMAN|objective": [
+   0.4731,
+   0.2388,
+   0.1047
+  ],
+  "C06.NUTRITION_HUMAN|short": [
+   0.3968,
+   0.3077,
+   0.2969
+  ],
+  "C06.NUTRITION_HUMAN|long": [
+   0.3738,
+   0.1429,
+   0.1067
+  ],
+  "C06.NUTRITION_HUMAN|case": [
+   0.2302,
+   0.0781,
+   0.0288
+  ],
+  "C06.RESPIRATION|objective": [
+   0.4766,
+   0.3866,
+   0.1872
+  ],
+  "C06.RESPIRATION|short": [
+   0.4262,
+   0.1904,
+   0.1757
+  ],
+  "C06.RESPIRATION|long": [
+   0.3301,
+   0.2672,
+   0.1181
+  ],
+  "C06.RESPIRATION|case": [
+   0.0827,
+   0.0819,
+   0.0438
+  ],
+  "C06.TRANSPORT_HUMAN|objective": [
+   0.2736,
+   0.2095,
+   0.1654
+  ],
+  "C06.TRANSPORT_HUMAN|short": [
+   0.4731,
+   0.3414,
+   0.1299
+  ],
+  "C06.TRANSPORT_HUMAN|long": [
+   0.4089,
+   0.2883,
+   0.1293
+  ],
+  "C06.TRANSPORT_HUMAN|case": [
+   0.4181,
+   0.3955,
+   0.0471
+  ],
+  "C06.TRANSPORT_PLANTS|objective": [
+   0.4601,
+   0.4232,
+   0.1012
+  ],
+  "C06.TRANSPORT_PLANTS|short": [
+   0.3632,
+   0.2402,
+   0.0917
+  ],
+  "C06.TRANSPORT_PLANTS|long": [
+   0.4146,
+   0.3067,
+   0.037
+  ],
+  "C06.TRANSPORT_PLANTS|case": [
+   0.3646,
+   0.0254,
+   0.0213
+  ],
+  "C06.EXCRETION|objective": [
+   0.4603,
+   0.3289,
+   0.259
+  ],
+  "C06.EXCRETION|short": [
+   0.4376,
+   0.3555,
+   0.339
+  ],
+  "C06.EXCRETION|long": [
+   0.2034,
+   0.086,
+   0.0575
+  ],
+  "C06.EXCRETION|case": [
+   0.4322,
+   0.2745,
+   0.1786
+  ],
+  "C07.NERVOUS|objective": [
+   0.4535,
+   0.4119,
+   0.0218
+  ],
+  "C07.NERVOUS|short": [
+   0.393,
+   0.0912,
+   0.0279
+  ],
+  "C07.NERVOUS|long": [
+   0.3528,
+   0.1978,
+   0.0251
+  ],
+  "C07.NERVOUS|case": [
+   0.4196,
+   0.2159,
+   0.1345
+  ],
+  "C07.PLANT_COORDINATION|objective": [
+   0.3202,
+   0.1575,
+   0.0607
+  ],
+  "C07.PLANT_COORDINATION|short": [
+   0.3818,
+   0.3372,
+   0.0308
+  ],
+  "C07.PLANT_COORDINATION|long": [
+   0.2335,
+   0.2306,
+   0.1942
+  ],
+  "C07.PLANT_COORDINATION|case": [
+   0.34,
+   0.0543,
+   0.0047
+  ],
+  "C07.HORMONES_ANIMALS|objective": [
+   0.2769,
+   0.0542,
+   0.0425
+  ],
+  "C07.HORMONES_ANIMALS|short": [
+   0.3284,
+   0.2612,
+   0.2084
+  ],
+  "C07.HORMONES_ANIMALS|long": [
+   0.3914,
+   0.3514,
+   0.0174
+  ],
+  "C07.HORMONES_ANIMALS|case": [
+   0.4264,
+   0.3324,
+   0.0437
+  ],
+  "C08.ASEXUAL|objective": [
+   0.4126,
+   0.3005,
+   0.0457
+  ],
+  "C08.ASEXUAL|short": [
+   0.4254,
+   0.1505,
+   0.075
+  ],
+  "C08.ASEXUAL|long": [
+   0.4188,
+   0.3108,
+   0.3024
+  ],
+  "C08.ASEXUAL|case": [
+   0.4517,
+   0.2397,
+   0.137
+  ],
+  "C08.DNA_VARIATION|objective": [
+   0.4675,
+   0.382,
+   0.0253
+  ],
+  "C08.DNA_VARIATION|short": [
+   0.3191,
+   0.1857,
+   0.1052
+  ],
+  "C08.DNA_VARIATION|long": [
+   0.4195,
+   0.4041,
+   0.1451
+  ],
+  "C08.DNA_VARIATION|case": [
+   0.2089,
+   0.1262,
+   0.1183
+  ],
+  "C08.PLANT_SEXUAL|objective": [
+   0.2718,
+   0.2489,
+   0.1132
+  ],
+  "C08.PLANT_SEXUAL|short": [
+   0.4464,
+   0.2813,
+   0.2489
+  ],
+  "C08.PLANT_SEXUAL|long": [
+   0.4911,
+   0.2383,
+   0.1143
+  ],
+  "C08.PLANT_SEXUAL|case": [
+   0.3656,
+   0.145,
+   0.0757
+  ],
+  "C08.HUMAN_REPRODUCTION|objective": [
+   0.4964,
+   0.2801,
+   0.1346
+  ],
+  "C08.HUMAN_REPRODUCTION|short": [
+   0.396,
+   0.3431,
+   0.3003
+  ],
+  "C08.HUMAN_REPRODUCTION|long": [
+   0.4047,
+   0.4032,
+   0.1974
+  ],
+  "C08.HUMAN_REPRODUCTION|case": [
+   0.4024,
+   0.398,
+   0.3143
+  ],
+  "C08.REPRODUCTIVE_HEALTH|objective": [
+   0.4004,
+   0.1164,
+   0.0234
+  ],
+  "C08.REPRODUCTIVE_HEALTH|short": [
+   0.4604,
+   0.195,
+   0.0383
+  ],
+  "C08.REPRODUCTIVE_HEALTH|long": [
+   0.435,
+   0.4211,
+   0.3064
+  ],
+  "C08.REPRODUCTIVE_HEALTH|case": [
+   0.4345,
+   0.2433,
+   0.0519
+  ],
+  "C09.MENDEL_INHERITANCE|objective": [
+   0.0882,
+   0.0706,
+   0.0441
+  ],
+  "C09.MENDEL_INHERITANCE|short": [
+   0.4657,
+   0.4437,
+   0.4343
+  ],
+  "C09.MENDEL_INHERITANCE|long": [
+   0.3079,
+   0.2921,
+   0.1617
+  ],
+  "C09.MENDEL_INHERITANCE|case": [
+   0.1804,
+   0.0303,
+   0.0085
+  ],
+  "C09.SEX_DETERMINATION|objective": [
+   0.2256,
+   0.2065,
+   0.0402
+  ],
+  "C09.SEX_DETERMINATION|short": [
+   0.1909,
+   0.0304,
+   0.0137
+  ],
+  "C09.SEX_DETERMINATION|long": [
+   0.3772,
+   0.3232,
+   0.2514
+  ],
+  "C09.SEX_DETERMINATION|case": [
+   0.279,
+   0.0534,
+   0.044
+  ],
+  "C10.MIRROR_IMAGES|objective": [
+   0.4329,
+   0.302,
+   0.1786
+  ],
+  "C10.MIRROR_IMAGES|short": [
+   0.4802,
+   0.4392,
+   0.4303
+  ],
+  "C10.MIRROR_IMAGES|long": [
+   0.2798,
+   0.2018,
+   0.0303
+  ],
+  "C10.MIRROR_IMAGES|case": [
+   0.4704,
+   0.2941,
+   0.0218
+  ],
+  "C10.MIRROR_FORMULA|objective": [
+   0.4926,
+   0.4435,
+   0.3588
+  ],
+  "C10.MIRROR_FORMULA|short": [
+   0.2121,
+   0.0537,
+   0.0491
+  ],
+  "C10.MIRROR_FORMULA|long": [
+   0.4704,
+   0.3591,
+   0.0753
+  ],
+  "C10.MIRROR_FORMULA|case": [
+   0.3385,
+   0.3011,
+   0.2381
+  ],
+  "C10.REFRACTION_LAWS|objective": [
+   0.3982,
+   0.3016,
+   0.2148
+  ],
+  "C10.REFRACTION_LAWS|short": [
+   0.3656,
+   0.335,
+   0.1697
+  ],
+  "C10.REFRACTION_LAWS|long": [
+   0.351,
+   0.2199,
+   0.0828
+  ],
+  "C10.REFRACTION_LAWS|case": [
+   0.3943,
+   0.3908,
+   0.2139
+  ],
+  "C10.LENS_IMAGES|objective": [
+   0.4991,
+   0.3764,
+   0.1951
+  ],
+  "C10.LENS_IMAGES|short": [
+   0.457,
+   0.3881,
+   0.3808
+  ],
+  "C10.LENS_IMAGES|long": [
+   0.3847,
+   0.161,
+   0.0456
+  ],
+  "C10.LENS_IMAGES|case": [
+   0.3297,
+   0.0313,
+   0.0078
+  ],
+  "C10.LENS_FORMULA_POWER|objective": [
+   0.4173,
+   0.2219,
+   0.0927
+  ],
+  "C10.LENS_FORMULA_POWER|short": [
+   0.4709,
+   0.4611,
+   0.1499
+  ],
+  "C10.LENS_FORMULA_POWER|long": [
+   0.3755,
+   0.2268,
+   0.1737
+  ],
+  "C10.LENS_FORMULA_POWER|case": [
+   0.485,
+   0.2973,
+   0.2837
+  ],
+  "C11.EYE_DEFECTS|objective": [
+   0.4958,
+   0.2825,
+   0.0788
+  ],
+  "C11.EYE_DEFECTS|short": [
+   0.4062,
+   0.3394,
+   0.2961
+  ],
+  "C11.EYE_DEFECTS|long": [
+   0.4684,
+   0.2469,
+   0.124
+  ],
+  "C11.EYE_DEFECTS|case": [
+   0.3516,
+   0.1844,
+   0.0886
+  ],
+  "C11.PRISM_DISPERSION|objective": [
+   0.2974,
+   0.2213,
+   0.1111
+  ],
+  "C11.PRISM_DISPERSION|short": [
+   0.4318,
+   0.4233,
+   0.2197
+  ],
+  "C11.PRISM_DISPERSION|long": [
+   0.4582,
+   0.4344,
+   0.3239
+  ],
+  "C11.PRISM_DISPERSION|case": [
+   0.4659,
+   0.114,
+   0.0156
+  ],
+  "C11.ATMOSPHERIC_REFRACTION|objective": [
+   0.4637,
+   0.3069,
+   0.269
+  ],
+  "C11.ATMOSPHERIC_REFRACTION|short": [
+   0.3669,
+   0.1978,
+   0.1598
+  ],
+  "C11.ATMOSPHERIC_REFRACTION|long": [
+   0.2706,
+   0.1737,
+   0.1736
+  ],
+  "C11.ATMOSPHERIC_REFRACTION|case": [
+   0.281,
+   0.1123,
+   0.0068
+  ],
+  "C11.SCATTERING|objective": [
+   0.4427,
+   0.2622,
+   0.1403
+  ],
+  "C11.SCATTERING|short": [
+   0.4715,
+   0.4275,
+   0.1343
+  ],
+  "C11.SCATTERING|long": [
+   0.4964,
+   0.3477,
+   0.1296
+  ],
+  "C11.SCATTERING|case": [
+   0.462,
+   0.3051,
+   0.1636
+  ],
+  "C12.CURRENT_PD|objective": [
+   0.3071,
+   0.2578,
+   0.0254
+  ],
+  "C12.CURRENT_PD|short": [
+   0.4717,
+   0.4098,
+   0.2728
+  ],
+  "C12.CURRENT_PD|long": [
+   0.3397,
+   0.2901,
+   0.2658
+  ],
+  "C12.CURRENT_PD|case": [
+   0.3688,
+   0.2504,
+   0.0861
+  ],
+  "C12.OHMS_RESISTIVITY|objective": [
+   0.3752,
+   0.1986,
+   0.1786
+  ],
+  "C12.OHMS_RESISTIVITY|short": [
+   0.3521,
+   0.1632,
+   0.095
+  ],
+  "C12.OHMS_RESISTIVITY|long": [
+   0.4583,
+   0.2795,
+   0.0945
+  ],
+  "C12.OHMS_RESISTIVITY|case": [
+   0.4298,
+   0.1596,
+   0.0751
+  ],
+  "C12.SERIES_PARALLEL|objective": [
+   0.229,
+   0.1886,
+   0.1845
+  ],
+  "C12.SERIES_PARALLEL|short": [
+   0.2735,
+   0.204,
+   0.1642
+  ],
+  "C12.SERIES_PARALLEL|long": [
+   0.3682,
+   0.0767,
+   0.0741
+  ],
+  "C12.SERIES_PARALLEL|case": [
+   0.2728,
+   0.2428,
+   0.0079
+  ],
+  "C12.HEATING_POWER|objective": [
+   0.4189,
+   0.4008,
+   0.1225
+  ],
+  "C12.HEATING_POWER|short": [
+   0.4312,
+   0.3728,
+   0.0701
+  ],
+  "C12.HEATING_POWER|long": [
+   0.1754,
+   0.1132,
+   0.0964
+  ],
+  "C12.HEATING_POWER|case": [
+   0.49,
+   0.4401,
+   0.2762
+  ],
+  "C13.FIELD_LINES|objective": [
+   0.471,
+   0.0688,
+   0.0026
+  ],
+  "C13.FIELD_LINES|short": [
+   0.4459,
+   0.2559,
+   0.2313
+  ],
+  "C13.FIELD_LINES|long": [
+   0.4602,
+   0.322,
+   0.1297
+  ],
+  "C13.FIELD_LINES|case": [
+   0.3247,
+   0.2897,
+   0.1733
+  ],
+  "C13.CURRENT_FIELD|objective": [
+   0.3021,
+   0.2753,
+   0.0391
+  ],
+  "C13.CURRENT_FIELD|short": [
+   0.0898,
+   0.042,
+   0.0167
+  ],
+  "C13.CURRENT_FIELD|long": [
+   0.2934,
+   0.1108,
+   0.0159
+  ],
+  "C13.CURRENT_FIELD|case": [
+   0.4378,
+   0.408,
+   0.054
+  ],
+  "C13.FORCE_MOTOR|objective": [
+   0.2092,
+   0.1202,
+   0.0003
+  ],
+  "C13.FORCE_MOTOR|short": [
+   0.1779,
+   0.1591,
+   0.1504
+  ],
+  "C13.FORCE_MOTOR|long": [
+   0.4194,
+   0.3902,
+   0.1854
+  ],
+  "C13.FORCE_MOTOR|case": [
+   0.3847,
+   0.3411,
+   0.3378
+  ],
+  "C13.DOMESTIC_CIRCUITS|objective": [
+   0.4629,
+   0.2857,
+   0.0868
+  ],
+  "C13.DOMESTIC_CIRCUITS|short": [
+   0.4544,
+   0.0993,
+   0.0093
+  ],
+  "C13.DOMESTIC_CIRCUITS|long": [
+   0.3181,
+   0.0508,
+   0.0018
+  ],
+  "C13.DOMESTIC_CIRCUITS|case": [
+   0.48,
+   0.2238,
+   0.1077
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|objective": [
+   0.2808,
+   0.2106,
+   0.0053
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|short": [
+   0.2885,
+   0.2453,
+   0.0194
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|long": [
+   0.3874,
+   0.329,
+   0.1048
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|case": [
+   0.2222,
+   0.2016,
+   0.0918
+  ],
+  "C15.OZONE_WASTE|objective": [
+   0.3627,
+   0.2156,
+   0.1748
+  ],
+  "C15.OZONE_WASTE|short": [
+   0.4668,
+   0.3841,
+   0.0928
+  ],
+  "C15.OZONE_WASTE|long": [
+   0.4765,
+   0.3127,
+   0.1806
+  ],
+  "C15.OZONE_WASTE|case": [
+   0.4815,
+   0.3469,
+   0.3343
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "C10.LENS_IMAGES|objective",
+   "topic_id": "C10.LENS_IMAGES",
+   "chapter_id": "C10",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4991,
+   "candidate_text": "When an object is placed beyond 2F of a convex lens, the nature of the image formed is : (a) Real, inverted and diminished (b) Real, erect and magnified (c) Virtual, erect and magnified (d) Real, inverted and magnified",
+   "candidate_source": "2023_comptt_31-C-1_Q12",
+   "evidence_ids": [
+    "2023_comptt_31-C-1_Q12",
+    "2023_comptt_31-C-2_Q07",
+    "2023_comptt_31-C-3_Q15",
+    "2024_main_31-1-1_Q12",
+    "2024_main_31-1-3_Q07"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "C03.IONIC_COMPOUNDS|case",
+   "topic_id": "C03.IONIC_COMPOUNDS",
+   "chapter_id": "C03",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.498,
+   "candidate_text": "(A) Observe the following diagram showing an experiment to determine the conditions under which a metal ‘M’ corrodes. drawing: diagram of three test tubes labeled A, B, and C showing moist air, dry air, and oil with metal M List your observations in each of the three cases A, B and C with reason, if the metal ‘M’ is generally protected against corrosion by the method of galvanisation. OR (b) “Ionic compounds are solids and are generally brittle and break into pieces when pressure is applied.” Give reason to justify the statement.",
+   "candidate_source": "2025_main_31-5-1_Q28",
+   "evidence_ids": [
+    "2025_main_31-5-1_Q28",
+    "2025_main_31-5-2_Q30",
+    "2025_main_31-5-3_Q32",
+    "2023_main_31-4-2_Q39",
+    "2023_main_31-4-3_Q39"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "C02.SALTS|case",
+   "topic_id": "C02.SALTS",
+   "chapter_id": "C02",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4969,
+   "candidate_text": "Common salt is a very important chemical compound for our daily life. It’s chemical name is sodium chloride and it is used as a raw material in the manufacture of caustic soda, washing soda, baking soda etc. It is also used in the preservation of pickles, butter, meat etc. (i) Name the acid and the base from which common salt can be obtained. 1 (ii) State the nature (acidic/basic/neutral) of sodium chloride. Give reason for the justification for your answer. 1 (iii) (A) What happens when electric current is passed through an aqueous solution of sodium chloride (called brine)? Name the products obtained along with the corresponding places in the electrolytic cell where each of these products is obtained. 2 OR (iii) (B) How is washing soda obtained from sodium chloride? Give chemical equation of the reactions involved in the process. 2",
+   "candidate_source": "2025_main_31-4-3_Q38",
+   "evidence_ids": [
+    "2025_main_31-4-3_Q38",
+    "2025_main_31-4-2_Q38",
+    "2025_main_31-4-1_Q37",
+    "2025_main_31-1-2_Q39",
+    "2025_main_31-1-1_Q37"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "C08.HUMAN_REPRODUCTION|objective",
+   "topic_id": "C08.HUMAN_REPRODUCTION",
+   "chapter_id": "C08",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4964,
+   "candidate_text": "Consider the following statements : (i) The sex of a child is determined by what it inherits from the mother. (ii) The sex of a child is determined by what it inherits from the father. (iii) The probability of having a male child is more than that of a female child. (iv) The sex of a child is determined at the time of fertilisation when male and female gametes fuse to form a zygote. The correct statements are : 1 (a) (i) and (iii) (b) (ii) and (iv) (c) (iii) and (iv) (d) (i), (iii) and (iv)",
+   "candidate_source": "2024_main_31-1-1_Q08",
+   "evidence_ids": [
+    "2024_main_31-1-1_Q08",
+    "2024_main_31-1-3_Q11",
+    "2025_main_31-3-3_Q08",
+    "2025_main_31-3-2_Q06",
+    "2025_main_31-3-1_Q06"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "C11.SCATTERING|long",
+   "topic_id": "C11.SCATTERING",
+   "chapter_id": "C11",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4964,
+   "candidate_text": "(a) What is scattering of light ? Explain how the colour of the scattered light depends on the size of the scattering particles. (b) Explain the reddish appearance of the Sun at sunrise or sunset. Why does it not appear red at noon ?",
+   "candidate_source": "2019_main_31-2-2_Q20",
+   "evidence_ids": [
+    "2019_main_31-2-2_Q20"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "C11.EYE_DEFECTS|objective",
+   "topic_id": "C11.EYE_DEFECTS",
+   "chapter_id": "C11",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4958,
+   "candidate_text": "Consider the following statements in the context of human eye : (a) The diameter of the eye ball is about 2.3 cm. (b) Iris is a dark muscular diaphragm that controls the size of the pupil. (c) Most of the refraction for the light rays entering the eye occurs at the crystalline lens. (d) While focusing on the objects at different distances the distance between the crystalline lens and the retina is adjusted by ciliary muscles. The correct statements are – (A) (a) and (b) (B) (a), (b) and (c) (C) (b), (c) and (d) (D) (a), (c) and (d)",
+   "candidate_source": "2024_main_31-2-1_Q13",
+   "evidence_ids": [
+    "2024_main_31-2-1_Q13",
+    "2025_main_31-2-3_Q13",
+    "2025_main_31-2-2_Q13",
+    "2023_main_31-6-3_Q12",
+    "2025_main_31-6-3_Q13"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "C02.PH|long",
+   "topic_id": "C02.PH",
+   "chapter_id": "C02",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4938,
+   "candidate_text": "The teacher while conducting practicals in the laboratory divided the students into three groups and gave them various solutions to find out their pH and classify them into acidic, basic and neutral solutions. Group A Lemon juice, vinegar, colourless aerated drink Group B Tomato juice, coffee, ginger juice Group C Sodium hydroxide, sodium chloride, lime water (a) For the solutions provided, which group is/are likely to have pH value (i) less than 7, and (ii) greater than 7 ? (b) List two ways of determining pH of a solution H 24 H AWdm",
+   "candidate_source": "2023_main_31-2-1_Q37",
+   "evidence_ids": [
+    "2023_main_31-2-1_Q37",
+    "2023_main_31-2-2_Q37",
+    "2023_main_31-2-3_Q37",
+    "2026_sqp_Q21",
+    "2024_comptt_31-S-1_Q28"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "C01.BALANCING|short",
+   "topic_id": "C01.BALANCING",
+   "chapter_id": "C01",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4937,
+   "candidate_text": "Translate the following statements into balanced chemical equations : (a) Aluminium reacts with copper chloride to form aluminium chloride and copper. (b) Zinc reacts with sodium hydroxide to give sodium zincate and hydrogen gas.",
+   "candidate_source": "2025_comptt_31-S-1_Q21",
+   "evidence_ids": [
+    "2025_comptt_31-S-1_Q21",
+    "2025_comptt_31-S-3_Q22",
+    "2025_comptt_31-S-2_Q22",
+    "2024_comptt_31-S-2_Q30",
+    "2024_comptt_31-S-1_Q27"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "C03.PROPERTIES|long",
+   "topic_id": "C03.PROPERTIES",
+   "chapter_id": "C03",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4935,
+   "candidate_text": "(a) Consider the following metals : K, Ca, Al, Cu, Ag, Fe Select from the above metals, a metal which does not react with oxygen even at high temperature. II. reacts with oxygen at ordinary temperature and forms a protective oxide layer which prevents the metal from further oxidation. III. catches fire when kept in the open. IV. does not burn in oxygen but the hot metal is coated with a black coloured oxide layer. (ii) What are amphoteric oxides ? With the help of balanced chemical equations show that aluminium oxide is an amphoteric oxide. (iii) What are alkalis ? Give one example. OR (b) With the help of balanced chemical equations state the process of extracting (I) mercury from its ore called cinnabar, and (II) copper from its sulphide ore. (ii) Silver and copper articles slowly lose their shiny surfaces when exposed to air. Name the compounds formed on (I) silver articles, and (II) copper articles in the form of coating. ECNEICS",
+   "candidate_source": "2025_main_31-3-3_Q34",
+   "evidence_ids": [
+    "2025_main_31-3-3_Q34",
+    "2025_main_31-3-1_Q34",
+    "2020_main_31-2-2_Q26",
+    "2020_sqp_Q25",
+    "2019_main_31-1-1_Q16"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "C06.NUTRITION_PLANTS|case",
+   "topic_id": "C06.NUTRITION_PLANTS",
+   "chapter_id": "C06",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.493,
+   "candidate_text": "The maintenance functions of all living organisms must go on even when they are not doing anything particular. Even when we are just sitting in a class or even asleep, this maintenance job has to go on. These maintenance processes require energy to prevent damage and break-down of cells and tissues, which is obtained by the individual organism from the food prepared by the autotrophs, called producers. (a) Name and define the process by which green plants prepare food. (b) Write chemical equation involved in the above process. (c) State in proper sequence the events that occur in synthesis of food by desert plants. OR (c) (ii) Explain giving reasons what happens to the rate at which the green plants will prepare food during cloudy weather, and (II) when stomata get blocked due to dust. ECNEICS",
+   "candidate_source": "2025_main_31-1-2_Q38",
+   "evidence_ids": [
+    "2025_main_31-1-2_Q38",
+    "2025_main_31-1-3_Q39",
+    "2025_main_31-1-1_Q38"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "C10.MIRROR_FORMULA|objective",
+   "topic_id": "C10.MIRROR_FORMULA",
+   "chapter_id": "C10",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4926,
+   "candidate_text": "The image formed by a concave mirror of focal length 50 cm is real and of magnification – 1. In this case the distance between the object from its own image is : (A) 50 cm (B) 100 cm (C) 200 cm (D) Zero",
+   "candidate_source": "2024_comptt_31-S-1_Q13",
+   "evidence_ids": [
+    "2024_comptt_31-S-1_Q13",
+    "2024_comptt_31-S-2_Q12",
+    "2024_comptt_31-S-3_Q13",
+    "2023_main_31-6-2_Q07"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "C08.PLANT_SEXUAL|long",
+   "topic_id": "C08.PLANT_SEXUAL",
+   "chapter_id": "C08",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4911,
+   "candidate_text": "(a) Differentiate between self-pollination and cross-pollination. (ii) Explain the events taking place in a flower after a pollen lands on a suitable stigma, till fruit-formation. 2+3 OR (b) What is the site of fertilisation of egg in a female reproductive tract ? (ii) Fertilised egg on implantation in uterus lining continues to grow and develop to become a foetus. Explain how it gets nourishment and removes metabolic wastes during this period. 2+3",
+   "candidate_source": "2025_comptt_31-S-3_Q34",
+   "evidence_ids": [
+    "2025_comptt_31-S-3_Q34",
+    "2023_main_31-6-3_Q35",
+    "2019_main_31-1-3_Q19",
+    "2019_main_31-1-2_Q21",
+    "2023_main_31-1-1_Q35"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "C12.HEATING_POWER|case",
+   "topic_id": "C12.HEATING_POWER",
+   "chapter_id": "C12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.49,
+   "candidate_text": "When electric current flows in a purely resistive circuit electrical energy gets fully converted into heat energy. The amount of heat produced (H) in the circuit is found to be directly proportional to (i) the square of current (I^2) (ii) the resistance (R) of the conductor and (iii) the time (t) for which current flows. In other words H = I^2Rt. Electrical devices such an electric fuse, electric heater, electric iron etc. are all based on this effect called heating effect of electric current. 4 (a) List two properties of heating elements. 1 (b) List two properties of electric fuse. 1 (c) Name the principle on which an electric fuse works. Explain how a fuse wire is capable of saving electrical appliances from getting damaged due to accidentally produced high currents. 2 OR (c) The power of an electric heater is 1100 W. If the potential difference between the two terminals of the heater is 220 V, find the current flowing in the circuit. What will happen to an electric fuse of rating 5 A connected in this circuit ? 2",
+   "candidate_source": "2024_main_31-2-2_Q37",
+   "evidence_ids": [
+    "2024_main_31-2-2_Q37",
+    "2024_main_31-2-1_Q39",
+    "2024_main_31-2-3_Q38",
+    "2023_main_31-1-1_Q36",
+    "2022_main_31-2-3_Q13"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "C01.REACTION_TYPES|objective",
+   "topic_id": "C01.REACTION_TYPES",
+   "chapter_id": "C01",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4894,
+   "candidate_text": "Which of the following reactions is an endothermic reaction ? 1 (A) Burning of coal (B) Decomposition of vegetable matter into compost (C) Process of respiration (D) Decomposition of calcium carbonate to form quick lime and carbon dioxide.",
+   "candidate_source": "2024_main_31-2-3_Q03",
+   "evidence_ids": [
+    "2024_main_31-2-3_Q03",
+    "2023_main_31-1-2_Q08",
+    "2025_sqp_Q07",
+    "2024_main_31-5-2_Q01",
+    "2025_main_31-1-1_Q17"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "C02.INDICATORS_PROPERTIES|short",
+   "topic_id": "C02.INDICATORS_PROPERTIES",
+   "chapter_id": "C02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4868,
+   "candidate_text": "(a) Write the formula of the ions which (i) acids, and (ii) bases generate in water solutions. (b) Dry HCl gas does not change the colour of dry litmus paper. Why ?",
+   "candidate_source": "2025_main_31-3-1_Q22",
+   "evidence_ids": [
+    "2025_main_31-3-1_Q22",
+    "2024_comptt_31-S-2_Q28",
+    "2019_main_31-1-1_Q22",
+    "2019_main_31-1-2_Q27",
+    "2019_main_31-1-3_Q27"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "C01.CORROSION_RANCIDITY|objective",
+   "topic_id": "C01.CORROSION_RANCIDITY",
+   "chapter_id": "C01",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4852,
+   "candidate_text": "Which of the following metals <u>do not</u> corrode in moist air ? 1 (a) Copper (b) Iron (c) Gold (d) Silver",
+   "candidate_source": "2023_main_31-1-3_Q10",
+   "evidence_ids": [
+    "2023_main_31-1-3_Q10",
+    "2025_main_31-6-3_Q03",
+    "2024_sqp_Q03",
+    "2024_sqp_Q17"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "C10.LENS_FORMULA_POWER|case",
+   "topic_id": "C10.LENS_FORMULA_POWER",
+   "chapter_id": "C10",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.485,
+   "candidate_text": "An object is placed at a distance of 20 cm from the optical centre of a concave lens and its image is formed on the same side of the lens as the object. If the distance of the image from optical centre of the lens is 10 cm, use lens formula to determine (i) focal length, and (ii) power of the lens in new Cartesian sign conventions.",
+   "candidate_source": "2025_main_31-2-2_Q31",
+   "evidence_ids": [
+    "2025_main_31-2-2_Q31",
+    "2023_main_31-1-2_Q30",
+    "2025_main_31-4-1_Q10",
+    "2025_main_31-4-2_Q01",
+    "2023_main_31-4-1_Q31"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "C03.IONIC_COMPOUNDS|short",
+   "topic_id": "C03.IONIC_COMPOUNDS",
+   "chapter_id": "C03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4836,
+   "candidate_text": "Write electronic configuration of Sodium (At. No.11) and Oxygen (At. No. 8) and show the formation of the ionic compound obtained when these two elements combine. Name anion and cation present in the compound. 3",
+   "candidate_source": "2024_main_31-3-2_Q28",
+   "evidence_ids": [
+    "2024_main_31-3-2_Q28",
+    "2025_main_31-2-1_Q28",
+    "2025_main_31-4-3_Q22",
+    "2019_main_31-3-3_Q04",
+    "2019_main_31-1-3_Q15"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "C15.OZONE_WASTE|case",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4815,
+   "candidate_text": "Answer question numbers 4(a) – 4(d) on the basis of your understanding of the following paragraph and the related studied concepts : India today is facing the problem of overuse of resources, contamination of water and soil and lack of methods of processing the waste. The time has come for the world to say goodbye to “single-use plastics”. Steps must be undertaken to develop environment-friendly substitutes, effective plastic waste collection and methods of its disposal. Indore treated 15 lakh metric tonnes of waste in just 3 years, through biomining and bioremediation techniques. Bioremediation involves introducing microbes into a landfill to naturally ‘break’ it down and biomining involves using trommel machines to sift through the waste to separate the ‘soil’ and the waste component. The city managed to chip away 15 lakh metric tonnes of waste at a cost of around ₹ 10 crore. A similar experiment was successfully carried out in Ahmedabad also. 4(a) State two methods of effective plastic waste collection in your school. 1 4(b) Name any two uses of “single-use plastic” in daily life. 1 4(c) If we discontinue the use of plastic, how can an environment-friendly substitute be provided ? 1 4(d) Do you think microbes will work similarly in landfill sites as they work in the laboratory ? Justify your answer. 1 82PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417P",
+   "candidate_source": "2020_main_31-4-1_Q04",
+   "evidence_ids": [
+    "2020_main_31-4-1_Q04",
+    "2020_main_31-4-2_Q04",
+    "2020_main_31-4-3_Q04"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "C03.IONIC_COMPOUNDS|short",
+   "topic_id": "C03.IONIC_COMPOUNDS",
+   "chapter_id": "C03",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.4813,
+   "candidate_text": "Write the electron-dot structures of (i) sodium, and (ii) oxygen. Using these structures, show the formation of sodium oxide. Mark the anion and cation present in this compound. (At. No. – Sodium = 11 and Oxygen = 8)",
+   "candidate_source": "2025_main_31-2-1_Q28",
+   "evidence_ids": [
+    "2024_main_31-3-2_Q28",
+    "2025_main_31-2-1_Q28",
+    "2025_main_31-4-3_Q22",
+    "2019_main_31-3-3_Q04",
+    "2019_main_31-1-3_Q15"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "C10.MIRROR_IMAGES|short",
+   "topic_id": "C10.MIRROR_IMAGES",
+   "chapter_id": "C10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4802,
+   "candidate_text": "Draw ray diagrams to show the nature, position and relative size of the image formed by a convex mirror when the object is placed (i) at infinity and (ii) between infinity and pole P of the mirror.",
+   "candidate_source": "2025_main_31-1-1_Q31",
+   "evidence_ids": [
+    "2025_main_31-1-1_Q31",
+    "2025_main_31-1-3_Q29",
+    "2025_main_31-1-2_Q29",
+    "2024_comptt_31-S-1_Q24",
+    "2024_comptt_31-S-3_Q22"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "C13.DOMESTIC_CIRCUITS|case",
+   "topic_id": "C13.DOMESTIC_CIRCUITS",
+   "chapter_id": "C13",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.48,
+   "candidate_text": "In a domestic circuit, six LED bulbs and a ceiling fan are arranged as per the circuit shown in the figure. The source voltage is 220 volts and the power rating of each device is marked in the circuit diagram. Two fuses F1 and F2 are also provided in the circuit. Based on the circuit diagram, answer the following questions : (a) State what happens when only key K1 is closed, (ii) and key K2 is also closed. (b) Find the current drawn by the bulb L. (c) Calculate the resistance of the bulb A. Find the total resistance offered by the circuit to the flow of current when only key K2 is closed. OR (c) (ii) What would happen to the glow of the bulbs in the circuit when K1 and K2 both are closed and the fuse F1 melts suddenly ? Give reason to justify your answer. ECNEICS",
+   "candidate_source": "2025_comptt_31-S-3_Q38",
+   "evidence_ids": [
+    "2025_comptt_31-S-3_Q38",
+    "2025_comptt_31-S-1_Q39",
+    "2024_main_31-3-3_Q39",
+    "2024_main_31-3-2_Q39",
+    "2024_main_31-3-1_Q39"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "C03.PROPERTIES|case",
+   "topic_id": "C03.PROPERTIES",
+   "chapter_id": "C03",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4787,
+   "candidate_text": "Three metal samples of magnesium, aluminium and iron were taken and rubbed with sand paper. These samples were then put separately in test tubes containing dilute hydrochloric acid. Thermometers were also suspended in each test tube so that their bulbs dipped in the acid. The rate of formation of bubbles was observed. The above activity was repeated with dilute nitric acid and the observations were recorded. Answer the following questions : (a) When activity was done with dilute hydrochloric acid, then in which one of the test tubes was the rate of formation of bubbles the fastest and the thermometer showed the highest temperature ? (b) Which metal did not react with dilute hydrochloric acid ? Give reason. (c) Why is hydrogen gas not evolved when a metal reacts with dilute nitric acid ? Name the ultimate products formed in the reaction. OR (c) (ii) Name the type of reaction on the basis of which reactivity of metals is decided. You have two metals X and Y. How would you decide which is more reactive than the other ? 14-31/4/1",
+   "candidate_source": "2024_main_31-4-1_Q37",
+   "evidence_ids": [
+    "2024_main_31-4-1_Q37",
+    "2024_main_31-4-2_Q38",
+    "2024_main_31-4-3_Q38",
+    "2023_main_31-1-3_Q39",
+    "2023_main_31-1-2_Q39"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "C03.PROPERTIES|long",
+   "topic_id": "C03.PROPERTIES",
+   "chapter_id": "C03",
+   "band": "long",
+   "instance": 2,
+   "prob": 0.4785,
+   "candidate_text": "(a) Complete and balance the following chemical equations : (b) An element ‘X’ displaces iron from the aqueous solution of iron sulphate. List your observations if the element ‘X’ is treated with the aqueous solutions of copper sulphate, zinc sulphate and silver nitrate. Based on the observations arrange X, Zn, Cu and Ag in increasing order of their reactivities. OR (a) Name the following : (i) Metal that can be cut by knife (ii) Lustrous non-metal (iii) Metal that exists in liquid state at room temperature (iv) Most malleable and ductile metal (v) Metal that is best conductor of electricity (vi) Non-metal that can exist in different forms (b) How are alloys better than metals ? Give composition of solder and amalgam.",
+   "candidate_source": "2020_main_31-2-2_Q26",
+   "evidence_ids": [
+    "2025_main_31-3-3_Q34",
+    "2025_main_31-3-1_Q34",
+    "2020_main_31-2-2_Q26",
+    "2020_sqp_Q25",
+    "2019_main_31-1-1_Q16"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "C03.REACTIVITY_SERIES|short",
+   "topic_id": "C03.REACTIVITY_SERIES",
+   "chapter_id": "C03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4769,
+   "candidate_text": "(a) ‘‘Displacement reactions also play a key role in extracting metals in the middle of the reactivity series.’’ Justify this statement with two examples. (b) Why can metals high up in the reactivity series not be obtained by reduction of their oxides by carbon ? ECNEICS 34 36 -",
+   "candidate_source": "2025_main_31-1-3_Q33",
+   "evidence_ids": [
+    "2025_main_31-1-3_Q33",
+    "2025_main_31-1-1_Q27",
+    "2025_main_31-1-2_Q31",
+    "2025_main_31-3-1_Q27",
+    "2025_main_31-6-1_Q21"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "C06.RESPIRATION|objective",
+   "topic_id": "C06.RESPIRATION",
+   "chapter_id": "C06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4766,
+   "candidate_text": "In aerobic respiration, the steps are : breakdown of glucose to pyruvate and its further conversion to carbon dioxide. Both processes respectively occur in – (A) Vacuole and Cytoplasm (B) Chloroplast and Mitochondria (C) Mitochondria and Cytoplasm (D) Cytoplasm and Mitochondria",
+   "candidate_source": "2025_main_31-5-3_Q08",
+   "evidence_ids": [
+    "2025_main_31-5-3_Q08",
+    "2025_main_31-5-1_Q12",
+    "2025_main_31-5-2_Q13",
+    "2026_sqp_Q02",
+    "2023_comptt_31-C-1_Q08"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "C15.OZONE_WASTE|long",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4765,
+   "candidate_text": "Which of the following human activities has resulted in an increase of non- biodegradable substances? A. Organic farming B. Increase in tree plantation C. Use of plastic as packaging material D. Composting of kitchen waste The following two questions consist of two statements – Assertion (A) and Reason (R). Answer these questions by selecting the appropriate option given below: A. Both A and R are true, and R is the correct explanation of A. B. Both A and R are true, and R is not the correct explanation of A. C. A is true but R is false. D. A is false but R is true.",
+   "candidate_source": "2026_sqp_Q07",
+   "evidence_ids": [
+    "2026_sqp_Q07",
+    "2025_comptt_31-S-1_Q16",
+    "2025_main_31-5-2_Q15",
+    "2025_main_31-5-3_Q13",
+    "2024_main_31-3-1_Q20"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "C04.SOAPS|long",
+   "topic_id": "C04.SOAPS",
+   "chapter_id": "C04",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4763,
+   "candidate_text": "(a) , , (b) 5 (a) Distinguish between esterification and saponification reactions with the help of chemical equations for each. (b) With a labelled diagram describe in brief an activity to show the formation of an ester. OR What is the difference between soaps and detergents ? State in brief the cleansing action of soaps in removing an oily spot from a fabric. Why are soaps not very effective when a fabric is washed in hard water ? How is this problem resolved ?",
+   "candidate_source": "2019_main_31-4-2_Q19",
+   "evidence_ids": [
+    "2019_main_31-4-2_Q19",
+    "2019_main_31-4-1_Q16",
+    "2019_main_31-4-3_Q18",
+    "2024_main_31-1-2_Q34",
+    "2020_main_31-3-1_Q26"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "C03.CORROSION_ALLOYS|objective",
+   "topic_id": "C03.CORROSION_ALLOYS",
+   "chapter_id": "C03",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4736,
+   "candidate_text": "Two metals zinc and tin are dissolved separately in definite proportions in molten copper (the primary metal) to obtain two different alloys respectively known as : (A) Bronze and Brass (B) Brass and Solder (C) Brass and Bronze (D) Solder and Bronze",
+   "candidate_source": "2025_main_31-2-2_Q04",
+   "evidence_ids": [
+    "2025_main_31-2-2_Q04",
+    "2025_main_31-2-3_Q04",
+    "2025_main_31-2-1_Q05",
+    "2023_main_31-6-1_Q08",
+    "2023_main_31-6-3_Q09"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "C06.NUTRITION_HUMAN|objective",
+   "topic_id": "C06.NUTRITION_HUMAN",
+   "chapter_id": "C06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4731,
+   "candidate_text": "In human alimentary canal, the digestive juice secreted by the gastric glands are 1 (A) Bile, Trypsin, Pepsin (B) Hydrochloric acid, Pepsin, Mucus (C) Lipase, Bile, Mucus (D) Salivary amylase, Pepsin, Bile",
+   "candidate_source": "2025_main_31-6-1_Q12",
+   "evidence_ids": [
+    "2025_main_31-6-1_Q12",
+    "2025_main_31-6-3_Q12",
+    "2025_main_31-6-2_Q13",
+    "2025_comptt_31-S-2_Q06",
+    "2025_main_31-3-1_Q10"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "C06.TRANSPORT_HUMAN|short",
+   "topic_id": "C06.TRANSPORT_HUMAN",
+   "chapter_id": "C06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4731,
+   "candidate_text": "Students to attempt either option A or B. A. How many chambers are there in the heart of the following organisms? How is mixing of oxygenated and deoxygenated blood prevented in their body? (i) Fishes (ii) Humans OR B. Explain the mechanism by which the water is transported in plants?",
+   "candidate_source": "2026_sqp_Q11",
+   "evidence_ids": [
+    "2026_sqp_Q11",
+    "2025_main_31-1-2_Q24",
+    "2025_main_31-1-1_Q23",
+    "2025_main_31-1-3_Q24",
+    "2023_main_31-1-1_Q23"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "C12.CURRENT_PD|short",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4717,
+   "candidate_text": "(a) Explain the statement “Potential difference between two points is 1 volt”. (b) What do the symbols given below represent in an electric circuit ? Write one function of each. drawing: circuit symbols (i) Ammeter and (ii) variable resistor",
+   "candidate_source": "2025_main_31-6-2_Q31",
+   "evidence_ids": [
+    "2025_main_31-6-2_Q31",
+    "2025_main_31-6-3_Q33",
+    "2025_main_31-1-3_Q27",
+    "2022_main_31-2-1_Q11",
+    "2024_main_31-3-3_Q32"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "C11.SCATTERING|short",
+   "topic_id": "C11.SCATTERING",
+   "chapter_id": "C11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4715,
+   "candidate_text": "(a) When and where does a rainbow appear in the sky ? Draw a labelled ray diagram to show its formation. OR (b) What is scattering of light ? Why does the clear sky appear blue ?",
+   "candidate_source": "2023_main_31-2-3_Q25",
+   "evidence_ids": [
+    "2023_main_31-2-3_Q25",
+    "2023_main_31-2-1_Q24",
+    "2023_main_31-2-2_Q21",
+    "2024_main_31-4-2_Q25",
+    "2020_main_31-1-1_Q21"
+   ]
+  },
+  {
+   "rank": 34,
+   "family_id": "C13.FIELD_LINES|objective",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.471,
+   "candidate_text": "Assertion (A) : Magnetic field lines around a bar magnet never intersect each other. Reason (R) : Magnetic field produced by a bar magnet is a quantity that has both magnitude and direction.",
+   "candidate_source": "2025_main_31-3-1_Q19",
+   "evidence_ids": [
+    "2025_main_31-3-1_Q19",
+    "2025_main_31-1-1_Q19",
+    "2025_main_31-1-3_Q18",
+    "2025_main_31-3-2_Q20",
+    "2025_main_31-3-3_Q20"
+   ]
+  },
+  {
+   "rank": 35,
+   "family_id": "C10.LENS_FORMULA_POWER|short",
+   "topic_id": "C10.LENS_FORMULA_POWER",
+   "chapter_id": "C10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4709,
+   "candidate_text": "The power of a lens is +4D. Find the focal length of this lens. An object is placed at a distance of 50 cm from the optical centre of this lens. State the nature and magnification of the image formed by the lens and also draw a ray diagram to justify your answer.",
+   "candidate_source": "2023_main_31-4-1_Q31",
+   "evidence_ids": [
+    "2025_main_31-2-2_Q31",
+    "2023_main_31-4-1_Q31",
+    "2023_main_31-1-2_Q30",
+    "2025_main_31-1-1_Q24",
+    "2024_main_31-5-2_Q25"
+   ]
+  },
+  {
+   "rank": 36,
+   "family_id": "C10.MIRROR_IMAGES|case",
+   "topic_id": "C10.MIRROR_IMAGES",
+   "chapter_id": "C10",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4704,
+   "candidate_text": "A highly polished surface such as a mirror reflects most of the light falling on it. In our daily life we use two types of mirrors plane and spherical. The reflecting surface of a spherical mirrors may be curved inwards or outwards. In concave mirrors, reflection takes place from the inner surface, while in convex mirrors reflection takes place from the outer surface. (a) Define the principal axis of a concave mirror. (b) A ray of light is incident on a concave mirror, parallel to its principal axis. If this ray after reflection from the mirror passes through the principal axis from a point at a distance of 10 cm from the pole of the mirror, find the radius of curvature of the mirror. (c) An object is placed at a distance of 10 cm from the pole of a convex mirror of focal length 15 cm. Find the position of the image. OR (c) (ii) A mirror forms a virtual, erect and diminished image of an object. Identify the type of this mirror. Draw a ray diagram to show the image formation in this case. 15-31/5/2",
+   "candidate_source": "2024_main_31-5-2_Q37",
+   "evidence_ids": [
+    "2024_main_31-5-2_Q37",
+    "2024_main_31-5-1_Q39",
+    "2024_main_31-5-3_Q37",
+    "2024_main_31-1-2_Q37",
+    "2024_main_31-1-1_Q39"
+   ]
+  },
+  {
+   "rank": 37,
+   "family_id": "C10.MIRROR_FORMULA|long",
+   "topic_id": "C10.MIRROR_FORMULA",
+   "chapter_id": "C10",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4704,
+   "candidate_text": "(a) (b) 5 cm 30 cm 20 cm (a) List four characteristics of the images formed by plane mirrors. (b) A 5 cm tall object is placed at a distance of 20 cm from a concave mirror of focal length 30 cm. Use mirror formula to determine the position and size of the image formed.",
+   "candidate_source": "2019_main_31-3-1_Q19",
+   "evidence_ids": [
+    "2019_main_31-3-1_Q19"
+   ]
+  },
+  {
+   "rank": 38,
+   "family_id": "C04.CHEM_PROPERTIES|short",
+   "topic_id": "C04.CHEM_PROPERTIES",
+   "chapter_id": "C04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4694,
+   "candidate_text": "3 mL of ethanol is taken in a test tube and warmed gently in a water bath. A 5% solution of alkaline potassium permanganate is added first drop by drop to this solution, then in excess. (i) How is 5% solution of KMnO4 prepared? (ii) State the role of alkaline potassium permanganate in this reaction. What happens on adding it in excess? (iii) Write chemical equation of this reaction. 3",
+   "candidate_source": "2020_main_31-1-1_Q17",
+   "evidence_ids": [
+    "2020_main_31-1-1_Q17",
+    "2020_main_31-1-2_Q21",
+    "2019_main_31-4-1_Q05"
+   ]
+  },
+  {
+   "rank": 39,
+   "family_id": "C04.CHEM_PROPERTIES|long",
+   "topic_id": "C04.CHEM_PROPERTIES",
+   "chapter_id": "C04",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4686,
+   "candidate_text": "(A) A carbon compound ‘A’ on heating with excess conc. H2SO4 forms a compound ‘B’, which on addition of one mole of hydrogen gas in the presence of nickel catalyst forms a compound ‘C’. ‘C’ on combustion in air forms 2 moles of carbon dioxide and 3 moles of water. Identify ‘A’, ‘B’ and ‘C’ and write their structures. Give chemical equations of the reactions involved. Also state the role of concentrated sulphuric acid in the formation of ‘B’ from ‘A’. 5 OR (B) A carbon compound ‘A’ is widely used as a preservative in pickles and has a molecular formula C2H4O2. This compound reacts with ethanol to form a sweet smelling compound ‘B’. 5 (i) Identify the compound ‘A’ and write its structure. (ii) Write the chemical equation for the reaction of ‘A’ with ethanol to form compound ‘B’. State the role of presence of an acid in the reaction. (iii) How can we get compound ‘A’ back from ‘B’ ? (iv) How can ‘A’ be obtained from ethanol ? (v) Name the gas produced when compound ‘A’ reacts with washing soda.",
+   "candidate_source": "2025_main_31-4-1_Q34",
+   "evidence_ids": [
+    "2025_main_31-4-1_Q34",
+    "2025_main_31-4-3_Q36",
+    "2025_main_31-1-1_Q34",
+    "2024_main_31-2-1_Q34",
+    "2024_main_31-2-2_Q35"
+   ]
+  }
+ ],
+ "record_sha256": "bbec0977ad3e3bfb638335d0796f00971892340a719c2fb36a22f965b1d1b833"
+}

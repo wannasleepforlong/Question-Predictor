@@ -1,0 +1,885 @@
+{
+ "target_exam": "CBSE sci10 2022 (main)",
+ "method": "B7_adaptive__A_no_syllabus_scope",
+ "forecast_timestamp": "2026-11-30T01:54:40",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "44a7ddd2d8aea595",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.4,
+  "m": 1.0,
+  "K": 15,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": true,
+  "scoped": false
+ },
+ "n_history_questions": 1136,
+ "family_probabilities": {
+  "C01.BALANCING|short": [
+   0.3647,
+   0.0926,
+   0.0232
+  ],
+  "C01.BALANCING|case": [
+   0.3147,
+   0.1101,
+   0.0315
+  ],
+  "C01.REACTION_TYPES|short": [
+   0.6639,
+   0.2095,
+   0.0565
+  ],
+  "C01.REACTION_TYPES|case": [
+   0.6124,
+   0.2143,
+   0.0612
+  ],
+  "C01.REDOX|short": [
+   0.0894,
+   0.0313,
+   0.0089
+  ],
+  "C01.REDOX|case": [
+   0.121,
+   0.0424,
+   0.0121
+  ],
+  "C01.CORROSION_RANCIDITY|short": [
+   0.051,
+   0.011,
+   0.0031
+  ],
+  "C01.CORROSION_RANCIDITY|case": [
+   0.0424,
+   0.0148,
+   0.0042
+  ],
+  "C02.INDICATORS_PROPERTIES|short": [
+   0.3918,
+   0.1284,
+   0.0319
+  ],
+  "C02.INDICATORS_PROPERTIES|case": [
+   0.4599,
+   0.161,
+   0.046
+  ],
+  "C02.PH|short": [
+   0.2535,
+   0.0619,
+   0.0177
+  ],
+  "C02.PH|case": [
+   0.2554,
+   0.0894,
+   0.0255
+  ],
+  "C02.SALTS|short": [
+   0.6093,
+   0.1592,
+   0.0463
+  ],
+  "C02.SALTS|case": [
+   0.587,
+   0.2054,
+   0.0587
+  ],
+  "C03.PROPERTIES|short": [
+   0.2295,
+   0.0779,
+   0.0142
+  ],
+  "C03.PROPERTIES|case": [
+   0.2905,
+   0.1017,
+   0.029
+  ],
+  "C03.REACTIVITY_SERIES|short": [
+   0.0185,
+   0.0033,
+   0.0009
+  ],
+  "C03.REACTIVITY_SERIES|case": [
+   0.0194,
+   0.0068,
+   0.0019
+  ],
+  "C03.IONIC_COMPOUNDS|short": [
+   0.1203,
+   0.0342,
+   0.0098
+  ],
+  "C03.IONIC_COMPOUNDS|case": [
+   0.1997,
+   0.0699,
+   0.02
+  ],
+  "C03.METALLURGY|short": [
+   0.2407,
+   0.0702,
+   0.0184
+  ],
+  "C03.METALLURGY|case": [
+   0.3764,
+   0.1317,
+   0.0376
+  ],
+  "C03.CORROSION_ALLOYS|short": [
+   0.2316,
+   0.0643,
+   0.0184
+  ],
+  "C03.CORROSION_ALLOYS|case": [
+   0.3752,
+   0.1313,
+   0.0375
+  ],
+  "C04.BONDING_ALLOTROPES|short": [
+   0.1797,
+   0.0479,
+   0.0137
+  ],
+  "C04.BONDING_ALLOTROPES|case": [
+   0.4611,
+   0.1614,
+   0.0461
+  ],
+  "C04.NOMENCLATURE_SERIES|short": [
+   0.233,
+   0.049,
+   0.014
+  ],
+  "C04.NOMENCLATURE_SERIES|case": [
+   0.472,
+   0.1652,
+   0.0472
+  ],
+  "C04.CHEM_PROPERTIES|short": [
+   0.1182,
+   0.0296,
+   0.0084
+  ],
+  "C04.CHEM_PROPERTIES|case": [
+   0.2844,
+   0.0995,
+   0.0284
+  ],
+  "C04.ETHANOL_ETHANOIC|short": [
+   0.134,
+   0.0309,
+   0.0088
+  ],
+  "C04.ETHANOL_ETHANOIC|case": [
+   0.2977,
+   0.1042,
+   0.0298
+  ],
+  "C04.SOAPS|short": [
+   0.0608,
+   0.0163,
+   0.0047
+  ],
+  "C04.SOAPS|case": [
+   0.1573,
+   0.0551,
+   0.0157
+  ],
+  "C05.EARLY_CLASSIFICATION|short": [
+   0.1475,
+   0.0349,
+   0.01
+  ],
+  "C05.EARLY_CLASSIFICATION|case": [
+   0.213,
+   0.0746,
+   0.0213
+  ],
+  "C05.MODERN_PERIODIC|short": [
+   0.5001,
+   0.1573,
+   0.0337
+  ],
+  "C05.MODERN_PERIODIC|case": [
+   0.7201,
+   0.252,
+   0.072
+  ],
+  "C06.NUTRITION_PLANTS|short": [
+   0.1931,
+   0.0467,
+   0.0133
+  ],
+  "C06.NUTRITION_PLANTS|case": [
+   0.2009,
+   0.0703,
+   0.0201
+  ],
+  "C06.NUTRITION_HUMAN|short": [
+   0.4968,
+   0.1168,
+   0.0334
+  ],
+  "C06.NUTRITION_HUMAN|case": [
+   0.5023,
+   0.1758,
+   0.0502
+  ],
+  "C06.RESPIRATION|short": [
+   0.3272,
+   0.1013,
+   0.0265
+  ],
+  "C06.RESPIRATION|case": [
+   0.3147,
+   0.1101,
+   0.0315
+  ],
+  "C06.TRANSPORT_HUMAN|short": [
+   0.2541,
+   0.0791,
+   0.0226
+  ],
+  "C06.TRANSPORT_HUMAN|case": [
+   0.3401,
+   0.119,
+   0.034
+  ],
+  "C06.TRANSPORT_PLANTS|short": [
+   0.1298,
+   0.0267,
+   0.0076
+  ],
+  "C06.TRANSPORT_PLANTS|case": [
+   0.115,
+   0.0402,
+   0.0115
+  ],
+  "C06.EXCRETION|short": [
+   0.1214,
+   0.0366,
+   0.0105
+  ],
+  "C06.EXCRETION|case": [
+   0.1573,
+   0.0551,
+   0.0157
+  ],
+  "C07.NERVOUS|short": [
+   0.2997,
+   0.0653,
+   0.0187
+  ],
+  "C07.NERVOUS|case": [
+   0.2735,
+   0.0957,
+   0.0274
+  ],
+  "C07.PLANT_COORDINATION|short": [
+   0.3398,
+   0.0766,
+   0.0219
+  ],
+  "C07.PLANT_COORDINATION|case": [
+   0.3207,
+   0.1123,
+   0.0321
+  ],
+  "C07.HORMONES_ANIMALS|short": [
+   0.3714,
+   0.1101,
+   0.0315
+  ],
+  "C07.HORMONES_ANIMALS|case": [
+   0.4611,
+   0.1614,
+   0.0461
+  ],
+  "C08.ASEXUAL|short": [
+   0.2685,
+   0.0657,
+   0.0178
+  ],
+  "C08.ASEXUAL|case": [
+   0.4006,
+   0.1402,
+   0.0401
+  ],
+  "C08.DNA_VARIATION|short": [
+   0.0164,
+   0.0038,
+   0.0011
+  ],
+  "C08.DNA_VARIATION|case": [
+   0.0242,
+   0.0085,
+   0.0024
+  ],
+  "C08.PLANT_SEXUAL|short": [
+   0.2569,
+   0.0677,
+   0.0161
+  ],
+  "C08.PLANT_SEXUAL|case": [
+   0.3631,
+   0.1271,
+   0.0363
+  ],
+  "C08.HUMAN_REPRODUCTION|short": [
+   0.1884,
+   0.0472,
+   0.0135
+  ],
+  "C08.HUMAN_REPRODUCTION|case": [
+   0.3038,
+   0.1063,
+   0.0304
+  ],
+  "C08.REPRODUCTIVE_HEALTH|short": [
+   0.1512,
+   0.048,
+   0.0137
+  ],
+  "C08.REPRODUCTIVE_HEALTH|case": [
+   0.3086,
+   0.108,
+   0.0309
+  ],
+  "C09.MENDEL_INHERITANCE|short": [
+   0.4512,
+   0.1136,
+   0.0325
+  ],
+  "C09.MENDEL_INHERITANCE|case": [
+   0.443,
+   0.155,
+   0.0443
+  ],
+  "C09.SEX_DETERMINATION|short": [
+   0.139,
+   0.0388,
+   0.0111
+  ],
+  "C09.SEX_DETERMINATION|case": [
+   0.1513,
+   0.053,
+   0.0151
+  ],
+  "C09.EVOLUTION|short": [
+   0.4467,
+   0.1071,
+   0.0306
+  ],
+  "C09.EVOLUTION|case": [
+   0.4175,
+   0.1461,
+   0.0418
+  ],
+  "C10.MIRROR_IMAGES|short": [
+   0.5897,
+   0.1436,
+   0.0378
+  ],
+  "C10.MIRROR_IMAGES|case": [
+   0.6185,
+   0.2165,
+   0.0618
+  ],
+  "C10.MIRROR_FORMULA|short": [
+   0.0148,
+   0.0052,
+   0.0015
+  ],
+  "C10.MIRROR_FORMULA|case": [
+   0.0242,
+   0.0085,
+   0.0024
+  ],
+  "C10.REFRACTION_LAWS|short": [
+   0.2512,
+   0.0668,
+   0.0175
+  ],
+  "C10.REFRACTION_LAWS|case": [
+   0.2856,
+   0.1,
+   0.0286
+  ],
+  "C10.LENS_IMAGES|short": [
+   0.3456,
+   0.1035,
+   0.0263
+  ],
+  "C10.LENS_IMAGES|case": [
+   0.4309,
+   0.1508,
+   0.0431
+  ],
+  "C10.LENS_FORMULA_POWER|short": [
+   0.1085,
+   0.0311,
+   0.0089
+  ],
+  "C10.LENS_FORMULA_POWER|case": [
+   0.1452,
+   0.0508,
+   0.0145
+  ],
+  "C11.EYE_DEFECTS|short": [
+   0.5022,
+   0.1496,
+   0.0395
+  ],
+  "C11.EYE_DEFECTS|case": [
+   0.5035,
+   0.1762,
+   0.0503
+  ],
+  "C11.PRISM_DISPERSION|short": [
+   0.4236,
+   0.0931,
+   0.0266
+  ],
+  "C11.PRISM_DISPERSION|case": [
+   0.3389,
+   0.1186,
+   0.0339
+  ],
+  "C11.ATMOSPHERIC_REFRACTION|short": [
+   0.1362,
+   0.0299,
+   0.0086
+  ],
+  "C11.ATMOSPHERIC_REFRACTION|case": [
+   0.1089,
+   0.0381,
+   0.0109
+  ],
+  "C11.SCATTERING|short": [
+   0.3466,
+   0.0898,
+   0.0257
+  ],
+  "C11.SCATTERING|case": [
+   0.3268,
+   0.1144,
+   0.0327
+  ],
+  "C12.CURRENT_PD|short": [
+   0.256,
+   0.0706,
+   0.027
+  ],
+  "C12.CURRENT_PD|case": [
+   0.4297,
+   0.1504,
+   0.043
+  ],
+  "C12.OHMS_RESISTIVITY|short": [
+   0.1495,
+   0.0437,
+   0.0115
+  ],
+  "C12.OHMS_RESISTIVITY|case": [
+   0.3825,
+   0.1339,
+   0.0382
+  ],
+  "C12.SERIES_PARALLEL|short": [
+   0.2172,
+   0.0729,
+   0.0208
+  ],
+  "C12.SERIES_PARALLEL|case": [
+   0.6911,
+   0.2419,
+   0.0691
+  ],
+  "C12.HEATING_POWER|short": [
+   0.0901,
+   0.0217,
+   0.0062
+  ],
+  "C12.HEATING_POWER|case": [
+   0.2057,
+   0.072,
+   0.0206
+  ],
+  "C13.FIELD_LINES|short": [
+   0.3384,
+   0.0778,
+   0.0206
+  ],
+  "C13.FIELD_LINES|case": [
+   0.3207,
+   0.1123,
+   0.0321
+  ],
+  "C13.CURRENT_FIELD|short": [
+   0.3182,
+   0.0858,
+   0.0245
+  ],
+  "C13.CURRENT_FIELD|case": [
+   0.3812,
+   0.1334,
+   0.0381
+  ],
+  "C13.FORCE_MOTOR|short": [
+   0.0803,
+   0.0261,
+   0.0075
+  ],
+  "C13.FORCE_MOTOR|case": [
+   0.1162,
+   0.0407,
+   0.0116
+  ],
+  "C13.EMI_GENERATOR|short": [
+   0.2136,
+   0.0531,
+   0.0152
+  ],
+  "C13.EMI_GENERATOR|case": [
+   0.236,
+   0.0826,
+   0.0236
+  ],
+  "C13.DOMESTIC_CIRCUITS|short": [
+   0.0389,
+   0.0136,
+   0.0039
+  ],
+  "C13.DOMESTIC_CIRCUITS|case": [
+   0.0605,
+   0.0212,
+   0.0061
+  ],
+  "C14.CONVENTIONAL|short": [
+   0.2783,
+   0.078,
+   0.0183
+  ],
+  "C14.CONVENTIONAL|case": [
+   0.4309,
+   0.1508,
+   0.0431
+  ],
+  "C14.NONCONVENTIONAL|short": [
+   0.1975,
+   0.0593,
+   0.0169
+  ],
+  "C14.NONCONVENTIONAL|case": [
+   0.3994,
+   0.1398,
+   0.0399
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|short": [
+   0.6141,
+   0.1451,
+   0.0414
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|case": [
+   0.6959,
+   0.2436,
+   0.0696
+  ],
+  "C15.OZONE_WASTE|short": [
+   0.1576,
+   0.0431,
+   0.0123
+  ],
+  "C15.OZONE_WASTE|case": [
+   0.207,
+   0.0724,
+   0.0207
+  ],
+  "C16.RESOURCES|short": [
+   0.1836,
+   0.0473,
+   0.0135
+  ],
+  "C16.RESOURCES|case": [
+   0.6185,
+   0.2165,
+   0.0618
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "C12.SERIES_PARALLEL|case",
+   "topic_id": "C12.SERIES_PARALLEL",
+   "chapter_id": "C12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.6911,
+   "candidate_text": "Draw a schematic diagram of a circuit consisting of a battery of 3 cells of 2 V each, a combination of three resistors of 10 $\\Omega$, 20 $\\Omega$ and 30 $\\Omega$ connected in parallel, a plug key and an ammeter, all connected in series. Use this circuit to find the value of the following : (a) Current through each resistor (b) Total current in the circuit (c) Total effective resistance of the circuit OR Two identical resistors, each of resistance 15 $\\Omega$, are connected in (i) series, and (ii) parallel, in turn to a battery of 6 V. Calculate the ratio of the power consumed in the combination of resistors in each case.",
+   "candidate_source": "2020_main_31-4-2_Q27",
+   "evidence_ids": [
+    "2020_main_31-4-2_Q27",
+    "2020_main_31-4-3_Q30",
+    "2020_main_31-4-1_Q29",
+    "2019_main_31-4-3_Q21",
+    "2019_main_31-3-1_Q20"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "C01.REACTION_TYPES|short",
+   "topic_id": "C01.REACTION_TYPES",
+   "chapter_id": "C01",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6639,
+   "candidate_text": "(a) (b) (c) ( ) , (c) 2 g of ferrous sulphate crystals are heated in a dry boiling tube. (a) List any two observations. (b) Name the type of chemical reaction taking place. (c) Write balanced chemical equation for the reaction and name the products formed. OR You might have noted that when copper powder is heated in a china dish, the reddish brown surface of copper powder becomes coated with a black substance. (a) Why has this black substance formed ? (b) What is this black substance ? (c) Write the chemical equation of the reaction that takes place. (d) How can the black coating on the surface be turned reddish brown ?",
+   "candidate_source": "2019_main_31-5-2_Q09",
+   "evidence_ids": [
+    "2019_main_31-5-2_Q09",
+    "2019_main_31-5-3_Q11",
+    "2019_main_31-5-1_Q08",
+    "2019_main_31-4-1_Q08",
+    "2019_main_31-4-3_Q12"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|short",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6141,
+   "candidate_text": "(a) Create a food chain of the following organisms : Insect, Hawk, Grass, Snake, Frog (b) Name the organism at the third trophic level of the created food chain. (c) Which organism of this food chain will have the highest concentration of non-biodegradable chemicals ? (d) Name the phenomenon associated with it. If 10,000 joules of energy is available to frogs, how much energy will be available to snakes in this food chain ? OR (a) What is an ecosystem ? (b) List any two natural ecosystems. (c) We do not clean ponds or lakes, but an aquarium needs to be cleaned regularly. Why ?",
+   "candidate_source": "2020_main_31-5-3_Q18",
+   "evidence_ids": [
+    "2020_main_31-5-3_Q18",
+    "2020_main_31-2-2_Q19",
+    "2019_main_31-5-2_Q14",
+    "2020_main_31-2-1_Q18",
+    "2019_main_31-5-3_Q06"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "C02.SALTS|short",
+   "topic_id": "C02.SALTS",
+   "chapter_id": "C02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6093,
+   "candidate_text": "List the important products of the Chlor-alkali process. Write one important use of each. OR How is washing soda prepared from sodium carbonate? Give its chemical equation. State the type of this salt. Name the type of hardness of water which can be removed by it?",
+   "candidate_source": "2020_main_31-1-3_Q21",
+   "evidence_ids": [
+    "2020_main_31-1-3_Q21",
+    "2020_main_31-1-1_Q16",
+    "2020_main_31-1-2_Q20",
+    "2020_main_31-3-1_Q16",
+    "2020_main_31-3-2_Q15"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "C06.NUTRITION_HUMAN|case",
+   "topic_id": "C06.NUTRITION_HUMAN",
+   "chapter_id": "C06",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.5023,
+   "candidate_text": "(a) Why is nutrition necessary for the human body ? (b) What causes movement of food inside the alimentary canal ? (c) Why is small intestine in herbivores longer than in carnivores ? (d) What will happen if mucus is not secreted by the gastric glands ?",
+   "candidate_source": "2020_main_31-4-1_Q27",
+   "evidence_ids": [
+    "2020_main_31-4-1_Q27",
+    "2020_main_31-4-3_Q29",
+    "2020_main_31-4-2_Q29",
+    "2020_main_31-3-2_Q18",
+    "2020_main_31-3-1_Q19"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "C05.MODERN_PERIODIC|short",
+   "topic_id": "C05.MODERN_PERIODIC",
+   "chapter_id": "C05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5001,
+   "candidate_text": "Answer question numbers 3(a) – 3(d) on the basis of your understanding of the following paragraph and the related studied concepts : Matter around us is found in the form of elements, compounds and mixtures. The elements contain atoms of only one type. Around the year 1800, only 30 elements showing different properties were known. Scientists of that age discovered a pattern in their properties and based on that pattern, several attempts were made to classify elements. The earliest attempt was to classify the elements as metals and non-metals. The latest is the ‘Modern Periodic Table’. This table consists of 7 periods and 18 groups. Each element of a group in the periodic table has the identical outer shell electronic configuration. In other words, the groups in the periodic table signify an identical outer shell electronic configuration. As we go down the group in the periodic table, the number of shells increases. (A) (B) (C) (D) (A) (B) (C) (D)",
+   "candidate_source": "2020_comptt_31-C-3_Q03",
+   "evidence_ids": [
+    "2020_comptt_31-C-3_Q03",
+    "2020_comptt_31-C-1_Q03",
+    "2020_main_31-2-3_Q15",
+    "2020_main_31-2-1_Q17",
+    "2020_comptt_31-C-2_Q03"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "C06.NUTRITION_HUMAN|short",
+   "topic_id": "C06.NUTRITION_HUMAN",
+   "chapter_id": "C06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4968,
+   "candidate_text": "(a) State the role played by the following in the process of digestion. (i) Enzyme trypsin (ii) Enzyme lipase (b) List two functions of finger like projections present in the small intestine. 3",
+   "candidate_source": "2020_main_31-3-3_Q19",
+   "evidence_ids": [
+    "2020_main_31-3-3_Q19",
+    "2020_main_31-3-2_Q18",
+    "2020_main_31-3-1_Q19",
+    "2019_main_31-4-1_Q12",
+    "2019_main_31-4-2_Q08"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "C09.MENDEL_INHERITANCE|short",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4512,
+   "candidate_text": ": 3 (a) - (b) F1 F2 ( ) 3 Explain the following : (a) Speciation (b) Natural Selection OR Mendel, in one of his experiments with pea plants, crossed a variety of pea plant having round seeds with one having wrinkled seeds. State Mendel’s observations giving reasons of F1 and F2 progeny of this cross. Also, list any two contrasting characters, other than round seeds of pea plants that Mendel used in his experiments.",
+   "candidate_source": "2019_main_31-3-3_Q13",
+   "evidence_ids": [
+    "2019_main_31-3-3_Q13",
+    "2020_main_31-5-1_Q20",
+    "2020_main_31-5-3_Q21",
+    "2019_main_31-3-2_Q09",
+    "2019_main_31-3-1_Q12"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "C09.EVOLUTION|short",
+   "topic_id": "C09.EVOLUTION",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4467,
+   "candidate_text": "Explain giving an example how the following provide evidences in favour of evolution in organisms. (i) Homologous organs (ii) Fossils 3",
+   "candidate_source": "2020_main_31-2-3_Q21",
+   "evidence_ids": [
+    "2020_main_31-2-3_Q21",
+    "2020_main_31-2-1_Q20",
+    "2020_main_31-4-2_Q17",
+    "2020_main_31-4-1_Q20",
+    "2020_main_31-2-2_Q20"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "C07.HORMONES_ANIMALS|short",
+   "topic_id": "C07.HORMONES_ANIMALS",
+   "chapter_id": "C07",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3714,
+   "candidate_text": "(a) (b) (c) Name the hormones secreted by the following endocrine glands and specify one function of each : (a) Thyroid (b) Pituitary (c) Pancreas",
+   "candidate_source": "2018_main_31-1_Q09",
+   "evidence_ids": [
+    "2018_main_31-1_Q09",
+    "2018_main_31-2_Q09",
+    "2018_main_31-3_Q08",
+    "2020_main_31-4-2_Q18",
+    "2020_main_31-4-3_Q16"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "C13.FIELD_LINES|short",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3384,
+   "candidate_text": "(a) A coil of insulated wire is connected to a galvanometer. What would be observed if a strong bar magnet with its south pole towards one face of the coil is moved quickly toward it ? (ii) moved quickly away from it ? (iii) held stationary near it ? (b) Name the phenomena involved. (c) State the conclusion based on the observations in (i), (ii) and (iii).",
+   "candidate_source": "2020_main_31-5-1_Q23",
+   "evidence_ids": [
+    "2020_main_31-5-1_Q23",
+    "2020_main_31-5-2_Q24",
+    "2020_main_31-5-3_Q24",
+    "2020_comptt_31-C-1_Q24",
+    "2020_comptt_31-C-2_Q23"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "C13.CURRENT_FIELD|short",
+   "topic_id": "C13.CURRENT_FIELD",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3182,
+   "candidate_text": "Give reasons for the following : (i) There is either a convergence or a divergence of magnetic field lines near the ends of a current carrying straight solenoid. (ii) The current carrying solenoid when suspended freely rests along a particular direction. (iii) The burnt out fuse should be replaced by another fuse of identical rating. 3",
+   "candidate_source": "2020_main_31-3-3_Q24",
+   "evidence_ids": [
+    "2020_main_31-3-3_Q24",
+    "2020_main_31-3-1_Q23",
+    "2020_main_31-3-2_Q24",
+    "2019_main_31-4-2_Q04",
+    "2020_comptt_31-C-3_Q24"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "C14.CONVENTIONAL|short",
+   "topic_id": "C14.CONVENTIONAL",
+   "chapter_id": "C14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2783,
+   "candidate_text": "List three environmental consequences of using fossil fuels. Suggest three steps to minimise the pollution caused by various energy sources.",
+   "candidate_source": "2019_main_31-2-2_Q10",
+   "evidence_ids": [
+    "2019_main_31-2-2_Q10",
+    "2019_main_31-5-1_Q14",
+    "2019_main_31-5-2_Q15",
+    "2020_comptt_31-C-2_Q04",
+    "2020_main_31-3-2_Q04"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "C12.CURRENT_PD|short",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.256,
+   "candidate_text": ": 2 drawing: mA meter scale drawing: V meter scale The current flowing through a resistor connected in a circuit and the potential difference developed across its ends are as shown in the diagram by milliammeter and voltmeter readings respectively : (a) What are the least counts of these meters ? (b) What is the resistance of the resistor ? drawing: mA meter scale drawing: V meter scale",
+   "candidate_source": "2019_main_31-2-2_Q24",
+   "evidence_ids": [
+    "2019_main_31-2-2_Q24",
+    "2019_main_31-3-2_Q22",
+    "2019_main_31-2-1_Q27",
+    "2019_main_31-2-3_Q22",
+    "2019_main_31-3-3_Q24"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "C12.SERIES_PARALLEL|short",
+   "topic_id": "C12.SERIES_PARALLEL",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2172,
+   "candidate_text": ", 9 Ω , (i) 13.5 Ω, (ii) 6 Ω ? 3 (a) Show how would you join three resistors, each of resistance 9 Ω so that the equivalent resistance of the combination is (i) 13.5 Ω, (ii) 6 Ω ? OR (a) Write Joule’s law of heating. (b) Two lamps, one rated 100 W; 220 V, and the other 60 W; 220 V, are connected in parallel to electric mains supply. Find the current drawn by two bulbs from the line, if the supply voltage is 220 V.",
+   "candidate_source": "2018_main_31-1_Q12",
+   "evidence_ids": [
+    "2018_main_31-1_Q12",
+    "2018_main_31-3_Q06",
+    "2018_main_31-2_Q08",
+    "2019_comptt_31-1-3_Q07"
+   ]
+  }
+ ],
+ "record_sha256": "82de5f533d654921d8c4b785354b07a8388a6cc008decc73e0c7e698080bfb49"
+}

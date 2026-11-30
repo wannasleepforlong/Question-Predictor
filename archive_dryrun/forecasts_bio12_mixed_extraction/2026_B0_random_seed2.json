@@ -1,0 +1,993 @@
+{
+ "target_exam": "CBSE bio12 2026 (main)",
+ "method": "B0_random_seed2",
+ "forecast_timestamp": "2026-11-30T01:37:24",
+ "information_cutoff": "papers with exam year < 2026 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "31b8423cd91c4a13",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 33,
+  "frozen_before": null,
+  "seed": 2,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 2922,
+ "family_probabilities": {
+  "B02.FLOWER_GAMETOPHYTES|objective": [
+   0.4071,
+   0.1492,
+   0.1308
+  ],
+  "B02.FLOWER_GAMETOPHYTES|short": [
+   0.3643,
+   0.3001,
+   0.046
+  ],
+  "B02.FLOWER_GAMETOPHYTES|case": [
+   0.1375,
+   0.094,
+   0.0276
+  ],
+  "B02.FLOWER_GAMETOPHYTES|long": [
+   0.3287,
+   0.2811,
+   0.075
+  ],
+  "B02.POLLINATION|objective": [
+   0.3346,
+   0.2163,
+   0.2114
+  ],
+  "B02.POLLINATION|short": [
+   0.4837,
+   0.3415,
+   0.3166
+  ],
+  "B02.POLLINATION|case": [
+   0.1958,
+   0.173,
+   0.0936
+  ],
+  "B02.POLLINATION|long": [
+   0.4456,
+   0.3878,
+   0.2555
+  ],
+  "B02.FERTILISATION_SEED|objective": [
+   0.4621,
+   0.2355,
+   0.1591
+  ],
+  "B02.FERTILISATION_SEED|short": [
+   0.3469,
+   0.0536,
+   0.0523
+  ],
+  "B02.FERTILISATION_SEED|case": [
+   0.4422,
+   0.3399,
+   0.101
+  ],
+  "B02.FERTILISATION_SEED|long": [
+   0.4246,
+   0.3222,
+   0.2033
+  ],
+  "B03.HUMAN_REPRODUCTION|objective": [
+   0.4311,
+   0.2967,
+   0.2583
+  ],
+  "B03.HUMAN_REPRODUCTION|short": [
+   0.4461,
+   0.3069,
+   0.2191
+  ],
+  "B03.HUMAN_REPRODUCTION|case": [
+   0.4147,
+   0.3463,
+   0.249
+  ],
+  "B03.HUMAN_REPRODUCTION|long": [
+   0.2614,
+   0.1695,
+   0.1081
+  ],
+  "B04.REPRODUCTIVE_HEALTH|objective": [
+   0.351,
+   0.0504,
+   0.0193
+  ],
+  "B04.REPRODUCTIVE_HEALTH|short": [
+   0.4489,
+   0.4176,
+   0.2282
+  ],
+  "B04.REPRODUCTIVE_HEALTH|case": [
+   0.4868,
+   0.296,
+   0.1925
+  ],
+  "B04.REPRODUCTIVE_HEALTH|long": [
+   0.3829,
+   0.2036,
+   0.0981
+  ],
+  "B05.MENDELIAN|objective": [
+   0.3019,
+   0.0906,
+   0.0859
+  ],
+  "B05.MENDELIAN|short": [
+   0.4165,
+   0.0563,
+   0.01
+  ],
+  "B05.MENDELIAN|case": [
+   0.2442,
+   0.2253,
+   0.0497
+  ],
+  "B05.MENDELIAN|long": [
+   0.4687,
+   0.3101,
+   0.252
+  ],
+  "B05.CHROMOSOMAL_DISORDERS|objective": [
+   0.3752,
+   0.3086,
+   0.2872
+  ],
+  "B05.CHROMOSOMAL_DISORDERS|short": [
+   0.4824,
+   0.2533,
+   0.1133
+  ],
+  "B05.CHROMOSOMAL_DISORDERS|case": [
+   0.3445,
+   0.2775,
+   0.021
+  ],
+  "B05.CHROMOSOMAL_DISORDERS|long": [
+   0.4636,
+   0.3923,
+   0.1481
+  ],
+  "B06.DNA_STRUCTURE_REPLICATION|objective": [
+   0.1483,
+   0.0064,
+   0.0049
+  ],
+  "B06.DNA_STRUCTURE_REPLICATION|short": [
+   0.4137,
+   0.0552,
+   0.0287
+  ],
+  "B06.DNA_STRUCTURE_REPLICATION|case": [
+   0.4909,
+   0.2229,
+   0.1592
+  ],
+  "B06.DNA_STRUCTURE_REPLICATION|long": [
+   0.1948,
+   0.183,
+   0.0245
+  ],
+  "B06.TRANSCRIPTION_TRANSLATION|objective": [
+   0.2617,
+   0.074,
+   0.0034
+  ],
+  "B06.TRANSCRIPTION_TRANSLATION|short": [
+   0.2203,
+   0.1512,
+   0.1049
+  ],
+  "B06.TRANSCRIPTION_TRANSLATION|case": [
+   0.4548,
+   0.3067,
+   0.1427
+  ],
+  "B06.TRANSCRIPTION_TRANSLATION|long": [
+   0.4809,
+   0.1045,
+   0.0297
+  ],
+  "B06.GENOME_FINGERPRINTING|objective": [
+   0.3853,
+   0.2815,
+   0.032
+  ],
+  "B06.GENOME_FINGERPRINTING|short": [
+   0.3343,
+   0.2284,
+   0.0924
+  ],
+  "B06.GENOME_FINGERPRINTING|case": [
+   0.4517,
+   0.4335,
+   0.3969
+  ],
+  "B06.GENOME_FINGERPRINTING|long": [
+   0.4883,
+   0.3073,
+   0.0264
+  ],
+  "B07.EVOLUTION|objective": [
+   0.3104,
+   0.1275,
+   0.0431
+  ],
+  "B07.EVOLUTION|short": [
+   0.4023,
+   0.2233,
+   0.1928
+  ],
+  "B07.EVOLUTION|case": [
+   0.412,
+   0.3962,
+   0.2734
+  ],
+  "B07.EVOLUTION|long": [
+   0.4872,
+   0.3026,
+   0.203
+  ],
+  "B08.DISEASES_IMMUNITY|objective": [
+   0.4838,
+   0.4413,
+   0.022
+  ],
+  "B08.DISEASES_IMMUNITY|short": [
+   0.3568,
+   0.2797,
+   0.0963
+  ],
+  "B08.DISEASES_IMMUNITY|case": [
+   0.2743,
+   0.1446,
+   0.0527
+  ],
+  "B08.DISEASES_IMMUNITY|long": [
+   0.4534,
+   0.3355,
+   0.0016
+  ],
+  "B09.TISSUE_CULTURE|objective": [
+   0.2328,
+   0.1289,
+   0.1025
+  ],
+  "B09.TISSUE_CULTURE|short": [
+   0.4839,
+   0.4091,
+   0.0588
+  ],
+  "B09.TISSUE_CULTURE|case": [
+   0.472,
+   0.3204,
+   0.1223
+  ],
+  "B09.TISSUE_CULTURE|long": [
+   0.3487,
+   0.18,
+   0.0435
+  ],
+  "B10.MICROBES|objective": [
+   0.3132,
+   0.2942,
+   0.235
+  ],
+  "B10.MICROBES|short": [
+   0.4457,
+   0.3464,
+   0.1206
+  ],
+  "B10.MICROBES|case": [
+   0.2844,
+   0.1953,
+   0.0766
+  ],
+  "B10.MICROBES|long": [
+   0.4803,
+   0.3692,
+   0.3553
+  ],
+  "B11.BIOTECH_TOOLS|objective": [
+   0.4864,
+   0.1339,
+   0.1297
+  ],
+  "B11.BIOTECH_TOOLS|short": [
+   0.3256,
+   0.2113,
+   0.1477
+  ],
+  "B11.BIOTECH_TOOLS|case": [
+   0.4759,
+   0.259,
+   0.0768
+  ],
+  "B11.BIOTECH_TOOLS|long": [
+   0.4569,
+   0.3388,
+   0.2466
+  ],
+  "B12.BIOTECH_APPLICATIONS|objective": [
+   0.4411,
+   0.3684,
+   0.0559
+  ],
+  "B12.BIOTECH_APPLICATIONS|short": [
+   0.4147,
+   0.0979,
+   0.0329
+  ],
+  "B12.BIOTECH_APPLICATIONS|case": [
+   0.4814,
+   0.3946,
+   0.007
+  ],
+  "B12.BIOTECH_APPLICATIONS|long": [
+   0.4541,
+   0.3639,
+   0.1352
+  ],
+  "B13.POPULATIONS|objective": [
+   0.3574,
+   0.1187,
+   0.038
+  ],
+  "B13.POPULATIONS|short": [
+   0.3726,
+   0.3498,
+   0.0211
+  ],
+  "B13.POPULATIONS|case": [
+   0.4458,
+   0.2437,
+   0.1417
+  ],
+  "B13.POPULATIONS|long": [
+   0.2342,
+   0.1775,
+   0.1217
+  ],
+  "B14.ECOSYSTEM|objective": [
+   0.2368,
+   0.0952,
+   0.0908
+  ],
+  "B14.ECOSYSTEM|short": [
+   0.3995,
+   0.3074,
+   0.1416
+  ],
+  "B14.ECOSYSTEM|case": [
+   0.4866,
+   0.3356,
+   0.1726
+  ],
+  "B14.ECOSYSTEM|long": [
+   0.3666,
+   0.1326,
+   0.0059
+  ],
+  "B15.BIODIVERSITY|objective": [
+   0.4782,
+   0.4463,
+   0.0851
+  ],
+  "B15.BIODIVERSITY|short": [
+   0.2988,
+   0.2163,
+   0.0768
+  ],
+  "B15.BIODIVERSITY|case": [
+   0.4945,
+   0.4939,
+   0.4817
+  ],
+  "B15.BIODIVERSITY|long": [
+   0.2994,
+   0.2179,
+   0.1228
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "B15.BIODIVERSITY|case",
+   "topic_id": "B15.BIODIVERSITY",
+   "chapter_id": "B15",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4945,
+   "candidate_text": "Biodiversity shows latitudinal and altitudinal gradients. There is little biodiversity at poles. It increases in temperate areas but reaches the maximum in tropics (latitudinal range of 23 5 N to 23 5 S). It is because the tropical rainforests have favourable environmental conditions not only for speciation, but also for supporting both variety and number of organisms. Harsh conditions exist in temperate areas during the cold season only. Number of vascular species is 118 – 236/0 1 ha in tropical forests and 21 – 48 species/0 1 ha in temperate forests. Their number would be 0 0 – 10 0 species/0 1 ha in arctic regions. Such a correlation occurs also in case of other taxonomic groups like ants, butterflies, birds, etc. Based on the above information and graph, answer the following questions : (a) What does the graph depict ? (b) With the help of graph, show the species-area relationship for a wide variety of taxa in a forest. Write an equation that shows this relationship on a logarithm scale. (c) Explain the correlation between latitudinal gradient and number of plant species. OR (c) (ii) Tropics are considered to be more stable where species continue to flourish and evolve undisturbed for millions of years. Give any two reasons. 22| P a g e ,",
+   "candidate_source": "2025_comptt_57-S-2_Q30",
+   "evidence_ids": [
+    "2025_comptt_57-S-2_Q30",
+    "2025_comptt_57-S-1_Q30",
+    "2023_main_57-1-3_Q30",
+    "2023_main_57-1-2_Q29",
+    "2023_main_57-1-1_Q30"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "B15.BIODIVERSITY|case",
+   "topic_id": "B15.BIODIVERSITY",
+   "chapter_id": "B15",
+   "band": "case",
+   "instance": 2,
+   "prob": 0.4939,
+   "candidate_text": "Study the diagrammatic representation given below of the Earth with s that follow. (a) Write the observations made regarding the species diversity when moving . Give two reasons also. (b) Stating the reason, mention the approximate number of bird species recorded in India. OR (b) Name the region in the world that records the greatest biodiversity and mention why. EQUATOR 57/1/3 JJJJ IÊS> L>",
+   "candidate_source": "2023_main_57-1-3_Q30",
+   "evidence_ids": [
+    "2025_comptt_57-S-2_Q30",
+    "2025_comptt_57-S-1_Q30",
+    "2023_main_57-1-3_Q30",
+    "2023_main_57-1-2_Q29",
+    "2023_main_57-1-1_Q30"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "B06.DNA_STRUCTURE_REPLICATION|case",
+   "topic_id": "B06.DNA_STRUCTURE_REPLICATION",
+   "chapter_id": "B06",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4909,
+   "candidate_text": "Draw a labelled schematic sketch of replication fork of DNA. Explain the role of any two enzymes involved in DNA replication.",
+   "candidate_source": "2025_comptt_57-S-1_Q24",
+   "evidence_ids": [
+    "2025_comptt_57-S-1_Q24",
+    "2025_comptt_57-S-3_Q26",
+    "2025_main_57-4-1_Q03",
+    "2025_main_57-4-1_Q01",
+    "2025_main_57-1-2_Q33"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "B06.GENOME_FINGERPRINTING|long",
+   "topic_id": "B06.GENOME_FINGERPRINTING",
+   "chapter_id": "B06",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4883,
+   "candidate_text": "(a) Name the type of DNA that forms the basis of DNA fingerprinting and mention two features of this DNA. (b) Write the steps carried out in the process of DNA fingerprinting technique, and mention its application. OR Explain the role of different genes in a lac operon, when in a ‘Switched On’ state. .57/3/2",
+   "candidate_source": "2020_main_57-3-2_Q25",
+   "evidence_ids": [
+    "2020_main_57-3-2_Q25",
+    "2020_main_57-3-1_Q26",
+    "2020_main_57-3-3_Q27",
+    "2025_main_57-1-3_Q31"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "B07.EVOLUTION|long",
+   "topic_id": "B07.EVOLUTION",
+   "chapter_id": "B07",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4872,
+   "candidate_text": "(a) Natural selection operates in different ways in nature. Identify the type of natural selection depicted in the graph above. (ii) In England after industrialisation, the population of dark winged moths were more favoured than white winged moth. Explain. (iii) Anthropogenic action can enhance the rate of evolution. Explain with the help of an example. OR (b) Why did Hershey and Chase use ‘35S’ and ‘32P’ in their experiment ? Explain. (ii) State the importance of (1) blending and (2) centrifugation in their experiment. (iii) Write the conclusion they arrived at the end of their experiment.",
+   "candidate_source": "2024_main_57-5-2_Q31",
+   "evidence_ids": [
+    "2024_main_57-5-2_Q31",
+    "2024_main_57-5-1_Q33",
+    "2025_comptt_57-S-3_Q32",
+    "2023_main_57-1-3_Q33",
+    "2019_main_57-5-3_Q25"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "B04.REPRODUCTIVE_HEALTH|case",
+   "topic_id": "B04.REPRODUCTIVE_HEALTH",
+   "chapter_id": "B04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4868,
+   "candidate_text": "Placed below are case studies of some couples who were not able to have kids. These couples are not ready for adoption or taking gametes from donors. After thoroughly examining the cases, which Assisted Reproductive Technology will you suggest to these couples as a medical expert? Explain briefly with justification of each case. Couple Test reports of Female partner Test reports of male partner Couple 1 Normal reports Normal sperms in testes, Missing connection in epididymis and Vas deferens Couple 2 Blockage in the fallopian tube Normal reports Couple 3 Normal reports Poor semen parameters in terms of count, motility and morphology Couple 4 low ovarian reserve Normal reports Couple 5 Sterilization in male Morphologically abnormal sperms OR Given below are certain situations. Analyse the situation and suggest the name of suitable contraceptive device along with mode of action. Situation Requirement of contraceptive for - Name of contraceptive device Mode of action blocking the entry of sperms through cervix spacing between children effective emergency contraceptive terminal method to prevent any more pregnancy in female sterilization in male 11",
+   "candidate_source": "2024_sqp_Q31",
+   "evidence_ids": [
+    "2024_sqp_Q31",
+    "2025_main_57-4-2_Q21",
+    "2025_comptt_57-S-1_Q10",
+    "2025_comptt_57-S-3_Q06",
+    "2025_main_57-5-1_Q19"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "B14.ECOSYSTEM|case",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4866,
+   "candidate_text": "Student to attempt either option-(A) or (B) : (A) Analyse the following ecosystems and discuss, which will be more productive in terms of primary productivity : A young forest, a natural old forest, a shallow polluted lake. OR (B) Differentiate between Net primary productivity and Gross primary productivity in an ecosystem.",
+   "candidate_source": "2025_main_57-1-2_Q21",
+   "evidence_ids": [
+    "2025_main_57-1-2_Q21",
+    "2025_main_57-1-1_Q18",
+    "2025_main_57-1-3_Q20",
+    "2024_sqp_Q21",
+    "2026_sqp_Q21"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "B11.BIOTECH_TOOLS|objective",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4864,
+   "candidate_text": "Select the correct statement from the following biotechnological procedures : (A) The polymerase enzyme joins the gene of interest and the vector DNA. (B) Gel electrophoresis is used for amplification of a DNA segment. (C) PCR is used for isolation and separation of gene of interest. (D) Plasmid DNA acts as vector to transfer the piece of DNA attached to it.",
+   "candidate_source": "2025_main_57-2-1_Q11",
+   "evidence_ids": [
+    "2025_main_57-2-1_Q11",
+    "2025_main_57-2-3_Q11",
+    "2024_main_57-2-2_Q08",
+    "2025_sqp_Q11",
+    "2024_main_57-1-3_Q09"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "B09.TISSUE_CULTURE|short",
+   "topic_id": "B09.TISSUE_CULTURE",
+   "chapter_id": "B09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4839,
+   "candidate_text": "(a) Mention any two advantages of micropropagation techniques. (b) Write in brief how the process is carried out in the laboratory. (c) Name any two important food plants grown commercially by this method.",
+   "candidate_source": "2025_main_57-7-2_Q26",
+   "evidence_ids": [
+    "2025_main_57-7-2_Q26",
+    "2025_main_57-7-1_Q27",
+    "2020_main_57-2-2_Q19",
+    "2020_main_57-2-1_Q18",
+    "2019_main_57-4-3_Q18"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "B08.DISEASES_IMMUNITY|objective",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4838,
+   "candidate_text": "Which one of the following immune system components does not correctly match with its respective role ? (A) Interferons Secreted by virus-infected cells and protect non-infected cells from further viral infection. (B) Macrophages Mucus-secreting cells that trap microbes entering into the body. (C) B-Lymphocytes Produce antibodies in response to pathogens into blood to fight with them. (D) IgA Present in colostrum in early days of lactation to protect infants from diseases. 57/7/2 6| P a g e",
+   "candidate_source": "2025_main_57-7-2_Q03",
+   "evidence_ids": [
+    "2025_main_57-7-2_Q03",
+    "2025_main_57-7-1_Q08",
+    "2023_sqp_Q06",
+    "2024_main_57-4-1_Q12",
+    "2025_main_57-1-1_Q05"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "B02.POLLINATION|short",
+   "topic_id": "B02.POLLINATION",
+   "chapter_id": "B02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4837,
+   "candidate_text": "Flowering plants with hermaphrodite flowers have developed many reproductive strategies to ensure cross-pollination. Study the given outbreeding devices adopted by certain flowering plants and answer the questions that follow. Pollen grains Stigma Pollen grains of Plant A Pollen grains of Plant B Pollen grains of Plant C Stigma of Plant A Stigma of Plant B Stigma of Plant C Note : All plants belong to the same species. No pollen tube growth/inhibition of pollen germination on stigma. Pollen germination on stigma. (a) Name and define the outbreeding device described in the above table. (b) Explain what would have been the disadvantage to the plant in the absence of the given strategy.",
+   "candidate_source": "2025_main_57-6-2_Q23",
+   "evidence_ids": [
+    "2025_main_57-6-2_Q23",
+    "2025_main_57-6-1_Q22",
+    "2025_main_57-6-3_Q28",
+    "2025_main_57-5-1_Q28",
+    "2025_main_57-5-3_Q22"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "B05.CHROMOSOMAL_DISORDERS|short",
+   "topic_id": "B05.CHROMOSOMAL_DISORDERS",
+   "chapter_id": "B05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4824,
+   "candidate_text": "Study the given pedigree chart in which neither of the parents shows the trait but the trait is present in both male and female children. flow_chart: pedigree chart showing parents and Generation I offspring ```mermaid flowchart TD A --- B B --- C B --- D B --- E B --- F B --- G B --- H B --- I B --- J Answer the following questions : (a) Write about the trait, also explain the inheritance of such trait in the progeny on the basis of given pedigree chart. (b) Give one example of such trait in human beings.",
+   "candidate_source": "2025_main_57-2-1_Q18",
+   "evidence_ids": [
+    "2025_main_57-2-1_Q18",
+    "2025_main_57-2-3_Q18",
+    "2023_main_57-1-3_Q28",
+    "2025_comptt_57-S-3_Q21",
+    "2025_main_57-4-2_Q26"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "B15.BIODIVERSITY|case",
+   "topic_id": "B15.BIODIVERSITY",
+   "chapter_id": "B15",
+   "band": "case",
+   "instance": 3,
+   "prob": 0.4817,
+   "candidate_text": null,
+   "candidate_source": null,
+   "evidence_ids": [
+    "2025_comptt_57-S-2_Q30",
+    "2025_comptt_57-S-1_Q30",
+    "2023_main_57-1-3_Q30",
+    "2023_main_57-1-2_Q29",
+    "2023_main_57-1-1_Q30"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "B12.BIOTECH_APPLICATIONS|case",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4814,
+   "candidate_text": "(a) Restriction endonucleases are a class of bacterial enzymes that recognize a specific short sequence of nucleotides within a double-stranded DNA molecule. The natural purpose of these enzymes is to protect bacteria from pathogens, notably bacteriophages. There are different classes of restriction enzymes, but type-II restriction enzymes are widely used in manipulating DNA as they recognize short sequence nucleotides that are typically palindromes. Name a specific restriction endonuclease and write the palindromic nucleotide sequence in the DNA recognised by this enzyme. Also, indicate the site at which it makes the cut. (ii) A piece of DNA is cut by a restriction enzyme. The fragments are then separated by gel electrophoresis and stained by ethidium bromide. Write the principle on which gel electrophoresis works. OR 57/6/2 57/6/2 (b) RNA interference (RNAi) holds great potential as a therapeutic agent for the treatment of human diseases and as a bicontrol agent for controlling pests in the field of agriculture. or the potential treatment of disorders of cholesterol metabolism. Some gene which predisposes them to coronary artery diseases. lipoproteins and lower the blood cholesterol. Tracy Zimmerman and her colleagues used RNAi in 2006 to reduce -human primates Cynomolgus monkeys. One group of monkeys were given RNAi treatment (Small group of monkeys were given RNAi treatment (doses 2·5 mg/kg SiRNAs) and a third group of monkeys were injected with saline as control. The results of the experiments are illustrated in the graph given below : 57/6/2 VWm (ii) 57/6/2 after 264 hours of treatment of monkeys with saline and 2·5 mg/kg SiRNAs treatment respectively, in comparison to the bars obtained after 24 hours of treatment with saline (ii) A tobacco plant made transgenic using RNA interference is protected from the parasite Meloidogyne incognitia. How is the transgenic tobacco plant able to prevent itself from infestation by the nematode ? Explain briefly.",
+   "candidate_source": "2022_comptt_57-6-2_Q13",
+   "evidence_ids": [
+    "2022_comptt_57-6-2_Q13",
+    "2022_main_57-1-1_Q13",
+    "2022_main_57-1-2_Q13",
+    "2022_comptt_57-6-3_Q13",
+    "2022_comptt_57-6-1_Q13"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "B06.TRANSCRIPTION_TRANSLATION|long",
+   "topic_id": "B06.TRANSCRIPTION_TRANSLATION",
+   "chapter_id": "B06",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4809,
+   "candidate_text": "A. Construct a complete transcription unit with promoter and terminator on the basis of the hypothetical template strand given below. B. How is transcription a more complex process in eukaryotic cells? *Please note that the assessment scheme of the Academic Session 2024-25 will continue in the current session i.e. 2025-26. Explain the additional processes that a precursor mRNA has to undergo in these organisms. - - - - - - - - - - - - - - - - - - - For visually impaired students A. Why are both the strands not copied during transcription? B. How is transcription a more complex process in eukaryotic cells? Explain the additional processes that a precursor mRNA has to undergo in these organisms. OR A. Explain the process of aminoacylation of tRNA. Mention its role in translation. B. How do ribosomes in the cells act as factories for protein synthesis? C. Given below is a strand of mRNA undergoing the process of translation, what will be the sequence of Amino acids that will be translated? Name the triplet codons that should be added to bring to the end of translation at X. - - - - - - - - - - - - - - - - - - - For visually impaired students C. Explain the phenomenon that forms the genetic basis to prove that codon is a triplet and it is read in a contiguous manner.",
+   "candidate_source": "2026_sqp_Q31",
+   "evidence_ids": [
+    "2026_sqp_Q31",
+    "2024_main_57-4-2_Q33",
+    "2024_main_57-4-3_Q31",
+    "2023_sqp_Q32",
+    "2024_main_57-4-1_Q33"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "B10.MICROBES|long",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4803,
+   "candidate_text": "(a) Describe the process of wastewater (sewage) treatment under the following heads : (i) Primary treatment (ii) Secondary treatment OR (b) (i) Explain the sequence of events occurring in a biogas plant. (ii) Write the components of biogas. (iii) Write any three advantages of using cow dung as the raw material.",
+   "candidate_source": "2024_comptt_57-S-1_Q33",
+   "evidence_ids": [
+    "2024_comptt_57-S-1_Q33",
+    "2024_comptt_57-S-2_Q32",
+    "2024_comptt_57-S-3_Q31",
+    "2024_main_57-1-3_Q33",
+    "2024_main_57-1-1_Q33"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "B15.BIODIVERSITY|objective",
+   "topic_id": "B15.BIODIVERSITY",
+   "chapter_id": "B15",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4782,
+   "candidate_text": "species diversity is : (A) (B) (C) (D)",
+   "candidate_source": "2025_main_57-7-3_Q05",
+   "evidence_ids": [
+    "2025_main_57-7-3_Q05",
+    "2025_main_57-7-2_Q08",
+    "2025_main_57-7-1_Q11",
+    "2023_main_57-3-2_Q12",
+    "2023_main_57-3-1_Q08"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "B11.BIOTECH_TOOLS|case",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4759,
+   "candidate_text": "(a) Development of recombinant DNA technology has opened gates to many breakthroughs in the fields of medicine and agriculture. This has enabled scientists to isolate, sequence and manipulate individual genes obtained from diverse living or dead cells. Given below is a diagram showing the basic steps involved in genetically modifying an organism. Study the given diagram and answer the questions that follow : Are two different types of restriction endonucleases used, one to cut the vector DNA and another to cut the desired DNA to be cloned ? Support your answer, giving reason. (ii) Which enzyme is used at step (X) to integrate the foreign DNA with the vector DNA ? (iii) What is the term used for step (Y) showing multiple copies of the foreign DNA being formed in transformed E. coli ? (iv) Draw a diagram of E. coli cloning vector pBR322 to show the following : Any one restriction endonuclease site in tetracycline resistance gene (II) Any one restriction endonuclease site in ampicillin resistance gene (III) What does rop code for in plasmid pBR322 ? 5 1=5 OR 57/2/1 ( 57/2/1 (b) RNA interference (RNAi) holds great potential as a therapeutic agent for the treatment of human diseases and as a bicontrol agent for controlling pests in the agricultural fields. An experiment was disorders of cholesterol metabolism. Some people possess genetic them to coronary artery diseases. lipoproteins and lower the blood cholesterol. Tracy Zimmerman and her colleagues used RNAi in 2006 to reduce -human primates Cynomolgus monkeys. (i) One group of monkeys were given RNAi treatment (Small group of monkeys were given RNAi treatment (doses 2·5 mg/kg SiRNAs), and (iii) Third group of monkeys were injected saline as control . The results of the experiments are illustrated in the graph given below : 57/2/1 (ii) (iii) 57/2/1 What do you interpret from the bars (X and Z) obtained after 264 hours of treatment of monkeys with saline and (ii) Name the category of organisms in the living world, where RNA interference (RNAi) takes place. Why ? (iii) What is the basic principle involved in RNA interference (RNAi) in silencing the preferred genes ?",
+   "candidate_source": "2022_main_57-2-1_Q13",
+   "evidence_ids": [
+    "2022_main_57-2-1_Q13",
+    "2022_main_57-2-2_Q13",
+    "2022_main_57-2-3_Q13",
+    "2024_main_57-3-3_Q29",
+    "2024_main_57-3-2_Q30"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "B09.TISSUE_CULTURE|case",
+   "topic_id": "B09.TISSUE_CULTURE",
+   "chapter_id": "B09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.472,
+   "candidate_text": "Assertion (A) : To generate only a part of the plant from a cell is totipotency. Reason (R) : Suitable special nutrient media and sterile conditions are required in r conditions for the division of cells in explants.",
+   "candidate_source": "2025_main_57-5-2_Q15",
+   "evidence_ids": [
+    "2025_main_57-5-2_Q15",
+    "2025_main_57-5-3_Q15",
+    "2025_main_57-5-1_Q13",
+    "2025_main_57-7-2_Q26",
+    "2025_main_57-7-1_Q27"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "B05.MENDELIAN|long",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4687,
+   "candidate_text": "(a) Work out a dihybrid cross upto F2 generation between pea plants bearing violet coloured axial flowers and white coloured terminal flowers using Punnet’s square. Give their F2 phenotypic ratio. State the Mendel’s law of inheritance that was derived from such a cross. OR (b) Explain the process of transcription in prokaryotes. How is it different from transcription in eukaryotes ? 57/5/3/22 229 C",
+   "candidate_source": "2024_main_57-5-3_Q33",
+   "evidence_ids": [
+    "2024_main_57-5-3_Q33",
+    "2023_main_57-3-1_Q32",
+    "2023_main_57-3-3_Q31",
+    "2023_main_57-1-2_Q33",
+    "2024_main_57-1-1_Q32"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "B05.CHROMOSOMAL_DISORDERS|long",
+   "topic_id": "B05.CHROMOSOMAL_DISORDERS",
+   "chapter_id": "B05",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4636,
+   "candidate_text": "Compare the mechanism of sex determination in humans, honeybees and birds. OR (a) Write the symptoms of Thalassemia in humans. How is the disease caused ? Explain. (b) Thalassemia and sickle cell anemia are both blood related diseases in humans but very different. How ? .57/B/3",
+   "candidate_source": "2020_comptt_57-C-3_Q25",
+   "evidence_ids": [
+    "2020_comptt_57-C-3_Q25"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "B02.FERTILISATION_SEED|objective",
+   "topic_id": "B02.FERTILISATION_SEED",
+   "chapter_id": "B02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4621,
+   "candidate_text": "The diagram given below shows labelling of four parts of a dicot embryo during its development as P, Q, R and S. drawing: diagram of dicot embryo development stages Choose the option that indicates correct labelling of ‘P’, ‘Q’, ‘R’ and ‘S’ of embryo in different stages of its development : 13 16 (A) – (R) : – (A) (R) :",
+   "candidate_source": "2025_main_57-1-2_Q12",
+   "evidence_ids": [
+    "2025_main_57-1-2_Q12",
+    "2025_main_57-1-3_Q06",
+    "2025_main_57-1-1_Q07",
+    "2025_main_57-1-3_Q03",
+    "2025_main_57-6-2_Q08"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "B11.BIOTECH_TOOLS|long",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4569,
+   "candidate_text": "Student to attempt either option (A) or (B). (A) (i) Explain how is a bacterial cell made ‘competent’ to take up recombinant DNA from the medium. (ii) Explain the steps of amplification of gene of interest using PCR technique. OR (B) (i) What are transgenic animals ? (ii) Why are these animals being produced ? Explain any four reasons.",
+   "candidate_source": "2025_main_57-2-1_Q32",
+   "evidence_ids": [
+    "2025_main_57-2-1_Q32",
+    "2025_main_57-2-2_Q32",
+    "2025_main_57-2-3_Q32",
+    "2023_main_57-3-1_Q31",
+    "2023_main_57-3-2_Q33"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "B06.TRANSCRIPTION_TRANSLATION|case",
+   "topic_id": "B06.TRANSCRIPTION_TRANSLATION",
+   "chapter_id": "B06",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4548,
+   "candidate_text": "The process of copying the genetic information from one strand of DNA into RNA is termed as transcription. The principle of complementarity of bases governs the process of transcription, also except that uracil comes in place of thymine. Study the complete transcription unit given below and answer the following questions : drawing: DNA transcription unit diagram (a) Name the main enzyme involved in the process of transcription. (b) Identify coding strand and template strand of DNA in the transcription unit. <u>Attempt either sub-part (c) or (d) :</u> (c) Identify (C) and (D) in the diagram, mention their significance in the process of transcription. OR (d) Describe the location of (C) and (D) in the transcription unit.",
+   "candidate_source": "2025_main_57-2-2_Q30",
+   "evidence_ids": [
+    "2025_main_57-2-2_Q30",
+    "2025_main_57-2-3_Q30",
+    "2025_main_57-2-1_Q30",
+    "2024_main_57-4-1_Q30",
+    "2024_main_57-4-3_Q29"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "B12.BIOTECH_APPLICATIONS|long",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4541,
+   "candidate_text": "(a) Explain how some strains of Bacillus thuringiensis produce proteins that kill certain insects such as lepidopterans but do not kill the Bacillus. (ii) How is the above mechanism exploited for the production of Bt cotton plant by biotechnologists ? OR (b) Explain how the amplification of gene of interest is done using PCR. (ii) State two applications of the desired amplified fragment of DNA.",
+   "candidate_source": "2025_main_57-6-1_Q31",
+   "evidence_ids": [
+    "2025_main_57-6-1_Q31",
+    "2024_main_57-2-1_Q33",
+    "2024_main_57-5-3_Q32",
+    "2025_main_57-5-3_Q32",
+    "2024_main_57-5-1_Q31"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "B08.DISEASES_IMMUNITY|long",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4534,
+   "candidate_text": "Student to attempt either option-(A) or (B) : (A) Answer the following questions : (i) State what do you understand by “MALT” ? Where it is located inside our body ? (ii) Explain cytokine barriers. (iii) Name the diagnostic test for AIDS. On what principle does it work ? (iv) Bone marrow and thymus play an important role in human immune system. Explain how are they able to achieve this. OR (B) (i) Study the following table & fill ‘H’, ‘T’, ‘J’, ‘K’, ‘L’ and ‘M’ in following table with suitable words : (ii) Why are baculoviruses used as biological control agents ?",
+   "candidate_source": "2025_main_57-1-1_Q31",
+   "evidence_ids": [
+    "2025_main_57-1-1_Q31",
+    "2025_main_57-1-3_Q32",
+    "2025_main_57-1-2_Q32",
+    "2024_main_57-3-3_Q32",
+    "2024_main_57-3-2_Q31"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "B06.GENOME_FINGERPRINTING|case",
+   "topic_id": "B06.GENOME_FINGERPRINTING",
+   "chapter_id": "B06",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4517,
+   "candidate_text": "-year-olds worldwide (13.5 million individuals) had used Cannabis in the past year according to UNODC. The adolescent brain is still developing and drug use can have long-term negative effects. Early drug use initiation can lead to faster development of dependence than in adults and other problems in adulthood. Parts of the Amazon Basin are at the intersection of multiple forms of organised crimes that are accelerating devastation, with severe implications for the security, health and well-being of the population across the region. The direct impact of coca cultivation on deforestation is minimal, but - of drug trafficking profits into land speculation etc. is posing a growing . (a) Which age group or period of growth people are more vulnerable to drug abuse ? (b) largest rainforest. (c) From which part of the plant are cannabinoids mainly obtained ? Mention any one negative effect of this drug on adolescents. OR (c) (ii) State the scientific name of the plant from which coca alkaloids are derived and state one negative impact of use of excessive dosage of cocaine. 57/5/1 24| P a g e",
+   "candidate_source": "2025_main_57-5-1_Q30",
+   "evidence_ids": [
+    "2025_main_57-5-1_Q30",
+    "2025_main_57-5-2_Q29",
+    "2025_main_57-5-3_Q30"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "B04.REPRODUCTIVE_HEALTH|short",
+   "topic_id": "B04.REPRODUCTIVE_HEALTH",
+   "chapter_id": "B04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4489,
+   "candidate_text": "(a) Write two features of an ideal contraceptive. Explain any one natural contraceptive method that makes the chances of conception almost nil. OR (b) Explain GIFT and ICSI. 57/4/2 16| P a g e",
+   "candidate_source": "2025_main_57-4-2_Q21",
+   "evidence_ids": [
+    "2025_main_57-4-2_Q21",
+    "2025_main_57-7-2_Q25",
+    "2025_main_57-7-1_Q22",
+    "2025_main_57-7-3_Q25",
+    "2023_main_57-5-3_Q24"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "B15.BIODIVERSITY|objective",
+   "topic_id": "B15.BIODIVERSITY",
+   "chapter_id": "B15",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.4463,
+   "candidate_text": "species diversity is : (A) (B) (C) (D) 57/7/1 10| P a g e",
+   "candidate_source": "2025_main_57-7-1_Q11",
+   "evidence_ids": [
+    "2025_main_57-7-3_Q05",
+    "2025_main_57-7-2_Q08",
+    "2025_main_57-7-1_Q11",
+    "2023_main_57-3-2_Q12",
+    "2023_main_57-3-1_Q08"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "B03.HUMAN_REPRODUCTION|short",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4461,
+   "candidate_text": "Given below is the diagram showing a part of the reproductive system of a human female. (a) Identify ‘Y’ and write its function. (b) Identify ‘Z’ and write the events that may occur here. (c) Mention the stage at which the process of oogenesis temporarily gets arrested and name the cells thus formed in the ‘X’ of a baby girl at the time of her birth.",
+   "candidate_source": "2024_comptt_57-S-3_Q24",
+   "evidence_ids": [
+    "2024_comptt_57-S-3_Q24",
+    "2024_comptt_57-S-1_Q22",
+    "2024_comptt_57-S-2_Q28",
+    "2023_main_57-3-2_Q22",
+    "2026_sqp_Q23"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "B13.POPULATIONS|case",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4458,
+   "candidate_text": "Populations evolve to maximise their reproductive fitness in the habitat in which they live. Ecologists suggest, the life history of organisms have evolved in relations to the constraints imposed by the biotic and abiotic components of the habitat in which they live. This gets reflected in the population growth pattern of all organisms including humans. Study the population growth curves shown in the given graph and answer the questions that follow : (a) Identify the growth curves ‘A’ and ‘B’. (b) Mention what does the dotted line in the graph indicate and state its importance also. OR (b) Growth curve ‘B’ shows a different pattern from that of growth curve ‘A’. Justify giving one reason. (c) Which one of the two curves is more “realistic” and why ? (ii) Which one of the two curves is relevant in present days with respect to human population in our country and why ? 1 + 1 57/4/1/21",
+   "candidate_source": "2024_main_57-4-1_Q29",
+   "evidence_ids": [
+    "2024_main_57-4-1_Q29",
+    "2024_main_57-4-3_Q30",
+    "2024_main_57-4-2_Q30",
+    "2025_main_57-1-1_Q30",
+    "2025_main_57-1-2_Q29"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "B10.MICROBES|short",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4457,
+   "candidate_text": "(a) Mention the common bacterium found in the anaerobic sludge during sewage treatment and also in the rumen of cattle. How is this bacterium commercially useful ? OR (b) Name the effective biocontrol agents of several plant pathogens belonging to group of viruses. Also write about the ways they support the environment.",
+   "candidate_source": "2022_main_57-4-3_Q04",
+   "evidence_ids": [
+    "2022_main_57-4-3_Q04",
+    "2022_main_57-4-2_Q05",
+    "2022_main_57-4-1_Q02",
+    "2024_main_57-4-1_Q26",
+    "2024_main_57-4-3_Q24"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "B02.POLLINATION|long",
+   "topic_id": "B02.POLLINATION",
+   "chapter_id": "B02",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4456,
+   "candidate_text": "Student to attempt either option-(A) or (B) : (A) (a) Distinguish between the two cells enclosed in a mature male gametophyte of an angiosperm. (b) Study the diagram given below showing the modes of pollination. Answer the questions that follow. drawing: diagram showing two flowers with numbered arrows 1, 2, and 3 (ii) ? (a) (iii) -3 (B) drawing: diagram of a flower with labels for Shukraanv (Q), R, P, Joona Pelsusida, and Aariv Kiriti (ii) (iii) (iv) ? <hr/> (i) The given diagram shows three methods of pollen transfer in plants. Examine them carefully and write the technical terms used for pollen transfer methods ‘1’, ‘2’ and ‘3’. (ii) How do the following plants achieve pollination successfully ? (a) Water lily (b) <u>Vallisneria</u> (iii) Write advantages of pollen transfer method ‘3’. OR (B) Given below is the diagram of human ovum surrounded by a few sperms. Observe the diagram and answer the questions that follows : drawing: diagram of human ovum surrounded by sperms (i) Compare the fate of sperms P, Q and R shown in the diagram. (ii) Write the role of Zona pellucida in this process. (iii) Analyse the changes occurring in the ovum after the entry of sperm. (iv) How acrosome and middle piece of a human sperm are able to play an important role in human fertilization ? ----",
+   "candidate_source": "2025_main_57-1-3_Q33",
+   "evidence_ids": [
+    "2025_main_57-1-3_Q33",
+    "2025_main_57-1-2_Q31",
+    "2023_main_57-1-1_Q33",
+    "2023_main_57-1-3_Q32",
+    "2025_main_57-1-1_Q33"
+   ]
+  }
+ ],
+ "record_sha256": "b48223e954b36604f3ffac543d5ec4cdb1a95b338a5582f9484bbbced79e3d96"
+}

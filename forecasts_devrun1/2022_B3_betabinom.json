@@ -1,0 +1,542 @@
+{
+ "target_exam": "CBSE Class X Science 2022 (main)",
+ "method": "B3_betabinom",
+ "forecast_timestamp": "2026-11-30T00:15:12",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "921b5f62b957b8bc",
+ "code_version": "729d4b0ebcbd",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 15,
+  "frozen_hist_before": null,
+  "seed": 0
+ },
+ "n_history_questions": 1107,
+ "family_probabilities": {
+  "C04.BONDING_ALLOTROPES|short": [
+   0.1932,
+   0.0446,
+   0.0127
+  ],
+  "C04.BONDING_ALLOTROPES|case": [
+   0.4233,
+   0.1482,
+   0.0423
+  ],
+  "C04.NOMENCLATURE_SERIES|short": [
+   0.2206,
+   0.0436,
+   0.0125
+  ],
+  "C04.NOMENCLATURE_SERIES|case": [
+   0.4141,
+   0.1449,
+   0.0414
+  ],
+  "C04.CHEM_PROPERTIES|short": [
+   0.1018,
+   0.0228,
+   0.0065
+  ],
+  "C04.CHEM_PROPERTIES|case": [
+   0.217,
+   0.076,
+   0.0217
+  ],
+  "C04.ETHANOL_ETHANOIC|short": [
+   0.1399,
+   0.0306,
+   0.0088
+  ],
+  "C04.ETHANOL_ETHANOIC|case": [
+   0.2911,
+   0.1019,
+   0.0291
+  ],
+  "C04.SOAPS|short": [
+   0.074,
+   0.0179,
+   0.0051
+  ],
+  "C04.SOAPS|case": [
+   0.1696,
+   0.0594,
+   0.017
+  ],
+  "C05.EARLY_CLASSIFICATION|short": [
+   0.1506,
+   0.0352,
+   0.0101
+  ],
+  "C05.EARLY_CLASSIFICATION|case": [
+   0.2213,
+   0.0774,
+   0.0221
+  ],
+  "C05.MODERN_PERIODIC|short": [
+   0.4849,
+   0.1527,
+   0.0305
+  ],
+  "C05.MODERN_PERIODIC|case": [
+   0.671,
+   0.2349,
+   0.0671
+  ],
+  "C08.ASEXUAL|short": [
+   0.3414,
+   0.0917,
+   0.0205
+  ],
+  "C08.ASEXUAL|case": [
+   0.4358,
+   0.1525,
+   0.0436
+  ],
+  "C08.DNA_VARIATION|short": [
+   0.0259,
+   0.0058,
+   0.0016
+  ],
+  "C08.DNA_VARIATION|case": [
+   0.0349,
+   0.0122,
+   0.0035
+  ],
+  "C08.PLANT_SEXUAL|short": [
+   0.3345,
+   0.0868,
+   0.0194
+  ],
+  "C08.PLANT_SEXUAL|case": [
+   0.4116,
+   0.1441,
+   0.0412
+  ],
+  "C08.HUMAN_REPRODUCTION|short": [
+   0.1577,
+   0.0377,
+   0.0108
+  ],
+  "C08.HUMAN_REPRODUCTION|case": [
+   0.2287,
+   0.0801,
+   0.0229
+  ],
+  "C08.REPRODUCTIVE_HEALTH|short": [
+   0.1439,
+   0.0456,
+   0.013
+  ],
+  "C08.REPRODUCTIVE_HEALTH|case": [
+   0.2769,
+   0.0969,
+   0.0277
+  ],
+  "C09.MENDEL_INHERITANCE|short": [
+   0.4077,
+   0.0977,
+   0.0279
+  ],
+  "C09.MENDEL_INHERITANCE|case": [
+   0.4533,
+   0.1586,
+   0.0453
+  ],
+  "C09.SEX_DETERMINATION|short": [
+   0.1039,
+   0.0269,
+   0.0077
+  ],
+  "C09.SEX_DETERMINATION|case": [
+   0.1247,
+   0.0437,
+   0.0125
+  ],
+  "C09.EVOLUTION|short": [
+   0.3998,
+   0.0855,
+   0.0244
+  ],
+  "C09.EVOLUTION|case": [
+   0.3966,
+   0.1388,
+   0.0397
+  ],
+  "C12.CURRENT_PD|short": [
+   0.4558,
+   0.0974,
+   0.0348
+  ],
+  "C12.CURRENT_PD|case": [
+   0.5755,
+   0.2014,
+   0.0575
+  ],
+  "C12.OHMS_RESISTIVITY|short": [
+   0.2063,
+   0.0505,
+   0.0144
+  ],
+  "C12.OHMS_RESISTIVITY|case": [
+   0.3909,
+   0.1368,
+   0.0391
+  ],
+  "C12.SERIES_PARALLEL|short": [
+   0.3254,
+   0.097,
+   0.0277
+  ],
+  "C12.SERIES_PARALLEL|case": [
+   0.7501,
+   0.2625,
+   0.075
+  ],
+  "C12.HEATING_POWER|short": [
+   0.0725,
+   0.0206,
+   0.0059
+  ],
+  "C12.HEATING_POWER|case": [
+   0.1597,
+   0.0559,
+   0.016
+  ],
+  "C13.FIELD_LINES|short": [
+   0.361,
+   0.0828,
+   0.0209
+  ],
+  "C13.FIELD_LINES|case": [
+   0.3667,
+   0.1283,
+   0.0367
+  ],
+  "C13.CURRENT_FIELD|short": [
+   0.2806,
+   0.0693,
+   0.0198
+  ],
+  "C13.CURRENT_FIELD|case": [
+   0.3467,
+   0.1214,
+   0.0347
+  ],
+  "C13.FORCE_MOTOR|short": [
+   0.0988,
+   0.0313,
+   0.0089
+  ],
+  "C13.FORCE_MOTOR|case": [
+   0.1564,
+   0.0547,
+   0.0156
+  ],
+  "C13.EMI_GENERATOR|short": [
+   0.169,
+   0.0369,
+   0.0105
+  ],
+  "C13.EMI_GENERATOR|case": [
+   0.1846,
+   0.0646,
+   0.0185
+  ],
+  "C13.DOMESTIC_CIRCUITS|short": [
+   0.0142,
+   0.005,
+   0.0014
+  ],
+  "C13.DOMESTIC_CIRCUITS|case": [
+   0.0249,
+   0.0087,
+   0.0025
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|short": [
+   0.6312,
+   0.1399,
+   0.04
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|case": [
+   0.6611,
+   0.2314,
+   0.0661
+  ],
+  "C15.OZONE_WASTE|short": [
+   0.1866,
+   0.0437,
+   0.0125
+  ],
+  "C15.OZONE_WASTE|case": [
+   0.2063,
+   0.0722,
+   0.0206
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "C12.SERIES_PARALLEL|case",
+   "topic_id": "C12.SERIES_PARALLEL",
+   "chapter_id": "C12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.7501,
+   "candidate_text": "(a) (b) AWdm (a) (b) (a) Three resistors of resistances R1, R2 and R3 are connected (i) in series, and (ii) in parallel. Write expressions for the equivalent resistance of the combination in each case. (b) Two identical resistors of 12 each are connected to a battery of 3 V. Calculate the ratio of the power consumed by the resulting combinations with minimum resistance and maximum resistance. OR (a) Write the relation between resistance and electrical resistivity of the material of a conductor in the shape of a cylinder of length ‘l’ and area of cross-section ‘A’. Hence derive the S.I. unit of electrical resistivity. (b) Resistance of a metal wire of length 5 m is 100 . If the area of cross-section of the wire is 3 10–7 m2, calculate the resistivity of the metal.",
+   "candidate_source": "2019_main_31-3-1_Q20",
+   "evidence_ids": [
+    "2019_main_31-3-1_Q20",
+    "2019_main_31-3-2_Q17",
+    "2019_main_31-3-3_Q19",
+    "2019_main_31-4-1_Q19",
+    "2019_main_31-4-2_Q20"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "C05.MODERN_PERIODIC|case",
+   "topic_id": "C05.MODERN_PERIODIC",
+   "chapter_id": "C05",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.671,
+   "candidate_text": "The position of certain elements in the Modern Periodic Table are shown below. Using the above table answer the following questions giving reasons in each case : (i) Which element will form only covalent compounds? (ii) Which element is a non-metal with valency 2 ? (iii) Which element is a metal with valency 2 ? (iv) Out of H, C and F which has largest atomic size? (v) To which family does H, C and F belong? OR Define atomic size. Give its unit of measurement. In the modern periodic table what trend is observed in the atomic radius in a group and a period and why is it so?",
+   "candidate_source": "2020_main_31-1-2_Q29",
+   "evidence_ids": [
+    "2020_main_31-1-2_Q29",
+    "2020_main_31-1-3_Q29",
+    "2019_main_31-5-1_Q18"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|case",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.6611,
+   "candidate_text": "Human body is made up of five important components, of which water is the main component. Food as well as potable water are essential for every human being. The food is obtained from plants through agriculture. Pesticides are being used extensively for a high yield in the fields. These pesticides are absorbed by the plants from the soil along with water and minerals and from the water bodies these pesticides are taken up by the aquatic animals and plants. As these chemicals are not biodegradable, they get accumulated progressively at each trophic level. The maximum concentration of these chemicals gets accumulated in our bodies and greatly affects the health of our mind and body. (a) Why is the maximum concentration of pesticides found in human beings ? 1 (b) Give one method which could be applied to reduce our intake of pesticides through food to some extent. 1 (c) Various steps in a food chain represent : (a) Food web (b) Trophic level (c) Ecosystem (d) Biomagnification 1 (d) With regard to various food chains operating in an ecosystem, man is a : (a) Consumer (b) Producer (c) Producer and consumer (d) Producer and decomposer 1",
+   "candidate_source": "2020_main_31-1-1_Q04",
+   "evidence_ids": [
+    "2020_main_31-1-1_Q04",
+    "2020_main_31-1-2_Q04",
+    "2020_main_31-1-3_Q04"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|short",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6312,
+   "candidate_text": "(a) Construct a terrestrial food chain comprising four trophic levels. (b) What will happen if we kill all the organisms in one trophic level ? (c) Calculate the amount of energy available to the organisms at the fourth trophic level if the energy available to the organisms at the second trophic level is 2000 J. OR (a) Complete the following table : Oxygen Ozone Formula Benefits to biotic component (b) How is ozone formed at the higher levels of atmosphere ?",
+   "candidate_source": "2020_main_31-2-1_Q18",
+   "evidence_ids": [
+    "2020_main_31-2-1_Q18",
+    "2020_main_31-2-2_Q19",
+    "2020_main_31-5-3_Q18",
+    "2019_main_31-5-1_Q09",
+    "2019_main_31-5-3_Q06"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "C12.CURRENT_PD|case",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.5755,
+   "candidate_text": "AmaoI A AmaoI B AWdm (ii) The rest position of the needles in a milliammeter and voltmeter, not in use, are as shown in Figure A. When a student uses these instruments in his experiment, the readings of the needles are in the positions shown in Figure B. Determine the correct values of current and voltage the student should use in his calculations. Figure A Figure B OR In the experiment to study the dependence of current (I) on the potential difference (V) across a resistor, a student obtained a graph as shown. What does the graph depict about the dependence of current on the potential difference ? (ii) Find the current that flows through the resistor when the potential difference across it is 2·5 V.",
+   "candidate_source": "2019_main_31-5-1_Q25",
+   "evidence_ids": [
+    "2019_main_31-5-1_Q25",
+    "2019_main_31-5-2_Q27",
+    "2019_main_31-5-3_Q23"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "C05.MODERN_PERIODIC|short",
+   "topic_id": "C05.MODERN_PERIODIC",
+   "chapter_id": "C05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4849,
+   "candidate_text": "Answer question numbers 3(a) 3(d) on the basis of your understanding of the following paragraph and the related studied concepts : Matter around us is found in the form of elements, compounds and mixtures. The elements contain atoms of only one type. Around the year 1800, only 30 elements showing different properties were known. Scientists of that age discovered a pattern in their properties and based on that pattern, several attempts were made to classify elements. The earliest attempt was to classify the elements as metals and non-metals. The latest is the ‘Modern Periodic Table’. This table consists of 7 periods and 18 groups. Each element of a group in the periodic table has the identical outer shell electronic configuration. In other words, the groups in the periodic table signify an identical outer shell electronic configuration. As we go down the group in the periodic table, the number of shells increases. (A) (B) (C) (D) (A) (B) (C) (D)",
+   "candidate_source": "2020_comptt_31-C-2_Q03",
+   "evidence_ids": [
+    "2020_comptt_31-C-2_Q03",
+    "2020_comptt_31-C-3_Q03",
+    "2020_comptt_31-C-1_Q03",
+    "2020_main_31-2-1_Q17",
+    "2020_main_31-2-3_Q15"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "C12.CURRENT_PD|short",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4558,
+   "candidate_text": "(a) (b) The current flowing through a resistor connected in a circuit and the potential difference developed across its ends are as shown in the diagram by milliammeter and voltmeter readings respectively : (a) What are the least counts of these meters ? (b) What is the resistance of the resistor ?",
+   "candidate_source": "2019_main_31-2-1_Q27",
+   "evidence_ids": [
+    "2019_main_31-2-1_Q27",
+    "2019_main_31-2-3_Q22",
+    "2019_main_31-2-2_Q24",
+    "2019_main_31-3-1_Q27",
+    "2019_main_31-3-3_Q24"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "C09.MENDEL_INHERITANCE|case",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4533,
+   "candidate_text": "(a) Why did Mendel carry out an experiment to study inheritance of two traits in garden-pea ? (b) What were his findings with respect to inheritance of traits in F1 and F2 generation ? (c) State the ratio obtained in the F2 generation in the above mentioned experiment.",
+   "candidate_source": "2020_main_31-2-2_Q21",
+   "evidence_ids": [
+    "2020_main_31-2-2_Q21",
+    "2020_main_31-5-1_Q20",
+    "2020_main_31-5-3_Q21",
+    "2019_main_31-1-3_Q12",
+    "2019_main_31-1-1_Q12"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "C08.ASEXUAL|case",
+   "topic_id": "C08.ASEXUAL",
+   "chapter_id": "C08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4358,
+   "candidate_text": "Based on the given diagram answer the questions given below : B Testis (a) Label the parts A, B, C and D. (b) Name the hormone secreted by testis and mention its role. (c) State the functions of B and C in the process of reproduction. OR (a) Name the mode of reproduction of the following organisms and state the important feature of each mode : Planaria (ii) Hydra (iii) Rhizopus (b) We can develop new plants from the leaves of Bryophyllum. Comment. (c) List two advantages of vegetative propagation over other modes of reproduction. A Bladder D C",
+   "candidate_source": "2020_main_31-5-1_Q28",
+   "evidence_ids": [
+    "2020_main_31-5-1_Q28"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "C04.BONDING_ALLOTROPES|case",
+   "topic_id": "C04.BONDING_ALLOTROPES",
+   "chapter_id": "C04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4233,
+   "candidate_text": "Covalent compounds are generally poor conductors of electricity. Why ?",
+   "candidate_source": "2020_main_31-5-2_Q02",
+   "evidence_ids": [
+    "2020_main_31-5-2_Q02",
+    "2020_main_31-5-3_Q03",
+    "2020_main_31-5-1_Q01",
+    "2018_main_31-1_Q08",
+    "2018_main_31-3_Q13"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "C04.NOMENCLATURE_SERIES|case",
+   "topic_id": "C04.NOMENCLATURE_SERIES",
+   "chapter_id": "C04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4141,
+   "candidate_text": "What is a homologous series of carbon compounds ? Give an example and list its three characteristics.",
+   "candidate_source": "2019_main_31-2-1_Q09",
+   "evidence_ids": [
+    "2019_main_31-2-1_Q09",
+    "2019_main_31-2-3_Q12",
+    "2020_main_31-3-3_Q01",
+    "2020_main_31-3-2_Q14",
+    "2020_main_31-3-1_Q13"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "C08.PLANT_SEXUAL|case",
+   "topic_id": "C08.PLANT_SEXUAL",
+   "chapter_id": "C08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4116,
+   "candidate_text": "(a) (b) AWdm (a) (ii) (b) (c) (a) Distinguish between cross-pollination and self-pollination. Mention the site and product of fertilization in a flower. (b) Draw labelled diagram of a pistil showing the following parts : Stigma, Style, Ovary, Female germ cell OR (a) Draw a diagram of human female reproductive system and label the parts : which produce an egg. (ii) where fertilization takes place. (b) List two bacterial diseases which are transmitted sexually. (c) What are contraceptive devices ? Give two reasons for adopting contraceptive devices in humans.",
+   "candidate_source": "2019_main_31-5-1_Q20",
+   "evidence_ids": [
+    "2019_main_31-5-1_Q20",
+    "2019_main_31-5-2_Q21",
+    "2019_main_31-5-3_Q16",
+    "2019_main_31-5-1_Q27",
+    "2019_main_31-5-3_Q24"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "C09.MENDEL_INHERITANCE|short",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4077,
+   "candidate_text": "(a) Why is the F1 progeny always of tall plants when a tall pea plant is crossed with a short pea plant ? (b) How is F2 progeny obtained by self-pollination of F1 progeny different from F1 progeny ? Give reason for this observation. (c) State a conclusion that can be drawn on the basis of this observation.",
+   "candidate_source": "2020_main_31-5-1_Q20",
+   "evidence_ids": [
+    "2020_main_31-5-1_Q20",
+    "2020_main_31-5-3_Q21",
+    "2019_main_31-3-2_Q09",
+    "2019_main_31-3-1_Q12",
+    "2019_main_31-3-3_Q13"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "C09.EVOLUTION|short",
+   "topic_id": "C09.EVOLUTION",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3998,
+   "candidate_text": "Explain giving an example how the following provide evidences in favour of evolution in organisms. Homologous organs (ii) Fossils",
+   "candidate_source": "2020_main_31-2-3_Q21",
+   "evidence_ids": [
+    "2020_main_31-2-3_Q21",
+    "2020_main_31-2-1_Q20",
+    "2020_main_31-4-2_Q17",
+    "2020_main_31-4-1_Q20",
+    "2020_main_31-2-2_Q20"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "C09.EVOLUTION|case",
+   "topic_id": "C09.EVOLUTION",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.3966,
+   "candidate_text": "(a) g‘OmV A§J (ii) (iii) Ordmí‘ (b) (a) How do the following provide evidences in favour of evolution in organisms ? Explain with an example for each. Homologous organs (ii) Analogous organs (iii) Fossils (b) Explain two methods to determine the age of fossils.",
+   "candidate_source": "2019_main_31-5-1_Q21",
+   "evidence_ids": [
+    "2020_main_31-2-1_Q20",
+    "2020_main_31-2-3_Q21",
+    "2019_main_31-5-1_Q21",
+    "2019_main_31-5-2_Q20",
+    "2020_main_31-4-2_Q17"
+   ]
+  }
+ ],
+ "record_sha256": "4fbda771e3bae62e912e89fa64e5fdfe7dbe20accd6503d09e7fc8029dca6548"
+}

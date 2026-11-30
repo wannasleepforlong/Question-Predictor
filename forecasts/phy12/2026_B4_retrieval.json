@@ -1,0 +1,603 @@
+{
+ "target_exam": "CBSE phy12 2026 (main)",
+ "method": "B4_retrieval",
+ "forecast_timestamp": "2026-11-30T12:02:59",
+ "information_cutoff": "papers with exam year < 2026 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "013de154cc579be5",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 33,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 3569,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "P01.COULOMB_FIELD|short",
+   "topic_id": "P01.COULOMB_FIELD",
+   "chapter_id": "P01",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "",
+   "candidate_source": "2025_main_55-2-1_Q20",
+   "evidence_ids": [
+    "2020_main_55-4-2_Q11",
+    "2020_main_55-4-3_Q11",
+    "2020_main_55-5-1_Q11",
+    "2020_main_55-5-2_Q14",
+    "2022_main_55-1-3_Q02"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Explain the formation of depletion layer and barrier potential in a p-n junction diode. 2",
+   "candidate_source": "2022_main_55-1-2_Q01",
+   "evidence_ids": [
+    "2020_main_55-1-1_Q27",
+    "2020_main_55-1-2_Q25",
+    "2020_main_55-1-3_Q21",
+    "2022_main_55-1-2_Q01",
+    "2023_main_55-3-1_Q24"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|objective",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "When a p-n junction diode is forward biased (A) the barrier height and the depletion layer width both increase. (B) the barrier height increases and the depletion layer width decreases. (C) the barrier height and the depletion layer width both decrease. (D) the barrier height decreases and the depletion layer width increases.",
+   "candidate_source": "2025_main_55-1-2_Q11",
+   "evidence_ids": [
+    "2020_main_55-1-1_Q27",
+    "2020_main_55-1-2_Q25",
+    "2020_main_55-1-3_Q21",
+    "2020_main_55-5-3_Q29",
+    "2023_main_55-3-2_Q19"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "P09.PRISM|short",
+   "topic_id": "P09.PRISM",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A ray of light is incident on a prism at an angle of 45 and passes symmetrically as shown in the figure. Calculate : (a) the angle of minimum deviation, (b) the refractive index of the material of the prism, and (c) the angle of refraction at the point P.",
+   "candidate_source": "2022_main_55-4-1_Q10",
+   "evidence_ids": [
+    "2020_main_55-1-1_Q15",
+    "2020_main_55-1-2_Q11",
+    "2020_main_55-1-3_Q13",
+    "2022_main_55-4-1_Q10",
+    "2022_main_55-5-1_Q10"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "P01.COULOMB_FIELD|objective",
+   "topic_id": "P01.COULOMB_FIELD",
+   "chapter_id": "P01",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(A) , 55/4/1 Questions number 13 to 16 are Assertion (A) and Reason (R) type questions. Two statements are given one labelled Assertion (A) and the other labelled Reason (R). Select the correct answer from the codes (A), (B), (C) and (D) as given below. (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A). (C) Assertion (A) is true, but Reason (R) is false. (D) Both Assertion (A) and Reason (R) are false.",
+   "candidate_source": "2025_main_55-4-1_Q16",
+   "evidence_ids": [
+    "2023_main_55-3-1_Q20",
+    "2023_main_55-4-2_Q19",
+    "2023_main_55-4-3_Q18",
+    "2023_main_55-5-1_Q18",
+    "2023_main_55-5-2_Q18"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "P09.INSTRUMENTS|short",
+   "topic_id": "P09.INSTRUMENTS",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A compound microscope consists of an objective lens of focal length 0.82 cm and an eyepiece lens of focal length 2.9 cm. An object is placed 0.91 cm from the objective lens. The image is formed at the near point (25 cm) from the eye. (I) Calculate that the angular magnification of the microscope. (II) Draw the ray diagram of compound microscope in normal adjustment.",
+   "candidate_source": "2026_sqp_Q25",
+   "evidence_ids": [
+    "2024_main_55-5-1_Q07",
+    "2024_main_55-5-3_Q11",
+    "2025_comptt_55-S-1_Q29",
+    "2025_comptt_55-S-2_Q30",
+    "2025_comptt_55-S-3_Q30"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "With the help of circuit diagram explain working of the full wave rectifier.",
+   "candidate_source": "2026_sqp_Q22",
+   "evidence_ids": [
+    "2023_main_55-2-3_Q21",
+    "2025_main_55-5-1_Q25",
+    "2026_sqp_Q22"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "P03.CELLS_KIRCHHOFF|short",
+   "topic_id": "P03.CELLS_KIRCHHOFF",
+   "chapter_id": "P03",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A cell of emf E and internal resistance r is connected across a resistor of variable resistance R. Show graphically the variation of (a) the terminal voltage across the cell, (b) the current supplied by the cell, with R as it is increased from 0 to the maximum value.",
+   "candidate_source": "2025_main_55-7-1_Q17",
+   "evidence_ids": [
+    "2020_comptt_55-C-1_Q18",
+    "2020_comptt_55-C-2_Q19",
+    "2020_comptt_55-C-3_Q16",
+    "2020_main_55-4-1_Q01",
+    "2020_main_55-4-2_Q03"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Draw energy band diagrams of n-type and p-type semiconductors at temperature T > 0 K. Show the donor/acceptor energy levels with the order of difference of their energies from the bands.",
+   "candidate_source": "2025_main_55-7-2_Q18",
+   "evidence_ids": [
+    "2022_comptt_55-6-3_Q11",
+    "2022_main_55-1-1_Q01",
+    "2022_main_55-1-2_Q02",
+    "2022_main_55-1-3_Q03",
+    "2023_main_55-2-1_Q24"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "P11.DE_BROGLIE|objective",
+   "topic_id": "P11.DE_BROGLIE",
+   "chapter_id": "P11",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The kinetic energy of an alpha particle is four times the kinetic energy of a proton. The ratio of de Broglie wavelengths associated with them will be : (A) (B) (C) (D)",
+   "candidate_source": "2025_main_55-5-2_Q09",
+   "evidence_ids": [
+    "2020_main_55-4-1_Q05",
+    "2020_main_55-4-2_Q07",
+    "2020_main_55-4-3_Q09",
+    "2023_main_55-4-1_Q12",
+    "2023_main_55-4-2_Q14"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|objective",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A p-n junction diode is forward biased. As a result, (A) both the potential barrier height and the width of depletion layer decrease. (B) both the potential barrier height and the width of depletion layer increase. (C) the potential barrier height decreases and the width of depletion layer increases. (D) the potential barrier height increases and the width of depletion layer decreases. Questions number 13 to 16 are Assertion (A) and Reason (R) type questions. Two statements are given one labelled Assertion (A) and the other labelled Reason (R). Select the correct answer from the codes (A), (B), (C) and (D) as given below. (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A). (C) Assertion (A) is true, but Reason (R) is false. (D) Both Assertion (A) and Reason (R) are false. 55/7/3",
+   "candidate_source": "2025_main_55-7-3_Q12",
+   "evidence_ids": [
+    "2023_comptt_55-C_Q15",
+    "2023_main_55-2-1_Q15",
+    "2023_main_55-4-1_Q15",
+    "2024_main_55-2-1_Q12",
+    "2024_main_55-2-2_Q12"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "With the help of a circuit diagram, describe the method to obtain p-n junction diode characteristic when it is forward biased. Draw the shape of the characteristic.",
+   "candidate_source": "2025_comptt_55-S-2_Q18",
+   "evidence_ids": [
+    "2023_main_55-3-3_Q25",
+    "2024_main_55-4-1_Q17",
+    "2024_main_55-4-2_Q21",
+    "2024_main_55-4-3_Q21",
+    "2025_comptt_55-S-1_Q20"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "P08.EM_WAVES|objective",
+   "topic_id": "P08.EM_WAVES",
+   "chapter_id": "P08",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Electromagnetic radiation used to kill germs in water purifiers is : (A) Microwaves (B) Ultraviolet rays (C) Gamma rays (D) Radio waves",
+   "candidate_source": "2025_comptt_55-S-1_Q06",
+   "evidence_ids": [
+    "2023_main_55-3-1_Q07",
+    "2024_main_55-5-1_Q06",
+    "2024_main_55-5-2_Q11",
+    "2024_main_55-5-3_Q09",
+    "2025_comptt_55-S-1_Q06"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "P12.ATOM_MODELS|objective",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "In Bohr model of the hydrogen atom, the kinetic energy of an electron in n = 2 orbit is : (A) 1·7 eV (B) 3·4 eV (C) 6·8 eV (D) 10·2 eV",
+   "candidate_source": "2025_comptt_55-S-3_Q02",
+   "evidence_ids": [
+    "2020_main_55-3-1_Q07",
+    "2020_main_55-3-2_Q08",
+    "2020_main_55-3-3_Q05",
+    "2024_comptt_55-S-1_Q10",
+    "2025_comptt_55-S-3_Q02"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "P03.CELLS_KIRCHHOFF|short",
+   "topic_id": "P03.CELLS_KIRCHHOFF",
+   "chapter_id": "P03",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Two cells of emfs E1 and E2 and internal resistances r1 and r2 are connected in parallel. Derive an expression for the emf and internal resistance of the equivalent cell. 55/6/1",
+   "candidate_source": "2025_main_55-6-1_Q22",
+   "evidence_ids": [
+    "2020_main_55-1-2_Q32",
+    "2023_main_55-2-2_Q29",
+    "2025_comptt_55-S-3_Q27",
+    "2025_main_55-6-1_Q22"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "P09.REFLECTION_REFRACTION|short",
+   "topic_id": "P09.REFLECTION_REFRACTION",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "( ( , 55/6/3 (b) A point source of light in air is kept at a distance of 12 cm in front of a convex spherical surface of glass of refractive index 1·5 and radius of curvature 30 cm. Find the nature and position of the image formed.",
+   "candidate_source": "2025_main_55-6-3_Q23",
+   "evidence_ids": [
+    "2022_main_55-1-1_Q05",
+    "2023_main_55-2-2_Q25",
+    "2025_main_55-1-2_Q19",
+    "2025_main_55-6-3_Q23"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "P08.EM_WAVES|objective",
+   "topic_id": "P08.EM_WAVES",
+   "chapter_id": "P08",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Welders wear special glass goggles or face masks with glass windows to protect their eyes from : (A) UV rays (B) X-rays (C) IR rays (D) Gamma rays",
+   "candidate_source": "2025_comptt_55-S-2_Q06",
+   "evidence_ids": [
+    "2020_main_55-2-2_Q05",
+    "2024_main_55-2-2_Q07",
+    "2025_comptt_55-S-2_Q06"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "P05.MAGNETISM|objective",
+   "topic_id": "P05.MAGNETISM",
+   "chapter_id": "P05",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which of the following substances has magnetic permeability less than that of free space ? (A) Sodium (B) Iron (C) Aluminium (D) Copper 55/4/3",
+   "candidate_source": "2025_main_55-4-3_Q05",
+   "evidence_ids": [
+    "2023_main_55-4-3_Q06",
+    "2024_comptt_55-S-1_Q05",
+    "2025_main_55-4-3_Q05"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "P11.PHOTOELECTRIC|short",
+   "topic_id": "P11.PHOTOELECTRIC",
+   "chapter_id": "P11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The threshold wavelength of a metal is 450 nm. Calculate (i) the work function of the metal in eV and (ii) the maximum energy of the ejected photoelectrons in eV by incident radiation of 250 nm. 2",
+   "candidate_source": "2025_main_55-2-3_Q20",
+   "evidence_ids": [
+    "2023_main_55-1-2_Q27",
+    "2024_main_55-5-3_Q23",
+    "2025_main_55-2-3_Q20"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Draw the circuit diagrams for obtaining the V I characteristics of a p-n junction diode. Explain briefly the salient features of the V I characteristics in (i) forward biasing, and (ii) reverse biasing. OR (b) On the basis of energy band diagrams, distinguish between (i) an insulator, (ii) a semiconductor, and (iii) a conductor. 13-55/3/1 IÊS> K",
+   "candidate_source": "2024_main_55-3-1_Q28",
+   "evidence_ids": [
+    "2023_main_55-3-3_Q25",
+    "2023_main_55-5-2_Q31",
+    "2023_main_55-5-3_Q31",
+    "2024_main_55-3-1_Q28",
+    "2024_main_55-3-2_Q28"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "With the help of a circuit diagram, explain the working of a p-n junction diode as a full wave rectifier. Draw its input and output waveforms. 12-55/2/3 IÊS> K",
+   "candidate_source": "2024_main_55-2-3_Q28",
+   "evidence_ids": [
+    "2020_comptt_55-C-1_Q34",
+    "2020_comptt_55-C-2_Q29",
+    "2020_main_55-1-3_Q30",
+    "2022_main_55-2-1_Q11",
+    "2022_main_55-2-2_Q04"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "P13.NUCLEI|short",
+   "topic_id": "P13.NUCLEI",
+   "chapter_id": "P13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Plot a graph depicting potential energy of a pair of nucleons in a nucleus as a function of their separation. (b) Identify the regions where the nuclear force is (i) attractive, and (ii) repulsive. Justify your answer.",
+   "candidate_source": "2024_main_55-2-2_Q27",
+   "evidence_ids": [
+    "2019_main_55-4-2_Q18",
+    "2023_main_55-4-3_Q26",
+    "2023_main_55-5-1_Q19",
+    "2023_main_55-5-2_Q19",
+    "2024_main_55-2-2_Q27"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "P03.CELLS_KIRCHHOFF|objective",
+   "topic_id": "P03.CELLS_KIRCHHOFF",
+   "chapter_id": "P03",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Two cells of emf E each and internal resistances r and 2r are connected in parallel as shown in the figure. The equivalent emf of the combination is : (a) zero (b) (c) (d)",
+   "candidate_source": "2023_main_55-3-3_Q14",
+   "evidence_ids": [
+    "2020_main_55-1-2_Q32",
+    "2023_comptt_55-C_Q04",
+    "2023_main_55-3-3_Q14",
+    "2025_comptt_55-S-3_Q27"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Define barrier potential. Why does the thickness of the depletion layer in a p-n junction diode vary with increase in reverse bias ?",
+   "candidate_source": "2022_main_55-4-3_Q03",
+   "evidence_ids": [
+    "2020_main_55-1-1_Q27",
+    "2020_main_55-1-2_Q25",
+    "2020_main_55-1-3_Q21",
+    "2022_main_55-4-3_Q03",
+    "2025_main_55-7-2_Q12"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Briefly explain how a potential barrier is set up across a p-n junction as a result of diffusion and drift of the charge carriers.",
+   "candidate_source": "2020_main_55-4-2_Q26",
+   "evidence_ids": [
+    "2020_main_55-4-1_Q25",
+    "2020_main_55-4-2_Q26",
+    "2020_main_55-4-3_Q21",
+    "2022_main_55-3-1_Q03",
+    "2022_main_55-3-2_Q01"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "P11.DE_BROGLIE|short",
+   "topic_id": "P11.DE_BROGLIE",
+   "chapter_id": "P11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A photon and a proton have the same de-Broglie wavelength . Prove that the energy of the photon is (2m c/h) times the kinetic energy of the proton. 55/2/1",
+   "candidate_source": "2019_main_55-2-1_Q07",
+   "evidence_ids": [
+    "2019_main_55-2-1_Q07",
+    "2019_main_55-2-2_Q06",
+    "2020_main_55-3-2_Q26",
+    "2024_sqp_Q18"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "P13.NUCLEI|short",
+   "topic_id": "P13.NUCLEI",
+   "chapter_id": "P13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Draw a graph showing the variation of binding energy per nucleon with mass number of different nuclei. Write any two salient features of the curve. How does this curve explain the release of energy both in the processes of nuclear fission and fusion ? 55/4/1",
+   "candidate_source": "2019_main_55-4-1_Q21",
+   "evidence_ids": [
+    "2019_main_55-4-1_Q21",
+    "2020_main_55-5-2_Q33",
+    "2023_main_55-4-1_Q24"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "P13.NUCLEI|short",
+   "topic_id": "P13.NUCLEI",
+   "chapter_id": "P13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The ratio of the nuclear densities of two nuclei having the mass numbers 8 and 27 is (A) 8:27 (B) 3:2 (C)2:3 (D) 1:1",
+   "candidate_source": "2026_sqp_Q11",
+   "evidence_ids": [
+    "2023_comptt_55-C-1_Q12",
+    "2023_comptt_55-C-2_Q10",
+    "2023_comptt_55-C-3_Q11",
+    "2023_main_55-1-3_Q08",
+    "2026_sqp_Q11"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "P02.POTENTIAL|objective",
+   "topic_id": "P02.POTENTIAL",
+   "chapter_id": "P02",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : Electrostatic force is a conservative force. Reason (R) : In an electrostatic field, the work done between two points per unit positive charge depends on the path followed.",
+   "candidate_source": "2025_comptt_55-S-2_Q16",
+   "evidence_ids": [
+    "2023_main_55-2-1_Q17",
+    "2023_main_55-2-2_Q16",
+    "2023_main_55-2-3_Q18",
+    "2025_comptt_55-S-1_Q13",
+    "2025_comptt_55-S-2_Q16"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "P13.NUCLEI|objective",
+   "topic_id": "P13.NUCLEI",
+   "chapter_id": "P13",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Isotones are the nuclides having : (A) same mass numbers (B) same atomic numbers (C) same neutron number, but different atomic number (D) different neutron number, and different mass number",
+   "candidate_source": "2025_main_55-7-3_Q05",
+   "evidence_ids": [
+    "2024_comptt_55-S-1_Q03",
+    "2024_comptt_55-S-2_Q05",
+    "2025_main_55-7-1_Q12",
+    "2025_main_55-7-2_Q11",
+    "2025_main_55-7-3_Q05"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "P12.ATOM_MODELS|objective",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : The Balmer series in hydrogen atom spectrum is formed when the electron jumps from higher energy state to the ground state. Reason (R) : between successive orbits only.",
+   "candidate_source": "2025_main_55-5-1_Q15",
+   "evidence_ids": [
+    "2024_main_55-1-1_Q09",
+    "2024_main_55-1-3_Q11",
+    "2025_main_55-5-1_Q15",
+    "2025_main_55-5-2_Q14",
+    "2025_main_55-5-3_Q16"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "P03.COMBINATION_POWER|objective",
+   "topic_id": "P03.COMBINATION_POWER",
+   "chapter_id": "P03",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(A) Zero",
+   "candidate_source": "2025_main_55-1-1_Q06",
+   "evidence_ids": [
+    "2024_main_55-4-3_Q03",
+    "2025_main_55-1-1_Q06",
+    "2025_main_55-1-2_Q06",
+    "2025_main_55-1-3_Q06"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "P05.MAGNETISM|objective",
+   "topic_id": "P05.MAGNETISM",
+   "chapter_id": "P05",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A diamagnetic substance is brought, one by one, near the north pole and the south pole of a bar magnet. It is (A) repelled by north pole and attracted by south pole. (B) attracted by north pole and repelled by south pole. (C) attracted by north pole as well as by south pole. (D) repelled by north pole as well as by south pole.",
+   "candidate_source": "2025_main_55-2-2_Q04",
+   "evidence_ids": [
+    "2023_main_55-1-1_Q05",
+    "2023_main_55-1-2_Q08",
+    "2023_main_55-1-3_Q12",
+    "2025_main_55-2-2_Q04"
+   ]
+  }
+ ],
+ "record_sha256": "29a8bc49f42c8a427588ae7035903c882eede5afb645fea20dc490d016fc5d25"
+}

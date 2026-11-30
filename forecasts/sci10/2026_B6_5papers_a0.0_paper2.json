@@ -1,0 +1,604 @@
+{
+ "target_exam": "CBSE sci10 2026 (main)",
+ "method": "B6_5papers_a0.0_paper2",
+ "forecast_timestamp": "2026-11-30T01:55:12",
+ "information_cutoff": "papers with exam year < 2026 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "1e55814f41ffd362",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "a": 0.0,
+  "paper": 2,
+  "K": 39
+ },
+ "n_history_questions": 3739,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "C01.BALANCING|short",
+   "topic_id": "C01.BALANCING",
+   "chapter_id": "C01",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5397,
+   "value": 0.5397,
+   "candidate_text": "Translate the following statements into balanced chemical equations : (a) Aluminium reacts with copper chloride to form aluminium chloride and copper. (b) Zinc reacts with sodium hydroxide to give sodium zincate and hydrogen gas.",
+   "candidate_source": "2025_comptt_31-S-1_Q21",
+   "evidence_ids": [
+    "2025_comptt_31-S-1_Q21"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "C06.TRANSPORT_HUMAN|objective",
+   "topic_id": "C06.TRANSPORT_HUMAN",
+   "chapter_id": "C06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4411,
+   "value": 0.4411,
+   "candidate_text": "Which of the following statement(s) is (are) <u>true</u> about human heart ? 1 (a) Right atrium receives oxygenated blood from lungs through pulmonary artery. (b) Left atrium transfers oxygenated blood to left ventricle which sends it to various parts of the body. (c) Right atrium receives deoxygenated blood through vena cava from upper and lower body. (d) Left atrium transfers oxygenated blood to aorta which sends it to different parts of the body. (A) (a) (B) (a) and (d) (C) (b) and (c) (D) (b) and (d)",
+   "candidate_source": "2024_main_31-2-1_Q08",
+   "evidence_ids": [
+    "2024_main_31-2-1_Q08"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "C06.RESPIRATION|objective",
+   "topic_id": "C06.RESPIRATION",
+   "chapter_id": "C06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4382,
+   "value": 0.4382,
+   "candidate_text": "In aerobic respiration, the steps are : breakdown of glucose to pyruvate and its further conversion to carbon dioxide. Both processes respectively occur in – (A) Vacuole and Cytoplasm (B) Chloroplast and Mitochondria (C) Mitochondria and Cytoplasm (D) Cytoplasm and Mitochondria",
+   "candidate_source": "2025_main_31-5-3_Q08",
+   "evidence_ids": [
+    "2025_main_31-5-3_Q08"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "C07.PLANT_COORDINATION|objective",
+   "topic_id": "C07.PLANT_COORDINATION",
+   "chapter_id": "C07",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4306,
+   "value": 0.4306,
+   "candidate_text": "The plant hormones promoting rapid cell division in seeds and wilting of leaves respectively are (A) Auxins and Abscisic acid (B) Cytokinins and Abscisic acid (C) Gibberellins and Auxins (D) Abscisic acid and Gibberellins",
+   "candidate_source": "2025_main_31-5-1_Q11",
+   "evidence_ids": [
+    "2025_main_31-5-1_Q11"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "C09.SEX_DETERMINATION|objective",
+   "topic_id": "C09.SEX_DETERMINATION",
+   "chapter_id": "C09",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3798,
+   "value": 0.3798,
+   "candidate_text": "Assertion (A) : Sex of the children will be determined by what they inherit from their mother. Reason (R) : Women have XX sex chromosomes.",
+   "candidate_source": "2024_main_31-5-1_Q18",
+   "evidence_ids": [
+    "2024_main_31-5-1_Q18"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "C10.LENS_IMAGES|short",
+   "topic_id": "C10.LENS_IMAGES",
+   "chapter_id": "C10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3614,
+   "value": 0.3614,
+   "candidate_text": "(a) Out of the two lenses, one concave and the other convex, state which one will diverge a parallel beam of light falling on it. Draw a ray diagram to show the principal focus of the lens. OR (b) A ray of light after refraction from a convex lens emerges parallel to its principal axis. Draw a labelled ray diagram to show it. (ii) In this case, the incident ray before refraction from the lens passes through a point on its principal axis. Name the point.",
+   "candidate_source": "2025_main_31-2-3_Q25",
+   "evidence_ids": [
+    "2025_main_31-2-3_Q25"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "C06.NUTRITION_PLANTS|objective",
+   "topic_id": "C06.NUTRITION_PLANTS",
+   "chapter_id": "C06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.351,
+   "value": 0.351,
+   "candidate_text": "A stomata closes when : (i) it needs carbon dioxide for photosynthesis. (ii) it does not need carbon dioxide for photosynthesis. (iii) water flows out of the guard cells. (iv) water flows into the guard cells. The correct reason(s) in this process is/are : 1 (a) (i) only (b) (i) and (iii) (c) (ii) and (iii) (d) (ii) and (iv)",
+   "candidate_source": "2024_main_31-1-2_Q11",
+   "evidence_ids": [
+    "2024_main_31-1-2_Q11"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "C10.MIRROR_IMAGES|short",
+   "topic_id": "C10.MIRROR_IMAGES",
+   "chapter_id": "C10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3507,
+   "value": 0.3507,
+   "candidate_text": "Draw ray diagrams to show the nature, position and relative size of the image formed by a convex mirror when the object is placed (i) at infinity and (ii) between infinity and pole P of the mirror.",
+   "candidate_source": "2025_main_31-1-1_Q31",
+   "evidence_ids": [
+    "2025_main_31-1-1_Q31"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "C04.BONDING_ALLOTROPES|objective",
+   "topic_id": "C04.BONDING_ALLOTROPES",
+   "chapter_id": "C04",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.33,
+   "value": 0.33,
+   "candidate_text": "The number of covalent bond(s) present in a nitrogen molecule is/are : (Atomic number of nitrogen is 7) (A) (B) (C) (D) ECNEICS",
+   "candidate_source": "2025_comptt_31-S-1_Q05",
+   "evidence_ids": [
+    "2025_comptt_31-S-1_Q05"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "C01.REDOX|objective",
+   "topic_id": "C01.REDOX",
+   "chapter_id": "C01",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3084,
+   "value": 0.3084,
+   "candidate_text": "The reaction given above is a redox reaction because in this case : 1 (a) MnO2 is oxidised and HCl is reduced. (b) HCl is oxidised. (c) MnO2 is reduced. (d) MnO2 is reduced and HCl is oxidised.",
+   "candidate_source": "2024_main_31-1-3_Q03",
+   "evidence_ids": [
+    "2024_main_31-1-3_Q03"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "C01.REACTION_TYPES|objective",
+   "topic_id": "C01.REACTION_TYPES",
+   "chapter_id": "C01",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7271,
+   "value": 0.2838,
+   "candidate_text": "Select endothermic reaction from the following : 1 (a) Decomposition of vegetable matter into compost. (b) Decomposition of calcium carbonate to form quick lime and carbon dioxide. (c) Burning of a candle. (d) Process of respiration.",
+   "candidate_source": "2023_main_31-1-2_Q08",
+   "evidence_ids": [
+    "2023_main_31-1-2_Q08"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "C10.LENS_IMAGES|objective",
+   "topic_id": "C10.LENS_IMAGES",
+   "chapter_id": "C10",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.2734,
+   "value": 0.2734,
+   "candidate_text": "When an object is placed beyond 2F of a convex lens, the nature of the image formed is : (a) Real, inverted and diminished (b) Real, erect and magnified (c) Virtual, erect and magnified (d) Real, inverted and magnified",
+   "candidate_source": "2023_comptt_31-C-1_Q12",
+   "evidence_ids": [
+    "2023_comptt_31-C-1_Q12"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "C07.PLANT_COORDINATION|short",
+   "topic_id": "C07.PLANT_COORDINATION",
+   "chapter_id": "C07",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2713,
+   "value": 0.2713,
+   "candidate_text": "(a) Some plants like pea plants have tendrils which help them to climb up other plants. Explain how is it done. Name the plant hormone responsible for this movement. 3 OR (b) Name the phenomenon occurring in plants which are under the control of gravity, water and chemicals with one example each that shows the movement involved. 3",
+   "candidate_source": "2023_main_31-6-2_Q29",
+   "evidence_ids": [
+    "2023_main_31-6-2_Q29"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "C06.NUTRITION_PLANTS|short",
+   "topic_id": "C06.NUTRITION_PLANTS",
+   "chapter_id": "C06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2712,
+   "value": 0.2712,
+   "candidate_text": "Write any two ways by which plants obtain carbon dioxide. What causes the opening and closing of the stomata ?",
+   "candidate_source": "2023_comptt_31-C-2_Q28",
+   "evidence_ids": [
+    "2023_comptt_31-C-2_Q28"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "C09.SEX_DETERMINATION|short",
+   "topic_id": "C09.SEX_DETERMINATION",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2616,
+   "value": 0.2616,
+   "candidate_text": "(a) What are chromosomes ? (b) Explain in brief how stability of DNA content of a species is ensured in sexually reproducing organisms ?",
+   "candidate_source": "2025_main_31-1-1_Q30",
+   "evidence_ids": [
+    "2025_main_31-1-1_Q30"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "C11.SCATTERING|objective",
+   "topic_id": "C11.SCATTERING",
+   "chapter_id": "C11",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.2607,
+   "value": 0.2607,
+   "candidate_text": "Assertion (A) : Due to scattering of sunlight, the clear sky predominantly appears blue. Reason (R) : The wavelength of blue light is nearly 1·8 times the wavelength of red light. ECNEICS",
+   "candidate_source": "2025_comptt_31-S-1_Q20",
+   "evidence_ids": [
+    "2025_comptt_31-S-1_Q20"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "C06.TRANSPORT_PLANTS|objective",
+   "topic_id": "C06.TRANSPORT_PLANTS",
+   "chapter_id": "C06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.2593,
+   "value": 0.2593,
+   "candidate_text": "The process in which loss of water in the form of vapours from the aerial parts of plants takes place is X, which helps in Y. Here X and Y respectively are : (a) transpiration and photosynthesis. (b) transpiration and temperature regulation. (c) translocation and movement of soluble products of photosynthesis in phloem. (d) translocation and absorption of water and minerals from soil by roots.",
+   "candidate_source": "2023_main_31-5-1_Q08",
+   "evidence_ids": [
+    "2023_main_31-5-1_Q08"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "C03.IONIC_COMPOUNDS|objective",
+   "topic_id": "C03.IONIC_COMPOUNDS",
+   "chapter_id": "C03",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.2544,
+   "value": 0.2544,
+   "candidate_text": "are : (A) Mn, MnO2 (B) Al, Al2O3 (C) Fe, Fe2O3 (D) Mg, MgO",
+   "candidate_source": "2024_main_31-5-3_Q08",
+   "evidence_ids": [
+    "2024_main_31-5-3_Q08"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "C03.REACTIVITY_SERIES|objective",
+   "topic_id": "C03.REACTIVITY_SERIES",
+   "chapter_id": "C03",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.252,
+   "value": 0.252,
+   "candidate_text": "The colour of the solution observed after about 1 hour of placing iron nails in copper sulphate solution is 1 (A) Blue (B) Pale green (C) Yellow (D) Reddish brown",
+   "candidate_source": "2025_main_31-6-3_Q04",
+   "evidence_ids": [
+    "2025_main_31-6-3_Q04"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "C06.EXCRETION|short",
+   "topic_id": "C06.EXCRETION",
+   "chapter_id": "C06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2485,
+   "value": 0.2485,
+   "candidate_text": "Name the part of the human excretory system where nephrons are found. Write the structure and function of nephrons. 2",
+   "candidate_source": "2023_main_31-1-1_Q24",
+   "evidence_ids": [
+    "2023_main_31-1-1_Q24"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "C08.ASEXUAL|short",
+   "topic_id": "C08.ASEXUAL",
+   "chapter_id": "C08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2389,
+   "value": 0.2389,
+   "candidate_text": "(a) Explain with the help of a labelled diagram, the process of reproduction in Hydra by budding. Name the cells used for reproduction in this process. OR (b) List two roles of each of the following in human reproductive system : Seminal vesicles and prostate gland (ii) Oviduct (iii) Testis",
+   "candidate_source": "2024_main_31-4-3_Q32",
+   "evidence_ids": [
+    "2024_main_31-4-3_Q32"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "C04.CHEM_PROPERTIES|objective",
+   "topic_id": "C04.CHEM_PROPERTIES",
+   "chapter_id": "C04",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.2348,
+   "value": 0.2348,
+   "candidate_text": "Choose the incorrect statement about the common reaction used in hydrogenation of vegetable oils. (A) It is an addition reaction. (B) It takes place in the presence of nickel or palladium catalyst. (C) The product contains only single bonds between carbon atoms. (D) It is an addition reaction which occurs in the presence of an acid catalyst. ECNEICS",
+   "candidate_source": "2025_main_31-3-1_Q05",
+   "evidence_ids": [
+    "2025_main_31-3-1_Q05"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "C10.REFRACTION_LAWS|objective",
+   "topic_id": "C10.REFRACTION_LAWS",
+   "chapter_id": "C10",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.2295,
+   "value": 0.2295,
+   "candidate_text": "Absolute refractive index of water and glass is 4 3 and 3 respectively. If the speed of light in glass is 2 108 m/s, the speed of light in water is : (A) 4 m/s (B) 3 m/s (C) 9 m/s (D) 8 m/s",
+   "candidate_source": "2025_main_31-3-1_Q11",
+   "evidence_ids": [
+    "2025_main_31-3-1_Q11"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "C10.LENS_IMAGES|case",
+   "topic_id": "C10.LENS_IMAGES",
+   "chapter_id": "C10",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.2208,
+   "value": 0.2208,
+   "candidate_text": "(a) Upper half of a convex lens is covered with a black paper. Draw a ray diagram to show the formation of image of an object placed at a distance of 2F from such a lens. Mention the position and nature of the image formed. State the observable difference in the image obtained if the lens is uncovered. Give reason to justify your answer. 5 (b) An object is placed at a distance of 30 cm from the optical centre of a concave lens of focal length 15 cm. Use lens formula to determine the distance of the image from the optical centre of the lens. Q. Nos. 37 to 39 are case based / data based questions with 2 to 3 short sub-parts. Internal choice is provided in one of these sub-parts.",
+   "candidate_source": "2024_main_31-2-1_Q36",
+   "evidence_ids": [
+    "2024_main_31-2-1_Q36"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "C13.DOMESTIC_CIRCUITS|short",
+   "topic_id": "C13.DOMESTIC_CIRCUITS",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2178,
+   "value": 0.2178,
+   "candidate_text": "State the role of an electric fuse, used in series with an electrical appliance. Why should in an electric circuit a fuse with defined rating not be replaced by one with a larger rating? 2 Question Nos. 27 to 33 are short answer type questions. Each question carries 3 marks.",
+   "candidate_source": "2025_main_31-4-2_Q26",
+   "evidence_ids": [
+    "2025_main_31-4-2_Q26"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "C02.SALTS|objective",
+   "topic_id": "C02.SALTS",
+   "chapter_id": "C02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7133,
+   "value": 0.2114,
+   "candidate_text": "A common feature observed in the crystals of washing soda, copper sulphate, gypsum and ferrous sulphate is that all (A) exhibit basic nature (B) exhibit acidic nature (C) have fixed number of molecules of water of crystallisation in one formula unit of these salts. (D) are coloured",
+   "candidate_source": "2025_main_31-5-1_Q03",
+   "evidence_ids": [
+    "2025_main_31-5-1_Q03"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "C09.SEX_DETERMINATION|case",
+   "topic_id": "C09.SEX_DETERMINATION",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.2108,
+   "value": 0.2108,
+   "candidate_text": "In human beings, there are 23 pairs of chromosomes. Out of these 23 pairs of chromosomes (i.e. 46 chromosomes), 22 pairs of chromosomes are called autosomes and one pair of chromosomes. i.e. two chromosomes are called sex chromosomes. The sex chromosomes are of two types – ‘X’ chromosomes and ‘Y’ chromosomes. The sex of a child (i.e. progeny), is decided at the time of fertilisation. In other words, at the time of zygote formation the sex chromosomes inherited from the parents of a child decide whether the new born will be a boy or a girl. (a) What are chromosomes ? (b) Why is the pair of sex chromosomes in human males called mismatched pair ? (c) (A) Show with the help of a flow chart that the statistical probability of getting a boy or a girl is 50 : 50. OR (c) (B) Mention two examples of animals where sex is not determined genetically like human beings. Describe in brief the method of sex determination in these animals. ----",
+   "candidate_source": "2025_main_31-5-3_Q39",
+   "evidence_ids": [
+    "2025_main_31-5-3_Q39"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "C08.HUMAN_REPRODUCTION|long",
+   "topic_id": "C08.HUMAN_REPRODUCTION",
+   "chapter_id": "C08",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.1991,
+   "value": 0.1991,
+   "candidate_text": "(a) Write the functions of the following parts of human female reproductive system : Ovary (II) Fallopian tube (III) Uterus (ii) State briefly two contraceptive methods used by human males. OR (b) Differentiate between self-pollination and cross-pollination. (ii) Identify A, B and C in the diagram given below and write one function of each.",
+   "candidate_source": "2025_main_31-1-3_Q35",
+   "evidence_ids": [
+    "2025_main_31-1-3_Q35"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "C12.HEATING_POWER|short",
+   "topic_id": "C12.HEATING_POWER",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.1843,
+   "value": 0.1843,
+   "candidate_text": "(a) List the factors on which the resistance of a uniform cylindrical conductor of a given material depends. 2+1 OR (a) What is the meaning of electric power of an electrical device? Write its SI unit. 1½ (b) An electric kettle of 2kW is used for 2h. Calculate the energy consumed in (i) kilowatt hour and (ii) joules. 1½",
+   "candidate_source": "2022_main_31-2-2_Q09",
+   "evidence_ids": [
+    "2022_main_31-2-2_Q09"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "C02.INDICATORS_PROPERTIES|objective",
+   "topic_id": "C02.INDICATORS_PROPERTIES",
+   "chapter_id": "C02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5341,
+   "value": 0.1836,
+   "candidate_text": "An aqueous solution of a salt turns blue litmus to red. The salt could be the one obtained by the reaction of : (A) (B) (C) (D) 14-31/4/1",
+   "candidate_source": "2024_main_31-4-1_Q02",
+   "evidence_ids": [
+    "2024_main_31-4-1_Q02"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "C04.NOMENCLATURE_SERIES|case",
+   "topic_id": "C04.NOMENCLATURE_SERIES",
+   "chapter_id": "C04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.1671,
+   "value": 0.1671,
+   "candidate_text": "All compounds of carbon which contain only carbon and hydrogen are called hydrocarbons. Among these, saturated hydrocarbons are called ‘alkanes’, unsaturated compounds with one or more double bonds are called ‘alkenes’ and compounds containing one or more triple bonds are called ‘alkynes’. (a) Identify the following compound and write its name. (b) How do saturated and unsaturated carbon compounds differ in terms of the flame produced by them on burning ? (c) Which type of hydrocarbons undergo addition reactions ? Show with an example. OR (c) (ii) What are structural isomers ? Draw two structural isomers of butane (C4H10). ECNEICS",
+   "candidate_source": "2025_comptt_31-S-2_Q38",
+   "evidence_ids": [
+    "2025_comptt_31-S-2_Q38"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "C15.OZONE_WASTE|objective",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5251,
+   "value": 0.1208,
+   "candidate_text": "Which of the following human activities has resulted in an increase of non- biodegradable substances? A. Organic farming B. Increase in tree plantation C. Use of plastic as packaging material D. Composting of kitchen waste The following two questions consist of two statements – Assertion (A) and Reason (R). Answer these questions by selecting the appropriate option given below: A. Both A and R are true, and R is the correct explanation of A. B. Both A and R are true, and R is not the correct explanation of A. C. A is true but R is false. D. A is false but R is true.",
+   "candidate_source": "2026_sqp_Q07",
+   "evidence_ids": [
+    "2026_sqp_Q07"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "C02.SALTS|long",
+   "topic_id": "C02.SALTS",
+   "chapter_id": "C02",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.1194,
+   "value": 0.1194,
+   "candidate_text": "(1) (2) (3) (ii) (1) (2) 3+2=5 AWdm H 21 H (ii) Out of the following, which compound/compounds will turn the phenolphthalein solution pink ? (1) CH3COOH (2) Ca(OH)2 (3) HCl (4) NaOH (iii) Name a gas whose aqueous solution is basic. Write the formula/name of this solution. (iv) A basic substance is used to treat a honey-bee sting. Why ? Name the acid which is present in (1) Tomato and (2) Tamarind. OR (b) Define water of crystallisation. (ii) Write the chemical name and formula of a compound having water of crystallisation in its molecule and appears blue. (iii) Write the chemical formula of bleaching powder. Write a balanced chemical equation of the reaction involved in its preparation. List its three uses.",
+   "candidate_source": "2023_comptt_31-C-3_Q35",
+   "evidence_ids": [
+    "2023_comptt_31-C-3_Q35"
+   ]
+  },
+  {
+   "rank": 34,
+   "family_id": "C12.SERIES_PARALLEL|short",
+   "topic_id": "C12.SERIES_PARALLEL",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4506,
+   "value": 0.1134,
+   "candidate_text": "Three resistors of 2 , 3 and 6 are connected in (i) series, and (ii) parallel. Draw the arrangements of the resistors and find the equivalent resistance of each arrangement.",
+   "candidate_source": "2025_main_31-2-1_Q32",
+   "evidence_ids": [
+    "2025_main_31-2-1_Q32"
+   ]
+  },
+  {
+   "rank": 35,
+   "family_id": "C12.HEATING_POWER|long",
+   "topic_id": "C12.HEATING_POWER",
+   "chapter_id": "C12",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.0838,
+   "value": 0.0838,
+   "candidate_text": "(a) An electric iron consumes energy at a rate of 880 W when heating is at the maximum rate and 330 W when the heating is at the minimum. If the source voltage is 220 V, calculate the current and resistance in each case. 5 (b) What is heating effect of electric current ? (c) Find an expression for the amount of heat produced when a current passes through a resistor for some time.",
+   "candidate_source": "2023_main_31-1-2_Q34",
+   "evidence_ids": [
+    "2023_main_31-1-2_Q34"
+   ]
+  },
+  {
+   "rank": 36,
+   "family_id": "C13.FIELD_LINES|short",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3576,
+   "value": 0.0804,
+   "candidate_text": "(a) Draw a labelled diagram to show the pattern of magnetic field lines produced due to a current carrying straight conductor. Mark on it the direction of current in the conductor and the direction of magnetic field lines. 2 OR",
+   "candidate_source": "2024_main_31-3-1_Q25",
+   "evidence_ids": [
+    "2024_main_31-3-1_Q25"
+   ]
+  },
+  {
+   "rank": 37,
+   "family_id": "C13.FORCE_MOTOR|short",
+   "topic_id": "C13.FORCE_MOTOR",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.0778,
+   "value": 0.0778,
+   "candidate_text": "(a) State Fleming’s left hand rule. Apply this rule to determine the direction of force experienced by a straight current carrying conductor AB placed in a uniform magnetic field as shown. drawing: diagram showing electric current and magnetic field (b) What will happen to an electron which enters in the same field in the same direction in which the current is flowing in the conductor AB ? Give reason to justify your answer.",
+   "candidate_source": "2024_main_31-2-2_Q32",
+   "evidence_ids": [
+    "2024_main_31-2-2_Q32"
+   ]
+  },
+  {
+   "rank": 38,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|objective",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7545,
+   "value": 0.0488,
+   "candidate_text": "A food chain will be more advantageous in terms of energy if it has 1 (A) 2 trophic levels (B) 3 trophic levels (C) 4 trophic levels (D) 5 trophic levels Q. 17 to 20 consists of two statements – Assertion (A) and Reason (R), answer these questions selecting the appropriate option given below : (A) Both (A) and (R) are true and (R) is the correct explanation of (A). (B) Both (A) and (R) are true and (R) is not correct explanation of (A). (C) (A) is true, but (R) is false. (D) (A) is false, but (R) is true.",
+   "candidate_source": "2024_main_31-3-3_Q16",
+   "evidence_ids": [
+    "2024_main_31-3-3_Q16"
+   ]
+  },
+  {
+   "rank": 39,
+   "family_id": "C15.OZONE_WASTE|objective",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.1208,
+   "value": 0.0328,
+   "candidate_text": "Which of the following features relates to biodegradable substances? a) Broken down by biological processes b) Remain inert c) Persist in environment for long time d) May harm the ecosystem Question No. 17 to 20 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below: a) Both A and R are true, and R is the correct explanation of A. b) Both A and R are true, and R is not the correct explanation of A. c) A is true but R is false. d) A is false but R is true.",
+   "candidate_source": "2024_sqp_Q16",
+   "evidence_ids": [
+    "2024_sqp_Q16"
+   ]
+  }
+ ],
+ "record_sha256": "d6a0aa4a9c94520917e3af6c1f1c27f17d75b19fd44bf957002c31614f9a0497"
+}

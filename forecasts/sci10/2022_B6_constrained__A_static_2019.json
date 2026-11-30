@@ -1,0 +1,550 @@
+{
+ "target_exam": "CBSE sci10 2022 (main)",
+ "method": "B6_constrained__A_static_2019",
+ "forecast_timestamp": "2026-11-30T01:54:39",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "85bdfbb56419961e",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 15,
+  "frozen_before": 2020,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": true,
+  "scoped": true
+ },
+ "n_history_questions": 566,
+ "family_probabilities": {
+  "C04.BONDING_ALLOTROPES|short": [
+   0.2194,
+   0.0629,
+   0.018
+  ],
+  "C04.BONDING_ALLOTROPES|case": [
+   0.2541,
+   0.0889,
+   0.0254
+  ],
+  "C04.NOMENCLATURE_SERIES|short": [
+   0.3194,
+   0.0935,
+   0.0267
+  ],
+  "C04.NOMENCLATURE_SERIES|case": [
+   0.378,
+   0.1323,
+   0.0378
+  ],
+  "C04.CHEM_PROPERTIES|short": [
+   0.0427,
+   0.0104,
+   0.003
+  ],
+  "C04.CHEM_PROPERTIES|case": [
+   0.042,
+   0.0147,
+   0.0042
+  ],
+  "C04.ETHANOL_ETHANOIC|short": [
+   0.3773,
+   0.1044,
+   0.0298
+  ],
+  "C04.ETHANOL_ETHANOIC|case": [
+   0.422,
+   0.1477,
+   0.0422
+  ],
+  "C04.SOAPS|short": [
+   0.0891,
+   0.0312,
+   0.0089
+  ],
+  "C04.SOAPS|case": [
+   0.126,
+   0.0441,
+   0.0126
+  ],
+  "C05.EARLY_CLASSIFICATION|short": [
+   0.1171,
+   0.0364,
+   0.0104
+  ],
+  "C05.EARLY_CLASSIFICATION|case": [
+   0.1281,
+   0.0448,
+   0.0128
+  ],
+  "C05.MODERN_PERIODIC|short": [
+   0.6973,
+   0.2291,
+   0.058
+  ],
+  "C05.MODERN_PERIODIC|case": [
+   0.7139,
+   0.2499,
+   0.0714
+  ],
+  "C08.ASEXUAL|short": [
+   0.5427,
+   0.1623,
+   0.0425
+  ],
+  "C08.ASEXUAL|case": [
+   0.464,
+   0.1624,
+   0.0464
+  ],
+  "C08.DNA_VARIATION|short": [
+   0.0899,
+   0.0269,
+   0.0077
+  ],
+  "C08.DNA_VARIATION|case": [
+   0.084,
+   0.0294,
+   0.0084
+  ],
+  "C08.PLANT_SEXUAL|short": [
+   0.7329,
+   0.2278,
+   0.0576
+  ],
+  "C08.PLANT_SEXUAL|case": [
+   0.6299,
+   0.2205,
+   0.063
+  ],
+  "C08.HUMAN_REPRODUCTION|short": [
+   0.1433,
+   0.041,
+   0.0117
+  ],
+  "C08.HUMAN_REPRODUCTION|case": [
+   0.1281,
+   0.0448,
+   0.0128
+  ],
+  "C08.REPRODUCTIVE_HEALTH|short": [
+   0.1153,
+   0.0403,
+   0.0115
+  ],
+  "C08.REPRODUCTIVE_HEALTH|case": [
+   0.126,
+   0.0441,
+   0.0126
+  ],
+  "C09.MENDEL_INHERITANCE|short": [
+   0.4131,
+   0.1218,
+   0.0348
+  ],
+  "C09.MENDEL_INHERITANCE|case": [
+   0.506,
+   0.1771,
+   0.0506
+  ],
+  "C09.SEX_DETERMINATION|short": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "C09.SEX_DETERMINATION|case": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "C09.EVOLUTION|short": [
+   0.2673,
+   0.0707,
+   0.0202
+  ],
+  "C09.EVOLUTION|case": [
+   0.294,
+   0.1029,
+   0.0294
+  ],
+  "C12.CURRENT_PD|short": [
+   0.7046,
+   0.2042,
+   0.0509
+  ],
+  "C12.CURRENT_PD|case": [
+   0.7559,
+   0.2646,
+   0.0756
+  ],
+  "C12.OHMS_RESISTIVITY|short": [
+   0.2522,
+   0.0835,
+   0.0199
+  ],
+  "C12.OHMS_RESISTIVITY|case": [
+   0.2961,
+   0.1036,
+   0.0296
+  ],
+  "C12.SERIES_PARALLEL|short": [
+   0.4522,
+   0.1489,
+   0.0425
+  ],
+  "C12.SERIES_PARALLEL|case": [
+   0.632,
+   0.2212,
+   0.0632
+  ],
+  "C12.HEATING_POWER|short": [
+   0.0565,
+   0.0198,
+   0.0057
+  ],
+  "C12.HEATING_POWER|case": [
+   0.084,
+   0.0294,
+   0.0084
+  ],
+  "C13.FIELD_LINES|short": [
+   0.3325,
+   0.102,
+   0.0254
+  ],
+  "C13.FIELD_LINES|case": [
+   0.378,
+   0.1323,
+   0.0378
+  ],
+  "C13.CURRENT_FIELD|short": [
+   0.2934,
+   0.089,
+   0.0254
+  ],
+  "C13.CURRENT_FIELD|case": [
+   0.378,
+   0.1323,
+   0.0378
+  ],
+  "C13.FORCE_MOTOR|short": [
+   0.1557,
+   0.0499,
+   0.0143
+  ],
+  "C13.FORCE_MOTOR|case": [
+   0.2121,
+   0.0742,
+   0.0212
+  ],
+  "C13.EMI_GENERATOR|short": [
+   0.0695,
+   0.0198,
+   0.0056
+  ],
+  "C13.EMI_GENERATOR|case": [
+   0.084,
+   0.0294,
+   0.0084
+  ],
+  "C13.DOMESTIC_CIRCUITS|short": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "C13.DOMESTIC_CIRCUITS|case": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|short": [
+   0.7613,
+   0.2071,
+   0.0592
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|case": [
+   0.6299,
+   0.2205,
+   0.063
+  ],
+  "C15.OZONE_WASTE|short": [
+   0.252,
+   0.0697,
+   0.0199
+  ],
+  "C15.OZONE_WASTE|case": [
+   0.2121,
+   0.0742,
+   0.0212
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|short",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7613,
+   "candidate_text": "What is a food chain ? Why is the flow of energy in an ecosystem unidirectional ? Explain briefly. What is a food chain ? Why is the flow of energy in an ecosystem unidirectional ? Explain briefly. OR (a) Why should National Parks be allowed to remain in their pristine form ? (b) Why is reuse of materials better than recycling ?",
+   "candidate_source": "2019_main_31-5-2_Q14",
+   "evidence_ids": [
+    "2019_main_31-5-2_Q14",
+    "2019_main_31-5-3_Q06",
+    "2019_main_31-5-1_Q09",
+    "2019_main_31-1-2_Q14",
+    "2019_main_31-1-3_Q06"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "C12.CURRENT_PD|case",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.7559,
+   "candidate_text": "A , B drawing: Meter readings for A and B (I) (V) (ii) 2.5 V , The rest position of the needles in a milliammeter and voltmeter, not in use, are as shown in Figure A. When a student uses these instruments in his experiment, the readings of the needles are in the positions shown in Figure B. Determine the correct values of current and voltage the student should use in his calculations. drawing: Figure A milliammeter and voltmeter scale readings drawing: Figure B milliammeter and voltmeter scale readings Figure A Figure B OR In the experiment to study the dependence of current (I) on the potential difference (V) across a resistor, a student obtained a graph as shown. (i) What does the graph depict about the dependence of current on the potential difference ? (ii) Find the current that flows through the resistor when the potential difference across it is 2·5 V.",
+   "candidate_source": "2019_main_31-5-1_Q25",
+   "evidence_ids": [
+    "2019_main_31-5-1_Q25",
+    "2019_main_31-5-2_Q27",
+    "2019_main_31-5-3_Q23"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "C08.PLANT_SEXUAL|short",
+   "topic_id": "C08.PLANT_SEXUAL",
+   "chapter_id": "C08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7329,
+   "candidate_text": ": 2 , , Draw labelled diagram to show the following parts in an embryo of a pea seed : Cotyledon, Plumule, Radical OR A student observed a permanent slide showing asexual reproduction in Hydra. Draw labelled diagram in proper sequence of the observations that must have been made by the student. Name the process of reproduction also.",
+   "candidate_source": "2019_main_31-5-2_Q22",
+   "evidence_ids": [
+    "2019_main_31-5-2_Q22",
+    "2019_main_31-5-3_Q24",
+    "2019_comptt_31-1-3_Q23",
+    "2019_main_31-5-1_Q27",
+    "2019_comptt_31-1-2_Q27"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "C12.CURRENT_PD|short",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7046,
+   "candidate_text": ": 2 drawing: mA meter scale drawing: V meter scale The current flowing through a resistor connected in a circuit and the potential difference developed across its ends are as shown in the diagram by milliammeter and voltmeter readings respectively : (a) What are the least counts of these meters ? (b) What is the resistance of the resistor ? drawing: mA meter scale drawing: V meter scale",
+   "candidate_source": "2019_main_31-2-2_Q24",
+   "evidence_ids": [
+    "2019_main_31-2-2_Q24",
+    "2019_main_31-3-2_Q22",
+    "2019_main_31-2-3_Q22",
+    "2019_main_31-2-1_Q27",
+    "2019_main_31-3-3_Q24"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "C05.MODERN_PERIODIC|short",
+   "topic_id": "C05.MODERN_PERIODIC",
+   "chapter_id": "C05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6973,
+   "candidate_text": ": (a) ( ) (b) ( ) (c) ( ) Compare the following elements as per the characteristics given in the brackets : (a) Lithium and Nitrogen (Atomic radii) (b) Potassium and Chlorine (Electronegativity) (c) Magnesium and Calcium (Valency) Give reason for your answer in each case.",
+   "candidate_source": "2019_comptt_31-1-1_Q08",
+   "evidence_ids": [
+    "2019_comptt_31-1-1_Q08",
+    "2019_comptt_31-1-2_Q07",
+    "2019_comptt_31-1-3_Q13",
+    "2019_main_31-1-1_Q08",
+    "2019_main_31-1-2_Q07"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "C08.PLANT_SEXUAL|case",
+   "topic_id": "C08.PLANT_SEXUAL",
+   "chapter_id": "C08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.6299,
+   "candidate_text": ": , , Draw labelled diagram to show the following parts in an embryo of a pea seed : Cotyledon, Plumule, Radical OR A student observed a permanent slide showing asexual reproduction in Hydra. Draw labelled diagram in proper sequence of the observations that must have been made by the student. Name the process of reproduction also.",
+   "candidate_source": "2019_main_31-5-1_Q27",
+   "evidence_ids": [
+    "2019_main_31-5-3_Q24",
+    "2019_main_31-5-2_Q22",
+    "2019_main_31-5-1_Q27",
+    "2019_comptt_31-1-3_Q23",
+    "2019_comptt_31-1-1_Q24"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "C08.ASEXUAL|short",
+   "topic_id": "C08.ASEXUAL",
+   "chapter_id": "C08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5427,
+   "candidate_text": "( ) Name the process by which an amoeba reproduces. Draw the various stages of its reproduction in a proper sequence. OR A student is viewing under a microscope a permanent slide showing various stages of asexual reproduction by budding in yeast. Draw diagrams of what he observes. (in proper sequence)",
+   "candidate_source": "2018_main_31-1_Q25",
+   "evidence_ids": [
+    "2018_main_31-1_Q25",
+    "2018_main_31-2_Q22",
+    "2018_main_31-3_Q26",
+    "2019_main_31-2-3_Q15",
+    "2019_main_31-4-2_Q24"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "C12.SERIES_PARALLEL|short",
+   "topic_id": "C12.SERIES_PARALLEL",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4522,
+   "candidate_text": ", 9 Ω , (i) 13.5 Ω, (ii) 6 Ω ? 3 (a) Show how would you join three resistors, each of resistance 9 Ω so that the equivalent resistance of the combination is (i) 13.5 Ω, (ii) 6 Ω ? OR (a) Write Joule’s law of heating. (b) Two lamps, one rated 100 W; 220 V, and the other 60 W; 220 V, are connected in parallel to electric mains supply. Find the current drawn by two bulbs from the line, if the supply voltage is 220 V.",
+   "candidate_source": "2018_main_31-1_Q12",
+   "evidence_ids": [
+    "2018_main_31-1_Q12",
+    "2018_main_31-3_Q06",
+    "2018_main_31-2_Q08",
+    "2019_comptt_31-1-3_Q07"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "C09.MENDEL_INHERITANCE|short",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4131,
+   "candidate_text": ": (a) - (b) F1 F2 ( ) Explain the following : (a) Speciation (b) Natural Selection OR Mendel, in one of his experiments with pea plants, crossed a variety of pea plant having round seeds with one having wrinkled seeds. State Mendel’s observations giving reasons of F1 and F2 progeny of this cross. Also, list any two contrasting characters, other than round seeds of pea plants that Mendel used in his experiments.",
+   "candidate_source": "2019_main_31-3-2_Q09",
+   "evidence_ids": [
+    "2019_main_31-3-2_Q09",
+    "2019_main_31-3-1_Q12",
+    "2019_main_31-3-3_Q13",
+    "2019_main_31-1-3_Q12",
+    "2019_main_31-1-1_Q12"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "C04.ETHANOL_ETHANOIC|short",
+   "topic_id": "C04.ETHANOL_ETHANOIC",
+   "chapter_id": "C04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3773,
+   "candidate_text": ": (ii) (iii) CO2 ? How is the presence of an acid tested with a strip of red litmus paper ? OR A student is performing an experiment to study the properties of acetic acid. Answer the following questions : (i) Name the substance he must add to acetic acid to produce carbon dioxide. (ii) Give the relevant chemical equation for the reaction. (iii) How would he test CO2 gas in the laboratory ?",
+   "candidate_source": "2019_main_31-5-2_Q24",
+   "evidence_ids": [
+    "2019_main_31-5-2_Q24",
+    "2019_main_31-5-3_Q27",
+    "2019_main_31-5-1_Q23",
+    "2018_main_31-1_Q03",
+    "2018_main_31-2_Q05"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "C13.FIELD_LINES|short",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3325,
+   "candidate_text": "Draw magnetic field lines around a bar magnet.",
+   "candidate_source": "2019_main_31-4-1_Q04",
+   "evidence_ids": [
+    "2019_main_31-4-1_Q04",
+    "2019_main_31-5-3_Q15",
+    "2019_main_31-4-2_Q12",
+    "2019_main_31-5-2_Q04",
+    "2019_main_31-5-1_Q04"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "C04.NOMENCLATURE_SERIES|short",
+   "topic_id": "C04.NOMENCLATURE_SERIES",
+   "chapter_id": "C04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3194,
+   "candidate_text": "What is a homologous series of carbon compounds ? Give an example and list its three characteristics.",
+   "candidate_source": "2019_main_31-2-1_Q09",
+   "evidence_ids": [
+    "2019_main_31-2-1_Q09",
+    "2019_main_31-2-3_Q12",
+    "2019_main_31-4-2_Q05",
+    "2019_main_31-2-2_Q14"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "C13.CURRENT_FIELD|short",
+   "topic_id": "C13.CURRENT_FIELD",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2934,
+   "candidate_text": "- , 3 Draw the pattern of the field lines of the magnetic field around a current carrying straight conductor passing through and held perpendicular to a horizontal cardboard. State right-hand thumb rule and explain how this rule is useful to determine the direction of the magnetic field in the above case, if the direction of current in the conductor is vertically downwards.",
+   "candidate_source": "2019_main_31-5-2_Q07",
+   "evidence_ids": [
+    "2019_main_31-5-2_Q07",
+    "2019_main_31-4-3_Q08",
+    "2019_main_31-4-2_Q04"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "C09.EVOLUTION|short",
+   "topic_id": "C09.EVOLUTION",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2673,
+   "candidate_text": "Define genetics. Why is decrease in the number of surviving tigers a cause of concern from the point of view of genetics ? Explain briefly. 3",
+   "candidate_source": "2019_main_31-5-1_Q06",
+   "evidence_ids": [
+    "2019_main_31-5-1_Q06",
+    "2019_main_31-5-3_Q10",
+    "2019_main_31-4-3_Q15",
+    "2019_main_31-4-1_Q06",
+    "2019_main_31-4-2_Q06"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "C15.OZONE_WASTE|short",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.252,
+   "candidate_text": "(a) (c) Students in a school listened to the news read in the morning assembly that the mountain of garbage in Delhi, suddenly exploded and various vehicles got buried under it. Several people were also injured and there was traffic jam all around. In the brain storming session the teacher also discussed this issue and asked the students to find out a solution to the problem of garbage. Finally they arrived at two main points – one is self management of the garbage we produce and the second is to generate less garbage at individual level. (a) Suggest two measures to manage the garbage we produce. (b) As an individual, what can we do to generate the least garbage ? Give two points. (c) List two values the teacher instilled in his students in this episode.",
+   "candidate_source": "2018_main_31-1_Q14",
+   "evidence_ids": [
+    "2018_main_31-1_Q14",
+    "2018_main_31-2_Q14",
+    "2018_main_31-3_Q12",
+    "2019_main_31-2-1_Q15",
+    "2019_main_31-2-2_Q11"
+   ]
+  }
+ ],
+ "record_sha256": "9e6a52c5f9d30fd14847ebe1f591466bffbbb9c5e797172d6652fbd23a535fe3"
+}

@@ -1,0 +1,538 @@
+{
+ "target_exam": "CBSE sci10 2022 (main)",
+ "method": "B0_random_seed0",
+ "forecast_timestamp": "2026-11-30T01:54:37",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "44a7ddd2d8aea595",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 15,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1136,
+ "family_probabilities": {
+  "C04.BONDING_ALLOTROPES|short": [
+   0.3185,
+   0.1349,
+   0.0205
+  ],
+  "C04.BONDING_ALLOTROPES|case": [
+   0.4564,
+   0.4066,
+   0.0083
+  ],
+  "C04.NOMENCLATURE_SERIES|short": [
+   0.3647,
+   0.3033,
+   0.2718
+  ],
+  "C04.NOMENCLATURE_SERIES|case": [
+   0.4675,
+   0.4079,
+   0.0014
+  ],
+  "C04.CHEM_PROPERTIES|short": [
+   0.4287,
+   0.3648,
+   0.0168
+  ],
+  "C04.CHEM_PROPERTIES|case": [
+   0.4316,
+   0.2707,
+   0.0878
+  ],
+  "C04.ETHANOL_ETHANOIC|short": [
+   0.2113,
+   0.1499,
+   0.0142
+  ],
+  "C04.ETHANOL_ETHANOIC|case": [
+   0.3353,
+   0.3236,
+   0.0621
+  ],
+  "C04.SOAPS|short": [
+   0.4986,
+   0.3077,
+   0.1918
+  ],
+  "C04.SOAPS|case": [
+   0.4904,
+   0.3428,
+   0.3252
+  ],
+  "C05.EARLY_CLASSIFICATION|short": [
+   0.3442,
+   0.1945,
+   0.0675
+  ],
+  "C05.EARLY_CLASSIFICATION|case": [
+   0.3607,
+   0.2627,
+   0.1551
+  ],
+  "C05.MODERN_PERIODIC|short": [
+   0.467,
+   0.4447,
+   0.2429
+  ],
+  "C05.MODERN_PERIODIC|case": [
+   0.2858,
+   0.1789,
+   0.1609
+  ],
+  "C08.ASEXUAL|short": [
+   0.2972,
+   0.1958,
+   0.169
+  ],
+  "C08.ASEXUAL|case": [
+   0.4451,
+   0.3116,
+   0.1136
+  ],
+  "C08.DNA_VARIATION|short": [
+   0.4163,
+   0.3935,
+   0.042
+  ],
+  "C08.DNA_VARIATION|case": [
+   0.4382,
+   0.1197,
+   0.0293
+  ],
+  "C08.PLANT_SEXUAL|short": [
+   0.2252,
+   0.1681,
+   0.0751
+  ],
+  "C08.PLANT_SEXUAL|case": [
+   0.3982,
+   0.1153,
+   0.026
+  ],
+  "C08.HUMAN_REPRODUCTION|short": [
+   0.2023,
+   0.0993,
+   0.0454
+  ],
+  "C08.HUMAN_REPRODUCTION|case": [
+   0.336,
+   0.2902,
+   0.1493
+  ],
+  "C08.REPRODUCTIVE_HEALTH|short": [
+   0.4711,
+   0.1826,
+   0.0998
+  ],
+  "C08.REPRODUCTIVE_HEALTH|case": [
+   0.4636,
+   0.3146,
+   0.0527
+  ],
+  "C09.MENDEL_INHERITANCE|short": [
+   0.4773,
+   0.2499,
+   0.2202
+  ],
+  "C09.MENDEL_INHERITANCE|case": [
+   0.4975,
+   0.3101,
+   0.2126
+  ],
+  "C09.SEX_DETERMINATION|short": [
+   0.4745,
+   0.3789,
+   0.23
+  ],
+  "C09.SEX_DETERMINATION|case": [
+   0.3929,
+   0.2647,
+   0.2487
+  ],
+  "C09.EVOLUTION|short": [
+   0.3672,
+   0.3556,
+   0.2073
+  ],
+  "C09.EVOLUTION|case": [
+   0.466,
+   0.3645,
+   0.0575
+  ],
+  "C12.CURRENT_PD|short": [
+   0.484,
+   0.4637,
+   0.0074
+  ],
+  "C12.CURRENT_PD|case": [
+   0.4906,
+   0.4786,
+   0.4318
+  ],
+  "C12.OHMS_RESISTIVITY|short": [
+   0.4863,
+   0.445,
+   0.0744
+  ],
+  "C12.OHMS_RESISTIVITY|case": [
+   0.4112,
+   0.24,
+   0.1162
+  ],
+  "C12.SERIES_PARALLEL|short": [
+   0.4618,
+   0.4009,
+   0.1331
+  ],
+  "C12.SERIES_PARALLEL|case": [
+   0.4655,
+   0.2695,
+   0.2214
+  ],
+  "C12.HEATING_POWER|short": [
+   0.366,
+   0.3072,
+   0.0203
+  ],
+  "C12.HEATING_POWER|case": [
+   0.3596,
+   0.0142,
+   0.008
+  ],
+  "C13.FIELD_LINES|short": [
+   0.4646,
+   0.379,
+   0.2564
+  ],
+  "C13.FIELD_LINES|case": [
+   0.4207,
+   0.0333,
+   0.033
+  ],
+  "C13.CURRENT_FIELD|short": [
+   0.483,
+   0.2151,
+   0.1722
+  ],
+  "C13.CURRENT_FIELD|case": [
+   0.2811,
+   0.1294,
+   0.1208
+  ],
+  "C13.FORCE_MOTOR|short": [
+   0.4441,
+   0.1129,
+   0.0623
+  ],
+  "C13.FORCE_MOTOR|case": [
+   0.2931,
+   0.277,
+   0.1442
+  ],
+  "C13.EMI_GENERATOR|short": [
+   0.4049,
+   0.2802,
+   0.1442
+  ],
+  "C13.EMI_GENERATOR|case": [
+   0.4091,
+   0.3133,
+   0.2064
+  ],
+  "C13.DOMESTIC_CIRCUITS|short": [
+   0.4795,
+   0.2763,
+   0.1847
+  ],
+  "C13.DOMESTIC_CIRCUITS|case": [
+   0.4241,
+   0.297,
+   0.0727
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|short": [
+   0.455,
+   0.2033,
+   0.0215
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|case": [
+   0.4149,
+   0.4114,
+   0.2077
+  ],
+  "C15.OZONE_WASTE|short": [
+   0.1825,
+   0.0393,
+   0.005
+  ],
+  "C15.OZONE_WASTE|case": [
+   0.3513,
+   0.3263,
+   0.1369
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "C04.SOAPS|short",
+   "topic_id": "C04.SOAPS",
+   "chapter_id": "C04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4986,
+   "candidate_text": "(a) How is a soap different from a detergent in composition ? (b) Design an activity to show that a detergent works well with all types of water while a soap does not. 3",
+   "candidate_source": "2020_main_31-4-3_Q17",
+   "evidence_ids": [
+    "2020_main_31-4-3_Q17"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "C09.MENDEL_INHERITANCE|case",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4975,
+   "candidate_text": "(a) Why did Mendel carry out an experiment to study inheritance of two traits in garden-pea ? (b) What were his findings with respect to inheritance of traits in F1 and F2 generation ? (c) State the ratio obtained in the F2 generation in the above mentioned experiment. 3",
+   "candidate_source": "2020_main_31-2-2_Q21",
+   "evidence_ids": [
+    "2020_main_31-2-2_Q21",
+    "2020_main_31-5-1_Q20",
+    "2020_main_31-5-3_Q21",
+    "2019_main_31-3-3_Q13",
+    "2019_main_31-3-2_Q09"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "C12.CURRENT_PD|case",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4906,
+   "candidate_text": "A , B drawing: Meter readings for A and B (I) (V) (ii) 2.5 V , The rest position of the needles in a milliammeter and voltmeter, not in use, are as shown in Figure A. When a student uses these instruments in his experiment, the readings of the needles are in the positions shown in Figure B. Determine the correct values of current and voltage the student should use in his calculations. drawing: Figure A milliammeter and voltmeter scale readings drawing: Figure B milliammeter and voltmeter scale readings Figure A Figure B OR In the experiment to study the dependence of current (I) on the potential difference (V) across a resistor, a student obtained a graph as shown. (i) What does the graph depict about the dependence of current on the potential difference ? (ii) Find the current that flows through the resistor when the potential difference across it is 2·5 V.",
+   "candidate_source": "2019_main_31-5-1_Q25",
+   "evidence_ids": [
+    "2019_main_31-5-1_Q25",
+    "2019_main_31-5-2_Q27",
+    "2019_main_31-5-3_Q23"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "C04.SOAPS|case",
+   "topic_id": "C04.SOAPS",
+   "chapter_id": "C04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4904,
+   "candidate_text": "(a) , , (b) (a) Distinguish between esterification and saponification reactions with the help of chemical equations for each. (b) With a labelled diagram describe in brief an activity to show the formation of an ester. OR What is the difference between soaps and detergents ? State in brief the cleansing action of soaps in removing an oily spot from a fabric. Why are soaps not very effective when a fabric is washed in hard water ? How is this problem resolved ?",
+   "candidate_source": "2019_main_31-4-1_Q16",
+   "evidence_ids": [
+    "2019_main_31-4-1_Q16",
+    "2019_main_31-4-3_Q18",
+    "2019_main_31-4-2_Q19",
+    "2020_main_31-4-3_Q17",
+    "2020_main_31-3-1_Q26"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "C12.OHMS_RESISTIVITY|short",
+   "topic_id": "C12.OHMS_RESISTIVITY",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4863,
+   "candidate_text": "(a) , , , (a) List the factors on which the resistance of a conductor in the shape of a wire depends. (b) Why are metals good conductors of electricity whereas glass is a bad conductor of electricity ? Give reason. (c) Why are alloys commonly used in electrical heating devices ? Give reason.",
+   "candidate_source": "2018_main_31-1_Q13",
+   "evidence_ids": [
+    "2018_main_31-1_Q13",
+    "2018_main_31-2_Q15",
+    "2018_main_31-3_Q10",
+    "2019_comptt_31-1-1_Q12",
+    "2019_comptt_31-1-3_Q08"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "C12.CURRENT_PD|short",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.484,
+   "candidate_text": ": 2 drawing: mA meter scale drawing: V meter scale The current flowing through a resistor connected in a circuit and the potential difference developed across its ends are as shown in the diagram by milliammeter and voltmeter readings respectively : (a) What are the least counts of these meters ? (b) What is the resistance of the resistor ? drawing: mA meter scale drawing: V meter scale",
+   "candidate_source": "2019_main_31-2-2_Q24",
+   "evidence_ids": [
+    "2019_main_31-2-2_Q24",
+    "2019_main_31-3-2_Q22",
+    "2019_main_31-2-1_Q27",
+    "2019_main_31-2-3_Q22",
+    "2019_main_31-3-3_Q24"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "C13.CURRENT_FIELD|short",
+   "topic_id": "C13.CURRENT_FIELD",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.483,
+   "candidate_text": "Give reasons for the following : (i) There is either a convergence or a divergence of magnetic field lines near the ends of a current carrying straight solenoid. (ii) The current carrying solenoid when suspended freely rests along a particular direction. (iii) The burnt out fuse should be replaced by another fuse of identical rating. 3",
+   "candidate_source": "2020_main_31-3-3_Q24",
+   "evidence_ids": [
+    "2020_main_31-3-3_Q24",
+    "2020_main_31-3-1_Q23",
+    "2020_main_31-3-2_Q24",
+    "2019_main_31-4-2_Q04",
+    "2020_comptt_31-C-3_Q24"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "C13.DOMESTIC_CIRCUITS|short",
+   "topic_id": "C13.DOMESTIC_CIRCUITS",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4795,
+   "candidate_text": "(a) State with reasons the mode of connecting all electrical appliances in common domestic electric circuits. (b) Which two separate circuits are often used in domestic electric circuits and why ? (c) When does an electric short circuit occur ? How can it be prevented ? 5",
+   "candidate_source": "2020_main_31-4-2_Q30",
+   "evidence_ids": [
+    "2020_main_31-4-2_Q30",
+    "2020_sqp_Q14"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "C12.CURRENT_PD|case",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "case",
+   "instance": 2,
+   "prob": 0.4786,
+   "candidate_text": "A , B drawing: Meter scale A drawing: Meter scale B (I) (V) (ii) 2.5 V , The rest position of the needles in a milliammeter and voltmeter, not in use, are as shown in Figure A. When a student uses these instruments in his experiment, the readings of the needles are in the positions shown in Figure B. Determine the correct values of current and voltage the student should use in his calculations. drawing: Figure A milliammeter and voltmeter scale drawing: Figure B milliammeter and voltmeter scale Figure A Figure B OR In the experiment to study the dependence of current (I) on the potential difference (V) across a resistor, a student obtained a graph as shown. (i) What does the graph depict about the dependence of current on the potential difference ? (ii) Find the current that flows through the resistor when the potential difference across it is 2·5 V.",
+   "candidate_source": "2019_main_31-5-2_Q27",
+   "evidence_ids": [
+    "2019_main_31-5-1_Q25",
+    "2019_main_31-5-2_Q27",
+    "2019_main_31-5-3_Q23"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "C09.MENDEL_INHERITANCE|short",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4773,
+   "candidate_text": ": 3 (a) - (b) F1 F2 ( ) 3 Explain the following : (a) Speciation (b) Natural Selection OR Mendel, in one of his experiments with pea plants, crossed a variety of pea plant having round seeds with one having wrinkled seeds. State Mendel’s observations giving reasons of F1 and F2 progeny of this cross. Also, list any two contrasting characters, other than round seeds of pea plants that Mendel used in his experiments.",
+   "candidate_source": "2019_main_31-3-3_Q13",
+   "evidence_ids": [
+    "2019_main_31-3-3_Q13",
+    "2020_main_31-5-1_Q20",
+    "2020_main_31-5-3_Q21",
+    "2019_main_31-3-2_Q09",
+    "2019_main_31-3-1_Q12"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "C09.SEX_DETERMINATION|short",
+   "topic_id": "C09.SEX_DETERMINATION",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4745,
+   "candidate_text": "What are chromosomes ? Explain how in sexually reproducing organisms the number of chromosomes in the progeny is maintained. 3",
+   "candidate_source": "2020_main_31-2-1_Q21",
+   "evidence_ids": [
+    "2020_main_31-2-1_Q21",
+    "2020_main_31-2-3_Q20"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "C08.REPRODUCTIVE_HEALTH|short",
+   "topic_id": "C08.REPRODUCTIVE_HEALTH",
+   "chapter_id": "C08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4711,
+   "candidate_text": "What are sexually transmitted diseases? Name one sexually transmitted disease each, caused by a virus and a bacterium. List two benefits of using mechanical barriers during the sexual act. 3 OR Name the type of asexual reproduction in which two individuals are formed from a single parent and the parental identity is lost. Draw the initial and final stages of this type of reproduction. Write the event with which this process starts and draw its labelled diagram. 3",
+   "candidate_source": "2020_comptt_31-C-2_Q21",
+   "evidence_ids": [
+    "2020_comptt_31-C-2_Q21"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "C04.NOMENCLATURE_SERIES|case",
+   "topic_id": "C04.NOMENCLATURE_SERIES",
+   "chapter_id": "C04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4675,
+   "candidate_text": "What is a homologous series of carbon compounds ? Give an example and list its three characteristics.",
+   "candidate_source": "2019_main_31-2-1_Q09",
+   "evidence_ids": [
+    "2019_main_31-2-1_Q09",
+    "2019_main_31-2-3_Q12",
+    "2020_main_31-2-3_Q26",
+    "2020_main_31-2-1_Q26",
+    "2020_main_31-3-1_Q13"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "C05.MODERN_PERIODIC|short",
+   "topic_id": "C05.MODERN_PERIODIC",
+   "chapter_id": "C05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.467,
+   "candidate_text": "Answer question numbers 3(a) – 3(d) on the basis of your understanding of the following paragraph and the related studied concepts : Matter around us is found in the form of elements, compounds and mixtures. The elements contain atoms of only one type. Around the year 1800, only 30 elements showing different properties were known. Scientists of that age discovered a pattern in their properties and based on that pattern, several attempts were made to classify elements. The earliest attempt was to classify the elements as metals and non-metals. The latest is the ‘Modern Periodic Table’. This table consists of 7 periods and 18 groups. Each element of a group in the periodic table has the identical outer shell electronic configuration. In other words, the groups in the periodic table signify an identical outer shell electronic configuration. As we go down the group in the periodic table, the number of shells increases. (A) (B) (C) (D) (A) (B) (C) (D)",
+   "candidate_source": "2020_comptt_31-C-3_Q03",
+   "evidence_ids": [
+    "2020_comptt_31-C-3_Q03",
+    "2020_comptt_31-C-1_Q03",
+    "2020_main_31-2-3_Q15",
+    "2020_main_31-2-1_Q17",
+    "2020_comptt_31-C-2_Q03"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "C09.EVOLUTION|case",
+   "topic_id": "C09.EVOLUTION",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.466,
+   "candidate_text": "(ii) ( ) (iii) (b) (a) How do the following provide evidences in favour of evolution in organisms ? Explain with an example for each. (i) Homologous organs (ii) Analogous organs (iii) Fossils (b) Explain two methods to determine the age of fossils.",
+   "candidate_source": "2019_main_31-5-1_Q21",
+   "evidence_ids": [
+    "2019_main_31-5-1_Q21",
+    "2019_main_31-5-2_Q20",
+    "2020_main_31-2-1_Q20",
+    "2020_main_31-2-3_Q21",
+    "2020_comptt_31-C-1_Q27"
+   ]
+  }
+ ],
+ "record_sha256": "13933182db71a11980c432fa63e3c0254a847ec3bf79c0d981ad9c470a2646c1"
+}

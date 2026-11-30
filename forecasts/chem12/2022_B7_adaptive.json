@@ -1,0 +1,362 @@
+{
+ "target_exam": "CBSE chem12 2022 (main)",
+ "method": "B7_adaptive",
+ "forecast_timestamp": "2026-11-30T12:02:39",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "087a6603c05f5283",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.4,
+  "m": 1.0,
+  "K": 12,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": true,
+  "scoped": true
+ },
+ "n_history_questions": 1234,
+ "family_probabilities": {
+  "H03.CELLS_NERNST|short": [
+   0.3209,
+   0.067,
+   0.0191
+  ],
+  "H03.CELLS_NERNST|case": [
+   0.3264,
+   0.1142,
+   0.0326
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|short": [
+   0.5258,
+   0.1889,
+   0.0512
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|case": [
+   0.6324,
+   0.2213,
+   0.0632
+  ],
+  "H04.RATE_LAW_ORDER|short": [
+   0.7873,
+   0.371,
+   0.0646
+  ],
+  "H04.RATE_LAW_ORDER|case": [
+   0.5651,
+   0.1978,
+   0.0565
+  ],
+  "H04.ARRHENIUS|short": [
+   0.1696,
+   0.0468,
+   0.0124
+  ],
+  "H04.ARRHENIUS|case": [
+   0.1386,
+   0.0485,
+   0.0139
+  ],
+  "H05.SURFACE|short": [
+   0.7509,
+   0.2417,
+   0.0449
+  ],
+  "H05.SURFACE|case": [
+   0.6805,
+   0.2382,
+   0.0681
+  ],
+  "H08.D_BLOCK|short": [
+   0.6848,
+   0.289,
+   0.1095
+  ],
+  "H08.D_BLOCK|case": [
+   0.6159,
+   0.2156,
+   0.0616
+  ],
+  "H08.F_BLOCK|short": [
+   0.2326,
+   0.0676,
+   0.0193
+  ],
+  "H08.F_BLOCK|case": [
+   0.2656,
+   0.093,
+   0.0266
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|short": [
+   0.767,
+   0.2713,
+   0.0581
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|case": [
+   0.5516,
+   0.1931,
+   0.0552
+  ],
+  "H09.COORD_BONDING|short": [
+   0.3721,
+   0.1007,
+   0.0288
+  ],
+  "H09.COORD_BONDING|case": [
+   0.3389,
+   0.1186,
+   0.0339
+  ],
+  "H12.ALDEHYDES_KETONES|short": [
+   0.4301,
+   0.1067,
+   0.0289
+  ],
+  "H12.ALDEHYDES_KETONES|case": [
+   0.6172,
+   0.216,
+   0.0617
+  ],
+  "H12.CARBOXYLIC_ACIDS|short": [
+   0.1334,
+   0.0307,
+   0.0088
+  ],
+  "H12.CARBOXYLIC_ACIDS|case": [
+   0.1877,
+   0.0657,
+   0.0188
+  ],
+  "H13.AMINES|short": [
+   0.8455,
+   0.2141,
+   0.0564
+  ],
+  "H13.AMINES|case": [
+   0.6159,
+   0.2156,
+   0.0616
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "H13.AMINES|short",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8455,
+   "candidate_text": "Account for the following : 1 3=3 (a) Aniline is a weaker base compared to ethanamine. (b) Aniline does not undergo Friedel-Crafts reaction. (c) Only aliphatic primary amines can be prepared by Gabriel Phthalimide synthesis.",
+   "candidate_source": "2020_main_56-2-3_Q32",
+   "evidence_ids": [
+    "2020_main_56-2-3_Q32",
+    "2020_main_56-2-1_Q29",
+    "2020_main_56-2-2_Q31",
+    "2019_main_56-4-1_Q22",
+    "2020_main_56-5-2_Q34"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "H04.RATE_LAW_ORDER|short",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7873,
+   "candidate_text": "A first order reaction is 40% complete in 80 minutes. Calculate the value of rate constant (k). In what time will the reaction be 90% completed ? .56/3/2",
+   "candidate_source": "2020_main_56-3-2_Q28",
+   "evidence_ids": [
+    "2020_main_56-3-2_Q28",
+    "2019_main_56-2-3_Q13",
+    "2019_main_56-2-1_Q13",
+    "2020_main_56-3-1_Q29",
+    "2020_main_56-3-3_Q31"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|short",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.767,
+   "candidate_text": "(a) (b) (c) 56/3 (a) Write the formula of the following coordination compound : Iron(III) hexacyanoferrate(II) (b) What type of isomerism is exhibited by the complex (c) Write the hybridisation and number of unpaired electrons in the",
+   "candidate_source": "2018_main_56-3_Q19",
+   "evidence_ids": [
+    "2018_main_56-3_Q19",
+    "2018_main_56-2_Q14",
+    "2018_main_56-1_Q22",
+    "2019_main_56-2-3_Q10",
+    "2019_main_56-2-2_Q10"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "H05.SURFACE|short",
+   "topic_id": "H05.SURFACE",
+   "chapter_id": "H05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7509,
+   "candidate_text": "Write two differences between physisorption and chemisorption. OR Define the following terms with a suitable example of each : Associated colloids (ii) O/W emulsion .56/3/3",
+   "candidate_source": "2020_main_56-3-3_Q22",
+   "evidence_ids": [
+    "2020_main_56-3-3_Q22",
+    "2020_main_56-3-2_Q24",
+    "2020_main_56-3-1_Q23",
+    "2020_main_56-1-2_Q33",
+    "2020_main_56-1-3_Q34"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "H08.D_BLOCK|short",
+   "topic_id": "H08.D_BLOCK",
+   "chapter_id": "H08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6848,
+   "candidate_text": "Write the balanced chemical equations involved in the preparation of KMnO4 from pyrolusite ore (MnO2). OR Write the balanced ionic equations showing the oxidising action of acidified dichromate (Cr2O",
+   "candidate_source": "2020_main_56-4-3_Q24",
+   "evidence_ids": [
+    "2020_main_56-4-3_Q24",
+    "2020_main_56-4-1_Q23",
+    "2020_main_56-4-2_Q21",
+    "2019_main_56-4-3_Q18",
+    "2019_main_56-4-1_Q18"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "H05.SURFACE|case",
+   "topic_id": "H05.SURFACE",
+   "chapter_id": "H05",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.6805,
+   "candidate_text": "(a) (b) (c) (a) Write the dispersed phase and dispersion medium of butter. (b) Why does physisorption decrease with increase in temperature ? 56/2/3 (c) A colloidal sol is prepared by the method given in the figure. What is the charge on AgI colloidal particles formed in the test tube ? How is this sol represented ?",
+   "candidate_source": "2019_main_56-2-3_Q14",
+   "evidence_ids": [
+    "2019_main_56-2-3_Q14",
+    "2020_main_56-3-1_Q23",
+    "2020_main_56-3-2_Q24",
+    "2020_main_56-3-3_Q22",
+    "2020_main_56-5-1_Q34"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|case",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.6324,
+   "candidate_text": "(a) The electrical resistance of a column of 0.05 M KOH solution of length 50 cm and area of cross-section 0.625 cm2 is 5 103 ohm. Calculate its resistivity, conductivity and molar conductivity. (b) Predict the products of electrolysis of an aqueous solution of CuCl2 with platinum electrodes. (Given : E o /Cu Cu2 = + 0.34 V, E /C C E o Pt / = 0.00 V, E 3 + 2 = 5 OR (a) Calculate e.m.f. of the following cell : Given : E o /Zn Zn /Ag Ag 3 + 2 = 5 (b) X and Y are two electrolytes. On dilution molar conductivity of ‘X’ increases 2.5 times while that Y increases 25 times. Which of the two is a weak electrolyte and why ?",
+   "candidate_source": "2020_main_56-4-2_Q36",
+   "evidence_ids": [
+    "2020_main_56-4-2_Q36",
+    "2020_main_56-4-1_Q35",
+    "2020_main_56-4-3_Q37",
+    "2019_main_56-2-3_Q26",
+    "2020_main_56-3-2_Q17"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "H12.ALDEHYDES_KETONES|case",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.6172,
+   "candidate_text": "(a) An organic compound (A) having molecular formula C4H8O gives orange red precipitate with 2, 4-DNP reagent. It does not reduce Tollens’ reagent but gives yellow precipitate of iodoform on heating with NaOH and I2. Compound (A) on reduction with NaBH4 gives compound (B) which undergoes dehydration reaction on heating with conc. H2SO4 to form compound (C). Compound (C) on Ozonolysis gives two molecules of ethanal. Identify (A), (B) and (C) and write their structures. Write the reactions of compound (A) with (i) NaOH/I2 and (ii) NaBH4. (b) Give reasons : Oxidation of propanal is easier than propanone. (ii) -hydrogen of aldehydes and ketones is acidic in nature. 3 + 2 = 5 OR (a) Draw structures of the following derivatives : Cyanohydrin of cyclobutanone (ii) Hemiacetal of ethanal (b) Write the major product(s) in the following : CH3–CH=CH–CH2–CN (i) DIBAL–H (ii) H3O+ (ii) CH3–CH2–OH CrO3 (c) How can you distinguish between propanal and propanone ? 2 + 2 + 1 = 5 .56/4/2.",
+   "candidate_source": "2020_main_56-4-2_Q37",
+   "evidence_ids": [
+    "2020_main_56-4-2_Q37",
+    "2020_main_56-4-3_Q35",
+    "2020_main_56-4-1_Q36",
+    "2019_main_56-3-2_Q27",
+    "2020_main_56-2-1_Q37"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "H08.D_BLOCK|case",
+   "topic_id": "H08.D_BLOCK",
+   "chapter_id": "H08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.6159,
+   "candidate_text": "(a) Give reasons : Transition metals and their compounds show catalytic activities. (ii) Separation of a mixture of Lanthanoid elements is difficult. (iii) Zn, Cd and Hg are soft and have low melting point. (b) Write the preparation of the following : (ii) K2MnO4 from MnO2 3 + 2 = 5 OR .56/5/2. (a) Ti3+ Sc3+ (ii) Cr2+ (b) (c) MnO 2 + 2 + 1 = 5",
+   "candidate_source": "2020_main_56-5-2_Q36",
+   "evidence_ids": [
+    "2020_main_56-5-2_Q36",
+    "2019_main_56-3-2_Q25",
+    "2019_main_56-2-2_Q16",
+    "2019_main_56-3-3_Q26",
+    "2019_main_56-3-1_Q27"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "H13.AMINES|case",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.6159,
+   "candidate_text": "(a) (ii) S>mBEoµOmoQ>rH$aU 56/1 (b) 3+2=5 AWdm (a) (b) (c) (a) Write the reactions involved in the following : Hofmann bromamide degradation reaction (ii) Diazotisation (iii) Gabriel phthalimide synthesis 56/1 (b) Give reasons : (CH3)2NH is more basic than (CH3)3N in an aqueous solution. (ii) Aromatic diazonium salts are more stable than aliphatic diazonium salts. OR (a) Write the structures of the main products of the following reactions : (b) Give a simple chemical test to distinguish between Aniline and N,N-dimethylaniline. (c) Arrange the following in the increasing order of their pKb values :",
+   "candidate_source": "2018_main_56-1_Q26",
+   "evidence_ids": [
+    "2020_main_56-2-3_Q32",
+    "2020_main_56-2-1_Q29",
+    "2020_main_56-2-2_Q31",
+    "2018_main_56-1_Q26",
+    "2018_main_56-3_Q24"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "H04.RATE_LAW_ORDER|case",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.5651,
+   "candidate_text": "(a) A first order reaction is 25% complete in 40 minutes. Calculate the value of rate constant. In what time will the reaction be 80% completed ? (b) Define order of reaction. Write the condition under which a bimolecular reaction follows first order kinetics. 3 + 2 = 5 OR (a) A first order reaction is 50% complete in 30 minutes at 300 K and in 10 minutes at 320 K. Calculate activation energy (Ea) for the reaction. (b) Write the two conditions for collisions to be effective collisions. (c) How order of reaction and molecularity differ towards a complex reaction ? 3 + 1 + 1 = 5 .56/5/1.",
+   "candidate_source": "2020_main_56-5-1_Q37",
+   "evidence_ids": [
+    "2020_main_56-5-1_Q37",
+    "2020_main_56-5-2_Q35",
+    "2020_main_56-5-3_Q36",
+    "2020_main_56-2-3_Q37",
+    "2020_main_56-2-2_Q36"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|case",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.5516,
+   "candidate_text": "(a) (b) (c) 56/2 (a) Write the formula of the following coordination compound : Iron(III) hexacyanoferrate(II) (b) What type of isomerism is exhibited by the complex (c) Write the hybridisation and number of unpaired electrons in the",
+   "candidate_source": "2018_main_56-2_Q14",
+   "evidence_ids": [
+    "2018_main_56-3_Q19",
+    "2018_main_56-2_Q14",
+    "2018_main_56-1_Q22",
+    "2019_main_56-3-1_Q01",
+    "2019_main_56-3-3_Q01"
+   ]
+  }
+ ],
+ "record_sha256": "1f72aac89238efcf4f2ffc753700d08666cd8f21aeb599bc0eaf78450e4e81c6"
+}

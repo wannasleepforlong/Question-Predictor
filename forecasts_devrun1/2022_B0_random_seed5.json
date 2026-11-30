@@ -1,0 +1,535 @@
+{
+ "target_exam": "CBSE Class X Science 2022 (main)",
+ "method": "B0_random_seed5",
+ "forecast_timestamp": "2026-11-30T00:15:12",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "921b5f62b957b8bc",
+ "code_version": "729d4b0ebcbd",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 15,
+  "frozen_hist_before": null,
+  "seed": 5
+ },
+ "n_history_questions": 1107,
+ "family_probabilities": {
+  "C04.BONDING_ALLOTROPES|short": [
+   0.404,
+   0.4025,
+   0.2577
+  ],
+  "C04.BONDING_ALLOTROPES|case": [
+   0.1917,
+   0.1429,
+   0.027
+  ],
+  "C04.NOMENCLATURE_SERIES|short": [
+   0.2042,
+   0.0244,
+   0.0226
+  ],
+  "C04.NOMENCLATURE_SERIES|case": [
+   0.4996,
+   0.3262,
+   0.1173
+  ],
+  "C04.CHEM_PROPERTIES|short": [
+   0.4871,
+   0.4488,
+   0.2175
+  ],
+  "C04.CHEM_PROPERTIES|case": [
+   0.4221,
+   0.2465,
+   0.1962
+  ],
+  "C04.ETHANOL_ETHANOIC|short": [
+   0.3383,
+   0.2778,
+   0.0304
+  ],
+  "C04.ETHANOL_ETHANOIC|case": [
+   0.4398,
+   0.1357,
+   0.0321
+  ],
+  "C04.SOAPS|short": [
+   0.435,
+   0.3396,
+   0.1137
+  ],
+  "C04.SOAPS|case": [
+   0.4477,
+   0.4361,
+   0.0093
+  ],
+  "C05.EARLY_CLASSIFICATION|short": [
+   0.3537,
+   0.2517,
+   0.0006
+  ],
+  "C05.EARLY_CLASSIFICATION|case": [
+   0.2183,
+   0.1625,
+   0.1016
+  ],
+  "C05.MODERN_PERIODIC|short": [
+   0.4031,
+   0.1582,
+   0.0745
+  ],
+  "C05.MODERN_PERIODIC|case": [
+   0.3995,
+   0.3493,
+   0.2243
+  ],
+  "C08.ASEXUAL|short": [
+   0.3999,
+   0.1599,
+   0.1178
+  ],
+  "C08.ASEXUAL|case": [
+   0.2535,
+   0.2532,
+   0.1181
+  ],
+  "C08.DNA_VARIATION|short": [
+   0.4666,
+   0.0429,
+   0.0073
+  ],
+  "C08.DNA_VARIATION|case": [
+   0.4755,
+   0.4225,
+   0.1839
+  ],
+  "C08.PLANT_SEXUAL|short": [
+   0.4682,
+   0.2781,
+   0.1997
+  ],
+  "C08.PLANT_SEXUAL|case": [
+   0.3707,
+   0.3372,
+   0.1201
+  ],
+  "C08.HUMAN_REPRODUCTION|short": [
+   0.3421,
+   0.2319,
+   0.1109
+  ],
+  "C08.HUMAN_REPRODUCTION|case": [
+   0.3461,
+   0.3205,
+   0.0535
+  ],
+  "C08.REPRODUCTIVE_HEALTH|short": [
+   0.3993,
+   0.3177,
+   0.1883
+  ],
+  "C08.REPRODUCTIVE_HEALTH|case": [
+   0.399,
+   0.1952,
+   0.097
+  ],
+  "C09.MENDEL_INHERITANCE|short": [
+   0.3566,
+   0.3063,
+   0.1902
+  ],
+  "C09.MENDEL_INHERITANCE|case": [
+   0.4958,
+   0.4705,
+   0.3618
+  ],
+  "C09.SEX_DETERMINATION|short": [
+   0.4044,
+   0.3564,
+   0.0764
+  ],
+  "C09.SEX_DETERMINATION|case": [
+   0.4238,
+   0.2766,
+   0.2006
+  ],
+  "C09.EVOLUTION|short": [
+   0.4793,
+   0.2397,
+   0.1586
+  ],
+  "C09.EVOLUTION|case": [
+   0.2101,
+   0.201,
+   0.0005
+  ],
+  "C12.CURRENT_PD|short": [
+   0.4675,
+   0.4618,
+   0.3157
+  ],
+  "C12.CURRENT_PD|case": [
+   0.4944,
+   0.1637,
+   0.0938
+  ],
+  "C12.OHMS_RESISTIVITY|short": [
+   0.4116,
+   0.2025,
+   0.0786
+  ],
+  "C12.OHMS_RESISTIVITY|case": [
+   0.429,
+   0.4144,
+   0.0367
+  ],
+  "C12.SERIES_PARALLEL|short": [
+   0.2636,
+   0.1291,
+   0.0699
+  ],
+  "C12.SERIES_PARALLEL|case": [
+   0.2766,
+   0.2459,
+   0.0531
+  ],
+  "C12.HEATING_POWER|short": [
+   0.4322,
+   0.2236,
+   0.1393
+  ],
+  "C12.HEATING_POWER|case": [
+   0.0976,
+   0.0286,
+   0.0014
+  ],
+  "C13.FIELD_LINES|short": [
+   0.4641,
+   0.4449,
+   0.1708
+  ],
+  "C13.FIELD_LINES|case": [
+   0.3335,
+   0.2403,
+   0.2274
+  ],
+  "C13.CURRENT_FIELD|short": [
+   0.4294,
+   0.3968,
+   0.1686
+  ],
+  "C13.CURRENT_FIELD|case": [
+   0.3687,
+   0.297,
+   0.1995
+  ],
+  "C13.FORCE_MOTOR|short": [
+   0.3487,
+   0.3454,
+   0.2507
+  ],
+  "C13.FORCE_MOTOR|case": [
+   0.0745,
+   0.0195,
+   0.0029
+  ],
+  "C13.EMI_GENERATOR|short": [
+   0.1068,
+   0.1016,
+   0.0245
+  ],
+  "C13.EMI_GENERATOR|case": [
+   0.443,
+   0.3005,
+   0.1086
+  ],
+  "C13.DOMESTIC_CIRCUITS|short": [
+   0.2084,
+   0.1832,
+   0.1748
+  ],
+  "C13.DOMESTIC_CIRCUITS|case": [
+   0.4705,
+   0.3926,
+   0.3402
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|short": [
+   0.3534,
+   0.1879,
+   0.1708
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|case": [
+   0.4355,
+   0.412,
+   0.1153
+  ],
+  "C15.OZONE_WASTE|short": [
+   0.3627,
+   0.2675,
+   0.2526
+  ],
+  "C15.OZONE_WASTE|case": [
+   0.2472,
+   0.1581,
+   0.0252
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "C04.NOMENCLATURE_SERIES|case",
+   "topic_id": "C04.NOMENCLATURE_SERIES",
+   "chapter_id": "C04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4996,
+   "candidate_text": "What is a homologous series of carbon compounds ? Give an example and list its three characteristics.",
+   "candidate_source": "2019_main_31-2-1_Q09",
+   "evidence_ids": [
+    "2019_main_31-2-1_Q09",
+    "2019_main_31-2-3_Q12",
+    "2020_main_31-3-3_Q01",
+    "2020_main_31-3-2_Q14",
+    "2020_main_31-3-1_Q13"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "C09.MENDEL_INHERITANCE|case",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4958,
+   "candidate_text": "(a) Why did Mendel carry out an experiment to study inheritance of two traits in garden-pea ? (b) What were his findings with respect to inheritance of traits in F1 and F2 generation ? (c) State the ratio obtained in the F2 generation in the above mentioned experiment.",
+   "candidate_source": "2020_main_31-2-2_Q21",
+   "evidence_ids": [
+    "2020_main_31-2-2_Q21",
+    "2020_main_31-5-1_Q20",
+    "2020_main_31-5-3_Q21",
+    "2019_main_31-1-3_Q12",
+    "2019_main_31-1-1_Q12"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "C12.CURRENT_PD|case",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4944,
+   "candidate_text": "AmaoI A AmaoI B AWdm (ii) The rest position of the needles in a milliammeter and voltmeter, not in use, are as shown in Figure A. When a student uses these instruments in his experiment, the readings of the needles are in the positions shown in Figure B. Determine the correct values of current and voltage the student should use in his calculations. Figure A Figure B OR In the experiment to study the dependence of current (I) on the potential difference (V) across a resistor, a student obtained a graph as shown. What does the graph depict about the dependence of current on the potential difference ? (ii) Find the current that flows through the resistor when the potential difference across it is 2·5 V.",
+   "candidate_source": "2019_main_31-5-1_Q25",
+   "evidence_ids": [
+    "2019_main_31-5-1_Q25",
+    "2019_main_31-5-2_Q27",
+    "2019_main_31-5-3_Q23"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "C04.CHEM_PROPERTIES|short",
+   "topic_id": "C04.CHEM_PROPERTIES",
+   "chapter_id": "C04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4871,
+   "candidate_text": "3 mL of ethanol is taken in a test tube and warmed gently in a water bath. A 5% solution of alkaline potassium permanganate is added first drop by drop to this solution, then in excess. (i) How is 5% solution of KMnO4 prepared? (ii) State the role of alkaline potassium permanganate in this reaction. What happens on adding it in excess? (iii) Write chemical equation of this reaction. 3",
+   "candidate_source": "2020_main_31-1-1_Q17",
+   "evidence_ids": [
+    "2020_main_31-1-1_Q17",
+    "2020_main_31-1-2_Q21",
+    "2019_main_31-4-1_Q05"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "C09.EVOLUTION|short",
+   "topic_id": "C09.EVOLUTION",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4793,
+   "candidate_text": "Explain giving an example how the following provide evidences in favour of evolution in organisms. Homologous organs (ii) Fossils",
+   "candidate_source": "2020_main_31-2-3_Q21",
+   "evidence_ids": [
+    "2020_main_31-2-3_Q21",
+    "2020_main_31-2-1_Q20",
+    "2020_main_31-4-2_Q17",
+    "2020_main_31-4-1_Q20",
+    "2020_main_31-2-2_Q20"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "C08.DNA_VARIATION|case",
+   "topic_id": "C08.DNA_VARIATION",
+   "chapter_id": "C08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4755,
+   "candidate_text": "What is sexual reproduction ? Explain how this mode of reproduction gives rise to more viable variations than asexual reproduction. How does this affect the evolution ?",
+   "candidate_source": "2019_main_31-2-3_Q20",
+   "evidence_ids": [
+    "2019_main_31-2-3_Q20",
+    "2019_main_31-5-2_Q13"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "C09.MENDEL_INHERITANCE|case",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 2,
+   "prob": 0.4705,
+   "candidate_text": "(a) Why is the F1 progeny always of tall plants when a tall pea plant is crossed with a short pea plant ? (b) How is F2 progeny obtained by self-pollination of F1 progeny different from F1 progeny ? Give reason for this observation. (c) State a conclusion that can be drawn on the basis of this observation.",
+   "candidate_source": "2020_main_31-5-1_Q20",
+   "evidence_ids": [
+    "2020_main_31-2-2_Q21",
+    "2020_main_31-5-1_Q20",
+    "2020_main_31-5-3_Q21",
+    "2019_main_31-1-3_Q12",
+    "2019_main_31-1-1_Q12"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "C13.DOMESTIC_CIRCUITS|case",
+   "topic_id": "C13.DOMESTIC_CIRCUITS",
+   "chapter_id": "C13",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4705,
+   "candidate_text": "(a) State with reasons the mode of connecting all electrical appliances in common domestic electric circuits. (b) Which two separate circuits are often used in domestic electric circuits and why ? (c) When does an electric short circuit occur ? How can it be prevented ?",
+   "candidate_source": "2020_main_31-4-2_Q30",
+   "evidence_ids": [
+    "2020_main_31-4-2_Q30"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "C08.PLANT_SEXUAL|short",
+   "topic_id": "C08.PLANT_SEXUAL",
+   "chapter_id": "C08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4682,
+   "candidate_text": "AWdm Draw labelled diagram to show the following parts in an embryo of a pea seed : Cotyledon, Plumule, Radical OR A student observed a permanent slide showing asexual reproduction in Hydra. Draw labelled diagram in proper sequence of the observations that must have been made by the student. Name the process of reproduction also.",
+   "candidate_source": "2019_main_31-5-2_Q22",
+   "evidence_ids": [
+    "2019_main_31-5-2_Q22",
+    "2019_main_31-5-3_Q24",
+    "2019_main_31-5-1_Q27",
+    "2019_comptt_31-1-1_Q24",
+    "2019_comptt_31-1-3_Q23"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "C12.CURRENT_PD|short",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4675,
+   "candidate_text": "(a) (b) The current flowing through a resistor connected in a circuit and the potential difference developed across its ends are as shown in the diagram by milliammeter and voltmeter readings respectively : (a) What are the least counts of these meters ? (b) What is the resistance of the resistor ?",
+   "candidate_source": "2019_main_31-2-1_Q27",
+   "evidence_ids": [
+    "2019_main_31-2-1_Q27",
+    "2019_main_31-2-3_Q22",
+    "2019_main_31-2-2_Q24",
+    "2019_main_31-3-1_Q27",
+    "2019_main_31-3-3_Q24"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "C08.DNA_VARIATION|short",
+   "topic_id": "C08.DNA_VARIATION",
+   "chapter_id": "C08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4666,
+   "candidate_text": "How does the creation of variations in a species promote survival ? Explain with the help of an example.",
+   "candidate_source": "2019_main_31-5-2_Q13",
+   "evidence_ids": [
+    "2019_main_31-5-2_Q13"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "C13.FIELD_LINES|short",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4641,
+   "candidate_text": "(a) A coil of insulated wire is connected to a galvanometer. What would be observed if a strong bar magnet with its south pole towards one face of the coil is moved quickly toward it ? (ii) moved quickly away from it ? (iii) held stationary near it ? (b) Name the phenomena involved. (c) State the conclusion based on the observations in (i), (ii) and (iii).",
+   "candidate_source": "2020_main_31-5-2_Q24",
+   "evidence_ids": [
+    "2020_main_31-5-2_Q24",
+    "2020_main_31-5-1_Q23",
+    "2020_main_31-5-3_Q24",
+    "2019_main_31-4-1_Q04",
+    "2020_comptt_31-C-2_Q23"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "C12.CURRENT_PD|short",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.4618,
+   "candidate_text": "(a) (b) (c) Consider the scale of a voltmeter shown in the diagram and answer the following questions : (a) What is the least count of the voltmeter ? (b) What is the reading shown by the voltmeter ? (c) If this voltmeter is connected across a resistor of 20 , how much current is flowing through the resistor ?",
+   "candidate_source": "2019_main_31-3-1_Q27",
+   "evidence_ids": [
+    "2019_main_31-2-1_Q27",
+    "2019_main_31-2-3_Q22",
+    "2019_main_31-2-2_Q24",
+    "2019_main_31-3-1_Q27",
+    "2019_main_31-3-3_Q24"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "C04.CHEM_PROPERTIES|short",
+   "topic_id": "C04.CHEM_PROPERTIES",
+   "chapter_id": "C04",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.4488,
+   "candidate_text": "What happens when 5% alkaline potassium permanganate solution is added drop by drop to warm propyl alcohol (propanol) taken in a test tube ? Explain with the help of a chemical equation. ^mJ g",
+   "candidate_source": "2019_main_31-4-1_Q05",
+   "evidence_ids": [
+    "2020_main_31-1-1_Q17",
+    "2020_main_31-1-2_Q21",
+    "2019_main_31-4-1_Q05"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "C04.SOAPS|case",
+   "topic_id": "C04.SOAPS",
+   "chapter_id": "C04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4477,
+   "candidate_text": "(a) (b) AWdm (a) Distinguish between esterification and saponification reactions with the help of chemical equations for each. (b) With a labelled diagram describe in brief an activity to show the formation of an ester. OR What is the difference between soaps and detergents ? State in brief the cleansing action of soaps in removing an oily spot from a fabric. Why are soaps not very effective when a fabric is washed in hard water ? How is this problem resolved ?",
+   "candidate_source": "2019_main_31-4-1_Q16",
+   "evidence_ids": [
+    "2019_main_31-4-1_Q16",
+    "2019_main_31-4-2_Q19",
+    "2019_main_31-4-3_Q18",
+    "2020_main_31-3-1_Q26",
+    "2020_main_31-3-3_Q25"
+   ]
+  }
+ ],
+ "record_sha256": "c2675859af71c440ad2cd84178a725417751a56af65a9ecb5e86dae869d03f91"
+}

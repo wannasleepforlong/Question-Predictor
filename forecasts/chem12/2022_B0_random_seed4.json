@@ -1,0 +1,362 @@
+{
+ "target_exam": "CBSE chem12 2022 (main)",
+ "method": "B0_random_seed4",
+ "forecast_timestamp": "2026-11-30T12:02:38",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "087a6603c05f5283",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 12,
+  "frozen_before": null,
+  "seed": 4,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1234,
+ "family_probabilities": {
+  "H03.CELLS_NERNST|short": [
+   0.4881,
+   0.4715,
+   0.2557
+  ],
+  "H03.CELLS_NERNST|case": [
+   0.3037,
+   0.1882,
+   0.0404
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|short": [
+   0.4358,
+   0.401,
+   0.0873
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|case": [
+   0.4511,
+   0.272,
+   0.2386
+  ],
+  "H04.RATE_LAW_ORDER|short": [
+   0.4921,
+   0.3945,
+   0.2152
+  ],
+  "H04.RATE_LAW_ORDER|case": [
+   0.4845,
+   0.4645,
+   0.1849
+  ],
+  "H04.ARRHENIUS|short": [
+   0.3524,
+   0.3044,
+   0.0888
+  ],
+  "H04.ARRHENIUS|case": [
+   0.4714,
+   0.3328,
+   0.0667
+  ],
+  "H05.SURFACE|short": [
+   0.2501,
+   0.2489,
+   0.2468
+  ],
+  "H05.SURFACE|case": [
+   0.4793,
+   0.175,
+   0.1119
+  ],
+  "H08.D_BLOCK|short": [
+   0.4696,
+   0.3206,
+   0.261
+  ],
+  "H08.D_BLOCK|case": [
+   0.4649,
+   0.291,
+   0.1339
+  ],
+  "H08.F_BLOCK|short": [
+   0.3379,
+   0.2459,
+   0.238
+  ],
+  "H08.F_BLOCK|case": [
+   0.3853,
+   0.3463,
+   0.1085
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|short": [
+   0.23,
+   0.1809,
+   0.0954
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|case": [
+   0.4813,
+   0.1107,
+   0.0854
+  ],
+  "H09.COORD_BONDING|short": [
+   0.4421,
+   0.3697,
+   0.1911
+  ],
+  "H09.COORD_BONDING|case": [
+   0.4575,
+   0.2686,
+   0.021
+  ],
+  "H12.ALDEHYDES_KETONES|short": [
+   0.4101,
+   0.1881,
+   0.138
+  ],
+  "H12.ALDEHYDES_KETONES|case": [
+   0.4862,
+   0.2147,
+   0.174
+  ],
+  "H12.CARBOXYLIC_ACIDS|short": [
+   0.478,
+   0.4516,
+   0.2498
+  ],
+  "H12.CARBOXYLIC_ACIDS|case": [
+   0.4035,
+   0.1975,
+   0.1537
+  ],
+  "H13.AMINES|short": [
+   0.4382,
+   0.1961,
+   0.0537
+  ],
+  "H13.AMINES|case": [
+   0.4588,
+   0.1167,
+   0.0394
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "H04.RATE_LAW_ORDER|short",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4921,
+   "candidate_text": "A first order reaction is 40% complete in 80 minutes. Calculate the value of rate constant (k). In what time will the reaction be 90% completed ? .56/3/2",
+   "candidate_source": "2020_main_56-3-2_Q28",
+   "evidence_ids": [
+    "2020_main_56-3-2_Q28",
+    "2019_main_56-2-3_Q13",
+    "2019_main_56-2-1_Q13",
+    "2020_main_56-3-1_Q29",
+    "2020_main_56-3-3_Q31"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "H03.CELLS_NERNST|short",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4881,
+   "candidate_text": "For an electrochemical cell Cu2+ (aq) + Ni (s) Ni2+ (aq) + Cu (s), give the cell representation. Also write the Nernst equation for the above cell at 25 C.",
+   "candidate_source": "2020_main_56-2-2_Q26",
+   "evidence_ids": [
+    "2020_main_56-2-2_Q26",
+    "2020_main_56-2-3_Q22",
+    "2020_main_56-2-1_Q26",
+    "2020_main_56-5-1_Q29",
+    "2020_main_56-5-3_Q32"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "H12.ALDEHYDES_KETONES|case",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4862,
+   "candidate_text": "(a) An organic compound (A) having molecular formula C4H8O gives orange red precipitate with 2, 4-DNP reagent. It does not reduce Tollens’ reagent but gives yellow precipitate of iodoform on heating with NaOH and I2. Compound (A) on reduction with NaBH4 gives compound (B) which undergoes dehydration reaction on heating with conc. H2SO4 to form compound (C). Compound (C) on Ozonolysis gives two molecules of ethanal. Identify (A), (B) and (C) and write their structures. Write the reactions of compound (A) with (i) NaOH/I2 and (ii) NaBH4. (b) Give reasons : Oxidation of propanal is easier than propanone. (ii) -hydrogen of aldehydes and ketones is acidic in nature. 3 + 2 = 5 OR (a) Draw structures of the following derivatives : Cyanohydrin of cyclobutanone (ii) Hemiacetal of ethanal (b) Write the major product(s) in the following : CH3–CH=CH–CH2–CN (i) DIBAL–H (ii) H3O+ (ii) CH3–CH2–OH CrO3 (c) How can you distinguish between propanal and propanone ? 2 + 2 + 1 = 5 .56/4/2.",
+   "candidate_source": "2020_main_56-4-2_Q37",
+   "evidence_ids": [
+    "2020_main_56-4-2_Q37",
+    "2020_main_56-4-3_Q35",
+    "2020_main_56-4-1_Q36",
+    "2019_main_56-3-2_Q27",
+    "2020_main_56-2-1_Q37"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "H04.RATE_LAW_ORDER|case",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4845,
+   "candidate_text": "(a) A first order reaction is 25% complete in 40 minutes. Calculate the value of rate constant. In what time will the reaction be 80% completed ? (b) Define order of reaction. Write the condition under which a bimolecular reaction follows first order kinetics. 3 + 2 = 5 OR (a) A first order reaction is 50% complete in 30 minutes at 300 K and in 10 minutes at 320 K. Calculate activation energy (Ea) for the reaction. (b) Write the two conditions for collisions to be effective collisions. (c) How order of reaction and molecularity differ towards a complex reaction ? 3 + 1 + 1 = 5 .56/5/1.",
+   "candidate_source": "2020_main_56-5-1_Q37",
+   "evidence_ids": [
+    "2020_main_56-5-1_Q37",
+    "2020_main_56-5-2_Q35",
+    "2020_main_56-5-3_Q36",
+    "2020_main_56-2-3_Q37",
+    "2020_main_56-2-2_Q36"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|case",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4813,
+   "candidate_text": "(a) (b) (c) 56/3 (a) Write the formula of the following coordination compound : Iron(III) hexacyanoferrate(II) (b) What type of isomerism is exhibited by the complex (c) Write the hybridisation and number of unpaired electrons in the",
+   "candidate_source": "2018_main_56-3_Q19",
+   "evidence_ids": [
+    "2018_main_56-3_Q19",
+    "2018_main_56-2_Q14",
+    "2018_main_56-1_Q22",
+    "2019_main_56-3-1_Q01",
+    "2019_main_56-3-3_Q01"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "H05.SURFACE|case",
+   "topic_id": "H05.SURFACE",
+   "chapter_id": "H05",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4793,
+   "candidate_text": "(a) (b) (c) (a) Write the dispersed phase and dispersion medium of butter. (b) Why does physisorption decrease with increase in temperature ? 56/2/3 (c) A colloidal sol is prepared by the method given in the figure. What is the charge on AgI colloidal particles formed in the test tube ? How is this sol represented ?",
+   "candidate_source": "2019_main_56-2-3_Q14",
+   "evidence_ids": [
+    "2019_main_56-2-3_Q14",
+    "2020_main_56-3-1_Q23",
+    "2020_main_56-3-2_Q24",
+    "2020_main_56-3-3_Q22",
+    "2020_main_56-5-1_Q34"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "H12.CARBOXYLIC_ACIDS|short",
+   "topic_id": "H12.CARBOXYLIC_ACIDS",
+   "chapter_id": "H12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.478,
+   "candidate_text": "Calculate the mass of ascorbic acid (Molar mass = 176 g mol–1) to be dissolved in 75 g of acetic acid, to lower its freezing point by 1·5 C.",
+   "candidate_source": "2020_main_56-1-3_Q29",
+   "evidence_ids": [
+    "2020_main_56-1-3_Q29",
+    "2020_main_56-1-2_Q28",
+    "2020_main_56-1-1_Q34",
+    "2018_main_56-2_Q07",
+    "2018_main_56-1_Q09"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "H03.CELLS_NERNST|short",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.4715,
+   "candidate_text": "For an electrochemical cell give the cell representation. Also write the Nernst equation for the above cell at 25 C.",
+   "candidate_source": "2020_main_56-2-3_Q22",
+   "evidence_ids": [
+    "2020_main_56-2-2_Q26",
+    "2020_main_56-2-3_Q22",
+    "2020_main_56-2-1_Q26",
+    "2020_main_56-5-1_Q29",
+    "2020_main_56-5-3_Q32"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "H04.ARRHENIUS|case",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4714,
+   "candidate_text": "Write the major product(s) of the following reactions :",
+   "candidate_source": "2020_main_56-3-2_Q30",
+   "evidence_ids": [
+    "2020_main_56-3-2_Q30",
+    "2020_main_56-3-3_Q29",
+    "2020_main_56-3-1_Q31",
+    "2018_main_56-3_Q12",
+    "2018_main_56-2_Q20"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "H08.D_BLOCK|short",
+   "topic_id": "H08.D_BLOCK",
+   "chapter_id": "H08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4696,
+   "candidate_text": "Write the balanced chemical equations involved in the preparation of KMnO4 from pyrolusite ore (MnO2). OR Write the balanced ionic equations showing the oxidising action of acidified dichromate (Cr2O",
+   "candidate_source": "2020_main_56-4-3_Q24",
+   "evidence_ids": [
+    "2020_main_56-4-3_Q24",
+    "2020_main_56-4-1_Q23",
+    "2020_main_56-4-2_Q21",
+    "2019_main_56-4-3_Q18",
+    "2019_main_56-4-1_Q18"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "H08.D_BLOCK|case",
+   "topic_id": "H08.D_BLOCK",
+   "chapter_id": "H08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4649,
+   "candidate_text": "(a) Give reasons : Transition metals and their compounds show catalytic activities. (ii) Separation of a mixture of Lanthanoid elements is difficult. (iii) Zn, Cd and Hg are soft and have low melting point. (b) Write the preparation of the following : (ii) K2MnO4 from MnO2 3 + 2 = 5 OR .56/5/2. (a) Ti3+ Sc3+ (ii) Cr2+ (b) (c) MnO 2 + 2 + 1 = 5",
+   "candidate_source": "2020_main_56-5-2_Q36",
+   "evidence_ids": [
+    "2020_main_56-5-2_Q36",
+    "2019_main_56-3-2_Q25",
+    "2019_main_56-2-2_Q16",
+    "2019_main_56-3-3_Q26",
+    "2019_main_56-3-1_Q27"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "H04.RATE_LAW_ORDER|case",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "case",
+   "instance": 2,
+   "prob": 0.4645,
+   "candidate_text": "(a) Visha plotted a graph between concentration of R and time for a reaction R P. On the basis of this graph, answer the following questions : Predict the order of reaction. (ii) What does the slope of the line indicate ? (iii) What are the units of rate constant ? 1 3=3 .56/2/3 (b) AWdm (a) (b) (c) .56/2/3 (b) A first order reaction takes 25 minutes for 25% decomposition. Calculate t1/2. OR (a) The rate constant for a first order reaction is 60 s–1. How much time will it take to reduce the initial concentration of the reactant to its 16 1 th value ? (b) Write two factors that affect the rate of a chemical reaction. (c) Write two conditions for the collisions to be effective collisions.",
+   "candidate_source": "2020_main_56-2-3_Q37",
+   "evidence_ids": [
+    "2020_main_56-5-1_Q37",
+    "2020_main_56-5-2_Q35",
+    "2020_main_56-5-3_Q36",
+    "2020_main_56-2-3_Q37",
+    "2020_main_56-2-2_Q36"
+   ]
+  }
+ ],
+ "record_sha256": "e71252c93b2f63a0f312841a29acc302402ea81cf1f430bcc6a26a069d31e0f4"
+}

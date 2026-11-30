@@ -1,0 +1,591 @@
+{
+ "target_exam": "CBSE chem12 2025 (main)",
+ "method": "B4_retrieval",
+ "forecast_timestamp": "2026-11-30T12:02:47",
+ "information_cutoff": "papers with exam year < 2025 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "75f89788f9e81792",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 33,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 2810,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "H02.CONCENTRATION_RAOULT|short",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "",
+   "candidate_source": "2024_main_56-5-3_Q20",
+   "evidence_ids": [
+    "2020_main_56-2-1_Q08",
+    "2020_main_56-2-2_Q09",
+    "2020_main_56-2-3_Q07",
+    "2020_main_56-3-3_Q07",
+    "2020_main_56-5-1_Q31"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "H02.CONCENTRATION_RAOULT|objective",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(A) : 56/5/2/22 10 For questions number 13 to 16 , two statements are given one labelled as Assertion (A) and the other labelled as Reason (R). Select the correct answer to these questions from the codes (A), (B), (C) and (D) as given below : (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A). (C) Assertion (A) is true, but Reason (R) is false. (D) Assertion (A) is false, but Reason (R) is true.",
+   "candidate_source": "2024_main_56-5-2_Q15",
+   "evidence_ids": [
+    "2020_comptt_56-C-1_Q20",
+    "2020_comptt_56-C-2_Q20",
+    "2020_comptt_56-C-3_Q20",
+    "2020_main_56-1-1_Q21",
+    "2020_main_56-1-2_Q20"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|short",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which of the following solutions will have the highest conductivity at 298 K? (a) 0.01 M HCl solution (b) 0.1 M HCl solution (c) 0.01 M CH 3COOH solution (d) 0.1 M CH 3COOH solution",
+   "candidate_source": "2024_sqp_Q01",
+   "evidence_ids": [
+    "2020_main_56-3-2_Q11",
+    "2023_main_56-2-1_Q08",
+    "2023_main_56-2-2_Q08",
+    "2024_sqp_Q01"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|objective",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : Conductivity decreases with decrease in concentration of electrolyte. Reason (R) : Number of ions per unit volume that carry the current in a solution decreases on dilution.",
+   "candidate_source": "2023_main_56-2-2_Q17",
+   "evidence_ids": [
+    "2020_main_56-3-1_Q16",
+    "2020_main_56-3-2_Q17",
+    "2020_main_56-3-3_Q18",
+    "2020_main_56-5-1_Q16",
+    "2020_main_56-5-2_Q17"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "H13.AMINES|long",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Give reasons : 3 + 2 Aniline on nitration gives good amount of m-nitroaniline, though – NH2 group is o/p directing in electrophilic substitution reactions. (ii) (CH3)2 NH is more basic than (CH3)3N in an aqueous solution. (iii) Ammonolysis of alkyl halides is not a good method to prepare pure primary amines. 56/2/3 (II) : (ii) (b) A, B C : 3 + 1 + 1 2Cl– CuCN A H2O/H+ B NH3 C (ii) Fe/HCl A NaNO2+HCl B C2H5OH C (II) - ? (III) :",
+   "candidate_source": "2023_main_56-2-3_Q33",
+   "evidence_ids": [
+    "2020_main_56-3-1_Q36",
+    "2020_main_56-3-2_Q37",
+    "2020_main_56-3-3_Q35",
+    "2022_main_56-3-1_Q10",
+    "2022_main_56-3-3_Q06"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "H04.RATE_LAW_ORDER|objective",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The unit of the rate of reaction is the same as that of the rate constant for a : (a) first order reaction (b) second order reaction (c) zero order reaction (d) it cannot be same",
+   "candidate_source": "2023_main_56-3-1_Q07",
+   "evidence_ids": [
+    "2020_main_56-3-2_Q12",
+    "2023_main_56-3-1_Q07",
+    "2024_main_56-5-1_Q14",
+    "2024_main_56-5-3_Q13"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "H13.AMINES|short",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Give reasons : (i) Ammonolysis of alkyl halides is not a good method to prepare pure primary amines. (ii) Aniline does not give Friedel-Crafts reaction. (iii) Although $-NH_2$ group is o/p directing in electrophilic substitution reactions, yet aniline on nitration gives good yield of m-nitroaniline.",
+   "candidate_source": "2022_main_56-3-2_Q09",
+   "evidence_ids": [
+    "2020_main_56-3-3_Q35",
+    "2022_main_56-3-1_Q10",
+    "2022_main_56-3-2_Q09",
+    "2022_main_56-3-3_Q06",
+    "2023_main_56-2-2_Q35"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "H04.ARRHENIUS|short",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(b) Write the main product in the following reactions :",
+   "candidate_source": "2022_main_56-3-3_Q10",
+   "evidence_ids": [
+    "2018_main_56-2_Q13",
+    "2018_main_56-3_Q21",
+    "2020_main_56-3-2_Q30",
+    "2020_main_56-3-3_Q29",
+    "2022_main_56-3-3_Q10"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "H04.RATE_LAW_ORDER|objective",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The half-life period for a zero order reaction is equal to (a) 0.693 (b) (c) 2.303 (d) (where [R]0 is initial concentration of reactant and k is rate constant.)",
+   "candidate_source": "2020_main_56-4-2_Q13",
+   "evidence_ids": [
+    "2020_main_56-4-2_Q13",
+    "2023_main_56-4-1_Q02",
+    "2024_main_56-2-2_Q10"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "H04.RATE_LAW_ORDER|objective",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A first-order reaction is found to have a rate constant, k = 5.5 × 10-14 s-1. The time taken for completion of the reaction is: a. 1.26 x 1013 s b. 2.52 x 1013 s c. 0.63 x 1013 s d. It never goes to completion",
+   "candidate_source": "2025_sqp_Q10",
+   "evidence_ids": [
+    "2023_main_56-1-2_Q04",
+    "2025_sqp_Q10"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "H08.F_BLOCK|objective",
+   "topic_id": "H08.F_BLOCK",
+   "chapter_id": "H08",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(A) (B) (C) (D)",
+   "candidate_source": "2024_comptt_56-S-2_Q09",
+   "evidence_ids": [
+    "2023_main_56-3-2_Q13",
+    "2024_comptt_56-S-2_Q09",
+    "2024_main_56-3-1_Q06",
+    "2024_main_56-3-2_Q09",
+    "2024_main_56-3-3_Q08"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "H12.CARBOXYLIC_ACIDS|objective",
+   "topic_id": "H12.CARBOXYLIC_ACIDS",
+   "chapter_id": "H12",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : Benzoic acid does not undergo Friedel – Crafts reaction. Reason (R) : Carboxyl group is deactivating and the catalyst aluminium chloride gets bonded to the carboxyl group.",
+   "candidate_source": "2024_main_56-4-1_Q14",
+   "evidence_ids": [
+    "2020_main_56-4-1_Q20",
+    "2020_main_56-4-2_Q20",
+    "2020_main_56-4-3_Q17",
+    "2024_main_56-4-1_Q14",
+    "2024_main_56-4-2_Q16"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "H04.ARRHENIUS|short",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The rate constant of a reaction quadruples when the temperature changes from 300 K to 320 K. Calculate the activation energy for this reaction.",
+   "candidate_source": "2024_main_56-5-2_Q24",
+   "evidence_ids": [
+    "2023_comptt_56-C-1_Q19",
+    "2023_comptt_56-C-2_Q20",
+    "2023_comptt_56-C-3_Q21",
+    "2024_main_56-5-1_Q27",
+    "2024_main_56-5-2_Q24"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "H04.ARRHENIUS|objective",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Consider the following reaction : The major product obtained is :",
+   "candidate_source": "2024_main_56-3-3_Q04",
+   "evidence_ids": [
+    "2020_main_56-3-2_Q30",
+    "2020_main_56-3-3_Q29",
+    "2024_main_56-3-1_Q04",
+    "2024_main_56-3-2_Q04",
+    "2024_main_56-3-3_Q04"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "H04.RATE_LAW_ORDER|short",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A first-order reaction is 25 complete in 40 minutes. Calculate the value of rate constant. In what time will the reaction be 80 complete ?",
+   "candidate_source": "2024_main_56-3-2_Q25",
+   "evidence_ids": [
+    "2020_main_56-3-1_Q29",
+    "2020_main_56-3-3_Q31",
+    "2024_main_56-3-1_Q24",
+    "2024_main_56-3-2_Q25",
+    "2024_main_56-3-3_Q23"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "H08.F_BLOCK|objective",
+   "topic_id": "H08.F_BLOCK",
+   "chapter_id": "H08",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : Zr and Hf are of almost similar atomic radii. Reason (R) : This is due to Lanthanoid contraction.",
+   "candidate_source": "2024_main_56-5-2_Q16",
+   "evidence_ids": [
+    "2023_main_56-4-1_Q17",
+    "2024_main_56-1-1_Q14",
+    "2024_main_56-5-1_Q13",
+    "2024_main_56-5-2_Q16",
+    "2024_main_56-5-3_Q14"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "H04.RATE_LAW_ORDER|short",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Show that in case of a first order reaction, the time taken for completion of 99% reaction is twice the time required for 90% completion of the reaction. (log 10 = 1) 2",
+   "candidate_source": "2024_main_56-5-1_Q20",
+   "evidence_ids": [
+    "2019_main_56-5-1_Q07",
+    "2019_main_56-5-2_Q09",
+    "2019_main_56-5-3_Q11",
+    "2024_main_56-5-1_Q20",
+    "2024_main_56-5-2_Q19"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "H02.CONCENTRATION_RAOULT|objective",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "An azeotropic solution of two liquids has boiling point lower than either of them when it : (A) is saturated (B) shows positive deviation from Ra (C) (D)",
+   "candidate_source": "2024_main_56-2-1_Q08",
+   "evidence_ids": [
+    "2023_main_56-2-2_Q07",
+    "2023_main_56-3-1_Q09",
+    "2023_main_56-3-2_Q08",
+    "2024_main_56-2-1_Q08",
+    "2024_main_56-2-2_Q08"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "H02.CONCENTRATION_RAOULT|short",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A solution is prepared by dissolving 5 g of a non-volatile solute in 200 g of water. It has a vapour pressure of 31·84 mm Hg at 300 K. Calculate the molar mass of the solute. (Vapour pressure of pure water at 300 K = 32 mm Hg)",
+   "candidate_source": "2024_main_56-3-1_Q22",
+   "evidence_ids": [
+    "2023_main_56-1-2_Q19",
+    "2024_main_56-3-1_Q22",
+    "2024_main_56-3-2_Q28",
+    "2024_main_56-3-3_Q27"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "H10.HALOALKANES|objective",
+   "topic_id": "H10.HALOALKANES",
+   "chapter_id": "H10",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Auto-oxidation of chloroform in air and light produces a poisonous gas known as (A) Phosphine (B) Mustard gas (C) Phosgene (D) Tear gas",
+   "candidate_source": "2024_main_56-5-1_Q04",
+   "evidence_ids": [
+    "2023_main_56-2-3_Q01",
+    "2024_main_56-5-1_Q04",
+    "2024_main_56-5-2_Q02",
+    "2024_main_56-5-3_Q09"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|objective",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The most stable complex among the following is : (A) (B) (C) (D)",
+   "candidate_source": "2024_comptt_56-S-1_Q02",
+   "evidence_ids": [
+    "2020_main_56-4-3_Q11",
+    "2024_comptt_56-S-1_Q02",
+    "2024_comptt_56-S-2_Q01",
+    "2024_comptt_56-S-3_Q06"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "H08.D_BLOCK|objective",
+   "topic_id": "H08.D_BLOCK",
+   "chapter_id": "H08",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Transition metals are known to make interstitial compounds. Formation of interstitial compounds makes the transition metal (A) more hard (B) more soft (C) more ductile (D) more metallic 56/5/1/22 5 P.T.O.",
+   "candidate_source": "2024_main_56-5-1_Q05",
+   "evidence_ids": [
+    "2023_main_56-4-2_Q04",
+    "2024_main_56-5-1_Q05",
+    "2024_main_56-5-2_Q05",
+    "2024_main_56-5-3_Q08"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "H04.RATE_LAW_ORDER|objective",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "For a chemical reaction, A ® B, it was observed that the rate of reaction doubles when the concentration of A is increased four times. The order of the reaction is : (A) (B) (C) 1/2 (D) Zero",
+   "candidate_source": "2024_comptt_56-S-1_Q09",
+   "evidence_ids": [
+    "2020_main_56-5-2_Q13",
+    "2024_comptt_56-S-1_Q09",
+    "2024_comptt_56-S-2_Q11",
+    "2024_comptt_56-S-3_Q11"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "H12.ALDEHYDES_KETONES|objective",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which of the following does not undergo Aldol condensation ? (A) CH3CHO (B) CH3COCH3 (C) CH3CH2CHO (D) C6H5CHO",
+   "candidate_source": "2024_comptt_56-S-1_Q06",
+   "evidence_ids": [
+    "2023_main_56-2-1_Q11",
+    "2024_comptt_56-S-1_Q06",
+    "2024_comptt_56-S-2_Q10",
+    "2024_comptt_56-S-3_Q04"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "H02.COLLIGATIVE|short",
+   "topic_id": "H02.COLLIGATIVE",
+   "chapter_id": "H02",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Calculate elevation of the boiling point of the solution when 4 g of MgSO4 (molar mass = 120 g/mol) was dissolved in 100 g of water, assuming MgSO4 undergoes complete ionisation. (Kb for water = 0.52 K kg mol–1)",
+   "candidate_source": "2024_comptt_56-S-3_Q26",
+   "evidence_ids": [
+    "2023_comptt_56-C_Q26",
+    "2024_comptt_56-S-1_Q24",
+    "2024_comptt_56-S-2_Q26",
+    "2024_comptt_56-S-3_Q26"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "H04.RATE_LAW_ORDER|objective",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : Order of reaction and molecularity are always same for complex reactions. Reason (R) : Order is determined experimentally and molecularity is applicable only for elementary reactions.",
+   "candidate_source": "2024_main_56-3-1_Q14",
+   "evidence_ids": [
+    "2023_main_56-3-1_Q15",
+    "2023_main_56-3-3_Q16",
+    "2023_main_56-5-3_Q16",
+    "2024_main_56-3-1_Q14"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "H10.HALOALKANES|objective",
+   "topic_id": "H10.HALOALKANES",
+   "chapter_id": "H10",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which alkyl halide from the given options will undergo SN1 reaction faster ?",
+   "candidate_source": "2024_main_56-4-2_Q03",
+   "evidence_ids": [
+    "2019_main_56-4-2_Q04",
+    "2024_main_56-4-1_Q05",
+    "2024_main_56-4-2_Q03",
+    "2024_main_56-4-3_Q06"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "H10.HALOALKANES|objective",
+   "topic_id": "H10.HALOALKANES",
+   "chapter_id": "H10",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which of the following is most reactive towards nucleophilic substitution reaction ? (A) (B) (C)",
+   "candidate_source": "2024_main_56-1-3_Q07",
+   "evidence_ids": [
+    "2020_comptt_56-C-1_Q14",
+    "2020_comptt_56-C-2_Q13",
+    "2020_comptt_56-C-3_Q12",
+    "2024_main_56-1-3_Q07"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "H04.RATE_LAW_ORDER|objective",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The rate of a reaction increases sixteen times when the concentration of the reactant increases four times. The order of the reaction is (A) 2.5 (B) 2.0 (C) 1.5 (D) 0.5",
+   "candidate_source": "2024_main_56-5-1_Q08",
+   "evidence_ids": [
+    "2023_main_56-4-1_Q10",
+    "2024_main_56-5-1_Q08",
+    "2024_main_56-5-3_Q05"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "H13.AMINES|objective",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : Aniline does not undergo Friedel-Crafts reaction. Reason (R) : Friedel-Crafts reaction is an electrophilic substitution reaction.",
+   "candidate_source": "2024_main_56-3-1_Q16",
+   "evidence_ids": [
+    "2019_comptt_56-1-3_Q22",
+    "2024_main_56-2-3_Q16",
+    "2024_main_56-3-1_Q16"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "H02.COLLIGATIVE|objective",
+   "topic_id": "H02.COLLIGATIVE",
+   "chapter_id": "H02",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : When NaCl is added to water a depression in freezing point is observed. Reason (R) : NaCl undergoes dissociation in water.",
+   "candidate_source": "2024_main_56-1-1_Q13",
+   "evidence_ids": [
+    "2023_main_56-4-1_Q15",
+    "2023_main_56-4-3_Q15",
+    "2024_main_56-1-1_Q13"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "H11.PHENOLS_ETHERS|objective",
+   "topic_id": "H11.PHENOLS_ETHERS",
+   "chapter_id": "H11",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Phenol is less acidic than : (A) ethanol (B) o-nitrophenol (C) o-methoxyphenol (D) o-methylphenol",
+   "candidate_source": "2024_main_56-2-2_Q05",
+   "evidence_ids": [
+    "2023_comptt_56-C-2_Q10",
+    "2023_comptt_56-C-3_Q06",
+    "2024_main_56-2-2_Q05"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "H14.PROTEINS_NUCLEIC|objective",
+   "topic_id": "H14.PROTEINS_NUCLEIC",
+   "chapter_id": "H14",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : Vitamin C cannot be stored in our body. Reason (R) : Vitamin C is water soluble and readily excreted in urine.",
+   "candidate_source": "2024_main_56-2-3_Q14",
+   "evidence_ids": [
+    "2023_main_56-5-2_Q15",
+    "2024_main_56-2-3_Q14"
+   ]
+  }
+ ],
+ "record_sha256": "2ce42a6b8395d15d45ccb0fcf732d91c9362cabaef8b9180b40dc257df1933c6"
+}

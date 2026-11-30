@@ -1,0 +1,514 @@
+{
+ "target_exam": "CBSE bio12 2026 (main)",
+ "method": "B6_5papers_a0.0_paper2",
+ "forecast_timestamp": "2026-11-30T12:02:41",
+ "information_cutoff": "papers with exam year < 2026 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "31b8423cd91c4a13",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "a": 0.0,
+  "paper": 2,
+  "K": 33
+ },
+ "n_history_questions": 2922,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "B10.MICROBES|objective",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.716,
+   "value": 0.716,
+   "candidate_text": "For commercial and industrial production of citric acid, which one of the following microbes is used ? (A) Aspergillus niger (B) Lactobacillus sp. (C) Clostridium butylicum (D) Saccharomyces cerevisiae",
+   "candidate_source": "2025_main_57-2-1_Q09",
+   "evidence_ids": [
+    "2025_main_57-2-1_Q09"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "B12.BIOTECH_APPLICATIONS|short",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7063,
+   "value": 0.7063,
+   "candidate_text": "(a) Biotechnology has helped farmers to get pest-resistant cotton plants. Explain the technique adopted along with its mode of action. OR (b) Explain any two molecular diagnostic techniques that help to detect pathogens from suspected patient.",
+   "candidate_source": "2025_main_57-7-2_Q17",
+   "evidence_ids": [
+    "2025_main_57-7-2_Q17"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "B10.MICROBES|short",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6585,
+   "value": 0.6585,
+   "candidate_text": "(a) Mention the common bacterium found in the anaerobic sludge during sewage treatment and also in the rumen of cattle. How is this bacterium commercially useful ? OR (b) Name the effective biocontrol agents of several plant pathogens belonging to group of viruses. Also write about the ways they support the environment.",
+   "candidate_source": "2022_main_57-4-3_Q04",
+   "evidence_ids": [
+    "2022_main_57-4-3_Q04"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "B12.BIOTECH_APPLICATIONS|objective",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5553,
+   "value": 0.5553,
+   "candidate_text": "Which one of the following is not the product of transgenic experiments ? (A) Pest-resistant crop variety (B) High nutritional value in grains (C) Drought-resistant crops (D) Production of insulin by rDNA technique",
+   "candidate_source": "2025_main_57-7-1_Q09",
+   "evidence_ids": [
+    "2025_main_57-7-1_Q09"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "B13.POPULATIONS|short",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5486,
+   "value": 0.5486,
+   "candidate_text": "(a) The given graph shows diagrammatic representation of organismic response to abiotic factors : External temperature Which of the two lines, (A) or (B), depicts the relationship of organismic response to temperature in cat and lizard respectively ? (ii) Explain how animal (A) is different from animal (B). OR (b) Given below an equation describing the growth pattern of a population : dN/dt = rN Mention the type of growth model or growth pattern of population described by the given equation. (ii) (iii) Mention the type of growth curve that will be obtained if the population density (N) is plotted against time (t). (iv) According to you, will the resource availability be limited or unlimited for this type of growth in a given population ? 57/6/1",
+   "candidate_source": "2022_comptt_57-6-1_Q06",
+   "evidence_ids": [
+    "2022_comptt_57-6-1_Q06"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "B14.ECOSYSTEM|objective",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3916,
+   "value": 0.3916,
+   "candidate_text": "Assertion (A) : Some aquatic ecosystems have inverted biomass pyramids. 1 Reason (R) : More energy is required by the organisms occupying higher trophic levels.",
+   "candidate_source": "2024_main_57-4-3_Q15",
+   "evidence_ids": [
+    "2024_main_57-4-3_Q15"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "B06.GENOME_FINGERPRINTING|short",
+   "topic_id": "B06.GENOME_FINGERPRINTING",
+   "chapter_id": "B06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3819,
+   "value": 0.3819,
+   "candidate_text": "(a) Write the karyotype and the genetic disorder of an individual who has XX (ii) Mention any two symptoms of this genetic disorder. (iii) Write the possible reason that leads to the formation of this OR (b) In case of any dispute, a very small sample of tissue or even a drop of blood can help us to determine the paternity of a child. Provide a scientific explanation to substantiate the statement.",
+   "candidate_source": "2024_main_57-2-1_Q23",
+   "evidence_ids": [
+    "2024_main_57-2-1_Q23"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "B03.HUMAN_REPRODUCTION|objective",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7059,
+   "value": 0.3559,
+   "candidate_text": "Given below are few statements with respect to the process of oogenesis in a human ovary : Each granulosa cell gets surrounded by a primary oocyte to form the primary follicle. (ii) A couple of million of oogonia are formed within each fetal ovary during the embryonic development. (iii) Tertiary follicle is characterised by antrum and theca layers. (iv) Secondary follicles form a zona pellucida layer around it. Mature graafian follicle ruptures to release the secondary oocyte from the ovary. Choose the option with all true statements from the given options : (A) (i), (ii), (iv) (B) (ii), (iii), (v) (C) (ii), (iv), (v) (D) (i), (iii), (iv)",
+   "candidate_source": "2025_main_57-4-2_Q02",
+   "evidence_ids": [
+    "2025_main_57-4-2_Q02"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "B02.FERTILISATION_SEED|objective",
+   "topic_id": "B02.FERTILISATION_SEED",
+   "chapter_id": "B02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3534,
+   "value": 0.3534,
+   "candidate_text": "The diagram given below shows labelling of four parts of a dicot embryo during its development as P, Q, R and S. drawing: diagram of dicot embryo development stages Choose the option that indicates correct labelling of ‘P’, ‘Q’, ‘R’ and ‘S’ of embryo in different stages of its development : 13 16 (A) – (R) : – (A) (R) :",
+   "candidate_source": "2025_main_57-1-2_Q12",
+   "evidence_ids": [
+    "2025_main_57-1-2_Q12"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "B04.REPRODUCTIVE_HEALTH|objective",
+   "topic_id": "B04.REPRODUCTIVE_HEALTH",
+   "chapter_id": "B04",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3324,
+   "value": 0.3324,
+   "candidate_text": "Given below is Column A with a list of certain Assisted Reproductive Technologies (ART), and Column B, with the procedures followed during ART : Column A (ART) Column B (Procedures) a. GIFT Transfer of ovum from a donor into the fallopian tube of another female b. ICSI ii. Transfer of semen from the donor into the vagina of female c. ZIFT iii. Injecting sperms directly into the ovum d. IUI iv. Transfer of early embryos into the fallopian tube Select the correct match : (A) (B) (C) (D)",
+   "candidate_source": "2025_comptt_57-S-1_Q10",
+   "evidence_ids": [
+    "2025_comptt_57-S-1_Q10"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "B02.FLOWER_GAMETOPHYTES|short",
+   "topic_id": "B02.FLOWER_GAMETOPHYTES",
+   "chapter_id": "B02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.311,
+   "value": 0.311,
+   "candidate_text": "(a) A bilobed dithecous anther has 200 microspore mother cells per microsporangium. How many male gametophytes can be produced by this anther ? (b) Write the composition of intine and exine layers of a pollen grain.",
+   "candidate_source": "2025_main_57-2-2_Q22",
+   "evidence_ids": [
+    "2025_main_57-2-2_Q22"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "B05.MENDELIAN|short",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6597,
+   "value": 0.2542,
+   "candidate_text": "Genotype RBC Phenotype IAIA A IAi A IBIB B IBi B IAIB AB ii Study the diagram above and answer the following questions : (a) How many alleles are involved in blood grouping ? (b) is this inheritance type called ? (c) of a cross. 57/5/2 18| P a g e",
+   "candidate_source": "2025_main_57-5-2_Q23",
+   "evidence_ids": [
+    "2025_main_57-5-2_Q23"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "B07.EVOLUTION|objective",
+   "topic_id": "B07.EVOLUTION",
+   "chapter_id": "B07",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7549,
+   "value": 0.2201,
+   "candidate_text": "Evolution of modern man involves the following man-like primates. Choose the correct series of human evolution. (A) Dryopithecus → Homo erectus → Australopithecines → Homo sapiens (B) Australopithecines → Homo erectus → Neanderthal → Homo sapiens (C) Australopithecines → Ramapithecus → Dryopithecus → Homo sapiens (D) Homo erectus → Australopithecines → Homo sapiens → Neanderthal",
+   "candidate_source": "2025_main_57-1-1_Q11",
+   "evidence_ids": [
+    "2025_main_57-1-1_Q11"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "B03.HUMAN_REPRODUCTION|short",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5706,
+   "value": 0.1927,
+   "candidate_text": "Given below is the diagram showing a part of the reproductive system of a human female. (a) Identify ‘Y’ and write its function. (b) Identify ‘Z’ and write the events that may occur here. (c) Mention the stage at which the process of oogenesis temporarily gets arrested and name the cells thus formed in the ‘X’ of a baby girl at the time of her birth.",
+   "candidate_source": "2024_comptt_57-S-1_Q22",
+   "evidence_ids": [
+    "2024_comptt_57-S-1_Q22"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "B02.FERTILISATION_SEED|short",
+   "topic_id": "B02.FERTILISATION_SEED",
+   "chapter_id": "B02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.1893,
+   "value": 0.1893,
+   "candidate_text": "(a) (b) (a) You are given castor and bean seeds. Which one of the two would you select to observe the endosperm ? (b) The development of endosperm precedes that of embryo in plants. Justify.",
+   "candidate_source": "2019_main_57-2-2_Q08",
+   "evidence_ids": [
+    "2019_main_57-2-2_Q08"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "B11.BIOTECH_TOOLS|long",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.1842,
+   "value": 0.1842,
+   "candidate_text": "Student to attempt either option (A) or (B). (A) (i) Explain how is a bacterial cell made ‘competent’ to take up recombinant DNA from the medium. (ii) Explain the steps of amplification of gene of interest using PCR technique. OR (B) (i) What are transgenic animals ? (ii) Why are these animals being produced ? Explain any four reasons.",
+   "candidate_source": "2025_main_57-2-1_Q32",
+   "evidence_ids": [
+    "2025_main_57-2-1_Q32"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "B13.POPULATIONS|short",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.176,
+   "value": 0.176,
+   "candidate_text": "(a) The given graph shows diagrammatic representation of organismic response to abiotic factors : External temperature Which of the two lines, (A) or (B), depicts the relationship of organismic response to temperature in cat and lizard respectively ? (ii) Explain how animal (A) is different from animal (B). OR (b) Given below an equation describing the growth pattern of a population : dN/dt = rN Mention the type of growth model or growth pattern of population described by the given equation. (ii) (iii) Mention the type of growth curve that will be obtained if the population density (N) is plotted against time (t). (iv) According to you, will the resource availability be limited or unlimited for this type of growth in a given population ?",
+   "candidate_source": "2022_comptt_57-6-2_Q05",
+   "evidence_ids": [
+    "2022_comptt_57-6-2_Q05"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "B07.EVOLUTION|short",
+   "topic_id": "B07.EVOLUTION",
+   "chapter_id": "B07",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.621,
+   "value": 0.1755,
+   "candidate_text": "Differentiate between the explanations given by Darwin and de Vries respectively on the mechanism of evolution. Write any three differences.",
+   "candidate_source": "2024_comptt_57-S-1_Q25",
+   "evidence_ids": [
+    "2024_comptt_57-S-1_Q25"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "B05.MENDELIAN|objective",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.8336,
+   "value": 0.1536,
+   "candidate_text": "Match the terms in Column-I with their description in Column-II and choose the correct option. Column-I (Terms) Column-II (Descriptions) a. Dominance Many genes govern a single character. b. Codominance (ii) In a heterozygote organism, only one allele expresses itself. c. Pleiotropy (iii) In a heterozygous organism, both alleles express themselves fully. d. Polygenic inheritance (iv) A single gene influences many characters. (A) (B) (C) (D)",
+   "candidate_source": "2025_main_57-5-2_Q09",
+   "evidence_ids": [
+    "2025_main_57-5-2_Q09"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "B06.TRANSCRIPTION_TRANSLATION|long",
+   "topic_id": "B06.TRANSCRIPTION_TRANSLATION",
+   "chapter_id": "B06",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.1434,
+   "value": 0.1434,
+   "candidate_text": "(a) Study the schematic diagram given below and answer the questions that follow : 57/4/2/21 (ii) ( ) , ( ) (iii) (b) (i) (ii) (iii) ( ) ( ) ( ) 57/4/2/21 Identify the polarity from ‘X’ to ‘ X ’ in the mRNA segment shown. Mention how many more amino acids can be added to the polypeptide that is being translated and why. (ii) Write the initiating codon for translation, its anticodon and the amino acid it codes for. (iii) Explain the charging of an adaptor molecule. Why this molecule needs to be charged ? OR (b) Why is sickle-cell anaemia, a human blood disorder so named ? (ii) Explain the genetic basis that results in the expression of this disorder. (iii) Work out a cross to explain how normal parents may have a sickle- cell anaemic child. 57/4/2/21 228 B",
+   "candidate_source": "2024_main_57-4-2_Q33",
+   "evidence_ids": [
+    "2024_main_57-4-2_Q33"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "B06.GENOME_FINGERPRINTING|objective",
+   "topic_id": "B06.GENOME_FINGERPRINTING",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.473,
+   "value": 0.1264,
+   "candidate_text": "Study the DNA profiles obtained as a result of DNA fingerprinting of a options shows the possible p Child Individual Individual Individual (a) 1 and 2 (b) 2 and 3 (c) 1 and 3 (d) Only individual 3 57/1/2 JJJJ",
+   "candidate_source": "2023_main_57-1-2_Q07",
+   "evidence_ids": [
+    "2023_main_57-1-2_Q07"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "B13.POPULATIONS|long",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.1171,
+   "value": 0.1171,
+   "candidate_text": "(a) Describe the population growth curve applicable in a population of any species in nature that has limited resources at its disposal. (ii) Give the equation of this growth curve. (iii) Name the growth curve and depict a graphical plot for this type of population growth. OR (b) Explain the Species-Area relationship within a natural forest and also predict the nature of graph when species richness is plotted against the area for a wide variety of taxa. (ii) Depict the graphical relationship between species richness and area. (iii) Give the equation of the Species-Area relationship for a wide variety of taxa on a logarithmic scale.",
+   "candidate_source": "2025_main_57-4-2_Q31",
+   "evidence_ids": [
+    "2025_main_57-4-2_Q31"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "B06.TRANSCRIPTION_TRANSLATION|short",
+   "topic_id": "B06.TRANSCRIPTION_TRANSLATION",
+   "chapter_id": "B06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4343,
+   "value": 0.1157,
+   "candidate_text": "(a) Name the enzyme responsible for the transcription of tRNA. (b) Draw a labelled diagram of an initiator tRNA charged with its respective amino acid. (c) Explain the role of the initiator tRNA in initiation of protein synthesis.",
+   "candidate_source": "2024_comptt_57-S-1_Q24",
+   "evidence_ids": [
+    "2024_comptt_57-S-1_Q24"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "B06.DNA_STRUCTURE_REPLICATION|short",
+   "topic_id": "B06.DNA_STRUCTURE_REPLICATION",
+   "chapter_id": "B06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4451,
+   "value": 0.1046,
+   "candidate_text": "Draw a labelled schematic sketch of replication fork of DNA. Explain the role of any two enzymes involved in DNA replication.",
+   "candidate_source": "2025_comptt_57-S-1_Q24",
+   "evidence_ids": [
+    "2025_comptt_57-S-1_Q24"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "B06.DNA_STRUCTURE_REPLICATION|objective",
+   "topic_id": "B06.DNA_STRUCTURE_REPLICATION",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.6708,
+   "value": 0.0993,
+   "candidate_text": "The substrate used during DNA replication by the enzyme (A) Deoxyribonucleotide triphosphate (B) Deoxyribonucleoside triphosphate (C) Ribonucleotide triphosphate (D) Ribonucleoside triphosphate 57/4/1 6| P a g e",
+   "candidate_source": "2025_main_57-4-1_Q03",
+   "evidence_ids": [
+    "2025_main_57-4-1_Q03"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "B06.TRANSCRIPTION_TRANSLATION|objective",
+   "topic_id": "B06.TRANSCRIPTION_TRANSLATION",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7771,
+   "value": 0.093,
+   "candidate_text": "If the sequence of nitrogen bases of the coding strand in a transcription unit is 5' – ATGAATG – 3', the sequence of bases in its RNA transcript would be (A) 5' – AUGAAUG – 3' (B) 5' – UACUUAC – 3' (C) 5' – CAUUCAU – 3' (D) 5' – GUAAGUA – 3' Question number 13 to 16 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below : (A) Both (A) and (R) are true and (R) is the correct explanation of (A). (B) Both (A) and (R) are true, but (R) is not the correct explanation of (A). (C) (A) is true, but (R) is false. (D) (A) is false, but (R) is true.",
+   "candidate_source": "2024_main_57-5-1_Q12",
+   "evidence_ids": [
+    "2024_main_57-5-1_Q12"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "B05.CHROMOSOMAL_DISORDERS|objective",
+   "topic_id": "B05.CHROMOSOMAL_DISORDERS",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.747,
+   "value": 0.0653,
+   "candidate_text": "Study the pedigree chart of a family showing the inheritance pattern of a certain disorder. Select the option that correctly identifies the nature of the trait depicted in the pedigree chart. (C) Autosomal dominant (D) Autosomal recessive 57/5/2/22 :",
+   "candidate_source": "2024_main_57-5-2_Q12",
+   "evidence_ids": [
+    "2024_main_57-5-2_Q12"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "B10.MICROBES|case",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.063,
+   "value": 0.063,
+   "candidate_text": "Study the figure given below and answer the questions that follow. (a) Identify the figure and state its importance. (b) Why is air diffused into the aerator tank ? Explain. (c) What changes take place in the settling tank ? OR (c) (ii) How is BOD related to organic matter present in the water ? 57/7/3 20| P a g e",
+   "candidate_source": "2025_main_57-7-3_Q29",
+   "evidence_ids": [
+    "2025_main_57-7-3_Q29"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "B02.POLLINATION|case",
+   "topic_id": "B02.POLLINATION",
+   "chapter_id": "B02",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.0554,
+   "value": 0.0554,
+   "candidate_text": "The following question is based on pollination. Study the figures carefully and answer the questions that follow. Figure A Figure B (a) Give the scientific terms for the processes taking place in Figures A and B respectively. (b) Mention two conditions necessary for the process occurring in Figure B. (c) State one advantage and one disadvantage of the process occurring in Figure B. OR (c) (ii) Name one plant where, in some flowers only, the process in Figure B takes place and give the reason responsible for it.",
+   "candidate_source": "2025_main_57-7-3_Q30",
+   "evidence_ids": [
+    "2025_main_57-7-3_Q30"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "B05.MENDELIAN|objective",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.4256,
+   "value": 0.0461,
+   "candidate_text": "What should be the genotype of the indicated member? a) AA b) Aa c) XY d) aa",
+   "candidate_source": "2024_sqp_Q08",
+   "evidence_ids": [
+    "2024_sqp_Q08"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "B07.EVOLUTION|objective",
+   "topic_id": "B07.EVOLUTION",
+   "chapter_id": "B07",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.2201,
+   "value": 0.0309,
+   "candidate_text": "Evolution of modern man involves the following man-like primates. Choose the correct series of human evolution. (A) Dryopithecus → Homo erectus → Australopithecines → Homo sapiens (B) Australopithecines → Homo erectus → Neanderthal → Homo sapiens (C) Australopithecines → Ramapithecus → Dryopithecus → Homo sapiens (D) Homo erectus → Australopithecines → Homo sapiens → Neanderthal",
+   "candidate_source": "2025_main_57-1-2_Q08",
+   "evidence_ids": [
+    "2025_main_57-1-2_Q08"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "B06.DNA_STRUCTURE_REPLICATION|objective",
+   "topic_id": "B06.DNA_STRUCTURE_REPLICATION",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.2864,
+   "value": 0.0298,
+   "candidate_text": "-on- composed of : (A) Histones and linker DNA (B) Histones and about 200 bp of DNA (C) NHC proteins and linker DNA (D) NHC proteins and about 200 bp of DNA 57/4/2 4| P a g e",
+   "candidate_source": "2025_main_57-4-2_Q01",
+   "evidence_ids": [
+    "2025_main_57-4-2_Q01"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "B06.TRANSCRIPTION_TRANSLATION|objective",
+   "topic_id": "B06.TRANSCRIPTION_TRANSLATION",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.2487,
+   "value": 0.0279,
+   "candidate_text": "If the sequence of bases in DNA is ATTCGATG, then the sequence of bases in the transcript will be : (A) CAUCGAAU (B) UAAGCUAC (C) AUUCGAUG (D) GUAGCUUA",
+   "candidate_source": "2025_main_57-6-3_Q07",
+   "evidence_ids": [
+    "2025_main_57-6-3_Q07"
+   ]
+  }
+ ],
+ "record_sha256": "7b238e895cd72619022fe945a7f6506fb57ef06f30160d05606e94f6f0ba5c05"
+}

@@ -1,0 +1,405 @@
+{
+ "target_exam": "CBSE phy12 2022 (main)",
+ "method": "B0_random_seed6",
+ "forecast_timestamp": "2026-11-30T12:02:47",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "d83ed1557aa41d39",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 12,
+  "frozen_before": null,
+  "seed": 6,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1267,
+ "family_probabilities": {
+  "P08.EM_WAVES|short": [
+   0.2691,
+   0.1845,
+   0.1716
+  ],
+  "P08.EM_WAVES|case": [
+   0.4937,
+   0.3164,
+   0.1872
+  ],
+  "P08.EM_WAVES|long": [
+   0.34,
+   0.3372,
+   0.165
+  ],
+  "P09.REFLECTION_REFRACTION|short": [
+   0.4251,
+   0.0615,
+   0.0259
+  ],
+  "P09.REFLECTION_REFRACTION|case": [
+   0.4894,
+   0.4135,
+   0.0044
+  ],
+  "P09.REFLECTION_REFRACTION|long": [
+   0.3926,
+   0.1037,
+   0.024
+  ],
+  "P09.PRISM|short": [
+   0.4249,
+   0.3137,
+   0.2162
+  ],
+  "P09.PRISM|case": [
+   0.2486,
+   0.0932,
+   0.0611
+  ],
+  "P09.PRISM|long": [
+   0.3797,
+   0.2699,
+   0.0534
+  ],
+  "P09.INSTRUMENTS|short": [
+   0.4331,
+   0.2198,
+   0.0698
+  ],
+  "P09.INSTRUMENTS|case": [
+   0.2934,
+   0.209,
+   0.1596
+  ],
+  "P09.INSTRUMENTS|long": [
+   0.4435,
+   0.2696,
+   0.2271
+  ],
+  "P10.HUYGENS_INTERFERENCE|short": [
+   0.4852,
+   0.4474,
+   0.138
+  ],
+  "P10.HUYGENS_INTERFERENCE|case": [
+   0.4406,
+   0.1809,
+   0.156
+  ],
+  "P10.HUYGENS_INTERFERENCE|long": [
+   0.4333,
+   0.4139,
+   0.0327
+  ],
+  "P10.DIFFRACTION_POLARISATION|short": [
+   0.4474,
+   0.1194,
+   0.0299
+  ],
+  "P10.DIFFRACTION_POLARISATION|case": [
+   0.3876,
+   0.2184,
+   0.0027
+  ],
+  "P10.DIFFRACTION_POLARISATION|long": [
+   0.4868,
+   0.3999,
+   0.3463
+  ],
+  "P11.PHOTOELECTRIC|short": [
+   0.4207,
+   0.126,
+   0.0753
+  ],
+  "P11.PHOTOELECTRIC|case": [
+   0.2259,
+   0.1371,
+   0.0459
+  ],
+  "P11.PHOTOELECTRIC|long": [
+   0.4343,
+   0.2714,
+   0.2092
+  ],
+  "P11.DE_BROGLIE|short": [
+   0.327,
+   0.3156,
+   0.2961
+  ],
+  "P11.DE_BROGLIE|case": [
+   0.4938,
+   0.2248,
+   0.1054
+  ],
+  "P11.DE_BROGLIE|long": [
+   0.4546,
+   0.3837,
+   0.2668
+  ],
+  "P12.ATOM_MODELS|short": [
+   0.4344,
+   0.3154,
+   0.1988
+  ],
+  "P12.ATOM_MODELS|case": [
+   0.2864,
+   0.2632,
+   0.0993
+  ],
+  "P12.ATOM_MODELS|long": [
+   0.4138,
+   0.3907,
+   0.1568
+  ],
+  "P13.NUCLEI|short": [
+   0.4969,
+   0.4175,
+   0.0296
+  ],
+  "P13.NUCLEI|case": [
+   0.4361,
+   0.4041,
+   0.3622
+  ],
+  "P13.NUCLEI|long": [
+   0.2654,
+   0.2458,
+   0.238
+  ],
+  "P14.SEMICONDUCTORS_DIODES|short": [
+   0.4935,
+   0.4785,
+   0.0775
+  ],
+  "P14.SEMICONDUCTORS_DIODES|case": [
+   0.4787,
+   0.1315,
+   0.1041
+  ],
+  "P14.SEMICONDUCTORS_DIODES|long": [
+   0.4082,
+   0.3661,
+   0.0424
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "P13.NUCLEI|short",
+   "topic_id": "P13.NUCLEI",
+   "chapter_id": "P13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4969,
+   "candidate_text": "(a) (b) (a) Explain the processes of nuclear fission and nuclear fusion by using the plot of binding energy per nucleon (BE/A) versus the mass number A. (b) A radioactive isotope has a half-life of 10 years. How long will it take for the activity to reduce to 3·125% ?",
+   "candidate_source": "2018_main_55-1_Q19",
+   "evidence_ids": [
+    "2018_main_55-1_Q19",
+    "2018_main_55-2_Q21",
+    "2018_main_55-3_Q13",
+    "2019_main_55-4-3_Q15",
+    "2020_main_55-2-2_Q26"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "P11.DE_BROGLIE|case",
+   "topic_id": "P11.DE_BROGLIE",
+   "chapter_id": "P11",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4938,
+   "candidate_text": "The kinetic energy of a proton and that of an -particle are 4 eV and 1 eV, respectively. The ratio of the de-Broglie wavelengths associated with them, will be (a) 2:1 (b) 1:1 (c) 1:2 (d) 4:1",
+   "candidate_source": "2020_main_55-4-1_Q05",
+   "evidence_ids": [
+    "2020_main_55-4-1_Q05",
+    "2020_main_55-4-3_Q09",
+    "2020_main_55-4-2_Q07",
+    "2019_main_55-5-1_Q03",
+    "2020_main_55-3-2_Q26"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "P08.EM_WAVES|case",
+   "topic_id": "P08.EM_WAVES",
+   "chapter_id": "P08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4937,
+   "candidate_text": "Electromagnetic waves used as a diagnostic tool in medicine are (A) X-rays. (B) ultraviolet rays. (C) infrared radiation. (D) ultrasonic waves.",
+   "candidate_source": "2020_main_55-2-2_Q08",
+   "evidence_ids": [
+    "2020_main_55-2-2_Q08",
+    "2020_main_55-2-3_Q03",
+    "2020_main_55-2-1_Q06",
+    "2020_main_55-1-1_Q32",
+    "2020_main_55-1-3_Q28"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4935,
+   "candidate_text": "Explain the formation of potential barrier and depletion region in a p-n junction diode. What is effect of applying forward bias on the width of depletion region ? OR What is photo diode ? Briefly explain its working and draw its V-I characteristics.",
+   "candidate_source": "2020_main_55-5-3_Q29",
+   "evidence_ids": [
+    "2020_main_55-5-3_Q29",
+    "2020_comptt_55-C-2_Q21",
+    "2020_comptt_55-C-1_Q27",
+    "2020_comptt_55-C-3_Q25",
+    "2019_main_55-5-1_Q23"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "P09.REFLECTION_REFRACTION|case",
+   "topic_id": "P09.REFLECTION_REFRACTION",
+   "chapter_id": "P09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4894,
+   "candidate_text": "(a) Derive lens maker’s formula for a biconvex lens. (b) A point object is placed at a distance of 12 cm on the principal axis of a convex lens of focal length 10 cm. A convex mirror is placed coaxially on the other side of the lens at a distance of 10 cm. If the final image coincides with the object, sketch the ray diagram and find the focal length of the convex mirror. OR (a) What is a wavefront ? How does it propagate ? Using Huygens’ principle, explain reflection of a plane wavefront from a surface and verify the laws of reflection. (b) A parallel beam of light of wavelength 500 nm falls on a narrow slit and the resulting diffraction pattern is obtained on a screen 1 m away. If the first minimum is formed at a distance of 2·5 mm from the centre of the screen, find the (i) width of the slit, and (ii) distance of first secondary maximum from the centre of the screen.",
+   "candidate_source": "2020_main_55-2-3_Q35",
+   "evidence_ids": [
+    "2020_main_55-2-3_Q35",
+    "2020_main_55-2-1_Q37",
+    "2020_main_55-2-2_Q36",
+    "2020_comptt_55-C-3_Q36",
+    "2020_comptt_55-C-1_Q37"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "P10.DIFFRACTION_POLARISATION|long",
+   "topic_id": "P10.DIFFRACTION_POLARISATION",
+   "chapter_id": "P10",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4868,
+   "candidate_text": "AWdm (a) (b) (c) Explain, with the help of a diagram, how plane polarized light can be produced by scattering of light from the Sun. Two polaroids P1 and P2 are placed with their pass axes perpendicular to each other. Unpolarised light of intensity I is incident on P1. A third polaroid P3 is kept between P1 and P2 such that its pass axis makes an angle of 45 with that of P1. Calculate the intensity of light transmitted OR 55/2/3 (a) Why cannot the phenomenon of interference be observed by illuminating two pin holes with two sodium lamps ? (b) Two monochromatic waves having displacements y1 = a cos t and y2 = a cos ( t + ) from two coherent sources interfere to produce an interference pattern. Derive the expression for the resultant intensity and obtain the conditions for constructive and destructive interference. (c) Two wavelengths of sodium light of 590 nm and 596 nm are used in turn to study the diffraction taking place at a single slit of aperture 2 10–6 m. If the distance between the slit and the screen is 1·5 m, calculate the separation between the positions of the second maxima of diffraction pattern obtained in the two cases.",
+   "candidate_source": "2019_main_55-2-3_Q25",
+   "evidence_ids": [
+    "2019_main_55-2-3_Q25",
+    "2019_main_55-2-1_Q26",
+    "2019_main_55-2-2_Q27"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "P10.HUYGENS_INTERFERENCE|short",
+   "topic_id": "P10.HUYGENS_INTERFERENCE",
+   "chapter_id": "P10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4852,
+   "candidate_text": "(a) (b) 55/4/1 The figure shows a modified Young’s double slit experimental set-up. (a) Write the condition for constructive interference. (b) Obtain an expression for the fringe width.",
+   "candidate_source": "2019_main_55-4-1_Q11",
+   "evidence_ids": [
+    "2019_main_55-4-1_Q11",
+    "2019_main_55-4-2_Q12",
+    "2019_main_55-4-3_Q12",
+    "2020_main_55-4-3_Q28",
+    "2020_main_55-4-1_Q33"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|case",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4787,
+   "candidate_text": "Explain the terms ‘depletion layer’ and ‘potential barrier’ in a p-n junction diode. How are the (a) width of depletion layer, and (b) value of potential barrier affected when the p-n junction is forward biased ? .55/1/1 IÊS> J",
+   "candidate_source": "2020_main_55-1-1_Q27",
+   "evidence_ids": [
+    "2020_main_55-5-3_Q29",
+    "2020_main_55-1-1_Q27",
+    "2020_main_55-1-3_Q21",
+    "2020_main_55-1-2_Q25",
+    "2020_comptt_55-C-2_Q21"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.4785,
+   "candidate_text": "Give reasons for the following facts : (a) The zener diode is fabricated using heavily doped p-side and n-side of the junction. (b) A photodiode used as a detector of optical signals, is operated under reverse bias. OR With the help of the circuit diagram, explain the working of a silicon p-n junction diode in forward biasing and draw its I – V characteristics.",
+   "candidate_source": "2020_comptt_55-C-2_Q21",
+   "evidence_ids": [
+    "2020_main_55-5-3_Q29",
+    "2020_comptt_55-C-2_Q21",
+    "2020_comptt_55-C-1_Q27",
+    "2020_comptt_55-C-3_Q25",
+    "2019_main_55-5-1_Q23"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "P11.DE_BROGLIE|long",
+   "topic_id": "P11.DE_BROGLIE",
+   "chapter_id": "P11",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4546,
+   "candidate_text": "Plot a graph of the de-Broglie wavelength associated with a proton versus its momentum.",
+   "candidate_source": "2019_main_55-5-1_Q03",
+   "evidence_ids": [
+    "2020_main_55-4-1_Q05",
+    "2020_main_55-4-3_Q09",
+    "2020_main_55-4-2_Q07",
+    "2019_main_55-5-1_Q03",
+    "2020_main_55-3-2_Q26"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "P10.HUYGENS_INTERFERENCE|short",
+   "topic_id": "P10.HUYGENS_INTERFERENCE",
+   "chapter_id": "P10",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.4474,
+   "candidate_text": "(a) (b) The figure shows a modified Young’s double slit experimental set-up. (a) Write the condition for constructive interference. (b) Obtain an expression for the fringe width. IÊS> g",
+   "candidate_source": "2019_main_55-4-2_Q12",
+   "evidence_ids": [
+    "2019_main_55-4-1_Q11",
+    "2019_main_55-4-2_Q12",
+    "2019_main_55-4-3_Q12",
+    "2020_main_55-4-3_Q28",
+    "2020_main_55-4-1_Q33"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "P10.DIFFRACTION_POLARISATION|short",
+   "topic_id": "P10.DIFFRACTION_POLARISATION",
+   "chapter_id": "P10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4474,
+   "candidate_text": "Light from a sodium lamp (S) passes through two polaroid sheets P1 and P2 as shown in fig. What will be the effect on the intensity of the light transmitted (i) by P1 and (ii) by P2 on rotating polaroid P1 about the direction of propagation of light ? Justify your answer in both cases. OR Define the term ‘wave front of light’. A plane wave front AB propagating from denser medium (1) into a rarer medium (2) is incident on the surface P1P2 separating the two media as shown in fig. Using Huygen’s principle, draw the secondary wavelets and obtain the refracted wave front in the diagram. .55/5/3.",
+   "candidate_source": "2020_main_55-5-3_Q23",
+   "evidence_ids": [
+    "2020_main_55-5-3_Q23",
+    "2019_main_55-3-3_Q16",
+    "2019_main_55-3-1_Q21",
+    "2019_main_55-3-2_Q24",
+    "2020_main_55-5-1_Q23"
+   ]
+  }
+ ],
+ "record_sha256": "100e6c7680cccb3e166e04581ce7b5e67b41c08d28fe5ddaee6c059e15abe506"
+}

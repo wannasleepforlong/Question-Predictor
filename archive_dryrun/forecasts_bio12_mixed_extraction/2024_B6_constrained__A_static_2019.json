@@ -1,0 +1,986 @@
+{
+ "target_exam": "CBSE bio12 2024 (main)",
+ "method": "B6_constrained__A_static_2019",
+ "forecast_timestamp": "2026-11-30T01:37:20",
+ "information_cutoff": "papers with exam year < 2024 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "997871992a50e549",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 33,
+  "frozen_before": 2020,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": true,
+  "scoped": true
+ },
+ "n_history_questions": 459,
+ "family_probabilities": {
+  "B02.FLOWER_GAMETOPHYTES|objective": [
+   0.2534,
+   0.0777,
+   0.0222
+  ],
+  "B02.FLOWER_GAMETOPHYTES|short": [
+   0.5719,
+   0.1869,
+   0.0534
+  ],
+  "B02.FLOWER_GAMETOPHYTES|case": [
+   0.2588,
+   0.0906,
+   0.0259
+  ],
+  "B02.FLOWER_GAMETOPHYTES|long": [
+   0.149,
+   0.0455,
+   0.013
+  ],
+  "B02.POLLINATION|objective": [
+   0.2206,
+   0.0769,
+   0.0202
+  ],
+  "B02.POLLINATION|short": [
+   0.5297,
+   0.1889,
+   0.0486
+  ],
+  "B02.POLLINATION|case": [
+   0.2353,
+   0.0824,
+   0.0235
+  ],
+  "B02.POLLINATION|long": [
+   0.1246,
+   0.0414,
+   0.0118
+  ],
+  "B02.FERTILISATION_SEED|objective": [
+   0.1677,
+   0.0565,
+   0.0161
+  ],
+  "B02.FERTILISATION_SEED|short": [
+   0.4263,
+   0.1549,
+   0.0515
+  ],
+  "B02.FERTILISATION_SEED|case": [
+   0.1882,
+   0.0659,
+   0.0188
+  ],
+  "B02.FERTILISATION_SEED|long": [
+   0.1009,
+   0.0331,
+   0.0095
+  ],
+  "B03.HUMAN_REPRODUCTION|objective": [
+   0.2083,
+   0.0663,
+   0.0189
+  ],
+  "B03.HUMAN_REPRODUCTION|short": [
+   0.9364,
+   0.341,
+   0.0848
+  ],
+  "B03.HUMAN_REPRODUCTION|case": [
+   0.4,
+   0.14,
+   0.04
+  ],
+  "B03.HUMAN_REPRODUCTION|long": [
+   0.3391,
+   0.1054,
+   0.0301
+  ],
+  "B04.REPRODUCTIVE_HEALTH|objective": [
+   0.262,
+   0.0851,
+   0.0243
+  ],
+  "B04.REPRODUCTIVE_HEALTH|short": [
+   0.4784,
+   0.152,
+   0.0434
+  ],
+  "B04.REPRODUCTIVE_HEALTH|case": [
+   0.2588,
+   0.0906,
+   0.0259
+  ],
+  "B04.REPRODUCTIVE_HEALTH|long": [
+   0.1537,
+   0.0516,
+   0.0147
+  ],
+  "B05.MENDELIAN|objective": [
+   0.445,
+   0.1589,
+   0.0382
+  ],
+  "B05.MENDELIAN|short": [
+   0.9004,
+   0.3473,
+   0.1254
+  ],
+  "B05.MENDELIAN|case": [
+   0.4,
+   0.14,
+   0.04
+  ],
+  "B05.MENDELIAN|long": [
+   0.263,
+   0.07,
+   0.02
+  ],
+  "B05.CHROMOSOMAL_DISORDERS|objective": [
+   0.4036,
+   0.1258,
+   0.0359
+  ],
+  "B05.CHROMOSOMAL_DISORDERS|short": [
+   0.8338,
+   0.2991,
+   0.0764
+  ],
+  "B05.CHROMOSOMAL_DISORDERS|case": [
+   0.3765,
+   0.1318,
+   0.0376
+  ],
+  "B05.CHROMOSOMAL_DISORDERS|long": [
+   0.1882,
+   0.0659,
+   0.0188
+  ],
+  "B06.DNA_STRUCTURE_REPLICATION|objective": [
+   0.2858,
+   0.0934,
+   0.0267
+  ],
+  "B06.DNA_STRUCTURE_REPLICATION|short": [
+   0.9301,
+   0.3221,
+   0.0848
+  ],
+  "B06.DNA_STRUCTURE_REPLICATION|case": [
+   0.4,
+   0.14,
+   0.04
+  ],
+  "B06.DNA_STRUCTURE_REPLICATION|long": [
+   0.268,
+   0.0913,
+   0.0243
+  ],
+  "B06.TRANSCRIPTION_TRANSLATION|objective": [
+   0.1602,
+   0.0494,
+   0.0141
+  ],
+  "B06.TRANSCRIPTION_TRANSLATION|short": [
+   0.4852,
+   0.161,
+   0.046
+  ],
+  "B06.TRANSCRIPTION_TRANSLATION|case": [
+   0.2118,
+   0.0741,
+   0.0212
+  ],
+  "B06.TRANSCRIPTION_TRANSLATION|long": [
+   0.1474,
+   0.045,
+   0.0129
+  ],
+  "B06.GENOME_FINGERPRINTING|objective": [
+   0.2073,
+   0.0659,
+   0.0188
+  ],
+  "B06.GENOME_FINGERPRINTING|short": [
+   0.6889,
+   0.2209,
+   0.0613
+  ],
+  "B06.GENOME_FINGERPRINTING|case": [
+   0.2824,
+   0.0988,
+   0.0282
+  ],
+  "B06.GENOME_FINGERPRINTING|long": [
+   0.1714,
+   0.06,
+   0.0171
+  ],
+  "B07.EVOLUTION|objective": [
+   0.5133,
+   0.1576,
+   0.045
+  ],
+  "B07.EVOLUTION|short": [
+   0.8866,
+   0.2939,
+   0.0786
+  ],
+  "B07.EVOLUTION|case": [
+   0.4,
+   0.14,
+   0.04
+  ],
+  "B07.EVOLUTION|long": [
+   0.1212,
+   0.0402,
+   0.0115
+  ],
+  "B08.DISEASES_IMMUNITY|objective": [
+   0.4118,
+   0.1432,
+   0.0355
+  ],
+  "B08.DISEASES_IMMUNITY|short": [
+   0.8341,
+   0.2944,
+   0.0985
+  ],
+  "B08.DISEASES_IMMUNITY|case": [
+   0.3765,
+   0.1318,
+   0.0376
+  ],
+  "B08.DISEASES_IMMUNITY|long": [
+   0.2416,
+   0.0713,
+   0.0204
+  ],
+  "B09.TISSUE_CULTURE|objective": [
+   0.0332,
+   0.0116,
+   0.0033
+  ],
+  "B09.TISSUE_CULTURE|short": [
+   0.2941,
+   0.0919,
+   0.0263
+  ],
+  "B09.TISSUE_CULTURE|case": [
+   0.1176,
+   0.0412,
+   0.0118
+  ],
+  "B09.TISSUE_CULTURE|long": [
+   0.0332,
+   0.0116,
+   0.0033
+  ],
+  "B10.MICROBES|objective": [
+   0.2136,
+   0.0681,
+   0.0195
+  ],
+  "B10.MICROBES|short": [
+   0.6996,
+   0.2458,
+   0.063
+  ],
+  "B10.MICROBES|case": [
+   0.2824,
+   0.0988,
+   0.0282
+  ],
+  "B10.MICROBES|long": [
+   0.0798,
+   0.0279,
+   0.008
+  ],
+  "B11.BIOTECH_TOOLS|objective": [
+   0.0993,
+   0.0326,
+   0.0093
+  ],
+  "B11.BIOTECH_TOOLS|short": [
+   0.9554,
+   0.404,
+   0.11
+  ],
+  "B11.BIOTECH_TOOLS|case": [
+   0.4,
+   0.14,
+   0.04
+  ],
+  "B11.BIOTECH_TOOLS|long": [
+   0.0629,
+   0.022,
+   0.0063
+  ],
+  "B12.BIOTECH_APPLICATIONS|objective": [
+   0.3367,
+   0.109,
+   0.0312
+  ],
+  "B12.BIOTECH_APPLICATIONS|short": [
+   0.6243,
+   0.1987,
+   0.0568
+  ],
+  "B12.BIOTECH_APPLICATIONS|case": [
+   0.3059,
+   0.1071,
+   0.0306
+  ],
+  "B12.BIOTECH_APPLICATIONS|long": [
+   0.1067,
+   0.0373,
+   0.0107
+  ],
+  "B13.POPULATIONS|objective": [
+   0.1089,
+   0.0359,
+   0.0103
+  ],
+  "B13.POPULATIONS|short": [
+   0.8235,
+   0.3141,
+   0.0735
+  ],
+  "B13.POPULATIONS|case": [
+   0.3294,
+   0.1153,
+   0.0329
+  ],
+  "B13.POPULATIONS|long": [
+   0.1882,
+   0.0592,
+   0.0169
+  ],
+  "B14.ECOSYSTEM|objective": [
+   0.207,
+   0.0658,
+   0.0188
+  ],
+  "B14.ECOSYSTEM|short": [
+   0.8252,
+   0.2916,
+   0.0743
+  ],
+  "B14.ECOSYSTEM|case": [
+   0.3765,
+   0.1318,
+   0.0376
+  ],
+  "B14.ECOSYSTEM|long": [
+   0.3803,
+   0.1176,
+   0.0336
+  ],
+  "B15.BIODIVERSITY|objective": [
+   0.0634,
+   0.0222,
+   0.0063
+  ],
+  "B15.BIODIVERSITY|short": [
+   0.4118,
+   0.1476,
+   0.0431
+  ],
+  "B15.BIODIVERSITY|case": [
+   0.1647,
+   0.0576,
+   0.0165
+  ],
+  "B15.BIODIVERSITY|long": [
+   0.0634,
+   0.0222,
+   0.0063
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "B11.BIOTECH_TOOLS|short",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.9554,
+   "candidate_text": "(a) (b) OmVm h¡ ? AWdm (a) Name the most commonly used bioreactor. Why are these bioreactors used ? (b) How is the operation in a bioreactor carried out so as to achieve the desired end product ? OR Explain the process of amplification of genes of interest using PCR technique. 57/1/3",
+   "candidate_source": "2019_comptt_57-1-3_Q21",
+   "evidence_ids": [
+    "2019_comptt_57-1-3_Q21",
+    "2019_comptt_57-1-1_Q24",
+    "2019_comptt_57-1-2_Q22",
+    "2019_main_57-1_Q21",
+    "2019_main_57-4-2_Q21"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "B03.HUMAN_REPRODUCTION|short",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.9364,
+   "candidate_text": "AWdm Draw L.S. of an embryo of grass and label its parts. OR Draw a diagrammatic sectional view of a seminiferous tubule (enlarged) in humans and label its parts. 57/2/3",
+   "candidate_source": "2019_main_57-2-3_Q21",
+   "evidence_ids": [
+    "2019_main_57-2-3_Q21",
+    "2019_main_57-2-2_Q21",
+    "2019_main_57-2-1_Q15",
+    "2019_main_57-3_Q20",
+    "2019_main_57-3-3_Q21"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "B06.DNA_STRUCTURE_REPLICATION|short",
+   "topic_id": "B06.DNA_STRUCTURE_REPLICATION",
+   "chapter_id": "B06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.9301,
+   "candidate_text": "AWdm 57/2/1 ‘‘Use of heavy isotope of nitrogen by Meselson and Stahl demonstrated semi-conservative mode of replication of a DNA molecule.’’ Explain how did they arrive at this conclusion. OR Explain the mechanism of translation that occurs in the ribosomes in a prokaryote.",
+   "candidate_source": "2019_main_57-2-1_Q17",
+   "evidence_ids": [
+    "2019_main_57-2-1_Q17",
+    "2019_main_57-2-3_Q19",
+    "2019_main_57-2-2_Q22",
+    "2019_main_57-5-1_Q18",
+    "2019_main_57-5-2_Q14"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "B05.MENDELIAN|short",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.9004,
+   "candidate_text": "A woman with ‘O blood group’ marries a man with ‘AB blood group’. Work out the cross to show all the possible phenotypes and genotypes of the progeny with respect to blood groups. Explain the pattern of inheritance observed in this cross. 57/5/2",
+   "candidate_source": "2019_main_57-5-2_Q13",
+   "evidence_ids": [
+    "2019_main_57-5-2_Q13",
+    "2019_main_57-5-3_Q19",
+    "2019_main_57-4-2_Q06",
+    "2019_main_57-5-1_Q17",
+    "2019_comptt_57-1-1_Q13"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "B08.DISEASES_IMMUNITY|short",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8341,
+   "candidate_text": "(a) (b) (c) AWdm (a) bjU (ii) (iii) amBZmodm¶ag (iv) (b) Give reasons for the following : (a) Antibody mediated immunity is called humoral immunity. (b) How is a child protected from a disease for which he/she is vaccinated ? (c) Name the type of cells the AIDS virus enters after getting into the human body. OR 57/5/1 (a) Identify the nos. (i) to (iv) in the following table : Name of Disease Causative Organism Symptoms Pneumonia Streptococcus Typhoid (ii) High fever, weakness, headache, stomach pain (iii) Rhinoviruses Nasal congestion and discharge, sore throat, cough, headache Ascariasis Ascaris (iv) (b) Which ones of the above mentioned diseases are transmitted through mechanical carriers ?",
+   "candidate_source": "2019_main_57-5-1_Q14",
+   "evidence_ids": [
+    "2019_main_57-5-1_Q14",
+    "2019_main_57-5-3_Q17",
+    "2019_main_57-5-2_Q18",
+    "2019_comptt_57-1-1_Q08",
+    "2019_comptt_57-1-2_Q07"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "B14.ECOSYSTEM|short",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8252,
+   "candidate_text": "(a) (b) AWdm (a) (b) (a) What is the primary productivity of an ecosystem and how is it expressed ? (b) Explain what does the equation given below show : OR (a) Name the type of detritus that decomposes faster. List any two factors that enhance the rate of decomposition. (b) Write the different steps taken in humification and mineralisation during the process of decomposition.",
+   "candidate_source": "2019_main_57-3-3_Q23",
+   "evidence_ids": [
+    "2019_main_57-3-3_Q23",
+    "2019_main_57-3-1_Q14",
+    "2019_main_57-3-2_Q23",
+    "2019_main_57-2-2_Q24",
+    "2019_comptt_57-1-2_Q19"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "B13.POPULATIONS|short",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8235,
+   "candidate_text": "(a) (b) AWdm (a) How will you measure population density of fish in a lake ? (b) In a pond there are 100 frogs. 20 more were born in a year. Calculate the birth rate of this population. OR Draw a ‘‘stable’’ human age pyramid. Comment on the population growth rate that is depicted by it.",
+   "candidate_source": "2019_main_57-5-2_Q07",
+   "evidence_ids": [
+    "2019_main_57-5-2_Q07",
+    "2019_main_57-5-1_Q09",
+    "2019_main_57-5-3_Q10",
+    "2019_comptt_57-1-1_Q22",
+    "2019_comptt_57-1-2_Q21"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "B10.MICROBES|short",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6996,
+   "candidate_text": "AWdm Write any two biochemical/molecular diagnostic procedures for early detection of viral infection. Explain the principle of any one of them. OR Describe the steps that are followed during secondary treatment of sewage. 57/3/3",
+   "candidate_source": "2019_main_57-3-3_Q22",
+   "evidence_ids": [
+    "2019_main_57-3-3_Q22",
+    "2019_main_57-3-2_Q24",
+    "2019_main_57-3-1_Q16",
+    "2019_main_57-3_Q23",
+    "2019_main_57-1_Q18"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "B12.BIOTECH_APPLICATIONS|short",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6243,
+   "candidate_text": "AWdm Why has the Indian Government set up the organisation named GEAC ? Give any two reasons. OR Give a schematic representation of the transformation of a pro-insulin into insulin. 57/3/3",
+   "candidate_source": "2019_main_57-3-3_Q10",
+   "evidence_ids": [
+    "2019_main_57-3-3_Q10",
+    "2019_main_57-3-2_Q10",
+    "2019_main_57-3-1_Q09",
+    "2019_main_57-2-2_Q11",
+    "2019_main_57-1_Q11"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "B02.FLOWER_GAMETOPHYTES|short",
+   "topic_id": "B02.FLOWER_GAMETOPHYTES",
+   "chapter_id": "B02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5719,
+   "candidate_text": "AWdm (a) (b) (c) When and where do tapetum and synergids develop in flowering plants ? Mention their functions. OR 57/2/1 Where are the following structures present in a male gametophyte of an angiosperm ? Mention the function of each one of them. (a) Germ pore (b) Sporopollenin (c) Generative cell",
+   "candidate_source": "2019_main_57-2-1_Q13",
+   "evidence_ids": [
+    "2019_main_57-2-1_Q13",
+    "2019_main_57-4-1_Q14",
+    "2019_main_57-4-3_Q17",
+    "2019_main_57-4-2_Q24",
+    "2019_main_57-2-3_Q23"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "B02.POLLINATION|short",
+   "topic_id": "B02.POLLINATION",
+   "chapter_id": "B02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5297,
+   "candidate_text": "AWdm Emasculation and bagging are the two important steps carried during artificial hybridisation to obtain superior varieties of desired plants. Explain giving reasons, in which types of flowers and at what stages are the two processes carried out. OR State what is apomixis. Write its significance. How can it be commercially used ?",
+   "candidate_source": "2019_main_57-4-1_Q13",
+   "evidence_ids": [
+    "2019_main_57-4-1_Q13",
+    "2019_main_57-4-3_Q16",
+    "2019_main_57-4-2_Q23",
+    "2019_main_57-4-2_Q11",
+    "2019_main_57-4-3_Q11"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "B07.EVOLUTION|objective",
+   "topic_id": "B07.EVOLUTION",
+   "chapter_id": "B07",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5133,
+   "candidate_text": "Mention one example each from plants and animals exhibiting divergent evolution.",
+   "candidate_source": "2019_main_57-2-1_Q03",
+   "evidence_ids": [
+    "2019_main_57-2-1_Q03",
+    "2019_main_57-2-2_Q02",
+    "2019_main_57-2-3_Q01",
+    "2019_main_57-4-1_Q03",
+    "2019_main_57-4-3_Q01"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "B04.REPRODUCTIVE_HEALTH|short",
+   "topic_id": "B04.REPRODUCTIVE_HEALTH",
+   "chapter_id": "B04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4784,
+   "candidate_text": "(a) (b) (a) Name and explain the mode of action of any two types of IUDs. (b) List the advantages of using ‘Saheli’ as a contraceptive.",
+   "candidate_source": "2019_main_57-3-1_Q22",
+   "evidence_ids": [
+    "2019_main_57-3-1_Q22",
+    "2019_main_57-3-2_Q16",
+    "2019_main_57-3-3_Q19",
+    "2019_main_57-4-2_Q12",
+    "2019_main_57-4-3_Q12"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "B05.MENDELIAN|objective",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.445,
+   "candidate_text": "(a) (b) Name the pattern of inheritance where F1 phenotype (a) resembles only one of the two parents. (b) does not resemble either of the two parents and is in between the two.",
+   "candidate_source": "2019_main_57-4-1_Q02",
+   "evidence_ids": [
+    "2019_main_57-4-1_Q02",
+    "2019_main_57-4-3_Q03",
+    "2019_main_57-4-2_Q01",
+    "2019_comptt_57-1-1_Q02",
+    "2019_comptt_57-1-3_Q02"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "B08.DISEASES_IMMUNITY|objective",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4118,
+   "candidate_text": "AWdm How does the human body respond when haemozoin produced by Plasmodium is released in its blood ? OR Write the role of interferons.",
+   "candidate_source": "2019_comptt_57-1-1_Q05",
+   "evidence_ids": [
+    "2019_comptt_57-1-1_Q05",
+    "2019_comptt_57-1-2_Q05",
+    "2019_main_57-2-2_Q01",
+    "2019_main_57-2-3_Q03",
+    "2019_main_57-4-3_Q02"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "B05.CHROMOSOMAL_DISORDERS|objective",
+   "topic_id": "B05.CHROMOSOMAL_DISORDERS",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4036,
+   "candidate_text": "(a) (b) AWdm 57/2/3 Name a human genetic disorder due to the following : (a) An additional X-chromosome in a male (b) Deletion of one X-chromosome in a female OR State what does aneuploidy lead to.",
+   "candidate_source": "2019_main_57-2-3_Q04",
+   "evidence_ids": [
+    "2019_main_57-2-3_Q04",
+    "2019_main_57-2-2_Q03",
+    "2019_main_57-5-3_Q05",
+    "2019_main_57-5-1_Q04",
+    "2019_main_57-5-2_Q01"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "B11.BIOTECH_TOOLS|case",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4,
+   "candidate_text": "(a) (b) OmVm h¡ ? AWdm 57/1/2 (a) Name the most commonly used bioreactor. Why are these bioreactors used ? (b) How is the operation in a bioreactor carried out so as to achieve the desired end product ? OR Explain the process of amplification of genes of interest using PCR technique.",
+   "candidate_source": "2019_comptt_57-1-2_Q22",
+   "evidence_ids": [
+    "2019_comptt_57-1-3_Q21",
+    "2019_comptt_57-1-1_Q24",
+    "2019_comptt_57-1-2_Q22",
+    "2019_main_57-1_Q21",
+    "2019_main_57-4-2_Q21"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "B14.ECOSYSTEM|case",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.3765,
+   "candidate_text": "(a) (b) (c) 1+2+2=5 AWdm (a) (b) 1+4=5 (a) State what is an ecological succession. (b) Write one similarity and one difference between hydrarch and xerarch sucessions. (c) Explain the mechanism of co-evolution as seen in orchid Ophrys and bee. OR (a) List any two ways the biodiversity loss affects any region. (b) Explain any two causes of biodiversity loss, with the help of suitable examples.",
+   "candidate_source": "2019_main_57-5-1_Q27",
+   "evidence_ids": [
+    "2019_main_57-3-3_Q23",
+    "2019_main_57-3-1_Q14",
+    "2019_main_57-3-2_Q23",
+    "2019_main_57-5-1_Q27",
+    "2019_main_57-5-2_Q27"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "B03.HUMAN_REPRODUCTION|long",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.3391,
+   "candidate_text": "(a) (ii) (iii) (b) (c) AWdm (a) Draw the embryo sac of a flowering plant and label the following : Central cell (ii) Chalazal end (iii) Synergids (b) Name the cell and explain the process it undergoes to develop into an embryo sac. (c) Explain the development of endosperm in coconut. OR Write the duration and the events that occur in the ovary and the uterus during follicular and luteal phases of the menstrual cycle in humans. How do pituitary and ovarian hormones influence these two phases ? 57/5/1",
+   "candidate_source": "2019_main_57-5-1_Q25",
+   "evidence_ids": [
+    "2019_main_57-5-1_Q25",
+    "2019_main_57-5-2_Q25",
+    "2019_main_57-5-3_Q27",
+    "2019_comptt_57-1-1_Q25",
+    "2019_main_57-3-2_Q25"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "B12.BIOTECH_APPLICATIONS|objective",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3367,
+   "candidate_text": "AWdm Biotechnological techniques can help to diagnose the pathogen much before the symptoms of the disease appear in the patient. Suggest any two such techniques. OR Mention the form in which inactive protein toxin is produced by Bacillus thuringiensis. How does it get activated in the pest body to kill it ?",
+   "candidate_source": "2019_main_57-5-1_Q01",
+   "evidence_ids": [
+    "2019_main_57-5-1_Q01",
+    "2019_main_57-5-3_Q04",
+    "2019_main_57-5-2_Q05",
+    "2019_main_57-4-3_Q05"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "B06.DNA_STRUCTURE_REPLICATION|objective",
+   "topic_id": "B06.DNA_STRUCTURE_REPLICATION",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.2858,
+   "candidate_text": "Differentiate between a DNA and a RNA nucleotide. 57/3/2",
+   "candidate_source": "2019_main_57-3-2_Q05",
+   "evidence_ids": [
+    "2019_main_57-3-2_Q05",
+    "2019_main_57-3-3_Q05",
+    "2019_main_57-3-1_Q02"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "B06.DNA_STRUCTURE_REPLICATION|long",
+   "topic_id": "B06.DNA_STRUCTURE_REPLICATION",
+   "chapter_id": "B06",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.268,
+   "candidate_text": "AWdm (a) (b) Compare the processes of DNA replication and transcription in prokaryotes. OR (a) (b) In the above experiment, ‘‘heat which killed one type of bacteria, did not destroy the properties of genetic material.’’ Justify.",
+   "candidate_source": "2019_comptt_57-1-1_Q26",
+   "evidence_ids": [
+    "2019_comptt_57-1-1_Q26",
+    "2019_comptt_57-1-2_Q27",
+    "2019_comptt_57-1-3_Q27",
+    "2019_comptt_57-1-3_Q25",
+    "2019_main_57-2-3_Q25"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "B04.REPRODUCTIVE_HEALTH|objective",
+   "topic_id": "B04.REPRODUCTIVE_HEALTH",
+   "chapter_id": "B04",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.262,
+   "candidate_text": "Give one reason to justify statutory ban on amniocentesis.",
+   "candidate_source": "2019_main_57-2-1_Q01",
+   "evidence_ids": [
+    "2019_main_57-2-1_Q01",
+    "2019_main_57-2-2_Q04",
+    "2019_main_57-2-3_Q02"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "B02.FLOWER_GAMETOPHYTES|objective",
+   "topic_id": "B02.FLOWER_GAMETOPHYTES",
+   "chapter_id": "B02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.2534,
+   "candidate_text": "AWdm The diploid number of chromosomes in an angiospermic plant is 16. What will be the number of chromosomes in its endosperm and antipodal cells ? OR State the reason why pollen grains lose their viability when the tapetum in the anther is malfunctioning. 57/5/2",
+   "candidate_source": "2019_main_57-5-2_Q03",
+   "evidence_ids": [
+    "2019_main_57-5-2_Q03",
+    "2019_main_57-5-3_Q03",
+    "2019_main_57-5-1_Q05",
+    "2019_main_57-3_Q02",
+    "2019_main_57-3-3_Q01"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "B08.DISEASES_IMMUNITY|long",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.2416,
+   "candidate_text": "(a) (b) (c) AWdm (a) Write the specific name of the genus Plasmodium that causes one of the most serious types of diseases in humans. Name the disease. (b) Describe the events in the life cycle of Plasmodium which take place in the female Anopheles. (c) Explain what happens in the RBCs of the humans when Plasmodium gains entry into them. How does the human body get affected ? OR Explain the interrelationship between organic farming and biofertilizers, with the help of any three suitable examples.",
+   "candidate_source": "2019_main_57-3-2_Q26",
+   "evidence_ids": [
+    "2019_main_57-3-2_Q26",
+    "2019_main_57-2-2_Q27",
+    "2019_main_57-2-3_Q27",
+    "2019_main_57-2-1_Q26",
+    "2019_main_57-3-1_Q27"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "B02.POLLINATION|objective",
+   "topic_id": "B02.POLLINATION",
+   "chapter_id": "B02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.2206,
+   "candidate_text": "AWdm How do drones develop in honey bees ? Name the process. OR Some flowers, selected for artificial hybridization, do not require emasculation but bagging is essential for them. Give a reason.",
+   "candidate_source": "2019_comptt_57-1-1_Q01",
+   "evidence_ids": [
+    "2019_comptt_57-1-1_Q01",
+    "2019_comptt_57-1-3_Q05",
+    "2019_comptt_57-1-2_Q04",
+    "2019_comptt_57-1-3_Q03"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "B03.HUMAN_REPRODUCTION|objective",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.2083,
+   "candidate_text": "State from where do the signals for parturition originate in human females.",
+   "candidate_source": "2019_main_57-4-1_Q01",
+   "evidence_ids": [
+    "2019_main_57-4-1_Q01",
+    "2019_main_57-4-2_Q04",
+    "2019_main_57-4-3_Q04"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "B06.GENOME_FINGERPRINTING|objective",
+   "topic_id": "B06.GENOME_FINGERPRINTING",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.2073,
+   "candidate_text": "AWdm Write the scientific name of the organism Alexander Fleming worked on and discovered the first antibiotic. Was the organism he worked on a fungus or a bacterium ? OR Suggest a method to overcome excessive inbreeding depression.",
+   "candidate_source": "2019_main_57-3-1_Q04",
+   "evidence_ids": [
+    "2019_main_57-3-1_Q04",
+    "2019_main_57-3-2_Q03",
+    "2019_main_57-3-3_Q03"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "B14.ECOSYSTEM|objective",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.207,
+   "candidate_text": "Name the pioneer species that invade in primary succession on bare rock and in water.",
+   "candidate_source": "2019_main_57-2-2_Q05",
+   "evidence_ids": [
+    "2019_main_57-2-2_Q05",
+    "2019_main_57-2-3_Q05",
+    "2019_main_57-5-3_Q02"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "B06.TRANSCRIPTION_TRANSLATION|objective",
+   "topic_id": "B06.TRANSCRIPTION_TRANSLATION",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.1602,
+   "candidate_text": "What do ‘X’ and ‘Y’ represent in the transcription unit of the DNA molecule shown ?",
+   "candidate_source": "2019_main_57-5-2_Q04",
+   "evidence_ids": [
+    "2019_main_57-5-2_Q04",
+    "2019_main_57-5-3_Q01",
+    "2019_main_57-5-1_Q03"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "B05.MENDELIAN|objective",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.1589,
+   "candidate_text": "State Mendel’s Law of Independent Assortment.",
+   "candidate_source": "2019_comptt_57-1-1_Q02",
+   "evidence_ids": [
+    "2019_main_57-4-1_Q02",
+    "2019_main_57-4-3_Q03",
+    "2019_main_57-4-2_Q01",
+    "2019_comptt_57-1-1_Q02",
+    "2019_comptt_57-1-3_Q02"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "B07.EVOLUTION|objective",
+   "topic_id": "B07.EVOLUTION",
+   "chapter_id": "B07",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.1576,
+   "candidate_text": "AWdm According to the Hardy-Weinberg principle, the allele frequency of a population remains constant. How do you interpret the change of frequency of alleles in a population ? OR Coelacanth was caught in South Africa. State the significance of discovery of Coelacanth in the evolutionary history of vertebrates.",
+   "candidate_source": "2019_main_57-4-1_Q03",
+   "evidence_ids": [
+    "2019_main_57-2-1_Q03",
+    "2019_main_57-2-2_Q02",
+    "2019_main_57-2-3_Q01",
+    "2019_main_57-4-1_Q03",
+    "2019_main_57-4-3_Q01"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "B05.CHROMOSOMAL_DISORDERS|objective",
+   "topic_id": "B05.CHROMOSOMAL_DISORDERS",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.1258,
+   "candidate_text": "(a) (b) AWdm Name a human genetic disorder due to the following : (a) An additional X-chromosome in a male (b) Deletion of one X-chromosome in a female OR State what does aneuploidy lead to. 57/2/2",
+   "candidate_source": "2019_main_57-2-2_Q03",
+   "evidence_ids": [
+    "2019_main_57-2-3_Q04",
+    "2019_main_57-2-2_Q03",
+    "2019_main_57-5-3_Q05",
+    "2019_main_57-5-1_Q04",
+    "2019_main_57-5-2_Q01"
+   ]
+  }
+ ],
+ "record_sha256": "fad93bd33abf47744d1292ae9dfb152ef911ba735f8f4b0e7f1f9491c5b4681b"
+}

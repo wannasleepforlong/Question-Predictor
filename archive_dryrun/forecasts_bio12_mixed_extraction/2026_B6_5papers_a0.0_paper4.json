@@ -1,0 +1,514 @@
+{
+ "target_exam": "CBSE bio12 2026 (main)",
+ "method": "B6_5papers_a0.0_paper4",
+ "forecast_timestamp": "2026-11-30T01:37:39",
+ "information_cutoff": "papers with exam year < 2026 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "31b8423cd91c4a13",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "a": 0.0,
+  "paper": 4,
+  "K": 33
+ },
+ "n_history_questions": 2922,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "B10.MICROBES|short",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6585,
+   "value": 0.1849,
+   "candidate_text": "(a) Mention the common bacterium found in the anaerobic sludge during sewage treatment and also in the rumen of cattle. How is this bacterium commercially useful ? OR (b) Name the effective biocontrol agents of several plant pathogens belonging to group of viruses. Also write about the ways they support the environment.",
+   "candidate_source": "2022_main_57-4-2_Q05",
+   "evidence_ids": [
+    "2022_main_57-4-2_Q05"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "B12.BIOTECH_APPLICATIONS|objective",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5553,
+   "value": 0.1751,
+   "candidate_text": "Which one of the following is not the product of transgenic experiments ? (A) Pest-resistant crop variety (B) High nutritional value in grains (C) Drought-resistant crops (D) Production of insulin by rDNA technique",
+   "candidate_source": "2025_main_57-7-3_Q03",
+   "evidence_ids": [
+    "2025_main_57-7-3_Q03"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "B12.BIOTECH_APPLICATIONS|short",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7063,
+   "value": 0.1662,
+   "candidate_text": "(a) Why are transgenic animals so called ? (b) With the help of an example each, explain the role of transgenic animals in the following : Vaccine safety (ii) Biological products",
+   "candidate_source": "2025_main_57-7-1_Q26",
+   "evidence_ids": [
+    "2025_main_57-7-1_Q26"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "B13.POPULATIONS|objective",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4373,
+   "value": 0.1491,
+   "candidate_text": "Assertion (A) : Communities that comprise of more species tend to be more stable. Reason (R) : A higher number of species results in less year to year variation in total biomass.",
+   "candidate_source": "2024_main_57-5-1_Q16",
+   "evidence_ids": [
+    "2024_main_57-5-1_Q16"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "B10.MICROBES|objective",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.716,
+   "value": 0.148,
+   "candidate_text": "For commercial and industrial production of citric acid, which one of the following microbes is used ? (A) Aspergillus niger (B) Lactobacillus sp. (C) Clostridium butylicum (D) Saccharomyces cerevisiae Question numbers 13 to 16 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below : (A) Both (A) and (R) are true and (R) is the correct explanation of (A). (B) Both (A) and (R) are true, but (R) is not the correct explanation of (A). (C) (A) is true, but (R) is false. (D) (A) is false, but (R) is true.",
+   "candidate_source": "2025_main_57-2-3_Q12",
+   "evidence_ids": [
+    "2025_main_57-2-3_Q12"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "B03.HUMAN_REPRODUCTION|objective",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7059,
+   "value": 0.0956,
+   "candidate_text": "During the process of oogenesis in human female, the primary oocyte results in the formation of which of the following ? Choose the correct option. (A) Unequal cells a smaller haploid secondary oocyte and a larger diploid polar body (B) Unequal cells a larger haploid secondary oocyte and a smaller haploid polar body (C) Unequal cells a smaller diploid secondary oocyte and a larger haploid polar body (D) Equal cells a haploid secondary oocyte and a haploid polar body",
+   "candidate_source": "2025_main_57-7-2_Q04",
+   "evidence_ids": [
+    "2025_main_57-7-2_Q04"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "B06.DNA_STRUCTURE_REPLICATION|long",
+   "topic_id": "B06.DNA_STRUCTURE_REPLICATION",
+   "chapter_id": "B06",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.0789,
+   "value": 0.0789,
+   "candidate_text": "AWdm (a) (b) Compare the processes of DNA replication and transcription in prokaryotes. OR (a) (b) In the above experiment, ‘‘heat which killed one type of bacteria, did not destroy the properties of genetic material.’’ Justify.",
+   "candidate_source": "2019_comptt_57-1-1_Q26",
+   "evidence_ids": [
+    "2019_comptt_57-1-1_Q26"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "B04.REPRODUCTIVE_HEALTH|objective",
+   "topic_id": "B04.REPRODUCTIVE_HEALTH",
+   "chapter_id": "B04",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3324,
+   "value": 0.0674,
+   "candidate_text": "Given below is Column A with a list of certain Assisted Reproductive Technologies (ART), and Column B, with the procedures followed during ART : Column A (ART) Column B (Procedures) a. GIFT Transfer of ovum from a donor into the fallopian tube of another female b. ICSI ii. Transfer of semen from the donor into the vagina of female c. ZIFT iii. Injecting sperms directly into the ovum d. IUI iv. Transfer of early embryos into the fallopian tube Select the correct match : (A) (B) (C) (D)",
+   "candidate_source": "2025_comptt_57-S-3_Q06",
+   "evidence_ids": [
+    "2025_comptt_57-S-3_Q06"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "B15.BIODIVERSITY|short",
+   "topic_id": "B15.BIODIVERSITY",
+   "chapter_id": "B15",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5727,
+   "value": 0.0559,
+   "candidate_text": "(a) Alien species are highly invasive and are a threat to indigenous species. Substantiate this statement with the help of any two examples. (b) State any two criteria for determining biodiversity hotspots. 57/6/1 20| P a g e",
+   "candidate_source": "2025_main_57-6-1_Q23",
+   "evidence_ids": [
+    "2025_main_57-6-1_Q23"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "B13.POPULATIONS|short",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5486,
+   "value": 0.0445,
+   "candidate_text": "(a) The given graph shows diagrammatic representation of organismic response to abiotic factors : External temperature Which of the two lines, (A) or (B), depicts the relationship of organismic response to temperature in cat and lizard respectively ? (ii) Explain how animal (A) is different from animal (B). OR (b) Given below an equation describing the growth pattern of a population : dN/dt = rN Mention the type of growth model or growth pattern of population described by the given equation. (ii) (iii) Mention the type of growth curve that will be obtained if the population density (N) is plotted against time (t). (iv) According to you, will the resource availability be limited or unlimited for this type of growth in a given population ?",
+   "candidate_source": "2022_comptt_57-6-3_Q04",
+   "evidence_ids": [
+    "2022_comptt_57-6-3_Q04"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "B02.FERTILISATION_SEED|short",
+   "topic_id": "B02.FERTILISATION_SEED",
+   "chapter_id": "B02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.1893,
+   "value": 0.0428,
+   "candidate_text": "(a) (b) (a) You are given castor and bean seeds. Which one of the two would you select to observe the endosperm ? (b) The development of endosperm precedes that of embryo in plants. Justify.",
+   "candidate_source": "2019_main_57-2-3_Q08",
+   "evidence_ids": [
+    "2019_main_57-2-3_Q08"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "B14.ECOSYSTEM|long",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.0361,
+   "value": 0.0361,
+   "candidate_text": "(a) (b) (c) 1+2+2=5 AWdm (a) (b) 1+4=5 (a) State what is an ecological succession. (b) Write one similarity and one difference between hydrarch and xerarch sucessions. (c) Explain the mechanism of co-evolution as seen in orchid Ophrys and bee. OR (a) List any two ways the biodiversity loss affects any region. (b) Explain any two causes of biodiversity loss, with the help of suitable examples.",
+   "candidate_source": "2019_main_57-5-2_Q27",
+   "evidence_ids": [
+    "2019_main_57-5-2_Q27"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "B04.REPRODUCTIVE_HEALTH|short",
+   "topic_id": "B04.REPRODUCTIVE_HEALTH",
+   "chapter_id": "B04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7991,
+   "value": 0.0358,
+   "candidate_text": "A village health worker was taking a session with women. She tells them that one has to be careful while using oral pills as a method of birth control. Wrong usage can actually promote conception. (a) Analyse the above statement and compare the merits and demerits of using oral pills and surgical methods of birth control. (b) Village women are confused as to how a thin metallic copper loop can provide protection against pregnancy. Explain the mode of action of IUDs. Give two points. 57/7/1 18| P a g e",
+   "candidate_source": "2025_main_57-7-1_Q22",
+   "evidence_ids": [
+    "2025_main_57-7-1_Q22"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "B02.FLOWER_GAMETOPHYTES|objective",
+   "topic_id": "B02.FLOWER_GAMETOPHYTES",
+   "chapter_id": "B02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5811,
+   "value": 0.035,
+   "candidate_text": "In a fertilized ovule of an angiosperm, the cells in which n, 2n and 3n conditions respectively occur are : (A) antipodal, zygote and endosperm (B) zygote, nucellus and endosperm (C) endosperm, nucellus and zygote (D) antipodals, synergids and integuments",
+   "candidate_source": "2024_main_57-4-2_Q01",
+   "evidence_ids": [
+    "2024_main_57-4-2_Q01"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "B03.HUMAN_REPRODUCTION|short",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5706,
+   "value": 0.0278,
+   "candidate_text": "Given below is the diagram showing a part of the reproductive system of a human female. (a) Identify ‘Y’ and write its function. (b) Identify ‘Z’ and write the events that may occur here. (c) Mention the stage at which the process of oogenesis temporarily gets arrested and name the cells thus formed in the ‘X’ of a baby girl at the time of her birth. Mother AB A AA Father Gen- I Generation Gen- II Gen- III",
+   "candidate_source": "2024_comptt_57-S-2_Q28",
+   "evidence_ids": [
+    "2024_comptt_57-S-2_Q28"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "B11.BIOTECH_TOOLS|long",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.1842,
+   "value": 0.0203,
+   "candidate_text": "Student to attempt either option (A) or (B). (A) (i) Explain how is a bacterial cell made ‘competent’ to take up recombinant DNA from the medium. (ii) Explain the steps of amplification of gene of interest using PCR technique. OR (B) (i) What are transgenic animals ? (ii) Why are these animals being produced ? Explain any four reasons.",
+   "candidate_source": "2025_main_57-2-2_Q32",
+   "evidence_ids": [
+    "2025_main_57-2-2_Q32"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "B06.TRANSCRIPTION_TRANSLATION|short",
+   "topic_id": "B06.TRANSCRIPTION_TRANSLATION",
+   "chapter_id": "B06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4343,
+   "value": 0.0196,
+   "candidate_text": "(a) Name the enzyme responsible for the transcription of tRNA. (b) Draw a labelled diagram of an initiator tRNA charged with its respective amino acid. (c) Explain the role of the initiator tRNA in initiation of protein synthesis. Mother AB A AA Father Gen- I Generation Gen- II Gen- III",
+   "candidate_source": "2024_comptt_57-S-3_Q28",
+   "evidence_ids": [
+    "2024_comptt_57-S-3_Q28"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "B06.DNA_STRUCTURE_REPLICATION|short",
+   "topic_id": "B06.DNA_STRUCTURE_REPLICATION",
+   "chapter_id": "B06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4451,
+   "value": 0.0182,
+   "candidate_text": "Draw a labelled schematic sketch of replication fork of DNA. Explain the role of any two enzymes involved in DNA replication. Questions No. 29 and 30 are case-based questions. Each question has 3 sub-questions with internal choice in one sub-question.",
+   "candidate_source": "2025_comptt_57-S-2_Q28",
+   "evidence_ids": [
+    "2025_comptt_57-S-2_Q28"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "B05.MENDELIAN|short",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6597,
+   "value": 0.0162,
+   "candidate_text": "With reference to flower colour two independent crosses were made, one between true breeding garden pea plants and another between true breeding Antirrhinum plants. Write the phenotypes of their F1-progeny. Justify your answer giving reason.",
+   "candidate_source": "2024_main_57-4-2_Q22",
+   "evidence_ids": [
+    "2024_main_57-4-2_Q22"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "B06.GENOME_FINGERPRINTING|short",
+   "topic_id": "B06.GENOME_FINGERPRINTING",
+   "chapter_id": "B06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3819,
+   "value": 0.015,
+   "candidate_text": "(a) Name and write two characteristics of the type of DNA that forms the basis of DNA fingerprinting technique. 1+1 (b) Mention any two applications of this technique. 1 +",
+   "candidate_source": "2024_main_57-1-1_Q23",
+   "evidence_ids": [
+    "2024_main_57-1-1_Q23"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "B03.HUMAN_REPRODUCTION|case",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.1228,
+   "value": 0.0123,
+   "candidate_text": "Read the following passage and answer the questions that follow. Spermatogenesis is an important primary sex characteristic in humans and all other vertebrates. The process is coordinated and controlled under the influence of hormones. It starts with the onset of puberty in humans and thereafter continues. The primordial cells within the embryonic testis which differentiate into spermatogonia are the precursors of the sperms. These are located at the outer walls of the seminiferous tubules where the process of spermatogenesis proceeds. (a) State the site of action of FSH in the testes and describe its action thereafter. OR (a) Describe the role of LH in the process of spermatogenesis. (b) Name the cells and their products which undergo : Mitosis and Differentiation (ii) Meiosis I and Meiosis II during the process of spermatogenesis. (c) Name the accessory ducts that the sperms travel through from seminiferous tubules to reach the epididymis.",
+   "candidate_source": "2024_main_57-2-2_Q30",
+   "evidence_ids": [
+    "2024_main_57-2-2_Q30"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "B10.MICROBES|case",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.063,
+   "value": 0.0089,
+   "candidate_text": "Study the figure given below and answer the questions that follow. (a) Identify the figure and state its importance. (b) Why is air diffused into the aerator tank ? Explain. (c) What changes take place in the settling tank ? OR (c) (ii) How is BOD related to organic matter present in the water ? 57/7/1 22| P a g e",
+   "candidate_source": "2025_main_57-7-1_Q29",
+   "evidence_ids": [
+    "2025_main_57-7-1_Q29"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "B07.EVOLUTION|short",
+   "topic_id": "B07.EVOLUTION",
+   "chapter_id": "B07",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.621,
+   "value": 0.0082,
+   "candidate_text": "Observe the picture given below. Name the naturalist and write the explanation given by him that evolution of life forms had occurred on the basis of this example.",
+   "candidate_source": "2024_main_57-1-1_Q18",
+   "evidence_ids": [
+    "2024_main_57-1-1_Q18"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "B06.DNA_STRUCTURE_REPLICATION|objective",
+   "topic_id": "B06.DNA_STRUCTURE_REPLICATION",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.6708,
+   "value": 0.0027,
+   "candidate_text": "The correct depiction of the experiment performed by Matthew Meselson and Franklin Stahl to prove that DNA replicates semi-conservatively on separation of DNA by centrifugation after 40 minutes is :",
+   "candidate_source": "2025_main_57-4-2_Q10",
+   "evidence_ids": [
+    "2025_main_57-4-2_Q10"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "B06.TRANSCRIPTION_TRANSLATION|objective",
+   "topic_id": "B06.TRANSCRIPTION_TRANSLATION",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7771,
+   "value": 0.0025,
+   "candidate_text": "Which mRNA will be translated to a polypeptide chain containing 8 amino acids? A. AUGUUAAUAGACGAGUAGCGACGAUGU B. AUGAGACGGACUGCAUUCCCAACCUGA C. AUGCCCAACCGUUAUUCAUGCUAG D. AUGUCGACAGUCUAAAACAGCGGG",
+   "candidate_source": "2026_sqp_Q10",
+   "evidence_ids": [
+    "2026_sqp_Q10"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "B06.GENOME_FINGERPRINTING|objective",
+   "topic_id": "B06.GENOME_FINGERPRINTING",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.473,
+   "value": 0.0024,
+   "candidate_text": "Study the DNA profiles obtained as a result of DNA fingerprinting of a options shows Child Individual Individual Individual (a) 1 and 2 (b) 2 and 3 (c) 1 and 3 (d) Only individual 3",
+   "candidate_source": "2023_main_57-1-1_Q06",
+   "evidence_ids": [
+    "2023_main_57-1-1_Q06"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "B05.CHROMOSOMAL_DISORDERS|objective",
+   "topic_id": "B05.CHROMOSOMAL_DISORDERS",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.747,
+   "value": 0.0018,
+   "candidate_text": "Study the pedigree chart of a family showing the inheritance pattern of a certain disorder. Select the option that correctly identifies the nature of the trait depicted in the pedigree chart. (C) Autosomal dominant (D) Autosomal recessive",
+   "candidate_source": "2024_main_57-5-3_Q04",
+   "evidence_ids": [
+    "2024_main_57-5-3_Q04"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "B05.MENDELIAN|objective",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.8336,
+   "value": 0.0012,
+   "candidate_text": "A child with blood group A has father with blood group B and the mother with blood group AB. Choose the option that gives the correct genotypes of father, mother and the child :",
+   "candidate_source": "2025_main_57-2-1_Q03",
+   "evidence_ids": [
+    "2025_main_57-2-1_Q03"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "B07.EVOLUTION|objective",
+   "topic_id": "B07.EVOLUTION",
+   "chapter_id": "B07",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7549,
+   "value": 0.0008,
+   "candidate_text": "Homologous organs indicate : (A) Convergent Evolution (B) Divergent Evolution (C) Adaptive Radiation (D) Natural Selection 57/2/2-12",
+   "candidate_source": "2024_main_57-2-2_Q01",
+   "evidence_ids": [
+    "2024_main_57-2-2_Q01"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "B06.DNA_STRUCTURE_REPLICATION|objective",
+   "topic_id": "B06.DNA_STRUCTURE_REPLICATION",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.2864,
+   "value": 0.0008,
+   "candidate_text": "The correct depiction of the experiment performed by Matthew Meselson and Franklin Stahl to prove that DNA replicates semi-conservatively on separation of DNA by centrifugation after 40 minutes is :",
+   "candidate_source": "2025_main_57-4-1_Q10",
+   "evidence_ids": [
+    "2025_main_57-4-1_Q10"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "B06.TRANSCRIPTION_TRANSLATION|objective",
+   "topic_id": "B06.TRANSCRIPTION_TRANSLATION",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.2487,
+   "value": 0.0008,
+   "candidate_text": "If the sequence of nitrogen bases of the coding strand in a transcription unit is 5' – ATGAATG – 3', the sequence of bases in its RNA transcript would be (A) 5' – AUGAAUG – 3' (B) 5' – UACUUAC – 3' (C) 5' – CAUUCAU – 3' (D) 5' – GUAAGUA – 3'",
+   "candidate_source": "2024_main_57-5-2_Q01",
+   "evidence_ids": [
+    "2024_main_57-5-2_Q01"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "B06.GENOME_FINGERPRINTING|objective",
+   "topic_id": "B06.GENOME_FINGERPRINTING",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.1264,
+   "value": 0.0007,
+   "candidate_text": "Study the DNA profiles obtained as a result of DNA fingerprinting of a options shows Child Individual Individual Individual (a) 1 and 2 (b) 2 and 3 (c) 1 and 3 (d) Only individual 3",
+   "candidate_source": "2023_main_57-1-3_Q06",
+   "evidence_ids": [
+    "2023_main_57-1-3_Q06"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "B05.CHROMOSOMAL_DISORDERS|objective",
+   "topic_id": "B05.CHROMOSOMAL_DISORDERS",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.2947,
+   "value": 0.0005,
+   "candidate_text": "In a pedigree chart, if two unaffected individuals have a child with the trait, what is the most likely mode of inheritance for this trait ? (A) Autosomal dominant (B) Autosomal recessive (C) X-linked dominant (D) X-linked recessive 57/6/3 4| P a g e",
+   "candidate_source": "2025_main_57-6-3_Q02",
+   "evidence_ids": [
+    "2025_main_57-6-3_Q02"
+   ]
+  }
+ ],
+ "record_sha256": "8aa6a08f69d07f82b298e539f294455fb373a344b16c61176c77cfed72b0b58f"
+}

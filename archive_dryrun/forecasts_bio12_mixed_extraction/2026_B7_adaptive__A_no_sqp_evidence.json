@@ -1,0 +1,1000 @@
+{
+ "target_exam": "CBSE bio12 2026 (main)",
+ "method": "B7_adaptive__A_no_sqp_evidence",
+ "forecast_timestamp": "2026-11-30T01:37:27",
+ "information_cutoff": "papers with exam year < 2026 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "d94425eb48e4f2a8",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 1.0,
+  "m": 2.0,
+  "K": 33,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": false,
+  "use_comptt": true,
+  "constrained": true,
+  "scoped": true
+ },
+ "n_history_questions": 2763,
+ "family_probabilities": {
+  "B02.FLOWER_GAMETOPHYTES|objective": [
+   0.4508,
+   0.1238,
+   0.0132
+  ],
+  "B02.FLOWER_GAMETOPHYTES|short": [
+   0.3403,
+   0.0812,
+   0.0134
+  ],
+  "B02.FLOWER_GAMETOPHYTES|case": [
+   0.0069,
+   0.0024,
+   0.0007
+  ],
+  "B02.FLOWER_GAMETOPHYTES|long": [
+   0.0781,
+   0.0093,
+   0.0026
+  ],
+  "B02.POLLINATION|objective": [
+   0.4114,
+   0.0739,
+   0.0162
+  ],
+  "B02.POLLINATION|short": [
+   0.5249,
+   0.0916,
+   0.0163
+  ],
+  "B02.POLLINATION|case": [
+   0.0387,
+   0.0029,
+   0.0008
+  ],
+  "B02.POLLINATION|long": [
+   0.1012,
+   0.0199,
+   0.0032
+  ],
+  "B02.FERTILISATION_SEED|objective": [
+   0.2395,
+   0.0584,
+   0.0093
+  ],
+  "B02.FERTILISATION_SEED|short": [
+   0.2576,
+   0.0588,
+   0.0266
+  ],
+  "B02.FERTILISATION_SEED|case": [
+   0.0048,
+   0.0017,
+   0.0005
+  ],
+  "B02.FERTILISATION_SEED|long": [
+   0.0531,
+   0.0065,
+   0.0019
+  ],
+  "B03.HUMAN_REPRODUCTION|objective": [
+   0.56,
+   0.2782,
+   0.0672
+  ],
+  "B03.HUMAN_REPRODUCTION|short": [
+   0.6384,
+   0.2153,
+   0.0148
+  ],
+  "B03.HUMAN_REPRODUCTION|case": [
+   0.1283,
+   0.0095,
+   0.0027
+  ],
+  "B03.HUMAN_REPRODUCTION|long": [
+   0.6333,
+   0.0409,
+   0.0117
+  ],
+  "B04.REPRODUCTIVE_HEALTH|objective": [
+   0.2844,
+   0.0505,
+   0.0095
+  ],
+  "B04.REPRODUCTIVE_HEALTH|short": [
+   0.6954,
+   0.1177,
+   0.0213
+  ],
+  "B04.REPRODUCTIVE_HEALTH|case": [
+   0.0026,
+   0.0009,
+   0.0003
+  ],
+  "B04.REPRODUCTIVE_HEALTH|long": [
+   0.0144,
+   0.002,
+   0.0006
+  ],
+  "B05.MENDELIAN|objective": [
+   0.6737,
+   0.3283,
+   0.1147
+  ],
+  "B05.MENDELIAN|short": [
+   0.7832,
+   0.3791,
+   0.1231
+  ],
+  "B05.MENDELIAN|case": [
+   0.0372,
+   0.0059,
+   0.0017
+  ],
+  "B05.MENDELIAN|long": [
+   0.3258,
+   0.0146,
+   0.0042
+  ],
+  "B05.CHROMOSOMAL_DISORDERS|objective": [
+   0.5632,
+   0.2079,
+   0.0434
+  ],
+  "B05.CHROMOSOMAL_DISORDERS|short": [
+   0.5008,
+   0.1297,
+   0.0174
+  ],
+  "B05.CHROMOSOMAL_DISORDERS|case": [
+   0.0856,
+   0.0052,
+   0.0015
+  ],
+  "B05.CHROMOSOMAL_DISORDERS|long": [
+   0.0453,
+   0.0128,
+   0.0037
+  ],
+  "B06.DNA_STRUCTURE_REPLICATION|objective": [
+   0.4718,
+   0.1772,
+   0.0506
+  ],
+  "B06.DNA_STRUCTURE_REPLICATION|short": [
+   0.4869,
+   0.1188,
+   0.0143
+  ],
+  "B06.DNA_STRUCTURE_REPLICATION|case": [
+   0.0198,
+   0.0069,
+   0.002
+  ],
+  "B06.DNA_STRUCTURE_REPLICATION|long": [
+   0.1282,
+   0.0203,
+   0.0034
+  ],
+  "B06.TRANSCRIPTION_TRANSLATION|objective": [
+   0.5528,
+   0.141,
+   0.0501
+  ],
+  "B06.TRANSCRIPTION_TRANSLATION|short": [
+   0.3964,
+   0.1,
+   0.0138
+  ],
+  "B06.TRANSCRIPTION_TRANSLATION|case": [
+   0.1101,
+   0.0067,
+   0.0019
+  ],
+  "B06.TRANSCRIPTION_TRANSLATION|long": [
+   0.1444,
+   0.0114,
+   0.0032
+  ],
+  "B06.GENOME_FINGERPRINTING|objective": [
+   0.3433,
+   0.0823,
+   0.0137
+  ],
+  "B06.GENOME_FINGERPRINTING|short": [
+   0.4388,
+   0.0766,
+   0.012
+  ],
+  "B06.GENOME_FINGERPRINTING|case": [
+   0.047,
+   0.0059,
+   0.0017
+  ],
+  "B06.GENOME_FINGERPRINTING|long": [
+   0.0627,
+   0.0099,
+   0.0028
+  ],
+  "B07.EVOLUTION|objective": [
+   0.6514,
+   0.1656,
+   0.0178
+  ],
+  "B07.EVOLUTION|short": [
+   0.7546,
+   0.212,
+   0.0298
+  ],
+  "B07.EVOLUTION|case": [
+   0.1266,
+   0.0125,
+   0.0036
+  ],
+  "B07.EVOLUTION|long": [
+   0.1025,
+   0.0088,
+   0.0025
+  ],
+  "B08.DISEASES_IMMUNITY|objective": [
+   0.7025,
+   0.2885,
+   0.0763
+  ],
+  "B08.DISEASES_IMMUNITY|short": [
+   0.9578,
+   0.5138,
+   0.2539
+  ],
+  "B08.DISEASES_IMMUNITY|case": [
+   0.1808,
+   0.0097,
+   0.0028
+  ],
+  "B08.DISEASES_IMMUNITY|long": [
+   0.2157,
+   0.0123,
+   0.0035
+  ],
+  "B09.TISSUE_CULTURE|objective": [
+   0.0681,
+   0.0057,
+   0.0016
+  ],
+  "B09.TISSUE_CULTURE|short": [
+   0.1411,
+   0.0193,
+   0.0055
+  ],
+  "B09.TISSUE_CULTURE|case": [
+   0.0016,
+   0.0005,
+   0.0002
+  ],
+  "B09.TISSUE_CULTURE|long": [
+   0.0009,
+   0.0003,
+   0.0001
+  ],
+  "B10.MICROBES|objective": [
+   0.5672,
+   0.0742,
+   0.0249
+  ],
+  "B10.MICROBES|short": [
+   0.7252,
+   0.2479,
+   0.0963
+  ],
+  "B10.MICROBES|case": [
+   0.035,
+   0.0033,
+   0.001
+  ],
+  "B10.MICROBES|long": [
+   0.0844,
+   0.0085,
+   0.0024
+  ],
+  "B11.BIOTECH_TOOLS|objective": [
+   0.5019,
+   0.2299,
+   0.0313
+  ],
+  "B11.BIOTECH_TOOLS|short": [
+   0.857,
+   0.3983,
+   0.082
+  ],
+  "B11.BIOTECH_TOOLS|case": [
+   0.2272,
+   0.017,
+   0.0049
+  ],
+  "B11.BIOTECH_TOOLS|long": [
+   0.1408,
+   0.0101,
+   0.0029
+  ],
+  "B12.BIOTECH_APPLICATIONS|objective": [
+   0.4752,
+   0.1323,
+   0.0415
+  ],
+  "B12.BIOTECH_APPLICATIONS|short": [
+   0.757,
+   0.1443,
+   0.02
+  ],
+  "B12.BIOTECH_APPLICATIONS|case": [
+   0.07,
+   0.0066,
+   0.0019
+  ],
+  "B12.BIOTECH_APPLICATIONS|long": [
+   0.1429,
+   0.0139,
+   0.004
+  ],
+  "B13.POPULATIONS|objective": [
+   0.327,
+   0.105,
+   0.0189
+  ],
+  "B13.POPULATIONS|short": [
+   0.7079,
+   0.3139,
+   0.0663
+  ],
+  "B13.POPULATIONS|case": [
+   0.1858,
+   0.0259,
+   0.005
+  ],
+  "B13.POPULATIONS|long": [
+   0.1051,
+   0.0097,
+   0.0028
+  ],
+  "B14.ECOSYSTEM|objective": [
+   0.3279,
+   0.0765,
+   0.0096
+  ],
+  "B14.ECOSYSTEM|short": [
+   0.6708,
+   0.155,
+   0.0188
+  ],
+  "B14.ECOSYSTEM|case": [
+   0.0018,
+   0.0006,
+   0.0002
+  ],
+  "B14.ECOSYSTEM|long": [
+   0.1285,
+   0.0118,
+   0.0034
+  ],
+  "B15.BIODIVERSITY|objective": [
+   0.2288,
+   0.0345,
+   0.0074
+  ],
+  "B15.BIODIVERSITY|short": [
+   0.5718,
+   0.1886,
+   0.0772
+  ],
+  "B15.BIODIVERSITY|case": [
+   0.0699,
+   0.0066,
+   0.0019
+  ],
+  "B15.BIODIVERSITY|long": [
+   0.2002,
+   0.0219,
+   0.0063
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "B08.DISEASES_IMMUNITY|short",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.9578,
+   "candidate_text": "Mention the two types of acquired immune responses present in our body. Give one major role of each. 2",
+   "candidate_source": "2022_main_57-1-2_Q02",
+   "evidence_ids": [
+    "2022_main_57-1-2_Q02",
+    "2025_main_57-2-3_Q19",
+    "2025_main_57-2-1_Q19",
+    "2025_main_57-2-2_Q19",
+    "2022_main_57-1-3_Q06"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "B11.BIOTECH_TOOLS|short",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.857,
+   "candidate_text": "The basic scheme of the essential steps involved in the process of recombinant DNA technology is summarised below in the form of a flow diagram. Study the given flow diagram and answer the questions that follow : (a) Name the specific enzyme that might have been used to make the multiple copies of foreign DNA before undergoing Step-1 of the process. (b) How does the use of restriction enzyme EcoR I in Step-1 facilitate the action of DNA ligase to form the recombinant DNA molecule ? Explain. (c) Name the most commonly used host in the above process.",
+   "candidate_source": "2025_main_57-5-1_Q20",
+   "evidence_ids": [
+    "2025_main_57-5-1_Q20",
+    "2025_main_57-5-2_Q17",
+    "2025_main_57-4-1_Q20",
+    "2025_main_57-4-2_Q17",
+    "2025_main_57-4-3_Q17"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "B05.MENDELIAN|short",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7832,
+   "candidate_text": "Study the pedigree chart given below, showing the inheritance pattern of blood group in a family : Parents : flow_chart: pedigree chart showing blood group inheritance ```mermaid flowchart TD Answer the following questions : (a) Give the possible genotypes of individual 1 and 2. (b) Which antigen or antigens will be present on the plasma membranes of the R.B.Cs of individuals ‘5’ and ‘8’ ?",
+   "candidate_source": "2025_main_57-1-1_Q20",
+   "evidence_ids": [
+    "2025_main_57-1-1_Q20",
+    "2025_main_57-5-2_Q23",
+    "2025_main_57-5-3_Q28",
+    "2024_main_57-4-1_Q23",
+    "2024_main_57-4-2_Q22"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "B07.EVOLUTION|short",
+   "topic_id": "B07.EVOLUTION",
+   "chapter_id": "B07",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7546,
+   "candidate_text": "Differentiate between the explanations given by Darwin and de Vries respectively on the mechanism of evolution. Write any three differences.",
+   "candidate_source": "2024_comptt_57-S-3_Q26",
+   "evidence_ids": [
+    "2024_comptt_57-S-3_Q26",
+    "2024_comptt_57-S-1_Q25",
+    "2024_comptt_57-S-2_Q23",
+    "2024_main_57-1-1_Q18",
+    "2024_main_57-1-2_Q19"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "B13.POPULATIONS|short",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7079,
+   "candidate_text": "(a) The given graph shows diagrammatic representation of organismic response to abiotic factors : External temperature Which of the two lines, (A) or (B), depicts the relationship of organismic response to temperature in cat and lizard respectively ? (ii) Explain how animal (A) is different from animal (B). OR (b) Given below an equation describing the growth pattern of a population : dN/dt = rN Mention the type of growth model or growth pattern of population described by the given equation. (ii) (iii) Mention the type of growth curve that will be obtained if the population density (N) is plotted against time (t). (iv) According to you, will the resource availability be limited or unlimited for this type of growth in a given population ? 57/6/1",
+   "candidate_source": "2022_comptt_57-6-1_Q06",
+   "evidence_ids": [
+    "2022_comptt_57-6-1_Q06",
+    "2022_comptt_57-6-2_Q05",
+    "2022_comptt_57-6-3_Q04",
+    "2024_main_57-5-1_Q19",
+    "2024_main_57-5-3_Q18"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "B08.DISEASES_IMMUNITY|objective",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7025,
+   "candidate_text": "Which one of the following immune system components does not correctly match with its respective role ? (A) Interferons Secreted by virus-infected cells and protect non-infected cells from further viral infection. (B) Macrophages Mucus-secreting cells that trap microbes entering into the body. (C) B-Lymphocytes Produce antibodies in response to pathogens into blood to fight with them. (D) IgA Present in colostrum in early days of lactation to protect infants from diseases. 57/7/2 6| P a g e",
+   "candidate_source": "2025_main_57-7-2_Q03",
+   "evidence_ids": [
+    "2025_main_57-7-2_Q03",
+    "2025_main_57-7-1_Q08",
+    "2024_main_57-4-1_Q12",
+    "2025_main_57-1-1_Q05",
+    "2025_main_57-1-2_Q10"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "B04.REPRODUCTIVE_HEALTH|short",
+   "topic_id": "B04.REPRODUCTIVE_HEALTH",
+   "chapter_id": "B04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6954,
+   "candidate_text": "(a) Write two features of an ideal contraceptive. Explain any one natural contraceptive method that makes the chances of conception almost nil. OR (b) Explain GIFT and ICSI. 57/4/2 16| P a g e",
+   "candidate_source": "2025_main_57-4-2_Q21",
+   "evidence_ids": [
+    "2025_main_57-4-2_Q21",
+    "2025_main_57-7-2_Q25",
+    "2025_main_57-7-1_Q22",
+    "2025_main_57-7-3_Q25",
+    "2023_main_57-1-2_Q25"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "B05.MENDELIAN|objective",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.6737,
+   "candidate_text": "During a monohybrid cross involving a tall pea plant with a dwarf pea plant, the offspring populations were tall and dwarf in equal ratio. Find out the genotype of parent pea plants. (A) Tt tt (B) TT Tt (C) tt tt (D) Tt Tt",
+   "candidate_source": "2025_main_57-5-1_Q09",
+   "evidence_ids": [
+    "2025_main_57-5-1_Q09",
+    "2025_comptt_57-S-1_Q06",
+    "2025_main_57-5-2_Q09",
+    "2025_comptt_57-S-3_Q07",
+    "2025_comptt_57-S-3_Q02"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "B14.ECOSYSTEM|short",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6708,
+   "candidate_text": "Student to attempt either option-(A) or (B) : (A) Analyse the following ecosystems and discuss, which will be more productive in terms of primary productivity : A young forest, a natural old forest, a shallow polluted lake. OR (B) Differentiate between Net primary productivity and Gross primary productivity in an ecosystem.",
+   "candidate_source": "2025_main_57-1-1_Q18",
+   "evidence_ids": [
+    "2025_main_57-1-1_Q18",
+    "2025_main_57-1-2_Q21",
+    "2025_main_57-1-3_Q20",
+    "2024_main_57-3-1_Q21",
+    "2024_main_57-3-3_Q20"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "B07.EVOLUTION|objective",
+   "topic_id": "B07.EVOLUTION",
+   "chapter_id": "B07",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.6514,
+   "candidate_text": "Evolution of modern man involves the following man-like primates. Choose the correct series of human evolution. (A) Dryopithecus → Homo erectus → Australopithecines → Homo sapiens (B) Australopithecines → Homo erectus → Neanderthal → Homo sapiens (C) Australopithecines → Ramapithecus → Dryopithecus → Homo sapiens (D) Homo erectus → Australopithecines → Homo sapiens → Neanderthal",
+   "candidate_source": "2025_main_57-1-3_Q04",
+   "evidence_ids": [
+    "2025_main_57-1-3_Q04",
+    "2025_main_57-1-1_Q11",
+    "2025_main_57-1-2_Q08",
+    "2025_comptt_57-S-1_Q05",
+    "2025_comptt_57-S-2_Q09"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "B03.HUMAN_REPRODUCTION|short",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6384,
+   "candidate_text": "Given below is the diagram showing a part of the reproductive system of a human female. (a) Identify ‘Y’ and write its function. (b) Identify ‘Z’ and write the events that may occur here. (c) Mention the stage at which the process of oogenesis temporarily gets arrested and name the cells thus formed in the ‘X’ of a baby girl at the time of her birth.",
+   "candidate_source": "2024_comptt_57-S-3_Q24",
+   "evidence_ids": [
+    "2024_comptt_57-S-3_Q24",
+    "2024_comptt_57-S-1_Q22",
+    "2024_comptt_57-S-2_Q28",
+    "2023_main_57-3-2_Q22",
+    "2025_main_57-6-2_Q27"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "B05.CHROMOSOMAL_DISORDERS|objective",
+   "topic_id": "B05.CHROMOSOMAL_DISORDERS",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5632,
+   "candidate_text": "In the given pedigree chart, a cross between a normal couple resulted in a son who was haemophilic and a normal daughter. In course of time, when the daughter was married to a normal man, to their surprise the grandson was also haemophilic. Choose the option that indicates the correct inheritance of trait in the above pedigree chart : (A) Autosome linked dominant trait (B) Sex-linked dominant trait (C) Autosomal recessive trait (D) Sex-linked recessive trait",
+   "candidate_source": "2025_main_57-4-1_Q04",
+   "evidence_ids": [
+    "2025_main_57-4-1_Q04",
+    "2025_main_57-6-3_Q06",
+    "2024_main_57-5-2_Q12",
+    "2025_main_57-6-2_Q04",
+    "2024_main_57-5-1_Q09"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "B03.HUMAN_REPRODUCTION|objective",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.56,
+   "candidate_text": "Given below are a few statements with reference to the human sperm. Sperm head contains a large nucleus and a lot of cytoplasm. (ii) Mitochondria in the middle piece of a sperm provides ATP for the sperm motility. (iii) Posterior part of the sperm head is covered by acrosome. (iv) Spermatids undergo maturation into spermatozoa by the process of spermiogenesis. Acrosomal secretions help in the entry of the sperm into the ovum at the time of fertilization. Choose the option with all true statements from the given options : (A) (i), (ii) and (iv) (B) (ii), (iii) and (v) (C) (ii), (iv) and (v) (D) (i), (iii) and (iv) 57/6/3 6| P a g e",
+   "candidate_source": "2025_main_57-6-3_Q05",
+   "evidence_ids": [
+    "2025_main_57-6-3_Q05",
+    "2025_main_57-4-2_Q02",
+    "2025_main_57-7-2_Q04",
+    "2025_main_57-4-3_Q02",
+    "2025_main_57-6-1_Q05"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "B06.TRANSCRIPTION_TRANSLATION|objective",
+   "topic_id": "B06.TRANSCRIPTION_TRANSLATION",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5528,
+   "candidate_text": "The sequence of nitrogenous bases in a segment of a coding strand of DNA is 5' – AATGCTAGGCAC – 3'. Choose the option that shows the correct sequence of nitrogenous bases in the mRNA transcribed by the DNA. (A) 5' – UUACGAACCGAG – 3' (B) 5' – AAUGCUAGGCAC – 3' (C) 5' – UUACGUACCGUG – 3' (D) 5' – AACGUAGGCAGC – 3'",
+   "candidate_source": "2025_main_57-1-3_Q11",
+   "evidence_ids": [
+    "2025_main_57-1-3_Q11",
+    "2025_main_57-5-3_Q08",
+    "2024_main_57-5-1_Q12",
+    "2024_main_57-5-3_Q10",
+    "2024_main_57-5-2_Q01"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "B02.POLLINATION|short",
+   "topic_id": "B02.POLLINATION",
+   "chapter_id": "B02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5249,
+   "candidate_text": "Flowering plants with hermaphrodite flowers have developed many reproductive strategies to ensure cross-pollination. Study the given outbreeding devices adopted by certain flowering plants and answer the questions that follow. Pollen grains Stigma Pollen grains of Plant A Pollen grains of Plant B Pollen grains of Plant C Stigma of Plant A Stigma of Plant B Stigma of Plant C Note : All plants belong to the same species. No pollen tube growth/inhibition of pollen germination on stigma. Pollen germination on stigma. (a) Name and define the outbreeding device described in the above table. (b) Explain what would have been the disadvantage to the plant in the absence of the given strategy.",
+   "candidate_source": "2025_main_57-6-1_Q22",
+   "evidence_ids": [
+    "2025_main_57-6-1_Q22",
+    "2025_main_57-6-2_Q23",
+    "2025_main_57-6-3_Q28",
+    "2025_main_57-5-1_Q28",
+    "2025_main_57-5-3_Q22"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "B11.BIOTECH_TOOLS|objective",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5019,
+   "candidate_text": "Select the correct statement from the following biotechnological procedures : (A) The polymerase enzyme joins the gene of interest and the vector DNA. (B) Gel electrophoresis is used for amplification of a DNA segment. (C) PCR is used for isolation and separation of gene of interest. (D) Plasmid DNA acts as vector to transfer the piece of DNA attached to it.",
+   "candidate_source": "2025_main_57-2-1_Q11",
+   "evidence_ids": [
+    "2025_main_57-2-1_Q11",
+    "2025_main_57-2-3_Q11",
+    "2024_main_57-2-2_Q08",
+    "2025_main_57-2-3_Q16",
+    "2025_main_57-2-1_Q16"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "B05.CHROMOSOMAL_DISORDERS|short",
+   "topic_id": "B05.CHROMOSOMAL_DISORDERS",
+   "chapter_id": "B05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5008,
+   "candidate_text": "Study the given pedigree chart in which neither of the parents shows the trait but the trait is present in both male and female children. flow_chart: pedigree chart showing parents and Generation I offspring ```mermaid flowchart TD A --- B B --- C B --- D B --- E B --- F B --- G B --- H B --- I B --- J Answer the following questions : (a) Write about the trait, also explain the inheritance of such trait in the progeny on the basis of given pedigree chart. (b) Give one example of such trait in human beings.",
+   "candidate_source": "2025_main_57-2-1_Q18",
+   "evidence_ids": [
+    "2025_main_57-2-1_Q18",
+    "2025_main_57-2-3_Q18",
+    "2023_main_57-1-3_Q28",
+    "2025_comptt_57-S-3_Q21",
+    "2025_main_57-4-2_Q26"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "B06.DNA_STRUCTURE_REPLICATION|short",
+   "topic_id": "B06.DNA_STRUCTURE_REPLICATION",
+   "chapter_id": "B06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4869,
+   "candidate_text": "Draw a labelled schematic sketch of replication fork of DNA. Explain the role of any two enzymes involved in DNA replication.",
+   "candidate_source": "2025_comptt_57-S-3_Q26",
+   "evidence_ids": [
+    "2025_comptt_57-S-3_Q26",
+    "2025_comptt_57-S-1_Q24",
+    "2025_comptt_57-S-2_Q28",
+    "2025_main_57-5-1_Q18",
+    "2025_main_57-5-3_Q17"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "B06.DNA_STRUCTURE_REPLICATION|objective",
+   "topic_id": "B06.DNA_STRUCTURE_REPLICATION",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4718,
+   "candidate_text": "-on- string represent : (A) Linker DNA (B) Histone proteins (C) Nucleosomes (D) NHC proteins 57/4/1 4| P a g e",
+   "candidate_source": "2025_main_57-4-1_Q01",
+   "evidence_ids": [
+    "2025_main_57-4-1_Q01",
+    "2025_main_57-4-1_Q03",
+    "2025_main_57-4-2_Q01",
+    "2025_main_57-4-3_Q01",
+    "2025_main_57-4-2_Q10"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "B02.FLOWER_GAMETOPHYTES|objective",
+   "topic_id": "B02.FLOWER_GAMETOPHYTES",
+   "chapter_id": "B02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4508,
+   "candidate_text": "In a fertilized ovule of an angiosperm, the cells in which n, 2n and 3n conditions respectively occur are : (A) antipodal, zygote and endosperm (B) zygote, nucellus and endosperm (C) endosperm, nucellus and zygote (D) antipodals, synergids and integuments",
+   "candidate_source": "2024_main_57-4-1_Q01",
+   "evidence_ids": [
+    "2024_main_57-4-1_Q01",
+    "2024_main_57-4-3_Q01",
+    "2024_main_57-4-2_Q01",
+    "2024_main_57-5-2_Q11",
+    "2024_main_57-5-3_Q03"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "B06.GENOME_FINGERPRINTING|short",
+   "topic_id": "B06.GENOME_FINGERPRINTING",
+   "chapter_id": "B06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4388,
+   "candidate_text": "(a) Write the karyotype and the genetic disorder of an individual who has XX (ii) Mention any two symptoms of this genetic disorder. (iii) Write the possible reason that leads to the formation of this OR (b) In case of any dispute, a very small sample of tissue or even a drop of blood can help us to determine the paternity of a child. Provide a scientific explanation to substantiate the statement.",
+   "candidate_source": "2024_main_57-2-1_Q23",
+   "evidence_ids": [
+    "2024_main_57-2-1_Q23",
+    "2024_main_57-2-3_Q26",
+    "2024_main_57-1-1_Q23",
+    "2024_main_57-1-2_Q25",
+    "2025_main_57-7-3_Q19"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "B02.POLLINATION|objective",
+   "topic_id": "B02.POLLINATION",
+   "chapter_id": "B02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4114,
+   "candidate_text": "Some flowers areunisexual, this property of unisexuality of flowers prevents which kind of pollination ? (A) Both Autogamy and Geitonogamy (B) Both Geitonogamy and Xenogamy (C) Geitonogamy but not Xenogamy (D) Autogamy but not Geitonogamy",
+   "candidate_source": "2025_main_57-2-3_Q01",
+   "evidence_ids": [
+    "2025_main_57-2-3_Q01",
+    "2025_main_57-5-1_Q06",
+    "2025_main_57-4-3_Q06",
+    "2020_main_57-1-2_Q03",
+    "2020_main_57-1-1_Q02"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "B06.GENOME_FINGERPRINTING|objective",
+   "topic_id": "B06.GENOME_FINGERPRINTING",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3433,
+   "candidate_text": "DNA profiles of the child and three individuals 1, 2 and 3 who claim to be the parents of the child are given below. Select the option that shows the correct profile of the actual parent/parents of a child. (A) Individuals 1 and 3 (B) Individuals 1 and 2 (C) Individuals 2 and 3 (D) Individual 1 is the only parent of the child amongst 1, 2 and 3",
+   "candidate_source": "2025_comptt_57-S-3_Q08",
+   "evidence_ids": [
+    "2025_comptt_57-S-3_Q08",
+    "2023_main_57-1-2_Q07",
+    "2023_main_57-3-1_Q12",
+    "2023_main_57-3-2_Q09",
+    "2023_main_57-3-3_Q06"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "B05.MENDELIAN|objective",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.3283,
+   "candidate_text": "What would be the genotype of parents if the F1 offspring have the (A) Aa Aa (B) AA AA (C) Aa AA (D) Aa aa",
+   "candidate_source": "2025_comptt_57-S-1_Q06",
+   "evidence_ids": [
+    "2025_main_57-5-1_Q09",
+    "2025_comptt_57-S-1_Q06",
+    "2025_main_57-5-2_Q09",
+    "2025_comptt_57-S-3_Q07",
+    "2025_comptt_57-S-3_Q02"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "B14.ECOSYSTEM|objective",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3279,
+   "candidate_text": "Assertion (A) : Some aquatic ecosystems have inverted biomass pyramids. 1 Reason (R) : More energy is required by the organisms occupying higher trophic levels.",
+   "candidate_source": "2024_main_57-4-3_Q15",
+   "evidence_ids": [
+    "2024_main_57-4-3_Q15",
+    "2024_main_57-4-1_Q16",
+    "2024_main_57-4-2_Q16",
+    "2024_main_57-1-1_Q12",
+    "2023_main_57-5-2_Q03"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "B05.MENDELIAN|long",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.3258,
+   "candidate_text": "(a) Work out a dihybrid cross upto F2 generation between pea plants bearing violet coloured axial flowers and white coloured terminal flowers using Punnet’s square. Give their F2 phenotypic ratio. State the Mendel’s law of inheritance that was derived from such a cross. OR (b) Explain the process of transcription in prokaryotes. How is it different from transcription in eukaryotes ? 57/5/3/22 229 C",
+   "candidate_source": "2024_main_57-5-3_Q33",
+   "evidence_ids": [
+    "2024_main_57-5-3_Q33",
+    "2023_main_57-3-1_Q32",
+    "2023_main_57-3-3_Q31",
+    "2023_main_57-1-2_Q33",
+    "2019_main_57-3-1_Q26"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "B05.CHROMOSOMAL_DISORDERS|objective",
+   "topic_id": "B05.CHROMOSOMAL_DISORDERS",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.2079,
+   "candidate_text": "A normal couple produces half the sons as haemophilic and half the daughters as carriers. Choose the option that correctly indicates the chromosome on which the gene for this trait is located. (A) X-chromosome of father (B) Y-chromosome of father (C) One X-chromosome of mother (D) Both the X-chromosomes of the mother",
+   "candidate_source": "2025_main_57-6-3_Q06",
+   "evidence_ids": [
+    "2025_main_57-4-1_Q04",
+    "2025_main_57-6-3_Q06",
+    "2024_main_57-5-2_Q12",
+    "2025_main_57-6-2_Q04",
+    "2024_main_57-5-1_Q09"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "B15.BIODIVERSITY|long",
+   "topic_id": "B15.BIODIVERSITY",
+   "chapter_id": "B15",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.2002,
+   "candidate_text": "Student to attempt either option (A) or (B). (A) (i) Explain giving three reasons why tropics show greatest levels of species diversity. (ii) Draw a graph showing species-area relationship. Name the naturalist who studied such relationship. Write the observation made by him. OR (B) (i) The world is facing the accelerated rate of species extinctions due to human activities. Explain any three major causes of biodiversity losses. (ii) Describe ‘Ex situ’ approach for conserving biodiversity. Give any two examples. <hr/>",
+   "candidate_source": "2025_main_57-2-2_Q33",
+   "evidence_ids": [
+    "2025_main_57-2-2_Q33",
+    "2025_main_57-2-1_Q33",
+    "2025_main_57-2-3_Q33",
+    "2025_main_57-7-1_Q33",
+    "2025_main_57-5-2_Q33"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "B08.DISEASES_IMMUNITY|case",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.1808,
+   "candidate_text": "Read the following passage and answer the questions that follow. In 1981, the health workers of United States of America had become aware of th s sarcoma, cancer of the skin and blood vessels and another disease pneumocystis pneumonia, a respiratory infection caused by a protozoan. Both these diseases were very rare in the general population, but occurred frequently in more severely immunosuppressed individuals. This led to the recognition of the immune system disorder that was named Acquired Immune Deficiency Syndrome (AIDS). In 1983, virologists working in the USA and France had identified a causative Virus (HIV). the disease. (a) Name the group of cells the HIV attacks after gaining entry into the human body and write the various events that occur within this cell. (b) Write the expanded form of the diagnostic test used for detecting AIDS. Write the possible treatment available for the disease at present. (c) Mention any two steps suggested by WHO for preventing the spread of this disease. OR (c) A patient suffering from AIDS does not die of this disease but from some other infection. Justify the statement. 57/2/1-12 IÊS> L>",
+   "candidate_source": "2024_main_57-2-1_Q30",
+   "evidence_ids": [
+    "2024_main_57-2-1_Q30",
+    "2024_main_57-2-2_Q29",
+    "2025_main_57-6-1_Q30",
+    "2025_main_57-6-3_Q30",
+    "2024_main_57-2-3_Q29"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "B06.DNA_STRUCTURE_REPLICATION|objective",
+   "topic_id": "B06.DNA_STRUCTURE_REPLICATION",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.1772,
+   "candidate_text": "The substrate used during DNA replication by the enzyme (A) Deoxyribonucleotide triphosphate (B) Deoxyribonucleoside triphosphate (C) Ribonucleotide triphosphate (D) Ribonucleoside triphosphate 57/4/1 6| P a g e",
+   "candidate_source": "2025_main_57-4-1_Q03",
+   "evidence_ids": [
+    "2025_main_57-4-1_Q01",
+    "2025_main_57-4-1_Q03",
+    "2025_main_57-4-2_Q01",
+    "2025_main_57-4-3_Q01",
+    "2025_main_57-4-2_Q10"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "B07.EVOLUTION|objective",
+   "topic_id": "B07.EVOLUTION",
+   "chapter_id": "B07",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.1656,
+   "candidate_text": "The chronological order of evolution of modern man from man-like primates is given below. Choose the option that indicates the evolution of man in correct order from early to recent times : (A) Australopithecines → Ramapithecus → Homo habilis → Homo erectus → Homo sapiens (B) Ramapithecus → Australopithecines → Homo habilis → Homo erectus → Homo sapiens (C) Ramapithecus → Homo habilis → Australopithecines → Homo erectus → Homo sapiens (D) Australopithecines → Homo habilis → Homo sapiens → Ramapithecus → Homo erectus 6| P a g e",
+   "candidate_source": "2025_comptt_57-S-1_Q05",
+   "evidence_ids": [
+    "2025_main_57-1-3_Q04",
+    "2025_main_57-1-1_Q11",
+    "2025_main_57-1-2_Q08",
+    "2025_comptt_57-S-1_Q05",
+    "2025_comptt_57-S-2_Q09"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "B12.BIOTECH_APPLICATIONS|long",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.1429,
+   "candidate_text": "(a) Explain how some strains of Bacillus thuringiensis produce proteins that kill certain insects such as lepidopterans but do not kill the Bacillus. (ii) How is the above mechanism exploited for the production of Bt cotton plant by biotechnologists ? OR (b) Explain how the amplification of gene of interest is done using PCR. (ii) State two applications of the desired amplified fragment of DNA.",
+   "candidate_source": "2025_main_57-6-1_Q31",
+   "evidence_ids": [
+    "2025_main_57-6-1_Q31",
+    "2024_main_57-2-1_Q33",
+    "2024_main_57-5-3_Q32",
+    "2024_main_57-5-1_Q31",
+    "2024_main_57-5-2_Q33"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "B03.HUMAN_REPRODUCTION|case",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.1283,
+   "candidate_text": "Read the following passage and answer the questions that follow. Spermatogenesis is an important primary sex characteristic in humans and all other vertebrates. The process is coordinated and controlled under the influence of hormones. It starts with the onset of puberty in humans and thereafter continues. The primordial cells within the embryonic testis which differentiate into spermatogonia are the precursors of the sperms. These are located at the outer walls of the seminiferous tubules where the process of spermatogenesis proceeds. (a) State the site of action of FSH in the testes and describe its action thereafter. OR (a) Describe the role of LH in the process of spermatogenesis. (b) Name the cells and their products which undergo : Mitosis and Differentiation (ii) Meiosis I and Meiosis II during the process of spermatogenesis. (c) Name the accessory ducts that the sperms travel through from seminiferous tubules to reach the epididymis. 57/2/1-12",
+   "candidate_source": "2024_main_57-2-1_Q29",
+   "evidence_ids": [
+    "2024_main_57-2-1_Q29",
+    "2024_main_57-2-2_Q30",
+    "2024_main_57-2-3_Q30",
+    "2024_main_57-5-1_Q29",
+    "2024_main_57-5-2_Q30"
+   ]
+  }
+ ],
+ "record_sha256": "5e9766a47422eb5d86ce8a043603b3661f1b6becf43dc11564b2fcfb5323a336"
+}

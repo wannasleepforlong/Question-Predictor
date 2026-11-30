@@ -1,0 +1,999 @@
+{
+ "target_exam": "CBSE bio12 2025 (main)",
+ "method": "B7_adaptive__A_no_sqp_evidence",
+ "forecast_timestamp": "2026-11-30T12:02:26",
+ "information_cutoff": "papers with exam year < 2025 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "30a1a10c728c59a9",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 1.0,
+  "m": 2.0,
+  "K": 33,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": false,
+  "use_comptt": true,
+  "constrained": true,
+  "scoped": true
+ },
+ "n_history_questions": 2070,
+ "family_probabilities": {
+  "B02.FLOWER_GAMETOPHYTES|objective": [
+   0.3916,
+   0.122,
+   0.0134
+  ],
+  "B02.FLOWER_GAMETOPHYTES|short": [
+   0.3849,
+   0.0917,
+   0.017
+  ],
+  "B02.FLOWER_GAMETOPHYTES|case": [
+   0.0018,
+   0.0006,
+   0.0002
+  ],
+  "B02.FLOWER_GAMETOPHYTES|long": [
+   0.0955,
+   0.0108,
+   0.0031
+  ],
+  "B02.POLLINATION|objective": [
+   0.3618,
+   0.0766,
+   0.0158
+  ],
+  "B02.POLLINATION|short": [
+   0.5122,
+   0.1131,
+   0.02
+  ],
+  "B02.POLLINATION|case": [
+   0.0021,
+   0.0007,
+   0.0002
+  ],
+  "B02.POLLINATION|long": [
+   0.0796,
+   0.0128,
+   0.0037
+  ],
+  "B02.FERTILISATION_SEED|objective": [
+   0.2103,
+   0.036,
+   0.0103
+  ],
+  "B02.FERTILISATION_SEED|short": [
+   0.3242,
+   0.078,
+   0.0346
+  ],
+  "B02.FERTILISATION_SEED|case": [
+   0.0013,
+   0.0005,
+   0.0001
+  ],
+  "B02.FERTILISATION_SEED|long": [
+   0.0668,
+   0.0083,
+   0.0024
+  ],
+  "B03.HUMAN_REPRODUCTION|objective": [
+   0.4507,
+   0.2136,
+   0.0365
+  ],
+  "B03.HUMAN_REPRODUCTION|short": [
+   0.6439,
+   0.2394,
+   0.0192
+  ],
+  "B03.HUMAN_REPRODUCTION|case": [
+   0.1663,
+   0.0162,
+   0.0046
+  ],
+  "B03.HUMAN_REPRODUCTION|long": [
+   0.6054,
+   0.0501,
+   0.0143
+  ],
+  "B04.REPRODUCTIVE_HEALTH|objective": [
+   0.2781,
+   0.0586,
+   0.0106
+  ],
+  "B04.REPRODUCTIVE_HEALTH|short": [
+   0.6667,
+   0.1366,
+   0.0237
+  ],
+  "B04.REPRODUCTIVE_HEALTH|case": [
+   0.0041,
+   0.0014,
+   0.0004
+  ],
+  "B04.REPRODUCTIVE_HEALTH|long": [
+   0.0194,
+   0.003,
+   0.0009
+  ],
+  "B05.MENDELIAN|objective": [
+   0.5521,
+   0.2373,
+   0.0724
+  ],
+  "B05.MENDELIAN|short": [
+   0.8323,
+   0.4252,
+   0.1553
+  ],
+  "B05.MENDELIAN|case": [
+   0.0321,
+   0.0066,
+   0.0019
+  ],
+  "B05.MENDELIAN|long": [
+   0.3982,
+   0.0227,
+   0.0065
+  ],
+  "B05.CHROMOSOMAL_DISORDERS|objective": [
+   0.4463,
+   0.1514,
+   0.0371
+  ],
+  "B05.CHROMOSOMAL_DISORDERS|short": [
+   0.4989,
+   0.1628,
+   0.0219
+  ],
+  "B05.CHROMOSOMAL_DISORDERS|case": [
+   0.069,
+   0.0055,
+   0.0016
+  ],
+  "B05.CHROMOSOMAL_DISORDERS|long": [
+   0.065,
+   0.019,
+   0.0054
+  ],
+  "B06.DNA_STRUCTURE_REPLICATION|objective": [
+   0.3579,
+   0.1038,
+   0.025
+  ],
+  "B06.DNA_STRUCTURE_REPLICATION|short": [
+   0.4659,
+   0.1475,
+   0.0176
+  ],
+  "B06.DNA_STRUCTURE_REPLICATION|case": [
+   0.0188,
+   0.0066,
+   0.0019
+  ],
+  "B06.DNA_STRUCTURE_REPLICATION|long": [
+   0.1557,
+   0.0276,
+   0.0048
+  ],
+  "B06.TRANSCRIPTION_TRANSLATION|objective": [
+   0.4514,
+   0.0919,
+   0.014
+  ],
+  "B06.TRANSCRIPTION_TRANSLATION|short": [
+   0.4082,
+   0.1246,
+   0.0172
+  ],
+  "B06.TRANSCRIPTION_TRANSLATION|case": [
+   0.0984,
+   0.0064,
+   0.0018
+  ],
+  "B06.TRANSCRIPTION_TRANSLATION|long": [
+   0.1762,
+   0.0165,
+   0.0047
+  ],
+  "B06.GENOME_FINGERPRINTING|objective": [
+   0.2847,
+   0.0862,
+   0.0123
+  ],
+  "B06.GENOME_FINGERPRINTING|short": [
+   0.4635,
+   0.0961,
+   0.0152
+  ],
+  "B06.GENOME_FINGERPRINTING|case": [
+   0.0162,
+   0.0057,
+   0.0016
+  ],
+  "B06.GENOME_FINGERPRINTING|long": [
+   0.0739,
+   0.0146,
+   0.0042
+  ],
+  "B07.EVOLUTION|objective": [
+   0.5903,
+   0.1534,
+   0.0192
+  ],
+  "B07.EVOLUTION|short": [
+   0.8554,
+   0.2397,
+   0.0393
+  ],
+  "B07.EVOLUTION|case": [
+   0.0034,
+   0.0012,
+   0.0003
+  ],
+  "B07.EVOLUTION|long": [
+   0.092,
+   0.0096,
+   0.0027
+  ],
+  "B08.DISEASES_IMMUNITY|objective": [
+   0.65,
+   0.2555,
+   0.0607
+  ],
+  "B08.DISEASES_IMMUNITY|short": [
+   0.95,
+   0.5146,
+   0.295
+  ],
+  "B08.DISEASES_IMMUNITY|case": [
+   0.1175,
+   0.0078,
+   0.0022
+  ],
+  "B08.DISEASES_IMMUNITY|long": [
+   0.2286,
+   0.016,
+   0.0046
+  ],
+  "B09.TISSUE_CULTURE|objective": [
+   0.0056,
+   0.002,
+   0.0006
+  ],
+  "B09.TISSUE_CULTURE|short": [
+   0.129,
+   0.0151,
+   0.0043
+  ],
+  "B09.TISSUE_CULTURE|case": [
+   0.0017,
+   0.0006,
+   0.0002
+  ],
+  "B09.TISSUE_CULTURE|long": [
+   0.0008,
+   0.0003,
+   0.0001
+  ],
+  "B10.MICROBES|objective": [
+   0.5223,
+   0.0586,
+   0.0168
+  ],
+  "B10.MICROBES|short": [
+   0.7464,
+   0.2916,
+   0.1139
+  ],
+  "B10.MICROBES|case": [
+   0.002,
+   0.0007,
+   0.0002
+  ],
+  "B10.MICROBES|long": [
+   0.097,
+   0.0114,
+   0.0033
+  ],
+  "B11.BIOTECH_TOOLS|objective": [
+   0.48,
+   0.2524,
+   0.0383
+  ],
+  "B11.BIOTECH_TOOLS|short": [
+   0.8585,
+   0.3857,
+   0.0707
+  ],
+  "B11.BIOTECH_TOOLS|case": [
+   0.3009,
+   0.0275,
+   0.0079
+  ],
+  "B11.BIOTECH_TOOLS|long": [
+   0.0866,
+   0.0077,
+   0.0022
+  ],
+  "B12.BIOTECH_APPLICATIONS|objective": [
+   0.4438,
+   0.1365,
+   0.039
+  ],
+  "B12.BIOTECH_APPLICATIONS|short": [
+   0.7685,
+   0.144,
+   0.0233
+  ],
+  "B12.BIOTECH_APPLICATIONS|case": [
+   0.0929,
+   0.0103,
+   0.0029
+  ],
+  "B12.BIOTECH_APPLICATIONS|long": [
+   0.1133,
+   0.0133,
+   0.0038
+  ],
+  "B13.POPULATIONS|objective": [
+   0.3386,
+   0.0933,
+   0.022
+  ],
+  "B13.POPULATIONS|short": [
+   0.8107,
+   0.3757,
+   0.0793
+  ],
+  "B13.POPULATIONS|case": [
+   0.1916,
+   0.0189,
+   0.0054
+  ],
+  "B13.POPULATIONS|long": [
+   0.0763,
+   0.0079,
+   0.0023
+  ],
+  "B14.ECOSYSTEM|objective": [
+   0.3525,
+   0.0944,
+   0.0116
+  ],
+  "B14.ECOSYSTEM|short": [
+   0.6738,
+   0.1836,
+   0.0218
+  ],
+  "B14.ECOSYSTEM|case": [
+   0.0028,
+   0.001,
+   0.0003
+  ],
+  "B14.ECOSYSTEM|long": [
+   0.1668,
+   0.017,
+   0.0049
+  ],
+  "B15.BIODIVERSITY|objective": [
+   0.2502,
+   0.0456,
+   0.01
+  ],
+  "B15.BIODIVERSITY|short": [
+   0.5768,
+   0.2104,
+   0.0907
+  ],
+  "B15.BIODIVERSITY|case": [
+   0.0471,
+   0.0054,
+   0.0015
+  ],
+  "B15.BIODIVERSITY|long": [
+   0.0719,
+   0.0101,
+   0.0029
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "B08.DISEASES_IMMUNITY|short",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.95,
+   "candidate_text": "Mention the two types of acquired immune responses present in our body. Give one major role of each. 2",
+   "candidate_source": "2022_main_57-1-2_Q02",
+   "evidence_ids": [
+    "2022_main_57-1-2_Q02",
+    "2022_main_57-1-1_Q01",
+    "2022_main_57-1-3_Q06",
+    "2024_main_57-1-3_Q25",
+    "2022_main_57-3-3_Q08"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "B11.BIOTECH_TOOLS|short",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8585,
+   "candidate_text": "(a) Write the palindromic nucleotide sequence EcoRI recognises. (b) Draw the vector DNA and a foreign DNA showing the sites where EcoRI has acted to form the sticky ends. (c) Name the enzyme that helps in forming recombinant DNA.",
+   "candidate_source": "2020_main_57-5-3_Q13",
+   "evidence_ids": [
+    "2020_main_57-5-3_Q13",
+    "2023_main_57-1-1_Q22",
+    "2023_main_57-1-3_Q25",
+    "2023_main_57-1-2_Q24",
+    "2020_main_57-1-1_Q19"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "B07.EVOLUTION|short",
+   "topic_id": "B07.EVOLUTION",
+   "chapter_id": "B07",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8554,
+   "candidate_text": "Differentiate between the explanations given by Darwin and de Vries respectively on the mechanism of evolution. Write any three differences.",
+   "candidate_source": "2024_comptt_57-S-3_Q26",
+   "evidence_ids": [
+    "2024_comptt_57-S-3_Q26",
+    "2024_comptt_57-S-1_Q25",
+    "2024_comptt_57-S-2_Q23",
+    "2024_main_57-1-1_Q18",
+    "2024_main_57-1-2_Q19"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "B05.MENDELIAN|short",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8323,
+   "candidate_text": "With reference to flower colour two independent crosses were made, one between true breeding garden pea plants and another between true breeding Antirrhinum plants. Write the phenotypes of their F1-progeny. Justify your answer giving reason.",
+   "candidate_source": "2024_main_57-4-2_Q22",
+   "evidence_ids": [
+    "2024_main_57-4-2_Q22",
+    "2024_main_57-4-1_Q23",
+    "2024_main_57-3-3_Q26",
+    "2024_main_57-5-2_Q26",
+    "2024_comptt_57-S-1_Q23"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "B13.POPULATIONS|short",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8107,
+   "candidate_text": "(a) The given graph shows diagrammatic representation of organismic response to abiotic factors : External temperature Which of the two lines, (A) or (B), depicts the relationship of organismic response to temperature in cat and lizard respectively ? (ii) Explain how animal (A) is different from animal (B). OR (b) Given below an equation describing the growth pattern of a population : dN/dt = rN Mention the type of growth model or growth pattern of population described by the given equation. (ii) (iii) Mention the type of growth curve that will be obtained if the population density (N) is plotted against time (t). (iv) According to you, will the resource availability be limited or unlimited for this type of growth in a given population ? 57/6/1",
+   "candidate_source": "2022_comptt_57-6-1_Q06",
+   "evidence_ids": [
+    "2022_comptt_57-6-1_Q06",
+    "2022_comptt_57-6-2_Q05",
+    "2022_comptt_57-6-3_Q04",
+    "2024_main_57-5-1_Q19",
+    "2024_main_57-5-3_Q18"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "B10.MICROBES|short",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7464,
+   "candidate_text": "(a) Mention the common bacterium found in the anaerobic sludge during sewage treatment and also in the rumen of cattle. How is this bacterium commercially useful ? OR (b) Name the effective biocontrol agents of several plant pathogens belonging to group of viruses. Also write about the ways they support the environment.",
+   "candidate_source": "2022_main_57-4-3_Q04",
+   "evidence_ids": [
+    "2022_main_57-4-3_Q04",
+    "2022_main_57-4-2_Q05",
+    "2022_main_57-4-1_Q02",
+    "2024_main_57-4-1_Q26",
+    "2024_main_57-4-3_Q24"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "B14.ECOSYSTEM|short",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6738,
+   "candidate_text": "(a) decomposition cycle in a terrestrial ecosystem. OR (b) Graphically represent the relationship between species richness and area on a log-log scale for bats and fishes. (ii) Write the equation for the relationship as on a logarithmic scale.",
+   "candidate_source": "2024_main_57-3-1_Q21",
+   "evidence_ids": [
+    "2024_main_57-3-1_Q21",
+    "2024_main_57-3-2_Q17",
+    "2024_main_57-3-3_Q20",
+    "2024_main_57-5-1_Q23",
+    "2024_main_57-5-2_Q27"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "B04.REPRODUCTIVE_HEALTH|short",
+   "topic_id": "B04.REPRODUCTIVE_HEALTH",
+   "chapter_id": "B04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6667,
+   "candidate_text": "(a) Expand the abbreviations given below, used for different modes of assisted reproductive technologies : (1) ZIFT (2) ICSI (3) IUT (4) GIFT (ii) Which one of them cannot be considered as a procedure of IVF ? Give reasons in support of your answer. OR (b) Differentiate between the following : Perisperm and Pericarp (ii) Syncarpous pistil and Apocarpous pistil (iii) Plumule and Radicle 57/1/2 JJJJ",
+   "candidate_source": "2023_main_57-1-2_Q25",
+   "evidence_ids": [
+    "2023_main_57-1-2_Q25",
+    "2023_main_57-1-1_Q28",
+    "2023_main_57-1-3_Q22",
+    "2023_main_57-5-2_Q24",
+    "2023_main_57-5-1_Q22"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "B08.DISEASES_IMMUNITY|objective",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.65,
+   "candidate_text": "ELISA technique is based on the principle of (C) pathogen – antigen interaction (D) antigen – protein interaction Question Nos. 13 to 16 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below : (A) Both (A) and (R) are true and (R) is the correct explanation of (A). (B) Both (A) and (R) are true and (R) is not the correct explanation of (A). (C) (A) is true, but (R) is false. (D) (A) is false, but (R) is true.",
+   "candidate_source": "2024_main_57-4-1_Q12",
+   "evidence_ids": [
+    "2024_main_57-4-1_Q12",
+    "2024_main_57-1-2_Q08",
+    "2024_main_57-1-1_Q07",
+    "2024_main_57-2-1_Q14",
+    "2024_main_57-2-3_Q13"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "B03.HUMAN_REPRODUCTION|short",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6439,
+   "candidate_text": "Given below is the diagram showing a part of the reproductive system of a human female. (a) Identify ‘Y’ and write its function. (b) Identify ‘Z’ and write the events that may occur here. (c) Mention the stage at which the process of oogenesis temporarily gets arrested and name the cells thus formed in the ‘X’ of a baby girl at the time of her birth.",
+   "candidate_source": "2024_comptt_57-S-3_Q24",
+   "evidence_ids": [
+    "2024_comptt_57-S-3_Q24",
+    "2024_comptt_57-S-1_Q22",
+    "2024_comptt_57-S-2_Q28",
+    "2023_main_57-3-2_Q22",
+    "2020_main_57-2-3_Q18"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "B03.HUMAN_REPRODUCTION|long",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.6054,
+   "candidate_text": "(a) (i) Explain the process of double fertilization in an angiosperm starting from the germination of pollen grains on the stigma, mentioning the ploidy of the end products formed at the end. State the role of synergids during the course of the process. (ii) Why does the development of endosperm precede that of the embryo ? OR (b) Mention the site where fertilisation of the ovum occurs in a human female. Explain the process of fertilization and mention how polyspermy is prevented. (ii) Name the embryonic stage that gets implanted in the uterus. Explain the process of implantation in a human female.",
+   "candidate_source": "2024_main_57-2-1_Q31",
+   "evidence_ids": [
+    "2024_main_57-2-1_Q31",
+    "2024_main_57-2-3_Q33",
+    "2024_main_57-2-2_Q32",
+    "2024_main_57-1-1_Q31",
+    "2024_comptt_57-S-3_Q32"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "B07.EVOLUTION|objective",
+   "topic_id": "B07.EVOLUTION",
+   "chapter_id": "B07",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5903,
+   "candidate_text": "Homologous organs indicate : (A) Convergent Evolution (B) Divergent Evolution (C) Adaptive Radiation (D) Natural Selection 57/2/2-12",
+   "candidate_source": "2024_main_57-2-2_Q01",
+   "evidence_ids": [
+    "2024_main_57-2-2_Q01",
+    "2024_main_57-4-2_Q09",
+    "2023_main_57-3-3_Q12",
+    "2024_main_57-4-1_Q09",
+    "2023_main_57-3-2_Q03"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "B05.MENDELIAN|objective",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5521,
+   "candidate_text": "Reason (R) : Linked genes do not undergo independent assortment. 57/1/2-11",
+   "candidate_source": "2024_main_57-1-2_Q15",
+   "evidence_ids": [
+    "2024_main_57-1-2_Q15",
+    "2024_main_57-1-1_Q14",
+    "2024_main_57-3-2_Q06",
+    "2024_main_57-2-2_Q02",
+    "2024_main_57-2-1_Q05"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "B10.MICROBES|objective",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5223,
+   "candidate_text": "Given below is a list of some commercially important products in column A, whereas in column B are names of source organisms : Column – A Column – B Bioactive Products Source Organisms A. Cyclosporin – A Streptococcus B. Statins (ii) Trichoderma polysporum C. Streptokinase (iii) Penicillium notatum D. Penicillin (iv) Monascus purpureus Select the option where the product and their source organisms are correctly matched. (A) A – (i), D – (iii) Question Nos. 13 to 16 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below : (A) Both (A) and (R) are true and (R) is the correct explanation of (A). (B) Both (A) and (R) are true and (R) is not the correct explanation of (A). (C) (A) is true, but (R) is false. (D) (A) is false, but (R) is true.",
+   "candidate_source": "2024_main_57-4-2_Q12",
+   "evidence_ids": [
+    "2024_main_57-4-2_Q12",
+    "2024_main_57-2-3_Q03",
+    "2024_main_57-2-1_Q10",
+    "2024_main_57-2-2_Q07",
+    "2023_main_57-3-3_Q08"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "B08.DISEASES_IMMUNITY|short",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.5146,
+   "candidate_text": "Mention the parts of human body that get affected by Pneumonia and common cold infections. Write the causative agents of the two diseases. 2",
+   "candidate_source": "2022_main_57-1-1_Q01",
+   "evidence_ids": [
+    "2022_main_57-1-2_Q02",
+    "2022_main_57-1-1_Q01",
+    "2022_main_57-1-3_Q06",
+    "2024_main_57-1-3_Q25",
+    "2022_main_57-3-3_Q08"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "B02.POLLINATION|short",
+   "topic_id": "B02.POLLINATION",
+   "chapter_id": "B02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5122,
+   "candidate_text": "One of the major approaches of crop improvement programme is Artificial Hybridisation. Explain the steps involved in making sure that only the desired pollen grain pollinate the stigma of a bisexual flower by a plant breeder. 3",
+   "candidate_source": "2023_main_57-5-3_Q26",
+   "evidence_ids": [
+    "2023_main_57-5-3_Q26",
+    "2023_main_57-5-1_Q25",
+    "2023_main_57-5-2_Q26",
+    "2020_main_57-4-1_Q06",
+    "2019_main_57-4-1_Q13"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "B05.CHROMOSOMAL_DISORDERS|short",
+   "topic_id": "B05.CHROMOSOMAL_DISORDERS",
+   "chapter_id": "B05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4989,
+   "candidate_text": "Study the pedigree chart of a family given below and answer the questions that follow : (a) Is the disease in this pedigree chart a recessive or dominant disorder ? Give reason. (b) Identify the female individual in this family, who for sure is homozygous. (c) Genotype of which one individual cannot be identified in this pedigree chart ? (d) Identify a male who is definitely heterozygous. Is this disease a sex-linked or an autosomal disorder ?",
+   "candidate_source": "2023_main_57-1-3_Q28",
+   "evidence_ids": [
+    "2023_main_57-1-3_Q28",
+    "2024_main_57-2-2_Q25",
+    "2023_main_57-1-1_Q23",
+    "2019_main_57-1_Q15",
+    "2019_main_57-3_Q21"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "B11.BIOTECH_TOOLS|objective",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.48,
+   "candidate_text": "Which of the following is not required for PCR ? (A) Restriction endonuclease (B) Taq Polymerase (C) Primer (D) DNA segment",
+   "candidate_source": "2024_main_57-2-2_Q08",
+   "evidence_ids": [
+    "2024_main_57-2-2_Q08",
+    "2024_main_57-1-1_Q10",
+    "2024_main_57-1-3_Q09",
+    "2024_main_57-4-3_Q12",
+    "2023_main_57-5-3_Q04"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "B06.TRANSCRIPTION_TRANSLATION|objective",
+   "topic_id": "B06.TRANSCRIPTION_TRANSLATION",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4514,
+   "candidate_text": "In a transcription unit the terminator is located towards the : (A) 3 end of the template strand (B) 5 end of the template strand (C) 5 end of the coding strand (D) 3 end of the coding strand",
+   "candidate_source": "2024_main_57-2-1_Q07",
+   "evidence_ids": [
+    "2024_main_57-2-1_Q07",
+    "2024_main_57-2-2_Q04",
+    "2024_main_57-5-1_Q12",
+    "2024_main_57-5-3_Q10",
+    "2024_main_57-5-2_Q01"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "B03.HUMAN_REPRODUCTION|objective",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4507,
+   "candidate_text": "Which of the following hormones are active during the ovulatory phase of menstrual cycle in a normal human female ? (a) (b) LH and Estrogen (c) FSH and Estrogen (d) Estrogen and Progesterone",
+   "candidate_source": "2023_main_57-3-2_Q06",
+   "evidence_ids": [
+    "2023_main_57-3-2_Q06",
+    "2024_main_57-1-2_Q02",
+    "2024_main_57-4-3_Q08",
+    "2024_main_57-4-1_Q02",
+    "2024_main_57-1-3_Q06"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "B05.CHROMOSOMAL_DISORDERS|objective",
+   "topic_id": "B05.CHROMOSOMAL_DISORDERS",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4463,
+   "candidate_text": "Which of the chromosome in a human possesses the least number of genes ? (C) X-chromosome (D) Y-chromosome 57/4/2/21",
+   "candidate_source": "2024_main_57-4-2_Q11",
+   "evidence_ids": [
+    "2024_main_57-4-2_Q11",
+    "2024_main_57-4-3_Q03",
+    "2024_main_57-4-1_Q04",
+    "2024_main_57-4-2_Q07",
+    "2024_comptt_57-S-2_Q06"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "B12.BIOTECH_APPLICATIONS|objective",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4438,
+   "candidate_text": "Assertion (A) : Biotechnology produces transgenic micro-organisms that act as microfactories for proteins. Reason (R) : To produce proteins for human use like insulin, transgenic microorganisms can be developed.",
+   "candidate_source": "2024_comptt_57-S-2_Q13",
+   "evidence_ids": [
+    "2024_comptt_57-S-2_Q13",
+    "2024_comptt_57-S-3_Q14",
+    "2024_comptt_57-S-1_Q15",
+    "2020_main_57-2-1_Q05",
+    "2020_main_57-2-3_Q01"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "B02.FLOWER_GAMETOPHYTES|objective",
+   "topic_id": "B02.FLOWER_GAMETOPHYTES",
+   "chapter_id": "B02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3916,
+   "candidate_text": "In a fertilized ovule of an angiosperm, the cells in which n, 2n and 3n conditions respectively occur are : (A) antipodal, zygote and endosperm (B) zygote, nucellus and endosperm (C) endosperm, nucellus and zygote (D) antipodals, synergids and integuments",
+   "candidate_source": "2024_main_57-4-1_Q01",
+   "evidence_ids": [
+    "2024_main_57-4-1_Q01",
+    "2024_main_57-4-3_Q01",
+    "2024_main_57-4-2_Q01",
+    "2024_main_57-5-2_Q11",
+    "2024_main_57-5-3_Q03"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "B02.POLLINATION|objective",
+   "topic_id": "B02.POLLINATION",
+   "chapter_id": "B02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3618,
+   "candidate_text": "Cleistogamous flowers are self-pollinated because (A) they are bisexual flowers which do not open at all. (B) they are bisexual and open flowers. (C) they are unisexual. (D) their stigma matures before the anthers dehisce. OR Asexual reproduction by zoospores is observed in (A) Penicillium (B) Hydra (C) Sponge (D) Chlamydomonas",
+   "candidate_source": "2020_main_57-2-2_Q04",
+   "evidence_ids": [
+    "2020_main_57-2-2_Q04",
+    "2020_main_57-2-1_Q01",
+    "2020_main_57-2-3_Q04",
+    "2020_main_57-1-3_Q04",
+    "2020_main_57-1-1_Q02"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "B06.DNA_STRUCTURE_REPLICATION|objective",
+   "topic_id": "B06.DNA_STRUCTURE_REPLICATION",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3579,
+   "candidate_text": "In the double helical structure of DNA molecule, the strands are : (A) identical and complementary (B) identical and non-complementary (C) anti-parallel and complementary (D)",
+   "candidate_source": "2024_main_57-2-2_Q03",
+   "evidence_ids": [
+    "2024_main_57-2-2_Q03",
+    "2024_main_57-2-1_Q06",
+    "2024_main_57-2-3_Q11",
+    "2024_main_57-3-2_Q10",
+    "2024_main_57-3-3_Q10"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "B06.GENOME_FINGERPRINTING|objective",
+   "topic_id": "B06.GENOME_FINGERPRINTING",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.2847,
+   "candidate_text": "Study the DNA profiles obtained as a result of DNA fingerprinting of a options shows the possible p Child Individual Individual Individual (a) 1 and 2 (b) 2 and 3 (c) 1 and 3 (d) Only individual 3 57/1/2 JJJJ",
+   "candidate_source": "2023_main_57-1-2_Q07",
+   "evidence_ids": [
+    "2023_main_57-1-2_Q07",
+    "2023_main_57-3-1_Q12",
+    "2023_main_57-1-3_Q06",
+    "2023_main_57-1-1_Q06",
+    "2023_main_57-3-2_Q09"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "B08.DISEASES_IMMUNITY|objective",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.2555,
+   "candidate_text": "In which of the following conditions/diseases is there a substantial increase in the activity of mast cells observed in the human body ? (A) Typhoid (B) Allergy (C) Ascariasis (D) AIDS",
+   "candidate_source": "2024_main_57-1-2_Q08",
+   "evidence_ids": [
+    "2024_main_57-4-1_Q12",
+    "2024_main_57-1-2_Q08",
+    "2024_main_57-1-1_Q07",
+    "2024_main_57-2-1_Q14",
+    "2024_main_57-2-3_Q13"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "B05.MENDELIAN|objective",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.2373,
+   "candidate_text": "Reason (R) : Linked genes do not undergo independent assortment.",
+   "candidate_source": "2024_main_57-1-1_Q14",
+   "evidence_ids": [
+    "2024_main_57-1-2_Q15",
+    "2024_main_57-1-1_Q14",
+    "2024_main_57-3-2_Q06",
+    "2024_main_57-2-2_Q02",
+    "2024_main_57-2-1_Q05"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "B14.ECOSYSTEM|long",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.1668,
+   "candidate_text": "(a) (b) (c) 1+2+2=5 AWdm (a) (b) 1+4=5 (a) State what is an ecological succession. (b) Write one similarity and one difference between hydrarch and xerarch sucessions. (c) Explain the mechanism of co-evolution as seen in orchid Ophrys and bee. OR (a) List any two ways the biodiversity loss affects any region. (b) Explain any two causes of biodiversity loss, with the help of suitable examples.",
+   "candidate_source": "2019_main_57-5-2_Q27",
+   "evidence_ids": [
+    "2019_main_57-5-2_Q27",
+    "2019_main_57-5-1_Q27",
+    "2019_main_57-5-3_Q26",
+    "2019_main_57-3_Q26",
+    "2019_main_57-1_Q27"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "B07.EVOLUTION|objective",
+   "topic_id": "B07.EVOLUTION",
+   "chapter_id": "B07",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.1534,
+   "candidate_text": "Homologous organs indicate (A) Convergent evolution (B) Divergent evolution (C) Adaptive radiation (D) Natural selection",
+   "candidate_source": "2024_main_57-4-2_Q09",
+   "evidence_ids": [
+    "2024_main_57-2-2_Q01",
+    "2024_main_57-4-2_Q09",
+    "2023_main_57-3-3_Q12",
+    "2024_main_57-4-1_Q09",
+    "2023_main_57-3-2_Q03"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "B12.BIOTECH_APPLICATIONS|long",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.1133,
+   "candidate_text": "(a) Draw a schematic diagram of the cloning vector pBR 322 and label (1) Bam HI site (2) gene for ampicillin resistance (3) ‘ori’ (4) ‘rop’ gene. (ii) State the role of ‘rop’ gene. (iii) A cloning vector does not have a selectable marker. How will it affect the process of cloning ? (iv) Why is insertional inactivation preferred over the use of selectable markers in cloning vectors ? OR (b) Name the nematode (scientific name) that infects the roots of tobacco plant and reduces its yield. (ii) Name the vector that is used to introduce nematode-specific genes into the host plant (tobacco). (iii) How do sense and anti-sense RNAs function ? (iv) Why could parasite not survive in a transgenic tobacco plant ?",
+   "candidate_source": "2024_main_57-5-3_Q32",
+   "evidence_ids": [
+    "2024_main_57-5-3_Q32",
+    "2024_main_57-5-1_Q31",
+    "2024_main_57-5-2_Q33",
+    "2020_main_57-5-2_Q26",
+    "2020_main_57-5-3_Q25"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "B06.TRANSCRIPTION_TRANSLATION|case",
+   "topic_id": "B06.TRANSCRIPTION_TRANSLATION",
+   "chapter_id": "B06",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.0984,
+   "candidate_text": "Read the following passage : Generally, in eukaryotic cells the average length of a transcription unit along a DNA molecule is about 8,000 nucleotides, so the RNA product of the transcription is also that long. But it only takes about 1200 nucleotides from the above RNA product to translate average sized polypeptide of 400 Amino acids. (a) Name this RNA product transcribed from the DNA that subsequently translates into a polypeptide of 400 amino acids. Mention the enzyme responsible for transcribing this type of RNA from the DNA. (b) Name and explain the process the RNA molecule transcribed from 8000 nucleotide long DNA undergoes to be able to translate a polypeptide of 400 amino acids. (c) Write the number of RNA polymerases involved in the transcription of DNA in a prokaryote and eukaryotes. OR (c) Mention the difference in the site of transcription in a prokaryote and eukaryote cell.",
+   "candidate_source": "2024_main_57-4-1_Q30",
+   "evidence_ids": [
+    "2024_main_57-4-1_Q30",
+    "2024_main_57-4-3_Q29",
+    "2024_main_57-4-2_Q29",
+    "2023_main_57-1-2_Q30",
+    "2023_main_57-1-3_Q29"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "B05.CHROMOSOMAL_DISORDERS|case",
+   "topic_id": "B05.CHROMOSOMAL_DISORDERS",
+   "chapter_id": "B05",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.069,
+   "candidate_text": "The following pedigree chart shows the inheritance of a genetic disorder up to three generations of a family. Observe the chart and answer the questions that follow. Is the disease sex-linked or autosomal as per the chart ? Give reasons in support of your answer. (ii) Is it a recessive or a dominant disorder ? (iii) . (iv) (a) be the probability of their daughter being a sufferer of this disease ? OR (iv) (b) probability of their daughter being a sufferer of this disease ? Generation I Generation II Generation III 57/3/2 JJJJ IÊS> L>",
+   "candidate_source": "2023_main_57-3-2_Q30",
+   "evidence_ids": [
+    "2023_main_57-3-2_Q30",
+    "2023_main_57-3-1_Q29",
+    "2023_main_57-3-3_Q29",
+    "2023_main_57-5-2_Q29"
+   ]
+  }
+ ],
+ "record_sha256": "267c8f5964744c66857ee53d975f8957dec89f9b197e1509d67dc38d1478ad43"
+}

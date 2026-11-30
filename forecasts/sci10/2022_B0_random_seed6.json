@@ -1,0 +1,543 @@
+{
+ "target_exam": "CBSE sci10 2022 (main)",
+ "method": "B0_random_seed6",
+ "forecast_timestamp": "2026-11-30T01:54:37",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "44a7ddd2d8aea595",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 15,
+  "frozen_before": null,
+  "seed": 6,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1136,
+ "family_probabilities": {
+  "C04.BONDING_ALLOTROPES|short": [
+   0.2691,
+   0.1845,
+   0.1716
+  ],
+  "C04.BONDING_ALLOTROPES|case": [
+   0.4937,
+   0.3164,
+   0.1872
+  ],
+  "C04.NOMENCLATURE_SERIES|short": [
+   0.34,
+   0.3372,
+   0.165
+  ],
+  "C04.NOMENCLATURE_SERIES|case": [
+   0.4251,
+   0.0615,
+   0.0259
+  ],
+  "C04.CHEM_PROPERTIES|short": [
+   0.4894,
+   0.4135,
+   0.0044
+  ],
+  "C04.CHEM_PROPERTIES|case": [
+   0.3926,
+   0.1037,
+   0.024
+  ],
+  "C04.ETHANOL_ETHANOIC|short": [
+   0.4249,
+   0.3137,
+   0.2162
+  ],
+  "C04.ETHANOL_ETHANOIC|case": [
+   0.2486,
+   0.0932,
+   0.0611
+  ],
+  "C04.SOAPS|short": [
+   0.3797,
+   0.2699,
+   0.0534
+  ],
+  "C04.SOAPS|case": [
+   0.4331,
+   0.2198,
+   0.0698
+  ],
+  "C05.EARLY_CLASSIFICATION|short": [
+   0.2934,
+   0.209,
+   0.1596
+  ],
+  "C05.EARLY_CLASSIFICATION|case": [
+   0.4435,
+   0.2696,
+   0.2271
+  ],
+  "C05.MODERN_PERIODIC|short": [
+   0.4852,
+   0.4474,
+   0.138
+  ],
+  "C05.MODERN_PERIODIC|case": [
+   0.4406,
+   0.1809,
+   0.156
+  ],
+  "C08.ASEXUAL|short": [
+   0.4333,
+   0.4139,
+   0.0327
+  ],
+  "C08.ASEXUAL|case": [
+   0.4474,
+   0.1194,
+   0.0299
+  ],
+  "C08.DNA_VARIATION|short": [
+   0.3876,
+   0.2184,
+   0.0027
+  ],
+  "C08.DNA_VARIATION|case": [
+   0.4868,
+   0.3999,
+   0.3463
+  ],
+  "C08.PLANT_SEXUAL|short": [
+   0.4207,
+   0.126,
+   0.0753
+  ],
+  "C08.PLANT_SEXUAL|case": [
+   0.2259,
+   0.1371,
+   0.0459
+  ],
+  "C08.HUMAN_REPRODUCTION|short": [
+   0.4343,
+   0.2714,
+   0.2092
+  ],
+  "C08.HUMAN_REPRODUCTION|case": [
+   0.327,
+   0.3156,
+   0.2961
+  ],
+  "C08.REPRODUCTIVE_HEALTH|short": [
+   0.4938,
+   0.2248,
+   0.1054
+  ],
+  "C08.REPRODUCTIVE_HEALTH|case": [
+   0.4546,
+   0.3837,
+   0.2668
+  ],
+  "C09.MENDEL_INHERITANCE|short": [
+   0.4344,
+   0.3154,
+   0.1988
+  ],
+  "C09.MENDEL_INHERITANCE|case": [
+   0.2864,
+   0.2632,
+   0.0993
+  ],
+  "C09.SEX_DETERMINATION|short": [
+   0.4138,
+   0.3907,
+   0.1568
+  ],
+  "C09.SEX_DETERMINATION|case": [
+   0.4969,
+   0.4175,
+   0.0296
+  ],
+  "C09.EVOLUTION|short": [
+   0.4361,
+   0.4041,
+   0.3622
+  ],
+  "C09.EVOLUTION|case": [
+   0.2654,
+   0.2458,
+   0.238
+  ],
+  "C12.CURRENT_PD|short": [
+   0.4935,
+   0.4785,
+   0.0775
+  ],
+  "C12.CURRENT_PD|case": [
+   0.4787,
+   0.1315,
+   0.1041
+  ],
+  "C12.OHMS_RESISTIVITY|short": [
+   0.4082,
+   0.3661,
+   0.0424
+  ],
+  "C12.OHMS_RESISTIVITY|case": [
+   0.4769,
+   0.1999,
+   0.0999
+  ],
+  "C12.SERIES_PARALLEL|short": [
+   0.1503,
+   0.0929,
+   0.0564
+  ],
+  "C12.SERIES_PARALLEL|case": [
+   0.3859,
+   0.3466,
+   0.1427
+  ],
+  "C12.HEATING_POWER|short": [
+   0.2936,
+   0.2305,
+   0.0625
+  ],
+  "C12.HEATING_POWER|case": [
+   0.4836,
+   0.4813,
+   0.0924
+  ],
+  "C13.FIELD_LINES|short": [
+   0.2882,
+   0.0868,
+   0.059
+  ],
+  "C13.FIELD_LINES|case": [
+   0.498,
+   0.4359,
+   0.2749
+  ],
+  "C13.CURRENT_FIELD|short": [
+   0.3538,
+   0.2243,
+   0.1298
+  ],
+  "C13.CURRENT_FIELD|case": [
+   0.4426,
+   0.4361,
+   0.392
+  ],
+  "C13.FORCE_MOTOR|short": [
+   0.4034,
+   0.1095,
+   0.0209
+  ],
+  "C13.FORCE_MOTOR|case": [
+   0.2951,
+   0.2773,
+   0.0393
+  ],
+  "C13.EMI_GENERATOR|short": [
+   0.4736,
+   0.3452,
+   0.1769
+  ],
+  "C13.EMI_GENERATOR|case": [
+   0.4482,
+   0.3982,
+   0.1009
+  ],
+  "C13.DOMESTIC_CIRCUITS|short": [
+   0.4076,
+   0.2204,
+   0.1741
+  ],
+  "C13.DOMESTIC_CIRCUITS|case": [
+   0.4519,
+   0.424,
+   0.0419
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|short": [
+   0.3821,
+   0.2792,
+   0.1139
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|case": [
+   0.378,
+   0.3645,
+   0.1249
+  ],
+  "C15.OZONE_WASTE|short": [
+   0.1923,
+   0.1191,
+   0.006
+  ],
+  "C15.OZONE_WASTE|case": [
+   0.4593,
+   0.1297,
+   0.0202
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "C13.FIELD_LINES|case",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.498,
+   "candidate_text": "(a) Draw the pattern of magnetic field lines due to a magnetic field through and around a current carrying circular loop. (b) Name and state the rule to find out the direction of magnetic field inside and around the loop. IÊS> J",
+   "candidate_source": "2020_main_31-5-3_Q24",
+   "evidence_ids": [
+    "2020_main_31-5-3_Q24",
+    "2020_main_31-5-2_Q24",
+    "2020_main_31-5-1_Q23",
+    "2020_comptt_31-C-1_Q24",
+    "2020_comptt_31-C-2_Q23"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "C09.SEX_DETERMINATION|case",
+   "topic_id": "C09.SEX_DETERMINATION",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4969,
+   "candidate_text": "What are chromosomes ? Explain how in sexually reproducing organisms the number of chromosomes in the progeny is maintained. 3",
+   "candidate_source": "2020_main_31-2-1_Q21",
+   "evidence_ids": [
+    "2020_main_31-2-1_Q21",
+    "2020_main_31-2-3_Q20",
+    "2020_main_31-4-1_Q14",
+    "2020_main_31-4-3_Q13",
+    "2020_comptt_31-C-2_Q01"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "C08.REPRODUCTIVE_HEALTH|short",
+   "topic_id": "C08.REPRODUCTIVE_HEALTH",
+   "chapter_id": "C08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4938,
+   "candidate_text": "What are sexually transmitted diseases? Name one sexually transmitted disease each, caused by a virus and a bacterium. List two benefits of using mechanical barriers during the sexual act. 3 OR Name the type of asexual reproduction in which two individuals are formed from a single parent and the parental identity is lost. Draw the initial and final stages of this type of reproduction. Write the event with which this process starts and draw its labelled diagram. 3",
+   "candidate_source": "2020_comptt_31-C-2_Q21",
+   "evidence_ids": [
+    "2020_comptt_31-C-2_Q21"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "C04.BONDING_ALLOTROPES|case",
+   "topic_id": "C04.BONDING_ALLOTROPES",
+   "chapter_id": "C04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4937,
+   "candidate_text": "(b) (a) Why are most carbon compounds poor conductors of electricity ? (b) Write the name and structure of a saturated compound in which the carbon atoms are arranged in a ring. Give the number of single bonds present in this compound.",
+   "candidate_source": "2018_main_31-1_Q08",
+   "evidence_ids": [
+    "2018_main_31-1_Q08",
+    "2018_main_31-2_Q11",
+    "2018_main_31-3_Q13",
+    "2020_main_31-2-1_Q01",
+    "2020_main_31-2-2_Q02"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "C12.CURRENT_PD|short",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4935,
+   "candidate_text": ": 2 drawing: mA meter scale drawing: V meter scale The current flowing through a resistor connected in a circuit and the potential difference developed across its ends are as shown in the diagram by milliammeter and voltmeter readings respectively : (a) What are the least counts of these meters ? (b) What is the resistance of the resistor ? drawing: mA meter scale drawing: V meter scale",
+   "candidate_source": "2019_main_31-2-2_Q24",
+   "evidence_ids": [
+    "2019_main_31-2-2_Q24",
+    "2019_main_31-3-2_Q22",
+    "2019_main_31-2-1_Q27",
+    "2019_main_31-2-3_Q22",
+    "2019_main_31-3-3_Q24"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "C04.CHEM_PROPERTIES|short",
+   "topic_id": "C04.CHEM_PROPERTIES",
+   "chapter_id": "C04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4894,
+   "candidate_text": "3 mL of ethanol is taken in a test tube and warmed gently in a water bath. A 5% solution of alkaline potassium permanganate is added first drop by drop to this solution, then in excess. (i) How is 5% solution of KMnO4 prepared? (ii) State the role of alkaline potassium permanganate in this reaction. What happens on adding it in excess? (iii) Write chemical equation of this reaction. 3",
+   "candidate_source": "2020_main_31-1-1_Q17",
+   "evidence_ids": [
+    "2020_main_31-1-1_Q17",
+    "2020_main_31-1-2_Q21",
+    "2019_main_31-4-1_Q05"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "C08.DNA_VARIATION|case",
+   "topic_id": "C08.DNA_VARIATION",
+   "chapter_id": "C08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4868,
+   "candidate_text": "What is sexual reproduction ? Explain how this mode of reproduction gives rise to more viable variations than asexual reproduction. How does this affect the evolution ?",
+   "candidate_source": "2019_main_31-2-3_Q20",
+   "evidence_ids": [
+    "2019_main_31-2-3_Q20",
+    "2019_main_31-5-2_Q13"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "C05.MODERN_PERIODIC|short",
+   "topic_id": "C05.MODERN_PERIODIC",
+   "chapter_id": "C05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4852,
+   "candidate_text": "Answer question numbers 3(a) – 3(d) on the basis of your understanding of the following paragraph and the related studied concepts : Matter around us is found in the form of elements, compounds and mixtures. The elements contain atoms of only one type. Around the year 1800, only 30 elements showing different properties were known. Scientists of that age discovered a pattern in their properties and based on that pattern, several attempts were made to classify elements. The earliest attempt was to classify the elements as metals and non-metals. The latest is the ‘Modern Periodic Table’. This table consists of 7 periods and 18 groups. Each element of a group in the periodic table has the identical outer shell electronic configuration. In other words, the groups in the periodic table signify an identical outer shell electronic configuration. As we go down the group in the periodic table, the number of shells increases. (A) (B) (C) (D) (A) (B) (C) (D)",
+   "candidate_source": "2020_comptt_31-C-3_Q03",
+   "evidence_ids": [
+    "2020_comptt_31-C-3_Q03",
+    "2020_comptt_31-C-1_Q03",
+    "2020_main_31-2-3_Q15",
+    "2020_main_31-2-1_Q17",
+    "2020_comptt_31-C-2_Q03"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "C12.HEATING_POWER|case",
+   "topic_id": "C12.HEATING_POWER",
+   "chapter_id": "C12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4836,
+   "candidate_text": "If a person has five resistors each of value $\\frac{1}{5} \\Omega$, then the maximum resistance he can obtain by connecting them is 1 OR The resistance of a resistor is reduced to half of its initial value. In doing so, if other parameters of the circuit remain unchanged, the heating effects in the resistor will become 1 (A) two times. (B) half. (C) one-fourth. (D) four times.",
+   "candidate_source": "2020_main_31-4-2_Q09",
+   "evidence_ids": [
+    "2020_main_31-4-2_Q09",
+    "2020_main_31-4-1_Q08",
+    "2020_main_31-4-3_Q12",
+    "2020_main_31-3-2_Q29",
+    "2020_main_31-4-3_Q09"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "C12.HEATING_POWER|case",
+   "topic_id": "C12.HEATING_POWER",
+   "chapter_id": "C12",
+   "band": "case",
+   "instance": 2,
+   "prob": 0.4813,
+   "candidate_text": "(a) Define Power and state its SI unit. (b) A torch bulb is rated 5 V and 500 mA. Calculate its (i) Power (ii) Resistances (iii) Energy consumed when it is lighted for $2\\frac{1}{2}$ hours. 5",
+   "candidate_source": "2020_main_31-3-2_Q29",
+   "evidence_ids": [
+    "2020_main_31-4-2_Q09",
+    "2020_main_31-4-1_Q08",
+    "2020_main_31-4-3_Q12",
+    "2020_main_31-3-2_Q29",
+    "2020_main_31-4-3_Q09"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "C12.CURRENT_PD|case",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4787,
+   "candidate_text": "A , B drawing: Meter readings for A and B (I) (V) (ii) 2.5 V , The rest position of the needles in a milliammeter and voltmeter, not in use, are as shown in Figure A. When a student uses these instruments in his experiment, the readings of the needles are in the positions shown in Figure B. Determine the correct values of current and voltage the student should use in his calculations. drawing: Figure A milliammeter and voltmeter scale readings drawing: Figure B milliammeter and voltmeter scale readings Figure A Figure B OR In the experiment to study the dependence of current (I) on the potential difference (V) across a resistor, a student obtained a graph as shown. (i) What does the graph depict about the dependence of current on the potential difference ? (ii) Find the current that flows through the resistor when the potential difference across it is 2·5 V.",
+   "candidate_source": "2019_main_31-5-1_Q25",
+   "evidence_ids": [
+    "2019_main_31-5-1_Q25",
+    "2019_main_31-5-2_Q27",
+    "2019_main_31-5-3_Q23"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "C12.CURRENT_PD|short",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.4785,
+   "candidate_text": ": drawing: voltmeter scale diagram Consider the scale of a voltmeter shown in the diagram and answer the following questions : drawing: voltmeter scale diagram (a) What is the least count of the voltmeter ? (b) What is the reading shown by the voltmeter ? (c) If this voltmeter is connected across a resistor of 20 Ω, how much current is flowing through the resistor ?",
+   "candidate_source": "2019_main_31-3-2_Q22",
+   "evidence_ids": [
+    "2019_main_31-2-2_Q24",
+    "2019_main_31-3-2_Q22",
+    "2019_main_31-2-1_Q27",
+    "2019_main_31-2-3_Q22",
+    "2019_main_31-3-3_Q24"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "C12.OHMS_RESISTIVITY|case",
+   "topic_id": "C12.OHMS_RESISTIVITY",
+   "chapter_id": "C12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4769,
+   "candidate_text": "A cylindrical conductor of length ‘l’ and uniform area of cross-section ‘A’ has resistance ‘R’. Another conductor of length 2·5 l and resistance 0·5 R of the same material has area of cross-section (A) 5 A (B) (C) (D) 1 A",
+   "candidate_source": "2020_main_31-5-2_Q05",
+   "evidence_ids": [
+    "2020_main_31-5-2_Q05",
+    "2020_main_31-5-3_Q08",
+    "2020_main_31-5-1_Q07",
+    "2020_main_31-3-2_Q11",
+    "2020_main_31-3-1_Q06"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "C13.EMI_GENERATOR|short",
+   "topic_id": "C13.EMI_GENERATOR",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4736,
+   "candidate_text": "Two coils of insulated copper wire are wound over a non-conducting cylinder as shown. Coil 1 has comparative large number of turns. State your observations, when drawing: circuit diagram showing two coils (Coil 1 and Coil 2) connected to a battery and a galvanometer (G), with a key (K) in series with the battery. (i) Key K is closed. (ii) Key K is opened. Give reason for each of your observations. 3",
+   "candidate_source": "2020_main_31-2-1_Q23",
+   "evidence_ids": [
+    "2020_main_31-2-1_Q23",
+    "2020_main_31-2-3_Q24",
+    "2020_main_31-2-2_Q22",
+    "2019_main_31-5-1_Q11",
+    "2020_main_31-1-3_Q02"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "C15.OZONE_WASTE|case",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4593,
+   "candidate_text": "Answer question numbers 4(a) – 4(d) on the basis of your understanding of the following paragraph and the related studied concepts : India today is facing the problem of overuse of resources, contamination of water and soil and lack of methods of processing the waste. The time has come for the world to say goodbye to “single-use plastics”. Steps must be undertaken to develop environment-friendly substitutes, effective plastic waste collection and methods of its disposal. Indore treated 15 lakh metric tonnes of waste in just 3 years, through biomining and bioremediation techniques. Bioremediation involves introducing microbes into a landfill to naturally ‘break’ it down and biomining involves using trommel machines to sift through the waste to separate the ‘soil’ and the waste component. The city managed to chip away 15 lakh metric tonnes of waste at a cost of around ₹ 10 crore. A similar experiment was successfully carried out in Ahmedabad also. 4(a) State two methods of effective plastic waste collection in your school. 1 4(b) Name any two uses of “single-use plastic” in daily life. 1 4(c) If we discontinue the use of plastic, how can an environment-friendly substitute be provided ? 1 4(d) Do you think microbes will work similarly in landfill sites as they work in the laboratory ? Justify your answer. 1 82PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417P",
+   "candidate_source": "2020_main_31-4-1_Q04",
+   "evidence_ids": [
+    "2020_main_31-4-1_Q04",
+    "2020_main_31-4-2_Q04",
+    "2020_main_31-4-3_Q04"
+   ]
+  }
+ ],
+ "record_sha256": "2635cf11ebf6482be35de45de1608794189e66e8770531bbeec495aa2c0cf592"
+}

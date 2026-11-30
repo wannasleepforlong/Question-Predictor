@@ -1,0 +1,991 @@
+{
+ "target_exam": "CBSE chem12 2026 (main)",
+ "method": "B0_random_seed9",
+ "forecast_timestamp": "2026-11-30T12:02:50",
+ "information_cutoff": "papers with exam year < 2026 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "8f6572080efb7629",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 33,
+  "frozen_before": null,
+  "seed": 9,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 3536,
+ "family_probabilities": {
+  "H02.CONCENTRATION_RAOULT|objective": [
+   0.4351,
+   0.3016,
+   0.1434
+  ],
+  "H02.CONCENTRATION_RAOULT|short": [
+   0.4577,
+   0.3888,
+   0.358
+  ],
+  "H02.CONCENTRATION_RAOULT|case": [
+   0.4591,
+   0.4302,
+   0.0133
+  ],
+  "H02.CONCENTRATION_RAOULT|long": [
+   0.2425,
+   0.2186,
+   0.0326
+  ],
+  "H02.COLLIGATIVE|objective": [
+   0.4917,
+   0.4153,
+   0.0028
+  ],
+  "H02.COLLIGATIVE|short": [
+   0.3923,
+   0.3527,
+   0.1578
+  ],
+  "H02.COLLIGATIVE|case": [
+   0.3704,
+   0.1496,
+   0.1399
+  ],
+  "H02.COLLIGATIVE|long": [
+   0.4939,
+   0.4931,
+   0.3913
+  ],
+  "H03.CELLS_NERNST|objective": [
+   0.4564,
+   0.4414,
+   0.3541
+  ],
+  "H03.CELLS_NERNST|short": [
+   0.4616,
+   0.2772,
+   0.0449
+  ],
+  "H03.CELLS_NERNST|case": [
+   0.303,
+   0.2389,
+   0.1851
+  ],
+  "H03.CELLS_NERNST|long": [
+   0.3964,
+   0.0975,
+   0.0311
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|objective": [
+   0.4814,
+   0.0664,
+   0.0633
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|short": [
+   0.3117,
+   0.1885,
+   0.113
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|case": [
+   0.4656,
+   0.391,
+   0.0393
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|long": [
+   0.3814,
+   0.1605,
+   0.0947
+  ],
+  "H04.RATE_LAW_ORDER|objective": [
+   0.298,
+   0.2973,
+   0.1337
+  ],
+  "H04.RATE_LAW_ORDER|short": [
+   0.3832,
+   0.3363,
+   0.0847
+  ],
+  "H04.RATE_LAW_ORDER|case": [
+   0.4001,
+   0.3616,
+   0.1098
+  ],
+  "H04.RATE_LAW_ORDER|long": [
+   0.0897,
+   0.0373,
+   0.0037
+  ],
+  "H04.ARRHENIUS|objective": [
+   0.391,
+   0.3084,
+   0.27
+  ],
+  "H04.ARRHENIUS|short": [
+   0.3179,
+   0.2963,
+   0.1615
+  ],
+  "H04.ARRHENIUS|case": [
+   0.3603,
+   0.1886,
+   0.0073
+  ],
+  "H04.ARRHENIUS|long": [
+   0.4523,
+   0.0629,
+   0.0273
+  ],
+  "H08.D_BLOCK|objective": [
+   0.3955,
+   0.3029,
+   0.3013
+  ],
+  "H08.D_BLOCK|short": [
+   0.3975,
+   0.3116,
+   0.2859
+  ],
+  "H08.D_BLOCK|case": [
+   0.2845,
+   0.2783,
+   0.2552
+  ],
+  "H08.D_BLOCK|long": [
+   0.3339,
+   0.2034,
+   0.171
+  ],
+  "H08.F_BLOCK|objective": [
+   0.3742,
+   0.3273,
+   0.2424
+  ],
+  "H08.F_BLOCK|short": [
+   0.3911,
+   0.3465,
+   0.0197
+  ],
+  "H08.F_BLOCK|case": [
+   0.4483,
+   0.3665,
+   0.1655
+  ],
+  "H08.F_BLOCK|long": [
+   0.4226,
+   0.2494,
+   0.0645
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|objective": [
+   0.4193,
+   0.3657,
+   0.1558
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|short": [
+   0.3833,
+   0.2581,
+   0.1093
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|case": [
+   0.1087,
+   0.0978,
+   0.0075
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|long": [
+   0.2908,
+   0.2795,
+   0.2585
+  ],
+  "H09.COORD_BONDING|objective": [
+   0.2502,
+   0.1962,
+   0.1705
+  ],
+  "H09.COORD_BONDING|short": [
+   0.3577,
+   0.2844,
+   0.2825
+  ],
+  "H09.COORD_BONDING|case": [
+   0.4971,
+   0.3744,
+   0.2453
+  ],
+  "H09.COORD_BONDING|long": [
+   0.4885,
+   0.4763,
+   0.0626
+  ],
+  "H10.HALOALKANES|objective": [
+   0.4245,
+   0.2505,
+   0.2417
+  ],
+  "H10.HALOALKANES|short": [
+   0.4108,
+   0.3044,
+   0.1845
+  ],
+  "H10.HALOALKANES|case": [
+   0.3244,
+   0.2768,
+   0.1181
+  ],
+  "H10.HALOALKANES|long": [
+   0.3819,
+   0.0778,
+   0.0666
+  ],
+  "H10.HALOARENES|objective": [
+   0.405,
+   0.2378,
+   0.1348
+  ],
+  "H10.HALOARENES|short": [
+   0.2818,
+   0.0989,
+   0.0175
+  ],
+  "H10.HALOARENES|case": [
+   0.158,
+   0.1058,
+   0.0304
+  ],
+  "H10.HALOARENES|long": [
+   0.3448,
+   0.1852,
+   0.0725
+  ],
+  "H11.ALCOHOLS|objective": [
+   0.4507,
+   0.2247,
+   0.202
+  ],
+  "H11.ALCOHOLS|short": [
+   0.2108,
+   0.1857,
+   0.068
+  ],
+  "H11.ALCOHOLS|case": [
+   0.2838,
+   0.2112,
+   0.0625
+  ],
+  "H11.ALCOHOLS|long": [
+   0.4731,
+   0.327,
+   0.2051
+  ],
+  "H11.PHENOLS_ETHERS|objective": [
+   0.4365,
+   0.1818,
+   0.1666
+  ],
+  "H11.PHENOLS_ETHERS|short": [
+   0.3525,
+   0.2694,
+   0.1999
+  ],
+  "H11.PHENOLS_ETHERS|case": [
+   0.4659,
+   0.4429,
+   0.1423
+  ],
+  "H11.PHENOLS_ETHERS|long": [
+   0.3964,
+   0.3226,
+   0.1616
+  ],
+  "H12.ALDEHYDES_KETONES|objective": [
+   0.4531,
+   0.1772,
+   0.056
+  ],
+  "H12.ALDEHYDES_KETONES|short": [
+   0.3992,
+   0.1327,
+   0.0716
+  ],
+  "H12.ALDEHYDES_KETONES|case": [
+   0.2986,
+   0.128,
+   0.0588
+  ],
+  "H12.ALDEHYDES_KETONES|long": [
+   0.4564,
+   0.2553,
+   0.1566
+  ],
+  "H12.CARBOXYLIC_ACIDS|objective": [
+   0.4712,
+   0.4318,
+   0.1944
+  ],
+  "H12.CARBOXYLIC_ACIDS|short": [
+   0.4896,
+   0.244,
+   0.1115
+  ],
+  "H12.CARBOXYLIC_ACIDS|case": [
+   0.385,
+   0.2822,
+   0.2088
+  ],
+  "H12.CARBOXYLIC_ACIDS|long": [
+   0.4692,
+   0.352,
+   0.209
+  ],
+  "H13.AMINES|objective": [
+   0.4909,
+   0.4256,
+   0.2273
+  ],
+  "H13.AMINES|short": [
+   0.4097,
+   0.1333,
+   0.0864
+  ],
+  "H13.AMINES|case": [
+   0.488,
+   0.4009,
+   0.0378
+  ],
+  "H13.AMINES|long": [
+   0.3598,
+   0.1487,
+   0.1317
+  ],
+  "H14.CARBOHYDRATES|objective": [
+   0.3862,
+   0.259,
+   0.0838
+  ],
+  "H14.CARBOHYDRATES|short": [
+   0.4848,
+   0.3958,
+   0.3369
+  ],
+  "H14.CARBOHYDRATES|case": [
+   0.3441,
+   0.2031,
+   0.0849
+  ],
+  "H14.CARBOHYDRATES|long": [
+   0.4031,
+   0.3741,
+   0.0401
+  ],
+  "H14.PROTEINS_NUCLEIC|objective": [
+   0.1549,
+   0.0741,
+   0.0259
+  ],
+  "H14.PROTEINS_NUCLEIC|short": [
+   0.2664,
+   0.1585,
+   0.0658
+  ],
+  "H14.PROTEINS_NUCLEIC|case": [
+   0.3993,
+   0.3635,
+   0.1615
+  ],
+  "H14.PROTEINS_NUCLEIC|long": [
+   0.4957,
+   0.2324,
+   0.1845
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "H09.COORD_BONDING|case",
+   "topic_id": "H09.COORD_BONDING",
+   "chapter_id": "H09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4971,
+   "candidate_text": "The Valence Bond Theory (VBT) explains the formation, magnetic behaviour and geometrical shapes of coordination compounds whereas for coordination compounds is based on the effect of different crystal fields (provided by ligands taken as point charges), on the degeneracy of d-orbital energies of the central metal atom/ion. The splitting of the d-orbitals provides different electronic arrangements in strong and weak crystal fields. The crystal field theory attributes the colour of the coordination compounds to d-d transition of the electron. Coordination compounds find extensive applications in metallurgical processes, analytical and medicinal chemistry. Answer the following questions : (a) What is crystal field splitting energy ? (b) Give reason for the violet colour of the complex [Ti(H2O)6]3+ on the basis of crystal field theory. (c) OR (c) Explain why [Fe(CN)6]3 is an inner orbital complex, whereas [Fe(H2O)6]3+ is an outer orbital complex. 56/1/2-11",
+   "candidate_source": "2024_main_56-1-2_Q29",
+   "evidence_ids": [
+    "2024_main_56-1-2_Q29",
+    "2024_main_56-1-3_Q30",
+    "2024_main_56-1-1_Q30",
+    "2025_main_56-7-3_Q29",
+    "2025_main_56-7-1_Q29"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "H14.PROTEINS_NUCLEIC|long",
+   "topic_id": "H14.PROTEINS_NUCLEIC",
+   "chapter_id": "H14",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4957,
+   "candidate_text": "Strengthening the Foundation: Chargaff Formulates His \"Rules\" Many people believe that James Watson and Francis Crick discovered DNA in the 1950s. In reality, this is not the case. Rather, DNA was first identified in the late 1860s by Swiss chemist Friedrich Miescher. Then, in the decades following Miescher's discovery, other scientists--notably, Phoebus Levene and Erwin Chargaff--carried out a series of research efforts that revealed additional details about the DNA molecule, including its primary chemical components and the ways in which they joined with one another. Without the scientific foundation provided by these pioneers, Watson and Crick may never have reached their groundbreaking conclusion of 1953: that the DNA molecule exists in the form of a three-dimensional double helix. Chargaff, an Austrian biochemist, as his first step in this DNA research, set out to see whether there were any differences in DNA among different species. After developing a new paper chromatography method for separating and identifying small amounts of organic material, Chargaff reached two major conclusions: (i) the nucleotide composition of DNA varies among species. (ii) Almost all DNA, no matter what organism or tissue type it comes from maintains certain properties, even as its composition varies. In particular, the amount of adenine (A) is similar to the amount of thymine (T), and the amount of guanine (G) approximates the amount of cytosine (C). In other words, the total amount of purines (A + G) and the total amount of pyrimidines (C + T) are usually nearly equal. This conclusion is now known as \"Chargaff's rule.\" Chargaff’s rule is not obeyed in some viruses. These either have single- stranded DNA or RNA as their genetic material. Answer the following questions: a. A segment of DNA has 100 adenine and 150 cytosine bases. What is the total number of nucleotides present in this segment of DNA? b. A sample of hair and blood was found at two sites. Scientists claim that the samples belong to same species. How did the scientists arrive at this conclusion? c. The sample of a virus was tested and it was found to contain 20% adenine, 20% thymine, 20 % guanine and the rest cytosine. Is the genetic material of this virus (a) DNA- double helix (b) DNA-single helix (c) RNA? What do you infer from this data? 9 OR How can Chargaff’s rule be used to infer that the genetic material of an organism is double- helix or single- helix?",
+   "candidate_source": "2023_sqp_Q31",
+   "evidence_ids": [
+    "2023_sqp_Q31"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "H02.COLLIGATIVE|long",
+   "topic_id": "H02.COLLIGATIVE",
+   "chapter_id": "H02",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4939,
+   "candidate_text": "(a) (i) Define reverse osmosis. (ii) Why are aquatic species more comfortable in cold water in comparison to warm water ? (iii) A solution containing 2 g of glucose (M = 180 g mol^-1) in 100 g of water is prepared at 303 K. If the vapour pressure of pure water at 303 K is 32.8 mm Hg, what would be the vapour pressure of the solution ? 1 + 1 + 3 OR (b) (i) Predict whether Van’t Hoff factor will be less or greater than one, when Ethanoic acid is dissolved in benzene. (ii) Define ideal solution. (iii) Calculate the mass of CaCl2 (molar mass = 111 g mol^-1) to be dissolved in 500 g of water to lower its freezing point by 2K, assuming that CaCl2 undergoes complete dissociation. 1 + 1 + 3 (Kf for water = 1.86 K kg mol^-1)",
+   "candidate_source": "2024_main_56-4-1_Q32",
+   "evidence_ids": [
+    "2024_main_56-4-1_Q32",
+    "2024_main_56-4-2_Q31",
+    "2024_main_56-4-3_Q33",
+    "2023_main_56-5-1_Q33",
+    "2023_main_56-5-2_Q34"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "H02.COLLIGATIVE|long",
+   "topic_id": "H02.COLLIGATIVE",
+   "chapter_id": "H02",
+   "band": "long",
+   "instance": 2,
+   "prob": 0.4931,
+   "candidate_text": "(a) Why is boiling point of 1M NaCl solution more than that of 1M glucose solution ? 1 + 2 + 2 = 5 (ii) A non-volatile solute ‘X’ (molar mass = 50 g mol–1) when dissolved in 78g of benzene reduced its vapour pressure to 90%. Calculate the mass of X dissolved in the solution. (iii) Calculate the boiling point elevation for a solution prepared by adding 10g of MgCl2 to 200g of water assuming MgCl2 is completely dissociated. OR (b) Why is the value of Van’t Hoff factor for ethanoic acid in benzene close to 0.5 ? 1 + 2 + 2 = 5 (ii) Determine the osmotic pressure of a solution prepared by dissolving 2.32 10–2g of K2SO4 in 2L of solution at 25 C, assuming that K2SO4 is completely dissociated. (iii) When 25.6g of Sulphur was dissolved in 1000g of benzene, the freezing point lowered by 0.512 K. Calculate the formula of Sulphur (Sx). (Kf for benzene = 5.12 K kg mol–1, Atomic mass of Sulphur = 32g mol–1)",
+   "candidate_source": "2023_main_56-5-1_Q33",
+   "evidence_ids": [
+    "2024_main_56-4-1_Q32",
+    "2024_main_56-4-2_Q31",
+    "2024_main_56-4-3_Q33",
+    "2023_main_56-5-1_Q33",
+    "2023_main_56-5-2_Q34"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "H02.COLLIGATIVE|objective",
+   "topic_id": "H02.COLLIGATIVE",
+   "chapter_id": "H02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4917,
+   "candidate_text": "Which of the following aqueous solutions will have the highest osmotic pressure ? (A) 1% KCl (B) 1% glucose (C) 1% urea (D) 1% CaCl2",
+   "candidate_source": "2025_main_56-7-3_Q02",
+   "evidence_ids": [
+    "2025_main_56-7-3_Q02",
+    "2023_main_56-3-1_Q10",
+    "2023_main_56-3-2_Q10",
+    "2023_comptt_56-C_Q11",
+    "2024_main_56-1-2_Q16"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "H13.AMINES|objective",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4909,
+   "candidate_text": "The strongest base in aqueous solution among the following amines is : (A) (C2H5)2NH (B) (C2H5)3N (C) C2H5NH2 (D) C6H5NH2",
+   "candidate_source": "2025_main_56-6-3_Q07",
+   "evidence_ids": [
+    "2025_main_56-6-3_Q07",
+    "2025_main_56-5-3_Q06",
+    "2025_main_56-5-1_Q04",
+    "2025_main_56-5-2_Q05",
+    "2024_main_56-3-2_Q08"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "H12.CARBOXYLIC_ACIDS|short",
+   "topic_id": "H12.CARBOXYLIC_ACIDS",
+   "chapter_id": "H12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4896,
+   "candidate_text": "Give reasons for the following : 3 1=3 (a) Benzoic acid does not undergo Friedel-Crafts reaction. (b) HCHO is more reactive than CH3CHO towards addition of HCN. (c) Vinyl group directly attached with carboxylic acid should decrease the acidity of corresponding carboxylic acid due to resonance, but on the contrary it increases the acidity.",
+   "candidate_source": "2025_main_56-7-1_Q27",
+   "evidence_ids": [
+    "2025_main_56-7-1_Q27",
+    "2025_main_56-7-2_Q23",
+    "2025_main_56-7-3_Q28",
+    "2023_main_56-1-2_Q30",
+    "2023_main_56-1-1_Q29"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "H09.COORD_BONDING|long",
+   "topic_id": "H09.COORD_BONDING",
+   "chapter_id": "H09",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4885,
+   "candidate_text": "(a) Give reasons : is diamagnetic whereas is (II) CO is a stronger complexing agent than NH3. inactive. (ii) Using Crystal Field theory, write the number of unpaired electrons in octahedral complexes of Fe3+ in the presence of : Strong field ligand (II) Weak field ligand OR (b) Name the type of isomerism exhibited by the following compounds. Also draw their corresponding isomers. (II) (ii) Differentiate between weak field and strong field ligands. How does the strength of the ligand influence the spin of the complex ? 56/4/3",
+   "candidate_source": "2025_main_56-4-3_Q31",
+   "evidence_ids": [
+    "2025_main_56-4-3_Q31",
+    "2024_main_56-2-1_Q31",
+    "2024_main_56-2-3_Q33",
+    "2025_main_56-4-1_Q32",
+    "2025_main_56-4-2_Q33"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "H13.AMINES|case",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.488,
+   "candidate_text": "Amines are usually formed from amides, imides, halides, nitro compounds, etc. They exhibit hydrogen bonding which influences their physical properties. In alkyl amines, a combination of electron releasing, steric and H-bonding factors influence the stability of the substituted ammonium cations in protic polar solvents and thus affect the basic nature of amines. Alkyl amines are found to be stronger bases than ammonia. Amines being basic in nature, react with acids to form salts. Aryldiazonium salts, undergo replacement of the diazonium group with a variety of nucleophiles to produce aryl halides, cyanides, phenols and arenes. Answer the following questions : (a) How can you convert the following ? Ethanoic acid to methanamine (ii) Propanenitrile to 1-aminopropane (b) Why is pKb value of aniline more than that of methylamine ? (c) Arrange the following in increasing order of their basic strength in aqueous solution : OR (c) (ii) Give the structures of A and B in the following reaction : C6H5NO2 ⎯⎯⎯⎯⎯ Fe/HCl HNO B",
+   "candidate_source": "2025_main_56-7-2_Q29",
+   "evidence_ids": [
+    "2025_main_56-7-2_Q29",
+    "2025_main_56-7-3_Q30",
+    "2025_main_56-7-1_Q30",
+    "2025_main_56-2-1_Q30",
+    "2025_main_56-2-3_Q30"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "H14.CARBOHYDRATES|short",
+   "topic_id": "H14.CARBOHYDRATES",
+   "chapter_id": "H14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4848,
+   "candidate_text": "Write the reaction of D-Glucose with the following : 3 1=3 (a) HCN (b) Br2 water (c) (CH3CO)2O",
+   "candidate_source": "2025_main_56-7-3_Q26",
+   "evidence_ids": [
+    "2025_main_56-7-3_Q26",
+    "2025_main_56-7-1_Q28",
+    "2023_main_56-3-2_Q27",
+    "2023_main_56-3-3_Q27",
+    "2023_main_56-3-1_Q30"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|objective",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4814,
+   "candidate_text": "Assertion (A): For strong electrolytes, there is a slow increase in molar conductivity with dilution and can be represented by the equation Reason (R): The value of the constant ‘A’ for NaCl, CaCl2, and MgSO4 in a given solvent and at a given temperature is different. Select the most appropriate answer from the options given below: a. Both A and R are true and R is the correct explanation of A b. Both A and R are true but R is not the correct explanation of A. c. A is true but R is false. d. A is false but R is true.",
+   "candidate_source": "2025_sqp_Q14",
+   "evidence_ids": [
+    "2025_sqp_Q14",
+    "2023_main_56-2-1_Q16",
+    "2023_main_56-2-2_Q17",
+    "2023_comptt_56-C-3_Q11",
+    "2023_comptt_56-C-1_Q05"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "H09.COORD_BONDING|long",
+   "topic_id": "H09.COORD_BONDING",
+   "chapter_id": "H09",
+   "band": "long",
+   "instance": 2,
+   "prob": 0.4763,
+   "candidate_text": "Answer any five of the following : 5 1=5 (a) How is the crystal field splitting energy for octahedral complex related to that of tetrahedral complex (b) Write the IUPAC name of the following complex : (c) Write the geometry and magnetic behaviour of the complex (d) What type of isomerism is shown by the complex For the coordination compound on the basis of crystal field theory, write the electronic configuration for d4 ion if o < P. Is the coordination compound a high spin or low spin complex ? heteroleptic and why ? Draw the structures of optical isomers of [PtCl2(en)2]2+.",
+   "candidate_source": "2024_main_56-2-1_Q31",
+   "evidence_ids": [
+    "2025_main_56-4-3_Q31",
+    "2024_main_56-2-1_Q31",
+    "2024_main_56-2-3_Q33",
+    "2025_main_56-4-1_Q32",
+    "2025_main_56-4-2_Q33"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "H11.ALCOHOLS|long",
+   "topic_id": "H11.ALCOHOLS",
+   "chapter_id": "H11",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4731,
+   "candidate_text": "(a) 1 3=3 (ii) (iii) (b) 1 2=2 XeF6 + 2H2O (ii) I2 + 3Cl2 AWdm (a) 1 3=3 (ii) (iii) (b) 1 2=2 XeF6 (ii) H2S2O7 (c) Carboxylic acid is a stronger acid than phenol. Justify. OR (a) An organic compound ‘A’ with molecular formula C4H8O2 was hydrolysed with dil. H2SO4 to give a carboxylic acid ‘B’ and an alcohol ‘C’. ‘C’ on dehydration gives ethene and ‘C’ also on oxidation gives back ‘B’. Identify ‘A’, ‘B’ and ‘C’ and write the chemical equations for the reactions involved. (b) How will you convert ethanal into the following compounds ? 1 2=2 Ethanol (ii) Ethane",
+   "candidate_source": "2020_comptt_56-C-1_Q36",
+   "evidence_ids": [
+    "2020_comptt_56-C-1_Q36",
+    "2020_main_56-1-3_Q36"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "H12.CARBOXYLIC_ACIDS|objective",
+   "topic_id": "H12.CARBOXYLIC_ACIDS",
+   "chapter_id": "H12",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4712,
+   "candidate_text": "When C6H5COOCOCH3 is treated with H2O , the product obtained is : a. Benzoic acid and ethanol b. Benzoic acid and ethanoic acid c. Acetic Acid and phenol d. Benzoic anhydride and methanol",
+   "candidate_source": "2025_sqp_Q06",
+   "evidence_ids": [
+    "2025_sqp_Q06",
+    "2024_main_56-1-3_Q02",
+    "2024_main_56-1-2_Q02",
+    "2023_main_56-5-2_Q01",
+    "2023_main_56-5-1_Q11"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "H12.CARBOXYLIC_ACIDS|long",
+   "topic_id": "H12.CARBOXYLIC_ACIDS",
+   "chapter_id": "H12",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4692,
+   "candidate_text": "(a) Identify A, B and C in the following reactions : + CrO3 ( ) CH CO + H O C + (ii) Give reasons for the following : (I) Carboxylic acids do not give the characteristic reactions of carbonyl group. (II) Ethanoic acid is a stronger acid than ethanol. 3+2=5 OR (b) Write the product(s) in the following reactions : 2CH3COOH (II) + (CH3)2Cd → (III) (ii) Write the reaction involved in the following reactions : Wolff-Kishner Reduction (II) Decarboxylation Reaction 3+2=5 CH3 COONa Conc. NaOH strong heating heat P O C Cl CONH CONH 56/6/2",
+   "candidate_source": "2025_main_56-6-2_Q31",
+   "evidence_ids": [
+    "2025_main_56-6-2_Q31",
+    "2025_main_56-6-3_Q32",
+    "2025_main_56-6-1_Q33",
+    "2024_comptt_56-S-3_Q32",
+    "2024_comptt_56-S-1_Q33"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "H11.PHENOLS_ETHERS|case",
+   "topic_id": "H11.PHENOLS_ETHERS",
+   "chapter_id": "H11",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4659,
+   "candidate_text": "Phenols undergo electrophilic substitution reactions readily due to the strong activating effect of OH group attached to the benzene ring. Since, the OH group increases the electron density more to o– and p– positions therefore OH group is ortho, para-directing. Reimer-Tiemann reaction is one of the examples of aldehyde group being introduced on the aromatic ring of phenol, ortho to the hydroxyl group. This is a general method used for the ortho-formylation of phenols. Answer the following questions : (a) What happens when phenol reacts with (i) Br2/CS2 (ii) Conc. HNO3 (b) Why phenol does not undergo protonation readily ? (c) Which is a stronger acid – phenol or cresol ? Give reason. OR (c) Write the IUPAC name of the product formed in the Reimer-Tiemann reaction.",
+   "candidate_source": "2025_main_56-1-3_Q30",
+   "evidence_ids": [
+    "2025_main_56-1-3_Q30",
+    "2025_main_56-1-1_Q30",
+    "2025_main_56-1-2_Q29",
+    "2025_main_56-6-2_Q30"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|case",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4656,
+   "candidate_text": "Read the passage given below and answer the questions that follow : 1+1+1+2=5 Oxidation-reduction reactions are commonly known as redox reactions. They involve transfer of electrons from one species to another. In a spontaneous reaction, energy is released which can be used to do useful work. The reaction is split into two half reactions. Two different containers are used and a wire is used to drive the electrons from one side to the other and a Voltaic/Galvanic cell is created. It is an electrochemical cell that uses spontaneous redox reactions to generate electricity. A salt bridge also connects to the half cells. The reading of the voltmeter gives the cell voltage or cell potential or electromotive force. If $E_{cell}^0$ is positive the reaction is spontaneous and if it is negative the reaction is non-spontaneous and is referred to as electrolytic cell. Electrolysis refers to the decomposition of a substance by an electric current. One mole of electric charge when passed through a cell will discharge half a mole of a divalent metal ion such as Cu^2+. This was first formulated by Faraday in the form of laws of electrolysis. The conductance of material is the property of materials due to which a material allows the flow of ions through itself and thus conducts electricity. Conductivity is represented by k and it depends upon nature and concentration of electrolyte, temperature etc. A more common term molar conductivity of a solution at a given concentration is conductance of the volume of solution containing one mole of electrolyte kept between two electrodes with the unit area of cross-section and distance of unit length. Limiting molar conductivity of weak electrolytes cannot be obtained graphically. drawing: A diagram of a galvanic cell showing two beakers, one with a Zinc Plate and the other with a Silver Plate, connected by a salt bridge and an external wire with a voltmeter. (ii) ? (a) Is silver plate the anode or cathode? 1 (b) What will happen if the salt bridge is removed? 1 (c) When does electrochemical cell behaves like an electrolytic cell? 1 (ii) Why does conductivity of a solution decreases with dilution? OR 56/5/1",
+   "candidate_source": "2022_main_56-5-1_Q12",
+   "evidence_ids": [
+    "2022_main_56-5-1_Q12",
+    "2022_main_56-5-2_Q12",
+    "2022_main_56-5-3_Q12",
+    "2024_main_56-1-2_Q30",
+    "2024_main_56-1-1_Q29"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "H03.CELLS_NERNST|short",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4616,
+   "candidate_text": "Calculate emf of the following cell at 298 K : Given : Eo",
+   "candidate_source": "2025_comptt_56-S-3_Q23",
+   "evidence_ids": [
+    "2025_comptt_56-S-3_Q23",
+    "2025_comptt_56-S-1_Q24",
+    "2025_comptt_56-S-2_Q23",
+    "2024_main_56-2-2_Q23",
+    "2024_main_56-2-3_Q26"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "H02.CONCENTRATION_RAOULT|case",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4591,
+   "candidate_text": "According to the generally accepted definition of the ideal solution there are equal interaction forces acting between molecules belonging to the same or different species. (This is equivalent to the statement that the activity of the components equals the concentration.) Strictly speaking, this condition is fulfilled only in exceptional cases for mixtures (optical isomers, isotopic mixtures of an element, hydrocarbon mixtures). It is still usual to talk about ideal solutions as limiting cases in reality since very dilute solutions behave ideally with respect to the solvent. This view is further supported by the fact that Raoult’s law empirically found for describing the behaviour of the solvent in dilute solutions can be deduced thermodynamically via the assumption of ideal behaviour of the solvent. Answer the following questions : (a) Give one example of miscible liquid pair which shows negative deviation from Raoult’s law. What is the reason for such deviation ? (b) State Raoult’s law for a solution containing volatile components. OR (b) (ii) Raoult’s law is a special case of Henry’s law. Comment. (c) Write two characteristics of an ideal solution.",
+   "candidate_source": "2025_main_56-4-1_Q29",
+   "evidence_ids": [
+    "2025_main_56-4-1_Q29",
+    "2025_main_56-4-2_Q30",
+    "2025_main_56-4-3_Q29",
+    "2024_comptt_56-S-1_Q30",
+    "2024_comptt_56-S-3_Q30"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "H02.CONCENTRATION_RAOULT|short",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4577,
+   "candidate_text": "Vapour pressure of pure water at 298 K is 24·8 mm Hg. Calculate the lowering in vapour pressure of an aqueous solution which freezes at",
+   "candidate_source": "2025_main_56-6-2_Q25",
+   "evidence_ids": [
+    "2025_main_56-6-2_Q25",
+    "2025_main_56-6-1_Q22",
+    "2025_main_56-6-3_Q28",
+    "2024_main_56-3-2_Q28",
+    "2024_main_56-3-1_Q22"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "H03.CELLS_NERNST|objective",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4564,
+   "candidate_text": "A galvanic cell can behave like an electrolytic cell when (A) Ecell = Eext (B) Eext > Ecell (C) Ecell > Eext (D) Ecell = 0",
+   "candidate_source": "2025_main_56-6-2_Q10",
+   "evidence_ids": [
+    "2025_main_56-6-2_Q10",
+    "2023_comptt_56-C-1_Q14",
+    "2023_comptt_56-C-3_Q03",
+    "2023_comptt_56-C-2_Q05",
+    "2025_main_56-4-3_Q01"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "H12.ALDEHYDES_KETONES|long",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4564,
+   "candidate_text": "(a) Complete the following reactions by writing the structure of the main products : (II) (CH3)2Cd + 2CH3COCl (III) (ii) Give simple chemical test to distinguish between the following pairs of compounds : Ethyl benzoate and benzoic acid (II) Propanal and propanone OR (b) Complete each synthesis by giving missing starting material, reagent or products : (II) (III) (ii) Carry out the following conversions : Benzaldehyde to Benzophenone (II) Benzaldehyde to 3-phenyl propanol 56/4/1",
+   "candidate_source": "2025_main_56-4-1_Q31",
+   "evidence_ids": [
+    "2025_main_56-4-1_Q31",
+    "2025_main_56-4-2_Q32",
+    "2025_main_56-4-3_Q33",
+    "2025_main_56-1-2_Q31",
+    "2025_main_56-1-3_Q31"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "H12.ALDEHYDES_KETONES|objective",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4531,
+   "candidate_text": "Which of the following aldehydes will undergo Cannizzaro reaction ? (A) CH3 (B) (CH3)3C CHO (C) (D) CH3 CH3",
+   "candidate_source": "2025_main_56-5-3_Q10",
+   "evidence_ids": [
+    "2025_main_56-5-3_Q10",
+    "2025_main_56-5-1_Q08",
+    "2025_main_56-5-2_Q09",
+    "2023_main_56-2-1_Q11",
+    "2023_comptt_56-C_Q08"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "H04.ARRHENIUS|long",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4523,
+   "candidate_text": "The rate of a reaction quadruples when the temperature changes from 293 K to 313 K. Calculate the energy of activation of the reaction assuming that it does not change with temperature. 3 <hr/>",
+   "candidate_source": "2025_main_56-1-3_Q24",
+   "evidence_ids": [
+    "2025_main_56-1-3_Q24",
+    "2024_main_56-2-1_Q11",
+    "2023_main_56-5-1_Q20",
+    "2025_main_56-1-1_Q24",
+    "2025_main_56-1-2_Q27"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "H11.ALCOHOLS|objective",
+   "topic_id": "H11.ALCOHOLS",
+   "chapter_id": "H11",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4507,
+   "candidate_text": "Consider the reaction and identify B and C CH3CH2CH2CH2Cl NaOH +Ethanol. A A B and A C A. B=C= Butanol B. B= Butanol, C=Butene C. B= Butan-2-ol, C= Butanol D. B= Butene, C=Butan-2-ol",
+   "candidate_source": "2026_sqp_Q02",
+   "evidence_ids": [
+    "2026_sqp_Q02",
+    "2023_main_56-1-1_Q11",
+    "2023_main_56-1-3_Q03",
+    "2023_main_56-1-2_Q06",
+    "2025_comptt_56-S-3_Q04"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "H08.F_BLOCK|case",
+   "topic_id": "H08.F_BLOCK",
+   "chapter_id": "H08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4483,
+   "candidate_text": "Give explanation for each of the following observations : (a) With the same d-orbital configuration (d4), Mn3+ ion is an oxidising agent whereas Cr2+ ion is a reducing agent. (b) Actinoid contraction is greater from element to element than that among lanthanoids. (c) Transition metals form large number of interstitial compounds 56/4/1",
+   "candidate_source": "2025_main_56-4-1_Q24",
+   "evidence_ids": [
+    "2025_main_56-4-1_Q24",
+    "2025_main_56-4-2_Q26",
+    "2025_main_56-4-3_Q22",
+    "2025_main_56-6-3_Q13",
+    "2024_main_56-2-2_Q20"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "H11.PHENOLS_ETHERS|case",
+   "topic_id": "H11.PHENOLS_ETHERS",
+   "chapter_id": "H11",
+   "band": "case",
+   "instance": 2,
+   "prob": 0.4429,
+   "candidate_text": "Alcohols undergo a number of reactions involving the cleavage of C – OH bond. However, phenols do not undergo reactions involving the cleavage of C – OH bond. Alcohols are weaker acids than water. Alcohols react with halogen acids to form the corresponding haloalkanes. Phenols are stronger acids than alcohols. A characteristic feature of phenols is that they undergo electrophilic substitution reactions such as halogenation, nitration, etc. Since – OH group is a strong activating group, phenol gives trisubstituted products during halogenation, nitration, etc. (a) What happens when phenol is treated with the following ? Br2 water (ii) Conc. HNO3 (b) Write the mechanism of alcohol reacting as nucleophile in a reaction with CH . OR (b) (ii) Why do phenols not undergo reactions involving cleavage of 56/6/2 CH3 ( ) ZnCl2 HCl -1-",
+   "candidate_source": "2025_main_56-6-2_Q30",
+   "evidence_ids": [
+    "2025_main_56-1-3_Q30",
+    "2025_main_56-1-1_Q30",
+    "2025_main_56-1-2_Q29",
+    "2025_main_56-6-2_Q30"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "H03.CELLS_NERNST|objective",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.4414,
+   "candidate_text": "A galvanic cell can behave as an electrolytic cell when : (a) Ecell = Eext (b) Ecell > Eext (c) Ecell = 0 (d) Eext > Ecell For Questions number 15 to 18, two statements are given one labelled as Assertion (A) and the other labelled as Reason (R). Select the correct answer to these questions from the codes (a), (b), (c) and (d) as given below. (a) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). (b) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A). (c) Assertion (A) is true, but Reason (R) is false. (d) Assertion (A) is false, but Reason (R) is true. 56/C/1",
+   "candidate_source": "2023_comptt_56-C-1_Q14",
+   "evidence_ids": [
+    "2025_main_56-6-2_Q10",
+    "2023_comptt_56-C-1_Q14",
+    "2023_comptt_56-C-3_Q03",
+    "2023_comptt_56-C-2_Q05",
+    "2025_main_56-4-3_Q01"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "H11.PHENOLS_ETHERS|objective",
+   "topic_id": "H11.PHENOLS_ETHERS",
+   "chapter_id": "H11",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4365,
+   "candidate_text": "Choose the compound which is more acidic than phenol : (a) o-nitrophenol (b) ethanol (c) o-methylphenol (d) o-methoxyphenol",
+   "candidate_source": "2023_comptt_56-C-2_Q10",
+   "evidence_ids": [
+    "2023_comptt_56-C-2_Q10",
+    "2023_comptt_56-C-3_Q06",
+    "2024_main_56-2-2_Q05",
+    "2025_main_56-6-2_Q16",
+    "2025_main_56-6-1_Q16"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "H02.CONCENTRATION_RAOULT|objective",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4351,
+   "candidate_text": "The relative lowering of vapour pressure of an aqueous solution containing non-volatile solute is 0·0225. The mole fraction of the non-volatile solute is : (A) (B) (C) (D) For Questions number 13 to 16, two statements are given one labelled as Assertion (A) and the other labelled as Reason (R). Select the correct answer to these questions from the codes (A), (B), (C) and (D) as given below. (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A). (C) Assertion (A) is true, but Reason (R) is false. (D) Assertion (A) is false, but Reason (R) is true. 56/2/3-12",
+   "candidate_source": "2024_main_56-2-3_Q12",
+   "evidence_ids": [
+    "2024_main_56-2-3_Q12",
+    "2024_main_56-2-2_Q08",
+    "2024_main_56-2-1_Q08",
+    "2023_main_56-1-2_Q15",
+    "2023_main_56-3-1_Q09"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "H12.CARBOXYLIC_ACIDS|objective",
+   "topic_id": "H12.CARBOXYLIC_ACIDS",
+   "chapter_id": "H12",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.4318,
+   "candidate_text": "Which of the following is the strongest acid ? (A) p-Cl C6H4COOH (B) p-OH C6H4COOH (C) C6H5COOH 56/1/3-11",
+   "candidate_source": "2024_main_56-1-3_Q02",
+   "evidence_ids": [
+    "2025_sqp_Q06",
+    "2024_main_56-1-3_Q02",
+    "2024_main_56-1-2_Q02",
+    "2023_main_56-5-2_Q01",
+    "2023_main_56-5-1_Q11"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "H02.CONCENTRATION_RAOULT|case",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "case",
+   "instance": 2,
+   "prob": 0.4302,
+   "candidate_text": "The cause for deviation from Raoult’s law in the colligative properties of non-ideal solutions lie in the nature of interactions at the molecular level. These properties show deviations from Raoult’s law due to difference in interactions between solute – solvent, solute – solute and solvent – solvent. Some liquids on mixing, form azeotropes which are binary mixtures having the same composition in liquid and vapour phase and boil at a constant temperature. In such cases, it is not possible to separate the components by fractional distillation. There are two types of azeotropes called minimum boiling azeotrope and maximum boiling azeotrope. )\u0012\u0007 \u0011 K\u0007\u0015\u0007 ?\u0002j \u0016 ( ) ( ) \u0010 \u0010 \u0010s \u0007 \u0015 ?\u0002j \u0010 \u0007 \u0007 \u0007 \u0007 , \u0010\u0011 \u0007 \u0011\u00075 \u0007 1.237 atm \u0007 \u0007 \u0011\u00075 ? \u0007 \u0015 NF \u0007 u\u0015 \u0010 3\u0010 \u0016 ( ) (ii) \u0011 \u0007 353.23 K 1.80 g \u0011\u00075 ? \u0010\u0011 \u0011 \u0007 B \u0015 354.11 K \u0007 \u0007 \u0010\u0011 NF \u0007 \u0007 u\u0015 3\u0010 \u0016",
+   "candidate_source": "2024_comptt_56-S-1_Q30",
+   "evidence_ids": [
+    "2025_main_56-4-1_Q29",
+    "2025_main_56-4-2_Q30",
+    "2025_main_56-4-3_Q29",
+    "2024_comptt_56-S-1_Q30",
+    "2024_comptt_56-S-3_Q30"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "H13.AMINES|objective",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.4256,
+   "candidate_text": "(A) N-methylpentan-2-amine (B) N-ethyl-N-methylpropan-1-amine (C) N,N-diethylpropan-1-amine (D) N,N-dimethylpropan-1-amine",
+   "candidate_source": "2025_main_56-5-3_Q06",
+   "evidence_ids": [
+    "2025_main_56-6-3_Q07",
+    "2025_main_56-5-3_Q06",
+    "2025_main_56-5-1_Q04",
+    "2025_main_56-5-2_Q05",
+    "2024_main_56-3-2_Q08"
+   ]
+  }
+ ],
+ "record_sha256": "70c56ce44ef1d41f8cb8f21d9e9b5736033f732e12cf244a907cc6e6851a8941"
+}

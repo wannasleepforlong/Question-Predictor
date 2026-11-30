@@ -1,0 +1,328 @@
+{
+ "target_exam": "CBSE bio12 2022 (main)",
+ "method": "B0_random_seed0",
+ "forecast_timestamp": "2026-11-30T01:37:14",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "9b9a3d3f879785e1",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 13,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 972,
+ "family_probabilities": {
+  "B08.DISEASES_IMMUNITY|short": [
+   0.3185,
+   0.1349,
+   0.0205
+  ],
+  "B08.DISEASES_IMMUNITY|case": [
+   0.4564,
+   0.4066,
+   0.0083
+  ],
+  "B10.MICROBES|short": [
+   0.3647,
+   0.3033,
+   0.2718
+  ],
+  "B10.MICROBES|case": [
+   0.4675,
+   0.4079,
+   0.0014
+  ],
+  "B11.BIOTECH_TOOLS|short": [
+   0.4287,
+   0.3648,
+   0.0168
+  ],
+  "B11.BIOTECH_TOOLS|case": [
+   0.4316,
+   0.2707,
+   0.0878
+  ],
+  "B12.BIOTECH_APPLICATIONS|short": [
+   0.2113,
+   0.1499,
+   0.0142
+  ],
+  "B12.BIOTECH_APPLICATIONS|case": [
+   0.3353,
+   0.3236,
+   0.0621
+  ],
+  "B13.POPULATIONS|short": [
+   0.4986,
+   0.3077,
+   0.1918
+  ],
+  "B13.POPULATIONS|case": [
+   0.4904,
+   0.3428,
+   0.3252
+  ],
+  "B14.ECOSYSTEM|short": [
+   0.3442,
+   0.1945,
+   0.0675
+  ],
+  "B14.ECOSYSTEM|case": [
+   0.3607,
+   0.2627,
+   0.1551
+  ],
+  "B15.BIODIVERSITY|short": [
+   0.467,
+   0.4447,
+   0.2429
+  ],
+  "B15.BIODIVERSITY|case": [
+   0.2858,
+   0.1789,
+   0.1609
+  ],
+  "B16.ENVIRONMENTAL_ISSUES|short": [
+   0.2972,
+   0.1958,
+   0.169
+  ],
+  "B16.ENVIRONMENTAL_ISSUES|case": [
+   0.4451,
+   0.3116,
+   0.1136
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "B13.POPULATIONS|short",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4986,
+   "candidate_text": "(a) (b) AWdm (a) How will you measure population density of fish in a lake ? (b) In a pond there are 100 frogs. 20 more were born in a year. Calculate the birth rate of this population. OR Draw a ‘‘stable’’ human age pyramid. Comment on the population growth rate that is depicted by it. 57/5/3",
+   "candidate_source": "2019_main_57-5-3_Q10",
+   "evidence_ids": [
+    "2019_main_57-5-3_Q10",
+    "2019_main_57-5-1_Q09",
+    "2019_main_57-5-2_Q07",
+    "2020_comptt_57-C-1_Q24",
+    "2020_comptt_57-C-2_Q24"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "B13.POPULATIONS|case",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4904,
+   "candidate_text": "Explain the logistic growth pattern of a population. Why do population growth patterns of all organisms ultimately follow it ? 57/1/1",
+   "candidate_source": "2019_comptt_57-1-1_Q19",
+   "evidence_ids": [
+    "2019_main_57-5-2_Q07",
+    "2019_main_57-5-1_Q09",
+    "2019_main_57-5-3_Q10",
+    "2019_comptt_57-1-1_Q19",
+    "2020_comptt_57-C-1_Q24"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "B10.MICROBES|case",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4675,
+   "candidate_text": "Large quantities of sewage is generated everyday in cities and towns, which is treated in Sewage Treatment Plants (STPs) to make it less polluting. Given below is the flow diagram of one of the stages of STP. Observe the given flow diagram and answer the questions accordingly. (1+1+1) 6 a.) Why primary effluent is passed into large aeration tanks? b.) What is the scientific term used for the sediment formed? Mention its significance. c.) Explain the final step resulting in the formation of biogas in the large tank before the treated effluent is released into water bodies.",
+   "candidate_source": "2020_sqp_Q23",
+   "evidence_ids": [
+    "2020_sqp_Q23"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "B15.BIODIVERSITY|short",
+   "topic_id": "B15.BIODIVERSITY",
+   "chapter_id": "B15",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.467,
+   "candidate_text": "Differentiate between “Pioneer-species”; “Climax-community” and “Seres”. OR Explain any three ways other than zoological parks, botanical gardens and wildlife safaries, by which threatened species of plants and animals are being conserved ‘ex situ’.",
+   "candidate_source": "2020_main_57-5-1_Q20",
+   "evidence_ids": [
+    "2020_main_57-5-1_Q20",
+    "2020_main_57-5-2_Q21",
+    "2020_main_57-5-3_Q14",
+    "2019_main_57-1_Q23",
+    "2019_main_57-3_Q17"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "B08.DISEASES_IMMUNITY|case",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4564,
+   "candidate_text": "Name the types of acquired immune responses, and the special types of lymphocytes involved in providing them. OR Name two organisms belonging to two different kingdoms, that are commonly used as biofertilizers, and how ?",
+   "candidate_source": "2020_main_57-4-3_Q10",
+   "evidence_ids": [
+    "2020_main_57-4-3_Q10",
+    "2020_main_57-4-1_Q08",
+    "2020_main_57-4-2_Q11",
+    "2019_main_57-5-1_Q14",
+    "2020_comptt_57-C-3_Q21"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "B16.ENVIRONMENTAL_ISSUES|case",
+   "topic_id": "B16.ENVIRONMENTAL_ISSUES",
+   "chapter_id": "B16",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4451,
+   "candidate_text": "Observe the diagram of the catalytic converter and answer the questions which follow. a.) Name any two metals used as catalyst in the catalytic converter. b.) Name the gases released after passing the exhaust hydrocarbons through the catalytic converter. c.) Which other poisonous gas is missing in the exhaust pollutant of an automobile in the above diagram? (1+1+1)",
+   "candidate_source": "2020_sqp_Q24",
+   "evidence_ids": [
+    "2020_sqp_Q24"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "B15.BIODIVERSITY|short",
+   "topic_id": "B15.BIODIVERSITY",
+   "chapter_id": "B15",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.4447,
+   "candidate_text": "( - ) List six advantages of “ex-situ” approach to conservation of biodiversity.",
+   "candidate_source": "2019_main_57-1_Q23",
+   "evidence_ids": [
+    "2020_main_57-5-1_Q20",
+    "2020_main_57-5-2_Q21",
+    "2020_main_57-5-3_Q14",
+    "2019_main_57-1_Q23",
+    "2019_main_57-3_Q17"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "B11.BIOTECH_TOOLS|case",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4316,
+   "candidate_text": "(a) Write the palindromic nucleotide sequence EcoRI recognises. (b) Draw the vector DNA and a foreign DNA showing the sites where EcoRI has acted to form the sticky ends. (c) Name the enzyme that helps in forming recombinant DNA.",
+   "candidate_source": "2020_main_57-5-3_Q13",
+   "evidence_ids": [
+    "2020_main_57-5-3_Q13",
+    "2020_main_57-1-1_Q19",
+    "2020_main_57-1-2_Q18",
+    "2020_comptt_57-C-3_Q12",
+    "2019_main_57-1_Q21"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "B11.BIOTECH_TOOLS|short",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4287,
+   "candidate_text": "Explain the three steps carried out in the formation of recombinant DNA using the enzyme EcoRI.",
+   "candidate_source": "2020_main_57-1-1_Q19",
+   "evidence_ids": [
+    "2020_main_57-5-3_Q13",
+    "2020_main_57-1-1_Q19",
+    "2020_main_57-1-2_Q18",
+    "2020_comptt_57-C-3_Q12",
+    "2019_main_57-1_Q21"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "B10.MICROBES|case",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "case",
+   "instance": 2,
+   "prob": 0.4079,
+   "candidate_text": null,
+   "candidate_source": null,
+   "evidence_ids": [
+    "2020_sqp_Q23"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "B08.DISEASES_IMMUNITY|case",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "case",
+   "instance": 2,
+   "prob": 0.4066,
+   "candidate_text": "(a) (b) (c) AWdm (a) bjU (ii) (iii) amBZmodm¶ag (iv) (b) Give reasons for the following : (a) Antibody mediated immunity is called humoral immunity. (b) How is a child protected from a disease for which he/she is vaccinated ? (c) Name the type of cells the AIDS virus enters after getting into the human body. OR 57/5/1 (a) Identify the nos. (i) to (iv) in the following table : Name of Disease Causative Organism Symptoms Pneumonia Streptococcus Typhoid (ii) High fever, weakness, headache, stomach pain (iii) Rhinoviruses Nasal congestion and discharge, sore throat, cough, headache Ascariasis Ascaris (iv) (b) Which ones of the above mentioned diseases are transmitted through mechanical carriers ?",
+   "candidate_source": "2019_main_57-5-1_Q14",
+   "evidence_ids": [
+    "2020_main_57-4-3_Q10",
+    "2020_main_57-4-1_Q08",
+    "2020_main_57-4-2_Q11",
+    "2019_main_57-5-1_Q14",
+    "2020_comptt_57-C-3_Q21"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "B11.BIOTECH_TOOLS|short",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.3648,
+   "candidate_text": "Explain the action of EcoRI on DNA in rDNA technology experiment. .57/B/3 IÊS> J",
+   "candidate_source": "2020_comptt_57-C-3_Q12",
+   "evidence_ids": [
+    "2020_main_57-5-3_Q13",
+    "2020_main_57-1-1_Q19",
+    "2020_main_57-1-2_Q18",
+    "2020_comptt_57-C-3_Q12",
+    "2019_main_57-1_Q21"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "B10.MICROBES|short",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3647,
+   "candidate_text": "(a) Write the scientific name of methanogen bacteria. Where are these bacteria generally found ? Explain their role in biogas production. (b) Name the components of biogas. .57/3/3",
+   "candidate_source": "2020_main_57-3-3_Q13",
+   "evidence_ids": [
+    "2020_main_57-3-3_Q13",
+    "2020_main_57-3-2_Q13",
+    "2020_main_57-4-1_Q23",
+    "2020_main_57-4-2_Q22",
+    "2020_main_57-1-1_Q12"
+   ]
+  }
+ ],
+ "record_sha256": "e7541589bd903889c75b9e6a769aa5a571428738c651bf9f7e72a3a18a73ffbf"
+}

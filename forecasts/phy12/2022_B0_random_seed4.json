@@ -1,0 +1,405 @@
+{
+ "target_exam": "CBSE phy12 2022 (main)",
+ "method": "B0_random_seed4",
+ "forecast_timestamp": "2026-11-30T12:02:47",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "d83ed1557aa41d39",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 12,
+  "frozen_before": null,
+  "seed": 4,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1267,
+ "family_probabilities": {
+  "P08.EM_WAVES|short": [
+   0.4881,
+   0.4715,
+   0.2557
+  ],
+  "P08.EM_WAVES|case": [
+   0.3037,
+   0.1882,
+   0.0404
+  ],
+  "P08.EM_WAVES|long": [
+   0.4358,
+   0.401,
+   0.0873
+  ],
+  "P09.REFLECTION_REFRACTION|short": [
+   0.4511,
+   0.272,
+   0.2386
+  ],
+  "P09.REFLECTION_REFRACTION|case": [
+   0.4921,
+   0.3945,
+   0.2152
+  ],
+  "P09.REFLECTION_REFRACTION|long": [
+   0.4845,
+   0.4645,
+   0.1849
+  ],
+  "P09.PRISM|short": [
+   0.3524,
+   0.3044,
+   0.0888
+  ],
+  "P09.PRISM|case": [
+   0.4714,
+   0.3328,
+   0.0667
+  ],
+  "P09.PRISM|long": [
+   0.2501,
+   0.2489,
+   0.2468
+  ],
+  "P09.INSTRUMENTS|short": [
+   0.4793,
+   0.175,
+   0.1119
+  ],
+  "P09.INSTRUMENTS|case": [
+   0.4696,
+   0.3206,
+   0.261
+  ],
+  "P09.INSTRUMENTS|long": [
+   0.4649,
+   0.291,
+   0.1339
+  ],
+  "P10.HUYGENS_INTERFERENCE|short": [
+   0.3379,
+   0.2459,
+   0.238
+  ],
+  "P10.HUYGENS_INTERFERENCE|case": [
+   0.3853,
+   0.3463,
+   0.1085
+  ],
+  "P10.HUYGENS_INTERFERENCE|long": [
+   0.23,
+   0.1809,
+   0.0954
+  ],
+  "P10.DIFFRACTION_POLARISATION|short": [
+   0.4813,
+   0.1107,
+   0.0854
+  ],
+  "P10.DIFFRACTION_POLARISATION|case": [
+   0.4421,
+   0.3697,
+   0.1911
+  ],
+  "P10.DIFFRACTION_POLARISATION|long": [
+   0.4575,
+   0.2686,
+   0.021
+  ],
+  "P11.PHOTOELECTRIC|short": [
+   0.4101,
+   0.1881,
+   0.138
+  ],
+  "P11.PHOTOELECTRIC|case": [
+   0.4862,
+   0.2147,
+   0.174
+  ],
+  "P11.PHOTOELECTRIC|long": [
+   0.478,
+   0.4516,
+   0.2498
+  ],
+  "P11.DE_BROGLIE|short": [
+   0.4035,
+   0.1975,
+   0.1537
+  ],
+  "P11.DE_BROGLIE|case": [
+   0.4382,
+   0.1961,
+   0.0537
+  ],
+  "P11.DE_BROGLIE|long": [
+   0.4588,
+   0.1167,
+   0.0394
+  ],
+  "P12.ATOM_MODELS|short": [
+   0.3939,
+   0.3109,
+   0.1188
+  ],
+  "P12.ATOM_MODELS|case": [
+   0.35,
+   0.2529,
+   0.0357
+  ],
+  "P12.ATOM_MODELS|long": [
+   0.3523,
+   0.2634,
+   0.0441
+  ],
+  "P13.NUCLEI|short": [
+   0.3224,
+   0.2497,
+   0.1852
+  ],
+  "P13.NUCLEI|case": [
+   0.317,
+   0.2841,
+   0.1677
+  ],
+  "P13.NUCLEI|long": [
+   0.3086,
+   0.1126,
+   0.0317
+  ],
+  "P14.SEMICONDUCTORS_DIODES|short": [
+   0.2405,
+   0.1916,
+   0.036
+  ],
+  "P14.SEMICONDUCTORS_DIODES|case": [
+   0.3338,
+   0.2437,
+   0.0562
+  ],
+  "P14.SEMICONDUCTORS_DIODES|long": [
+   0.4674,
+   0.2987,
+   0.2502
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "P09.REFLECTION_REFRACTION|case",
+   "topic_id": "P09.REFLECTION_REFRACTION",
+   "chapter_id": "P09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4921,
+   "candidate_text": "(a) Derive lens maker’s formula for a biconvex lens. (b) A point object is placed at a distance of 12 cm on the principal axis of a convex lens of focal length 10 cm. A convex mirror is placed coaxially on the other side of the lens at a distance of 10 cm. If the final image coincides with the object, sketch the ray diagram and find the focal length of the convex mirror. OR (a) What is a wavefront ? How does it propagate ? Using Huygens’ principle, explain reflection of a plane wavefront from a surface and verify the laws of reflection. (b) A parallel beam of light of wavelength 500 nm falls on a narrow slit and the resulting diffraction pattern is obtained on a screen 1 m away. If the first minimum is formed at a distance of 2·5 mm from the centre of the screen, find the (i) width of the slit, and (ii) distance of first secondary maximum from the centre of the screen.",
+   "candidate_source": "2020_main_55-2-3_Q35",
+   "evidence_ids": [
+    "2020_main_55-2-3_Q35",
+    "2020_main_55-2-1_Q37",
+    "2020_main_55-2-2_Q36",
+    "2020_comptt_55-C-3_Q36",
+    "2020_comptt_55-C-1_Q37"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "P08.EM_WAVES|short",
+   "topic_id": "P08.EM_WAVES",
+   "chapter_id": "P08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4881,
+   "candidate_text": "How does an oscillating charge radiate an electromagnetic wave ? Give the relation between the frequency of radiated wave and the frequency of oscillating charge. OR (a) Explain briefly the fact that electromagnetic waves carry energy. (b) Why do we not feel the pressure due to sunshine ? .55/3/2 IÊS> J",
+   "candidate_source": "2020_main_55-3-2_Q27",
+   "evidence_ids": [
+    "2020_main_55-3-2_Q27",
+    "2020_main_55-3-1_Q24",
+    "2020_main_55-3-3_Q25",
+    "2020_main_55-1-1_Q32",
+    "2020_main_55-1-2_Q31"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "P11.PHOTOELECTRIC|case",
+   "topic_id": "P11.PHOTOELECTRIC",
+   "chapter_id": "P11",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4862,
+   "candidate_text": "In photoelectric effect, the number of emitted photoelectrons is proportional to __________ of incident light. OR Light of frequency v is incident on a photosensitive surface of threshold frequency v0 (v > v0). The value of kinetic energy of the emitted",
+   "candidate_source": "2020_main_55-3-3_Q12",
+   "evidence_ids": [
+    "2020_main_55-3-3_Q12",
+    "2020_main_55-3-2_Q12",
+    "2020_main_55-3-1_Q15",
+    "2020_comptt_55-C-1_Q33",
+    "2020_sqp_Q09"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "P09.REFLECTION_REFRACTION|long",
+   "topic_id": "P09.REFLECTION_REFRACTION",
+   "chapter_id": "P09",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4845,
+   "candidate_text": "(a) Draw the ray diagram to show use of total internal reflection in optical fiber, and (ii) a prism that bends the ray by 90 . B .55/B/3 (b) AWdm (a) (b) .55/B/3 (b) A composite prism ABC is made up of two identical right-angled prisms ABD and ADC made up of different materials of refractive indices 3 and respectively. A ray of light is incident on face AB of this prism at 60 as shown in the figure. It is observed that the final emergent ray grazes along face AC. Find the value of . OR (a) A point object is kept on the principal axis of a convex spherical surface of radius of curvature R, separating a medium of refractive index 2 from a medium of refractive index 1 (in which the object is kept). A real image of the object is formed by this surface. Draw the ray diagram to show the image formation and derive the relation between the object distance and image distance in terms of 1, 2 and R. (b) A beam of unpolarised light of intensity 2 mW passes successively through two parallel polarizing sheets P1 and P2. If the angle between the pass axes of P1 and P2 is made 60 , find the intensity of light transmitted by P1 and P2. .55/B/3",
+   "candidate_source": "2020_comptt_55-C-3_Q36",
+   "evidence_ids": [
+    "2020_comptt_55-C-3_Q36",
+    "2020_comptt_55-C-1_Q37",
+    "2020_main_55-5-3_Q37",
+    "2020_main_55-5-1_Q35",
+    "2020_main_55-5-2_Q36"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "P10.DIFFRACTION_POLARISATION|short",
+   "topic_id": "P10.DIFFRACTION_POLARISATION",
+   "chapter_id": "P10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4813,
+   "candidate_text": "Light from a sodium lamp (S) passes through two polaroid sheets P1 and P2 as shown in fig. What will be the effect on the intensity of the light transmitted (i) by P1 and (ii) by P2 on rotating polaroid P1 about the direction of propagation of light ? Justify your answer in both cases. OR Define the term ‘wave front of light’. A plane wave front AB propagating from denser medium (1) into a rarer medium (2) is incident on the surface P1P2 separating the two media as shown in fig. Using Huygen’s principle, draw the secondary wavelets and obtain the refracted wave front in the diagram. .55/5/3.",
+   "candidate_source": "2020_main_55-5-3_Q23",
+   "evidence_ids": [
+    "2020_main_55-5-3_Q23",
+    "2019_main_55-3-3_Q16",
+    "2019_main_55-3-1_Q21",
+    "2019_main_55-3-2_Q24",
+    "2020_main_55-5-1_Q23"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "P09.INSTRUMENTS|short",
+   "topic_id": "P09.INSTRUMENTS",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4793,
+   "candidate_text": "An optical instrument uses a lens of power 100 D for objective lens and 50 D for its eyepiece. When the tube length is kept at 25 cm. the final image is formed at infinity. (a) Identify the optical instrument (b) Calculate the magnification produced by the instrument.",
+   "candidate_source": "2020_main_55-5-1_Q32",
+   "evidence_ids": [
+    "2020_main_55-5-1_Q32",
+    "2020_main_55-5-3_Q33",
+    "2020_main_55-5-2_Q34",
+    "2020_comptt_55-C-1_Q32",
+    "2020_comptt_55-C-2_Q34"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "P11.PHOTOELECTRIC|long",
+   "topic_id": "P11.PHOTOELECTRIC",
+   "chapter_id": "P11",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.478,
+   "candidate_text": "Light of wavelength 2000 Å is incident on a metal surface of work function 4·2 eV in an experiment on photoelectric effect. (a) Find the maximum kinetic energy (in eV) of ejected photoelectrons. (b) If the intensity of light is doubled, find the change in stopping potential.",
+   "candidate_source": "2020_comptt_55-C-1_Q33",
+   "evidence_ids": [
+    "2020_main_55-3-3_Q12",
+    "2020_main_55-3-2_Q12",
+    "2020_main_55-3-1_Q15",
+    "2020_comptt_55-C-1_Q33",
+    "2020_sqp_Q09"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "P08.EM_WAVES|short",
+   "topic_id": "P08.EM_WAVES",
+   "chapter_id": "P08",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.4715,
+   "candidate_text": "(a) Write the expression for the speed of light in a material medium of relative permittivity r and relative magnetic permeability r. (b) Write the wavelength range and name of the electromagnetic waves which are used in (i) radar systems for aircraft navigation, and (ii) Earth satellites to observe the growth of the crops.",
+   "candidate_source": "2020_main_55-1-1_Q32",
+   "evidence_ids": [
+    "2020_main_55-3-2_Q27",
+    "2020_main_55-3-1_Q24",
+    "2020_main_55-3-3_Q25",
+    "2020_main_55-1-1_Q32",
+    "2020_main_55-1-2_Q31"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "P09.PRISM|case",
+   "topic_id": "P09.PRISM",
+   "chapter_id": "P09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4714,
+   "candidate_text": "A ray of light on passing through an equilateral glass prism, suffers a minimum deviation equal to the angle of the prism. The value of refractive index of the material of the prism is ___________ .",
+   "candidate_source": "2020_main_55-1-3_Q13",
+   "evidence_ids": [
+    "2020_main_55-1-3_Q13",
+    "2020_main_55-1-2_Q11",
+    "2020_main_55-1-1_Q15",
+    "2020_sqp_Q15",
+    "2020_main_55-1-2_Q05"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "P09.INSTRUMENTS|case",
+   "topic_id": "P09.INSTRUMENTS",
+   "chapter_id": "P09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4696,
+   "candidate_text": "(a) (b) (c) (ii) AWdm (a) (b) Xÿar = 1·5 1011 m) (a) Draw a labelled ray diagram of compound microscope, when final image forms at the least distance of distinct vision. (b) Why is its objective of short focal length and of short aperture, compared to its eyepiece ? Explain. (c) The focal length of the objective is 4 cm while that of eyepiece is 10 cm. The object is placed at a distance of 6 cm from the objective lens. Calculate the magnifying power of the compound microscope, if its final image is formed at the near point. (ii) Also calculate length of the compound microscope. OR 55/5/1 (a) With the help of a labelled ray diagram, explain the construction and working of a Cassegrain reflecting telescope. (b) An amateur astronomer wishes to estimate roughly the size of the Sun using his crude telescope consisting of an objective lens of focal length 200 cm and an eyepiece of focal length 10 cm. By adjusting the distance of the eyepiece from the objective, he obtains an image of the Sun on a screen 40 cm behind the eyepiece. The diameter of the Sun’s image is measured to be 6·0 cm. Estimate the Sun’s size, given that the average Earth-Sun distance is 1·5 1011 m.",
+   "candidate_source": "2019_main_55-5-1_Q27",
+   "evidence_ids": [
+    "2019_main_55-5-1_Q27",
+    "2019_main_55-5-2_Q25",
+    "2019_main_55-5-3_Q26",
+    "2020_main_55-1-1_Q37",
+    "2020_main_55-1-3_Q35"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|long",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4674,
+   "candidate_text": "(a) (b) AWdm (a) (b) (a) Draw a circuit diagram of an n-p-n transistor with its emitter-base junction forward biased and base-collector junction reverse biased. Briefly describe its working. Explain how a transistor in its active state exhibits a low resistance at its emitter-base junction and high resistance at its base-collector junction. (b) Derive the expression for the voltage gain of a transistor amplifier in CE configuration in terms of the load resistance RL, current gain a and input resistance. Explain why input and output voltages are in opposite phase. OR 55/3/2 (a) Write the important considerations which are to be taken into account while fabricating a p-n junction diode to be used as a Light Emitting Diode (LED). What should be the order of band gap of an LED, if it is required to emit light in the visible range ? Draw a circuit diagram and explain its action. (b) Draw the V-I characteristics of an LED. State two advantages of LED lamps over conventional incandescent lamps.",
+   "candidate_source": "2019_main_55-3-2_Q26",
+   "evidence_ids": [
+    "2019_main_55-3-2_Q26",
+    "2019_main_55-3-3_Q25",
+    "2019_main_55-3-1_Q27"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "P09.INSTRUMENTS|long",
+   "topic_id": "P09.INSTRUMENTS",
+   "chapter_id": "P09",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4649,
+   "candidate_text": "(a) Draw the ray diagram of an astronomical telescope when the final image is formed at infinity. Write the expression for the resolving power of the telescope. (b) An astronomical telescope has an objective lens of focal length 20 m and eyepiece of focal length 1 cm. Find the angular magnification of the telescope. (ii) If this telescope is used to view the Moon, find the diameter of the image formed by the objective lens. Given the diameter of the Moon is 3·5 106 m and radius of lunar orbit is 3·8 108 m. OR .55/1/1 (a) (b) .55/1/1 (a) An object is placed in front of a concave mirror. It is observed that a virtual image is formed. Draw the ray diagram to show the image formation and hence derive the mirror equation . (b) An object is placed 30 cm in front of a plano-convex lens with its spherical surface of radius of curvature 20 cm. If the refractive index of the material of the lens is 1·5, find the position and nature of the image formed.",
+   "candidate_source": "2020_main_55-1-1_Q37",
+   "evidence_ids": [
+    "2020_main_55-1-1_Q37",
+    "2020_main_55-1-3_Q35",
+    "2019_main_55-5-3_Q26",
+    "2019_main_55-5-2_Q25",
+    "2019_main_55-5-1_Q27"
+   ]
+  }
+ ],
+ "record_sha256": "f53c5cc8263fb8df8b8ff6f66278b18225f2ee6b45fcbe9d751193cab96ce90a"
+}

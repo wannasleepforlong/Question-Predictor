@@ -1,0 +1,541 @@
+{
+ "target_exam": "CBSE Class X Science 2022 (main)",
+ "method": "B0_random_seed9",
+ "forecast_timestamp": "2026-11-30T00:15:12",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "921b5f62b957b8bc",
+ "code_version": "729d4b0ebcbd",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 15,
+  "frozen_hist_before": null,
+  "seed": 9
+ },
+ "n_history_questions": 1107,
+ "family_probabilities": {
+  "C04.BONDING_ALLOTROPES|short": [
+   0.4351,
+   0.3016,
+   0.1434
+  ],
+  "C04.BONDING_ALLOTROPES|case": [
+   0.4577,
+   0.3888,
+   0.358
+  ],
+  "C04.NOMENCLATURE_SERIES|short": [
+   0.4591,
+   0.4302,
+   0.0133
+  ],
+  "C04.NOMENCLATURE_SERIES|case": [
+   0.2425,
+   0.2186,
+   0.0326
+  ],
+  "C04.CHEM_PROPERTIES|short": [
+   0.4917,
+   0.4153,
+   0.0028
+  ],
+  "C04.CHEM_PROPERTIES|case": [
+   0.3923,
+   0.3527,
+   0.1578
+  ],
+  "C04.ETHANOL_ETHANOIC|short": [
+   0.3704,
+   0.1496,
+   0.1399
+  ],
+  "C04.ETHANOL_ETHANOIC|case": [
+   0.4939,
+   0.4931,
+   0.3913
+  ],
+  "C04.SOAPS|short": [
+   0.4564,
+   0.4414,
+   0.3541
+  ],
+  "C04.SOAPS|case": [
+   0.4616,
+   0.2772,
+   0.0449
+  ],
+  "C05.EARLY_CLASSIFICATION|short": [
+   0.303,
+   0.2389,
+   0.1851
+  ],
+  "C05.EARLY_CLASSIFICATION|case": [
+   0.3964,
+   0.0975,
+   0.0311
+  ],
+  "C05.MODERN_PERIODIC|short": [
+   0.4814,
+   0.0664,
+   0.0633
+  ],
+  "C05.MODERN_PERIODIC|case": [
+   0.3117,
+   0.1885,
+   0.113
+  ],
+  "C08.ASEXUAL|short": [
+   0.4656,
+   0.391,
+   0.0393
+  ],
+  "C08.ASEXUAL|case": [
+   0.3814,
+   0.1605,
+   0.0947
+  ],
+  "C08.DNA_VARIATION|short": [
+   0.298,
+   0.2973,
+   0.1337
+  ],
+  "C08.DNA_VARIATION|case": [
+   0.3832,
+   0.3363,
+   0.0847
+  ],
+  "C08.PLANT_SEXUAL|short": [
+   0.4001,
+   0.3616,
+   0.1098
+  ],
+  "C08.PLANT_SEXUAL|case": [
+   0.0897,
+   0.0373,
+   0.0037
+  ],
+  "C08.HUMAN_REPRODUCTION|short": [
+   0.391,
+   0.3084,
+   0.27
+  ],
+  "C08.HUMAN_REPRODUCTION|case": [
+   0.3179,
+   0.2963,
+   0.1615
+  ],
+  "C08.REPRODUCTIVE_HEALTH|short": [
+   0.3603,
+   0.1886,
+   0.0073
+  ],
+  "C08.REPRODUCTIVE_HEALTH|case": [
+   0.4523,
+   0.0629,
+   0.0273
+  ],
+  "C09.MENDEL_INHERITANCE|short": [
+   0.3955,
+   0.3029,
+   0.3013
+  ],
+  "C09.MENDEL_INHERITANCE|case": [
+   0.3975,
+   0.3116,
+   0.2859
+  ],
+  "C09.SEX_DETERMINATION|short": [
+   0.2845,
+   0.2783,
+   0.2552
+  ],
+  "C09.SEX_DETERMINATION|case": [
+   0.3339,
+   0.2034,
+   0.171
+  ],
+  "C09.EVOLUTION|short": [
+   0.3742,
+   0.3273,
+   0.2424
+  ],
+  "C09.EVOLUTION|case": [
+   0.3911,
+   0.3465,
+   0.0197
+  ],
+  "C12.CURRENT_PD|short": [
+   0.4483,
+   0.3665,
+   0.1655
+  ],
+  "C12.CURRENT_PD|case": [
+   0.4226,
+   0.2494,
+   0.0645
+  ],
+  "C12.OHMS_RESISTIVITY|short": [
+   0.4193,
+   0.3657,
+   0.1558
+  ],
+  "C12.OHMS_RESISTIVITY|case": [
+   0.3833,
+   0.2581,
+   0.1093
+  ],
+  "C12.SERIES_PARALLEL|short": [
+   0.1087,
+   0.0978,
+   0.0075
+  ],
+  "C12.SERIES_PARALLEL|case": [
+   0.2908,
+   0.2795,
+   0.2585
+  ],
+  "C12.HEATING_POWER|short": [
+   0.2502,
+   0.1962,
+   0.1705
+  ],
+  "C12.HEATING_POWER|case": [
+   0.3577,
+   0.2844,
+   0.2825
+  ],
+  "C13.FIELD_LINES|short": [
+   0.4971,
+   0.3744,
+   0.2453
+  ],
+  "C13.FIELD_LINES|case": [
+   0.4885,
+   0.4763,
+   0.0626
+  ],
+  "C13.CURRENT_FIELD|short": [
+   0.4245,
+   0.2505,
+   0.2417
+  ],
+  "C13.CURRENT_FIELD|case": [
+   0.4108,
+   0.3044,
+   0.1845
+  ],
+  "C13.FORCE_MOTOR|short": [
+   0.3244,
+   0.2768,
+   0.1181
+  ],
+  "C13.FORCE_MOTOR|case": [
+   0.3819,
+   0.0778,
+   0.0666
+  ],
+  "C13.EMI_GENERATOR|short": [
+   0.405,
+   0.2378,
+   0.1348
+  ],
+  "C13.EMI_GENERATOR|case": [
+   0.2818,
+   0.0989,
+   0.0175
+  ],
+  "C13.DOMESTIC_CIRCUITS|short": [
+   0.158,
+   0.1058,
+   0.0304
+  ],
+  "C13.DOMESTIC_CIRCUITS|case": [
+   0.3448,
+   0.1852,
+   0.0725
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|short": [
+   0.4507,
+   0.2247,
+   0.202
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|case": [
+   0.2108,
+   0.1857,
+   0.068
+  ],
+  "C15.OZONE_WASTE|short": [
+   0.2838,
+   0.2112,
+   0.0625
+  ],
+  "C15.OZONE_WASTE|case": [
+   0.4731,
+   0.327,
+   0.2051
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "C13.FIELD_LINES|short",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4971,
+   "candidate_text": "(a) A coil of insulated wire is connected to a galvanometer. What would be observed if a strong bar magnet with its south pole towards one face of the coil is moved quickly toward it ? (ii) moved quickly away from it ? (iii) held stationary near it ? (b) Name the phenomena involved. (c) State the conclusion based on the observations in (i), (ii) and (iii).",
+   "candidate_source": "2020_main_31-5-2_Q24",
+   "evidence_ids": [
+    "2020_main_31-5-2_Q24",
+    "2020_main_31-5-1_Q23",
+    "2020_main_31-5-3_Q24",
+    "2019_main_31-4-1_Q04",
+    "2020_comptt_31-C-2_Q23"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "C04.ETHANOL_ETHANOIC|case",
+   "topic_id": "C04.ETHANOL_ETHANOIC",
+   "chapter_id": "C04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4939,
+   "candidate_text": "(a) (b) C2H6O (ii) C2H4O (c) AWdm (a) (ii) (b) (a) Draw electron dot structure of methane molecule. (b) Identify the functional groups present in the following compounds : C2H6O (ii) C2H4O (c) A mixture of oxygen and ethyne is burnt for welding. Why do you think a mixture of ethyne and air is not used for welding ? OR (a) Carry out the following conversions giving complete conditions for the reaction to take place in each case : Ethanoic acid from Ethanol (ii) Ethane from Ethene (iii) Ester from Ethanoic acid and ethanol Also state the names given to all the above conversions. (b) Detergents are preferred over soaps. Why ? (Give one reason)",
+   "candidate_source": "2019_comptt_31-1-1_Q17",
+   "evidence_ids": [
+    "2019_comptt_31-1-1_Q17",
+    "2019_comptt_31-1-2_Q18",
+    "2019_comptt_31-1-3_Q20"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "C04.ETHANOL_ETHANOIC|case",
+   "topic_id": "C04.ETHANOL_ETHANOIC",
+   "chapter_id": "C04",
+   "band": "case",
+   "instance": 2,
+   "prob": 0.4931,
+   "candidate_text": null,
+   "candidate_source": null,
+   "evidence_ids": [
+    "2019_comptt_31-1-1_Q17",
+    "2019_comptt_31-1-2_Q18",
+    "2019_comptt_31-1-3_Q20"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "C04.CHEM_PROPERTIES|short",
+   "topic_id": "C04.CHEM_PROPERTIES",
+   "chapter_id": "C04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4917,
+   "candidate_text": "3 mL of ethanol is taken in a test tube and warmed gently in a water bath. A 5% solution of alkaline potassium permanganate is added first drop by drop to this solution, then in excess. (i) How is 5% solution of KMnO4 prepared? (ii) State the role of alkaline potassium permanganate in this reaction. What happens on adding it in excess? (iii) Write chemical equation of this reaction. 3",
+   "candidate_source": "2020_main_31-1-1_Q17",
+   "evidence_ids": [
+    "2020_main_31-1-1_Q17",
+    "2020_main_31-1-2_Q21",
+    "2019_main_31-4-1_Q05"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "C13.FIELD_LINES|case",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4885,
+   "candidate_text": "(a) Draw the pattern of magnetic field lines due to a magnetic field through and around a current carrying circular loop. (b) Name and state the rule to find out the direction of magnetic field inside and around the loop. IÊS> J",
+   "candidate_source": "2020_main_31-5-3_Q24",
+   "evidence_ids": [
+    "2020_main_31-5-3_Q24",
+    "2019_comptt_31-1-2_Q17",
+    "2019_main_31-1-3_Q17",
+    "2020_main_31-5-1_Q23",
+    "2020_main_31-5-2_Q24"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "C05.MODERN_PERIODIC|short",
+   "topic_id": "C05.MODERN_PERIODIC",
+   "chapter_id": "C05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4814,
+   "candidate_text": "Answer question numbers 3(a) 3(d) on the basis of your understanding of the following paragraph and the related studied concepts : Matter around us is found in the form of elements, compounds and mixtures. The elements contain atoms of only one type. Around the year 1800, only 30 elements showing different properties were known. Scientists of that age discovered a pattern in their properties and based on that pattern, several attempts were made to classify elements. The earliest attempt was to classify the elements as metals and non-metals. The latest is the ‘Modern Periodic Table’. This table consists of 7 periods and 18 groups. Each element of a group in the periodic table has the identical outer shell electronic configuration. In other words, the groups in the periodic table signify an identical outer shell electronic configuration. As we go down the group in the periodic table, the number of shells increases. (A) (B) (C) (D) (A) (B) (C) (D)",
+   "candidate_source": "2020_comptt_31-C-2_Q03",
+   "evidence_ids": [
+    "2020_comptt_31-C-2_Q03",
+    "2020_comptt_31-C-3_Q03",
+    "2020_comptt_31-C-1_Q03",
+    "2020_main_31-2-1_Q17",
+    "2020_main_31-2-3_Q15"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "C13.FIELD_LINES|case",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "case",
+   "instance": 2,
+   "prob": 0.4763,
+   "candidate_text": "(a) (b) (a) With the help of labelled circuit diagram, describe an activity to illustrate the pattern of magnetic field lines due to a straight conductor carrying current in vertically downward direction. (b) State right hand thumb rule and explain how this rule is useful to determine the direction of magnetic field in the above situation.",
+   "candidate_source": "2019_comptt_31-1-2_Q17",
+   "evidence_ids": [
+    "2020_main_31-5-3_Q24",
+    "2019_comptt_31-1-2_Q17",
+    "2019_main_31-1-3_Q17",
+    "2020_main_31-5-1_Q23",
+    "2020_main_31-5-2_Q24"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "C15.OZONE_WASTE|case",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4731,
+   "candidate_text": "Answer question numbers 4(a) 4(d) on the basis of your understanding of the following paragraph and the related studied concepts : India today is facing the problem of overuse of resources, contamination of water and soil and lack of methods of processing the waste. The time has come for the world to say goodbye to ‘‘single-use plastics’’. Steps must be undertaken to develop environment-friendly substitutes, effective plastic waste collection and methods of its disposal. Indore treated 15 lakh metric tonnes of waste in just 3 years, through biomining and bioremediation techniques. Bioremediation involves introducing microbes into a landfill to naturally ‘break’ it down and biomining involves using trommel machines to sift through the waste to separate the ‘soil’ and the waste component. The city managed to chip away 15 lakh metric tonnes of waste at a cost of around < 10 crore. A similar experiment was successfully carried out in Ahmedabad also. 4(a) State two methods of effective plastic waste collection in your school. 4(b) Name any two uses of ‘‘single-use plastic’’ in daily life. 4(c) If we discontinue the use of plastic, how can an environment-friendly substitute be provided ? 4(d) Do you think microbes will work similarly in landfill sites as they work in the laboratory ? Justify your answer.",
+   "candidate_source": "2020_main_31-4-1_Q04",
+   "evidence_ids": [
+    "2020_main_31-4-1_Q04",
+    "2020_main_31-4-2_Q04",
+    "2020_main_31-4-3_Q04"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "C08.ASEXUAL|short",
+   "topic_id": "C08.ASEXUAL",
+   "chapter_id": "C08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4656,
+   "candidate_text": "( ) Name the process by which an amoeba reproduces. Draw the various stages of its reproduction in a proper sequence. OR A student is viewing under a microscope a permanent slide showing various stages of asexual reproduction by budding in yeast. Draw diagrams of what he observes. (in proper sequence)",
+   "candidate_source": "2018_main_31-1_Q25",
+   "evidence_ids": [
+    "2018_main_31-1_Q25",
+    "2018_main_31-2_Q22",
+    "2018_main_31-3_Q26",
+    "2019_main_31-2-3_Q15",
+    "2020_comptt_31-C-3_Q23"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "C04.SOAPS|case",
+   "topic_id": "C04.SOAPS",
+   "chapter_id": "C04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4616,
+   "candidate_text": "(a) (b) AWdm (a) Distinguish between esterification and saponification reactions with the help of chemical equations for each. (b) With a labelled diagram describe in brief an activity to show the formation of an ester. OR What is the difference between soaps and detergents ? State in brief the cleansing action of soaps in removing an oily spot from a fabric. Why are soaps not very effective when a fabric is washed in hard water ? How is this problem resolved ?",
+   "candidate_source": "2019_main_31-4-1_Q16",
+   "evidence_ids": [
+    "2019_main_31-4-1_Q16",
+    "2019_main_31-4-2_Q19",
+    "2019_main_31-4-3_Q18",
+    "2020_main_31-3-1_Q26",
+    "2020_main_31-3-3_Q25"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "C04.NOMENCLATURE_SERIES|short",
+   "topic_id": "C04.NOMENCLATURE_SERIES",
+   "chapter_id": "C04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4591,
+   "candidate_text": "What are homologous structures? Give an example. Is it necessary that homologous structures always have a common ancestor. Justify your answer. 3",
+   "candidate_source": "2020_main_31-1-1_Q20",
+   "evidence_ids": [
+    "2020_main_31-1-1_Q20",
+    "2020_main_31-1-2_Q16",
+    "2020_main_31-1-3_Q24",
+    "2019_main_31-2-1_Q09",
+    "2019_main_31-2-3_Q12"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "C04.BONDING_ALLOTROPES|case",
+   "topic_id": "C04.BONDING_ALLOTROPES",
+   "chapter_id": "C04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4577,
+   "candidate_text": "Covalent compounds are generally poor conductors of electricity. Why ?",
+   "candidate_source": "2020_main_31-5-2_Q02",
+   "evidence_ids": [
+    "2020_main_31-5-2_Q02",
+    "2020_main_31-5-3_Q03",
+    "2020_main_31-5-1_Q01",
+    "2018_main_31-1_Q08",
+    "2018_main_31-3_Q13"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "C04.SOAPS|short",
+   "topic_id": "C04.SOAPS",
+   "chapter_id": "C04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4564,
+   "candidate_text": "(a) How is a soap different from a detergent in composition ? (b) Design an activity to show that a detergent works well with all types of water while a soap does not.",
+   "candidate_source": "2020_main_31-4-3_Q17",
+   "evidence_ids": [
+    "2020_main_31-4-3_Q17",
+    "2019_comptt_31-1-2_Q06"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "C08.REPRODUCTIVE_HEALTH|case",
+   "topic_id": "C08.REPRODUCTIVE_HEALTH",
+   "chapter_id": "C08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4523,
+   "candidate_text": "(a) (b) hmoVr h¢ ? AWdm (a) (b) (a) What is reproduction ? List its two types. (b) How are the modes of reproduction different in unicellular and multicellular organisms ? OR (a) What are Sexually Transmitted Diseases (STD) ? List two viral and two bacterial STDs. (b) What is contraception ? List three reasons for adopting contraceptive methods.",
+   "candidate_source": "2019_main_31-3-1_Q18",
+   "evidence_ids": [
+    "2019_main_31-3-1_Q18",
+    "2019_main_31-3-2_Q19",
+    "2019_main_31-3-3_Q21",
+    "2020_main_31-2-1_Q28",
+    "2020_main_31-2-2_Q27"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|short",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4507,
+   "candidate_text": "(a) Construct a terrestrial food chain comprising four trophic levels. (b) What will happen if we kill all the organisms in one trophic level ? (c) Calculate the amount of energy available to the organisms at the fourth trophic level if the energy available to the organisms at the second trophic level is 2000 J. OR (a) Complete the following table : Oxygen Ozone Formula Benefits to biotic component (b) How is ozone formed at the higher levels of atmosphere ?",
+   "candidate_source": "2020_main_31-2-1_Q18",
+   "evidence_ids": [
+    "2020_main_31-2-1_Q18",
+    "2020_main_31-2-2_Q19",
+    "2020_main_31-5-3_Q18",
+    "2019_main_31-5-1_Q09",
+    "2019_main_31-5-3_Q06"
+   ]
+  }
+ ],
+ "record_sha256": "6361094b1b14cfa3e05704cdac6b0c5d452699efe1cea8d7aadaade66358cb50"
+}

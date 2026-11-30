@@ -1,0 +1,994 @@
+{
+ "target_exam": "CBSE phy12 2026 (main)",
+ "method": "B0_random_seed9",
+ "forecast_timestamp": "2026-11-30T12:02:58",
+ "information_cutoff": "papers with exam year < 2026 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "013de154cc579be5",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 33,
+  "frozen_before": null,
+  "seed": 9,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 3569,
+ "family_probabilities": {
+  "P01.COULOMB_FIELD|objective": [
+   0.4351,
+   0.3016,
+   0.1434
+  ],
+  "P01.COULOMB_FIELD|short": [
+   0.4577,
+   0.3888,
+   0.358
+  ],
+  "P01.COULOMB_FIELD|long": [
+   0.4591,
+   0.4302,
+   0.0133
+  ],
+  "P01.GAUSS|objective": [
+   0.2425,
+   0.2186,
+   0.0326
+  ],
+  "P01.GAUSS|short": [
+   0.4917,
+   0.4153,
+   0.0028
+  ],
+  "P01.GAUSS|long": [
+   0.3923,
+   0.3527,
+   0.1578
+  ],
+  "P02.POTENTIAL|objective": [
+   0.3704,
+   0.1496,
+   0.1399
+  ],
+  "P02.POTENTIAL|short": [
+   0.4939,
+   0.4931,
+   0.3913
+  ],
+  "P02.POTENTIAL|long": [
+   0.4564,
+   0.4414,
+   0.3541
+  ],
+  "P02.CAPACITORS|objective": [
+   0.4616,
+   0.2772,
+   0.0449
+  ],
+  "P02.CAPACITORS|short": [
+   0.303,
+   0.2389,
+   0.1851
+  ],
+  "P02.CAPACITORS|long": [
+   0.3964,
+   0.0975,
+   0.0311
+  ],
+  "P03.OHM_DRIFT|objective": [
+   0.4814,
+   0.0664,
+   0.0633
+  ],
+  "P03.OHM_DRIFT|short": [
+   0.3117,
+   0.1885,
+   0.113
+  ],
+  "P03.OHM_DRIFT|long": [
+   0.4656,
+   0.391,
+   0.0393
+  ],
+  "P03.CELLS_KIRCHHOFF|objective": [
+   0.3814,
+   0.1605,
+   0.0947
+  ],
+  "P03.CELLS_KIRCHHOFF|short": [
+   0.298,
+   0.2973,
+   0.1337
+  ],
+  "P03.CELLS_KIRCHHOFF|long": [
+   0.3832,
+   0.3363,
+   0.0847
+  ],
+  "P03.COMBINATION_POWER|objective": [
+   0.4001,
+   0.3616,
+   0.1098
+  ],
+  "P03.COMBINATION_POWER|short": [
+   0.0897,
+   0.0373,
+   0.0037
+  ],
+  "P03.COMBINATION_POWER|long": [
+   0.391,
+   0.3084,
+   0.27
+  ],
+  "P04.BIOT_AMPERE|objective": [
+   0.3179,
+   0.2963,
+   0.1615
+  ],
+  "P04.BIOT_AMPERE|short": [
+   0.3603,
+   0.1886,
+   0.0073
+  ],
+  "P04.BIOT_AMPERE|long": [
+   0.4523,
+   0.0629,
+   0.0273
+  ],
+  "P04.FORCE_TORQUE|objective": [
+   0.3955,
+   0.3029,
+   0.3013
+  ],
+  "P04.FORCE_TORQUE|short": [
+   0.3975,
+   0.3116,
+   0.2859
+  ],
+  "P04.FORCE_TORQUE|long": [
+   0.2845,
+   0.2783,
+   0.2552
+  ],
+  "P05.MAGNETISM|objective": [
+   0.3339,
+   0.2034,
+   0.171
+  ],
+  "P05.MAGNETISM|short": [
+   0.3742,
+   0.3273,
+   0.2424
+  ],
+  "P05.MAGNETISM|long": [
+   0.3911,
+   0.3465,
+   0.0197
+  ],
+  "P06.FARADAY_LENZ|objective": [
+   0.4483,
+   0.3665,
+   0.1655
+  ],
+  "P06.FARADAY_LENZ|short": [
+   0.4226,
+   0.2494,
+   0.0645
+  ],
+  "P06.FARADAY_LENZ|long": [
+   0.4193,
+   0.3657,
+   0.1558
+  ],
+  "P06.INDUCTANCE|objective": [
+   0.3833,
+   0.2581,
+   0.1093
+  ],
+  "P06.INDUCTANCE|short": [
+   0.1087,
+   0.0978,
+   0.0075
+  ],
+  "P06.INDUCTANCE|long": [
+   0.2908,
+   0.2795,
+   0.2585
+  ],
+  "P07.AC_CIRCUITS|objective": [
+   0.2502,
+   0.1962,
+   0.1705
+  ],
+  "P07.AC_CIRCUITS|short": [
+   0.3577,
+   0.2844,
+   0.2825
+  ],
+  "P07.AC_CIRCUITS|long": [
+   0.4971,
+   0.3744,
+   0.2453
+  ],
+  "P07.TRANSFORMER|objective": [
+   0.4885,
+   0.4763,
+   0.0626
+  ],
+  "P07.TRANSFORMER|short": [
+   0.4245,
+   0.2505,
+   0.2417
+  ],
+  "P07.TRANSFORMER|long": [
+   0.4108,
+   0.3044,
+   0.1845
+  ],
+  "P08.EM_WAVES|objective": [
+   0.3244,
+   0.2768,
+   0.1181
+  ],
+  "P08.EM_WAVES|short": [
+   0.3819,
+   0.0778,
+   0.0666
+  ],
+  "P08.EM_WAVES|long": [
+   0.405,
+   0.2378,
+   0.1348
+  ],
+  "P09.REFLECTION_REFRACTION|objective": [
+   0.2818,
+   0.0989,
+   0.0175
+  ],
+  "P09.REFLECTION_REFRACTION|short": [
+   0.158,
+   0.1058,
+   0.0304
+  ],
+  "P09.REFLECTION_REFRACTION|long": [
+   0.3448,
+   0.1852,
+   0.0725
+  ],
+  "P09.PRISM|objective": [
+   0.4507,
+   0.2247,
+   0.202
+  ],
+  "P09.PRISM|short": [
+   0.2108,
+   0.1857,
+   0.068
+  ],
+  "P09.PRISM|long": [
+   0.2838,
+   0.2112,
+   0.0625
+  ],
+  "P09.INSTRUMENTS|objective": [
+   0.4731,
+   0.327,
+   0.2051
+  ],
+  "P09.INSTRUMENTS|short": [
+   0.4365,
+   0.1818,
+   0.1666
+  ],
+  "P09.INSTRUMENTS|long": [
+   0.3525,
+   0.2694,
+   0.1999
+  ],
+  "P10.HUYGENS_INTERFERENCE|objective": [
+   0.4659,
+   0.4429,
+   0.1423
+  ],
+  "P10.HUYGENS_INTERFERENCE|short": [
+   0.3964,
+   0.3226,
+   0.1616
+  ],
+  "P10.HUYGENS_INTERFERENCE|long": [
+   0.4531,
+   0.1772,
+   0.056
+  ],
+  "P10.DIFFRACTION_POLARISATION|objective": [
+   0.3992,
+   0.1327,
+   0.0716
+  ],
+  "P10.DIFFRACTION_POLARISATION|short": [
+   0.2986,
+   0.128,
+   0.0588
+  ],
+  "P10.DIFFRACTION_POLARISATION|long": [
+   0.4564,
+   0.2553,
+   0.1566
+  ],
+  "P11.PHOTOELECTRIC|objective": [
+   0.4712,
+   0.4318,
+   0.1944
+  ],
+  "P11.PHOTOELECTRIC|short": [
+   0.4896,
+   0.244,
+   0.1115
+  ],
+  "P11.PHOTOELECTRIC|long": [
+   0.385,
+   0.2822,
+   0.2088
+  ],
+  "P11.DE_BROGLIE|objective": [
+   0.4692,
+   0.352,
+   0.209
+  ],
+  "P11.DE_BROGLIE|short": [
+   0.4909,
+   0.4256,
+   0.2273
+  ],
+  "P11.DE_BROGLIE|long": [
+   0.4097,
+   0.1333,
+   0.0864
+  ],
+  "P12.ATOM_MODELS|objective": [
+   0.488,
+   0.4009,
+   0.0378
+  ],
+  "P12.ATOM_MODELS|short": [
+   0.3598,
+   0.1487,
+   0.1317
+  ],
+  "P12.ATOM_MODELS|long": [
+   0.3862,
+   0.259,
+   0.0838
+  ],
+  "P13.NUCLEI|objective": [
+   0.4848,
+   0.3958,
+   0.3369
+  ],
+  "P13.NUCLEI|short": [
+   0.3441,
+   0.2031,
+   0.0849
+  ],
+  "P13.NUCLEI|long": [
+   0.4031,
+   0.3741,
+   0.0401
+  ],
+  "P14.SEMICONDUCTORS_DIODES|objective": [
+   0.1549,
+   0.0741,
+   0.0259
+  ],
+  "P14.SEMICONDUCTORS_DIODES|short": [
+   0.2664,
+   0.1585,
+   0.0658
+  ],
+  "P14.SEMICONDUCTORS_DIODES|long": [
+   0.3993,
+   0.3635,
+   0.1615
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "P07.AC_CIRCUITS|long",
+   "topic_id": "P07.AC_CIRCUITS",
+   "chapter_id": "P07",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4971,
+   "candidate_text": "(a) A series combination of L, C and R is connected to an ac source V = Vm sin t. Obtain : the impedance of the circuit using phasor diagram, (II) the expression for the instantaneous current I, and (III) the phase relationship of current to the applied voltage. (ii) Define power factor of an ac circuit. State the conditions under which it is : maximum, (II) minimum. OR (b) Prove that the voltage is ahead of the current in phase by rad in an ac circuit containing an ideal inductor. (ii) The currents through two inductors of self-inductance 12 mH and 24 mH are increasing with time at the same rate. Draw graphs showing the variation of the : magnitude of emf induced with the rate of change of current in each inductor. (II) energy stored in each inductor with the current flowing through it.",
+   "candidate_source": "2025_comptt_55-S-2_Q32",
+   "evidence_ids": [
+    "2025_comptt_55-S-2_Q32",
+    "2025_comptt_55-S-3_Q33",
+    "2025_comptt_55-S-1_Q31",
+    "2024_main_55-4-3_Q33",
+    "2024_main_55-4-2_Q31"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "P02.POTENTIAL|short",
+   "topic_id": "P02.POTENTIAL",
+   "chapter_id": "P02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4939,
+   "candidate_text": "Two point charges of 10 mC and 20 mC are located at points (– 4 cm, 0, 0) and (5 cm, 0, 0) respectively, in a region with electric field E = A , where A = 2 ´ 106 NC–1 m2 and r®is the position vector of the point under consideration. Calculate the electrostatic potential energy of the system.",
+   "candidate_source": "2024_comptt_55-S-1_Q23",
+   "evidence_ids": [
+    "2024_comptt_55-S-1_Q23",
+    "2024_comptt_55-S-2_Q25",
+    "2024_comptt_55-S-3_Q23",
+    "2023_main_55-4-1_Q25",
+    "2023_main_55-4-3_Q24"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "P02.POTENTIAL|short",
+   "topic_id": "P02.POTENTIAL",
+   "chapter_id": "P02",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.4931,
+   "candidate_text": "(a) Obtain an expression for electrostatic potential energy of a system of three charges q, 2q and 3q placed at the vertices of an equilateral triangle of side a. OR (b) Two small conducting balls A and B of radius r1 and r2 have charges q1 and q2 respectively. They are connected by a wire. Obtain the expression for charges on A and B, in equilibrium.",
+   "candidate_source": "2023_main_55-4-1_Q25",
+   "evidence_ids": [
+    "2024_comptt_55-S-1_Q23",
+    "2024_comptt_55-S-2_Q25",
+    "2024_comptt_55-S-3_Q23",
+    "2023_main_55-4-1_Q25",
+    "2023_main_55-4-3_Q24"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "P01.GAUSS|short",
+   "topic_id": "P01.GAUSS",
+   "chapter_id": "P01",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4917,
+   "candidate_text": "(a) Two small solid metal balls A and B of radii R and 2R having charge densities 2 and 3 respectively are kept far apart. Find the charge densities on A and B after they are connected by a conducting wire. OR (b) apart, parallel to each other, as shown in the figure. They are uniformly charged having charge densities and respectively. electric field is zero and identify the region in which it lies. 55/5/2",
+   "candidate_source": "2025_main_55-5-2_Q22",
+   "evidence_ids": [
+    "2025_main_55-5-2_Q22",
+    "2025_main_55-5-3_Q26",
+    "2025_main_55-7-3_Q23",
+    "2025_main_55-5-1_Q28",
+    "2020_main_55-4-3_Q33"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "P11.DE_BROGLIE|short",
+   "topic_id": "P11.DE_BROGLIE",
+   "chapter_id": "P11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4909,
+   "candidate_text": "Find the ratio of the de Broglie wavelengths associated with an alpha particle and a proton, if both (a) have the same speeds, (b) have the same kinetic energy, (c) are accelerated through the same potential difference.",
+   "candidate_source": "2022_main_55-2-3_Q10",
+   "evidence_ids": [
+    "2022_main_55-2-3_Q10",
+    "2022_main_55-2-1_Q10",
+    "2022_main_55-2-2_Q05",
+    "2024_main_55-2-2_Q26",
+    "2023_main_55-3-2_Q26"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "P11.PHOTOELECTRIC|short",
+   "topic_id": "P11.PHOTOELECTRIC",
+   "chapter_id": "P11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4896,
+   "candidate_text": "(a) from a graph between stopping potential and frequency of the incident radiation ? (b) The work function of a metal is 2·4 eV. A stopping potential of 0·6 V is required to reduce the photocurrent to zero, in a photoelectric experiment. Calculate the wavelength of light used. 55/7/1",
+   "candidate_source": "2025_main_55-7-1_Q26",
+   "evidence_ids": [
+    "2025_main_55-7-1_Q26",
+    "2025_main_55-2-3_Q20",
+    "2025_main_55-4-2_Q22",
+    "2025_main_55-4-1_Q27",
+    "2024_main_55-5-2_Q22"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "P07.TRANSFORMER|objective",
+   "topic_id": "P07.TRANSFORMER",
+   "chapter_id": "P07",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4885,
+   "candidate_text": "Which of the following quantity/quantities remains same in primary and secondary coils of an ideal transformer ? Current, Voltage, Power, Magnetic flux (A) Current only (B) Voltage only (C) Power only (D) Magnetic flux and Power both",
+   "candidate_source": "2024_main_55-2-1_Q05",
+   "evidence_ids": [
+    "2024_main_55-2-1_Q05",
+    "2024_main_55-2-2_Q05",
+    "2024_main_55-2-3_Q05",
+    "2025_comptt_55-S-1_Q12",
+    "2025_comptt_55-S-3_Q07"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "P12.ATOM_MODELS|objective",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.488,
+   "candidate_text": "In Bohr model of the hydrogen atom, the kinetic energy of an electron in n = 2 orbit is : (A) 1·7 eV (B) 3·4 eV (C) 6·8 eV (D) 10·2 eV",
+   "candidate_source": "2025_comptt_55-S-3_Q02",
+   "evidence_ids": [
+    "2025_comptt_55-S-3_Q02",
+    "2024_comptt_55-S-1_Q10",
+    "2025_comptt_55-S-2_Q02",
+    "2025_main_55-2-1_Q11",
+    "2023_main_55-1-1_Q10"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "P13.NUCLEI|objective",
+   "topic_id": "P13.NUCLEI",
+   "chapter_id": "P13",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4848,
+   "candidate_text": "Assertion (A): Nuclei having mass number about 60 are least stable.. Reason (R): When two or more light nuclei are combined into a heavier nucleus then the binding energy per nucleon will decrease.",
+   "candidate_source": "2025_sqp_Q15",
+   "evidence_ids": [
+    "2025_sqp_Q15",
+    "2025_main_55-5-1_Q14",
+    "2025_main_55-6-3_Q14",
+    "2025_main_55-6-2_Q15",
+    "2025_main_55-5-2_Q15"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "P03.OHM_DRIFT|objective",
+   "topic_id": "P03.OHM_DRIFT",
+   "chapter_id": "P03",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4814,
+   "candidate_text": "Electrons drift with speed vd in a conductor with potential difference V across its ends. If V is reduced to V , their drift speed will become : (A) vd (B) vd (C) 2 vd (D) 4 vd",
+   "candidate_source": "2024_main_55-2-2_Q02",
+   "evidence_ids": [
+    "2024_main_55-2-2_Q02",
+    "2024_main_55-2-3_Q02",
+    "2024_main_55-2-1_Q02",
+    "2020_main_55-2-3_Q01",
+    "2023_main_55-1-3_Q02"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "P07.TRANSFORMER|objective",
+   "topic_id": "P07.TRANSFORMER",
+   "chapter_id": "P07",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.4763,
+   "candidate_text": "Which of the following assumptions has been used to obtain the relation = for a transformer ? (A) The resistance of the primary coil is large. (B) The same flux links both the primary and the secondary coils. (C) The resistance of secondary coil is large. (D) The transformer is 100% efficient. () \u0002 2 13 16 \u0002 (A) \u0007 \u0007 (R) ( \u0007 () \u0002 - \u0018 \u0002 \u0018 - — \u0002 + (A) (B) (C) (D)",
+   "candidate_source": "2025_comptt_55-S-1_Q12",
+   "evidence_ids": [
+    "2024_main_55-2-1_Q05",
+    "2024_main_55-2-2_Q05",
+    "2024_main_55-2-3_Q05",
+    "2025_comptt_55-S-1_Q12",
+    "2025_comptt_55-S-3_Q07"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "P09.INSTRUMENTS|objective",
+   "topic_id": "P09.INSTRUMENTS",
+   "chapter_id": "P09",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4731,
+   "candidate_text": "Assertion (A) : The magnifying power of a compound microscope is negative. Reason (R) : The final image formed is erect with respect to the object.",
+   "candidate_source": "2024_main_55-2-3_Q14",
+   "evidence_ids": [
+    "2024_main_55-2-3_Q14",
+    "2024_main_55-2-1_Q16",
+    "2024_main_55-2-2_Q13",
+    "2024_main_55-5-2_Q12",
+    "2024_main_55-5-3_Q11"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "P11.PHOTOELECTRIC|objective",
+   "topic_id": "P11.PHOTOELECTRIC",
+   "chapter_id": "P11",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4712,
+   "candidate_text": "The quantum nature of light explains the observations on photoelectric effect as – 1 (A) there is a minimum frequency of incident radiation below which no electrons are emitted. (B) the maximum kinetic energy of photoelectrons depends only on the frequency of incident radiation. (C) when the metal surface is illuminated, electrons are ejected from the surface after sometime. (D) the photoelectric current is independent of the intensity of incident radiation.",
+   "candidate_source": "2024_main_55-4-1_Q03",
+   "evidence_ids": [
+    "2024_main_55-4-1_Q03",
+    "2024_main_55-4-2_Q06",
+    "2024_main_55-4-3_Q10",
+    "2025_main_55-4-2_Q13",
+    "2025_main_55-4-3_Q14"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "P11.DE_BROGLIE|objective",
+   "topic_id": "P11.DE_BROGLIE",
+   "chapter_id": "P11",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4692,
+   "candidate_text": "The kinetic energy of an alpha particle is four times the kinetic energy of a proton. The ratio of de Broglie wavelengths associated with them will be : (A) (B) (C) (D)",
+   "candidate_source": "2025_main_55-5-2_Q09",
+   "evidence_ids": [
+    "2025_main_55-5-2_Q09",
+    "2025_main_55-5-3_Q11",
+    "2025_main_55-6-2_Q10",
+    "2020_main_55-4-3_Q09",
+    "2020_main_55-4-1_Q05"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "P10.HUYGENS_INTERFERENCE|objective",
+   "topic_id": "P10.HUYGENS_INTERFERENCE",
+   "chapter_id": "P10",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4659,
+   "candidate_text": "Assertion (A) : In a Young’s double-slit experiment, interference pattern is not observed when two coherent sources are infinitely close to each other. Reason (R) : The fringe width is proportional to the separation between the two sources.",
+   "candidate_source": "2024_main_55-5-3_Q13",
+   "evidence_ids": [
+    "2024_main_55-5-3_Q13",
+    "2024_main_55-5-1_Q15",
+    "2024_main_55-5-2_Q14",
+    "2025_main_55-4-3_Q13",
+    "2025_main_55-5-2_Q04"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "P03.OHM_DRIFT|long",
+   "topic_id": "P03.OHM_DRIFT",
+   "chapter_id": "P03",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4656,
+   "candidate_text": "(a) Define mobility of electrons. Give its SI units. (ii) A steady current flows through a wire AB, as shown in the figure. What happens to the electric field and the drift velocity along the wire ? Justify your answer. (iii) Consider the circuit shown in the figure. Find the effective resistance of the circuit and the current drawn from the battery. OR (b) Define electrical conductivity of a wire. Give its SI unit. (ii) High current is to be drawn safely from (1) a low-voltage battery, and (2) a high-voltage battery. What can you say about the internal resistance of the two batteries ? 55/4/3",
+   "candidate_source": "2023_main_55-4-3_Q32",
+   "evidence_ids": [
+    "2023_main_55-4-3_Q32",
+    "2023_main_55-4-1_Q31",
+    "2023_main_55-4-2_Q33",
+    "2023_main_55-5-1_Q31"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "P02.CAPACITORS|objective",
+   "topic_id": "P02.CAPACITORS",
+   "chapter_id": "P02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4616,
+   "candidate_text": "The capacitance of a parallel plate capacitor having a medium of dielectric constant K = 4 in between the plates is C. If this medium is removed, then the capacitance of the capacitor becomes : (A) 4C (B) C (C) C (D) 2C",
+   "candidate_source": "2024_main_55-2-2_Q01",
+   "evidence_ids": [
+    "2024_main_55-2-2_Q01",
+    "2025_main_55-7-3_Q01",
+    "2025_main_55-4-2_Q07",
+    "2025_main_55-5-1_Q01",
+    "2025_main_55-5-3_Q04"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "P01.COULOMB_FIELD|long",
+   "topic_id": "P01.COULOMB_FIELD",
+   "chapter_id": "P01",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4591,
+   "candidate_text": "(a) The electric field in a region is given by the amount of work done in taking a unit positive charge from a point (0, 3m) to the point (5m, 0). (ii) A charge Q is distributed over two concentric hollow spheres of radii r and R (> r) such that their surface charge densities are equal. Find : the electric field, and (II) the potential at their common centre. OR (b) Obtain an expression for the electric field due to a dipole of dipole moment at a point on its equatorial plane and specify its direction. Hence, find the value of electric field : at the centre of the dipole (r = 0), and (II) at a point r >> a, where 2a is the length of the dipole. 55/6/3 (ii) - N/C ,",
+   "candidate_source": "2025_main_55-6-3_Q31",
+   "evidence_ids": [
+    "2025_main_55-6-3_Q31",
+    "2024_main_55-2-1_Q31",
+    "2024_main_55-2-2_Q32",
+    "2024_main_55-1-1_Q31",
+    "2024_main_55-1-3_Q32"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "P01.COULOMB_FIELD|short",
+   "topic_id": "P01.COULOMB_FIELD",
+   "chapter_id": "P01",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4577,
+   "candidate_text": "(b) Three point charges, 1 pC each, are kept at the vertices of an equilateral triangle of side 10 cm. Find the net electric field at the centroid of triangle.",
+   "candidate_source": "2024_main_55-5-1_Q17",
+   "evidence_ids": [
+    "2024_main_55-5-1_Q17",
+    "2024_main_55-5-3_Q18",
+    "2025_comptt_55-S-3_Q22",
+    "2025_comptt_55-S-2_Q22",
+    "2023_comptt_55-C-3_Q24"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "P02.POTENTIAL|long",
+   "topic_id": "P02.POTENTIAL",
+   "chapter_id": "P02",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4564,
+   "candidate_text": "(a) Using Gauss law, derive expression for electric field due to a spherical shell of uniform charge distribution and radius R at a point lying at a distance x from the centre of shell, such that (ii) x > R. (b) An electric field is uniform and acts along + x direction in the region of positive x. It is also uniform with the same magnitude but acts in – x direction in the region of negative x. The value of right circular cylinder of length 20 cm and radius 5 cm has its centre at the origin and its axis along the x-axis so that one flat face is at x = + 10 cm and the other is at x = – 10 cm. Find : The net outward flux through the cylinder. (ii) The net charge present inside the cylinder. OR .55/1/2 (a) r Am¡a (b) (c) .55/1/2 (a) Find the expression for the potential energy of a system of two point charges q1 and q2 located at 1r and r , respectively in an external electric field (b) Draw equipotential surfaces due to an isolated point charge (– q) and depict the electric field lines. (c) distance apart. Calculate the work done in assembling these charges at the vertices of an equilateral triangle of side 10 cm.",
+   "candidate_source": "2020_main_55-1-2_Q37",
+   "evidence_ids": [
+    "2020_main_55-1-2_Q37",
+    "2023_main_55-3-1_Q31",
+    "2020_main_55-1-1_Q36",
+    "2020_sqp_Q35",
+    "2023_sqp_Q15"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "P10.DIFFRACTION_POLARISATION|long",
+   "topic_id": "P10.DIFFRACTION_POLARISATION",
+   "chapter_id": "P10",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4564,
+   "candidate_text": "AWdm (a) (b) (c) Explain, with the help of a diagram, how plane polarized light can be produced by scattering of light from the Sun. Two polaroids P1 and P2 are placed with their pass axes perpendicular to each other. Unpolarised light of intensity I is incident on P1. A third polaroid P3 is kept between P1 and P2 such that its pass axis makes an angle of 45 with that of P1. Calculate the intensity of light transmitted OR 55/2/3 (a) Why cannot the phenomenon of interference be observed by illuminating two pin holes with two sodium lamps ? (b) Two monochromatic waves having displacements y1 = a cos t and y2 = a cos ( t + ) from two coherent sources interfere to produce an interference pattern. Derive the expression for the resultant intensity and obtain the conditions for constructive and destructive interference. (c) Two wavelengths of sodium light of 590 nm and 596 nm are used in turn to study the diffraction taking place at a single slit of aperture 2 10–6 m. If the distance between the slit and the screen is 1·5 m, calculate the separation between the positions of the second maxima of diffraction pattern obtained in the two cases.",
+   "candidate_source": "2019_main_55-2-3_Q25",
+   "evidence_ids": [
+    "2019_main_55-2-3_Q25",
+    "2019_main_55-2-1_Q26",
+    "2019_main_55-2-2_Q27",
+    "2025_main_55-2-1_Q33",
+    "2025_main_55-2-3_Q33"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "P10.HUYGENS_INTERFERENCE|long",
+   "topic_id": "P10.HUYGENS_INTERFERENCE",
+   "chapter_id": "P10",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4531,
+   "candidate_text": "(a) (i) (1) What are coherent sources ? Why are they necessary for observing a sustained interference pattern ? (2) Lights from two independent sources are not coherent. Explain. (ii) Two slits 0.1 mm apart are arranged 1.20 m from a screen. Light of wavelength 600 nm from a distant source is incident on the slits. (1) How far apart will adjacent bright interference fringes be on the screen ? (2) Find the angular width (in degree) of the first bright fringe. OR (b) (i) Define a wavefront. An incident plane wave falls on a convex lens and gets refracted through it. Draw a diagram to show the incident and refracted wavefront. (ii) A beam of light coming from a distant source is refracted by a spherical glass ball (refractive index 1.5) of radius 15 cm. Draw the ray diagram and obtain the position of the final image formed.",
+   "candidate_source": "2025_main_55-1-1_Q33",
+   "evidence_ids": [
+    "2025_main_55-1-1_Q33",
+    "2025_main_55-1-2_Q31",
+    "2025_main_55-1-3_Q31",
+    "2025_main_55-2-2_Q31",
+    "2025_main_55-4-2_Q32"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "P04.BIOT_AMPERE|long",
+   "topic_id": "P04.BIOT_AMPERE",
+   "chapter_id": "P04",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4523,
+   "candidate_text": "(a) State Biot- carrying element. Use this law to obtain an expression for the . Draw the magnetic field lines for a current loop indicating the direction of magnetic field. (ii) An electron is revolving around the nucleus in a circular orbit with a speed of 107 m s 1. If the radius of the orbit is 10 10 m, find the current constituted by the revolving electron in the orbit. OR (b) Derive an expression for the force acting on a current carrying straight conductor kept in a magnetic field. State the rule which is used to find the direction of this force. Give the condition under which this force is (1) maximum, and (2) minimum. (ii) Two long parallel straight wires A and B are 2 5 cm apart in air. They carry 5 0 A and 2 5 A currents respectively in opposite directions. Calculate the magnitude of the force exerted by wire A on a 10 cm length of wire B. 55/1/3 IÊS> L>",
+   "candidate_source": "2023_main_55-1-3_Q33",
+   "evidence_ids": [
+    "2023_main_55-1-3_Q33",
+    "2023_main_55-1-1_Q32",
+    "2023_main_55-1-2_Q31",
+    "2019_main_55-3-2_Q27",
+    "2019_main_55-3-1_Q25"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "P09.PRISM|objective",
+   "topic_id": "P09.PRISM",
+   "chapter_id": "P09",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4507,
+   "candidate_text": "A ray of light on passing through an equilateral glass prism, suffers a minimum deviation equal to the angle of the prism. The value of refractive index of the material of the prism is ___________ .",
+   "candidate_source": "2020_main_55-1-2_Q11",
+   "evidence_ids": [
+    "2020_main_55-1-2_Q11",
+    "2020_main_55-1-3_Q13",
+    "2020_main_55-1-1_Q15",
+    "2025_main_55-7-2_Q13",
+    "2025_main_55-7-3_Q16"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "P06.FARADAY_LENZ|objective",
+   "topic_id": "P06.FARADAY_LENZ",
+   "chapter_id": "P06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4483,
+   "candidate_text": "A rectangular loop of area vector A a magnetic field B At t = 1·0 s, the magnitude of induced emf in the loop is : (A) 80 mV (B) 0·11 V (C) (D) 0·8 V",
+   "candidate_source": "2025_comptt_55-S-1_Q08",
+   "evidence_ids": [
+    "2025_comptt_55-S-1_Q08",
+    "2025_comptt_55-S-3_Q05",
+    "2023_main_55-5-2_Q04",
+    "2023_main_55-5-3_Q04",
+    "2023_main_55-5-1_Q04"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "P10.HUYGENS_INTERFERENCE|objective",
+   "topic_id": "P10.HUYGENS_INTERFERENCE",
+   "chapter_id": "P10",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.4429,
+   "candidate_text": "Assertion (A) : In double slit experiment if one slit is closed, diffraction pattern due to the other slit will appear on the screen. Reason (R) : For interference, at least two waves are required. 55/4/3",
+   "candidate_source": "2025_main_55-4-3_Q13",
+   "evidence_ids": [
+    "2024_main_55-5-3_Q13",
+    "2024_main_55-5-1_Q15",
+    "2024_main_55-5-2_Q14",
+    "2025_main_55-4-3_Q13",
+    "2025_main_55-5-2_Q04"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "P02.POTENTIAL|long",
+   "topic_id": "P02.POTENTIAL",
+   "chapter_id": "P02",
+   "band": "long",
+   "instance": 2,
+   "prob": 0.4414,
+   "candidate_text": "(a) Define electric flux and write its SI unit. (ii) due to a uniformly charged infinite plane sheet. (iii) A cube of side L is kept in space, as shown in the figure. An N exists in the region. Find the net charge enclosed by the cube. OR (b) Define electric potential at a point and write its SI unit. (ii) Two capacitors are connected in series. Derive an expression of the equivalent capacitance of the combination. (iii) Two point charges + q and q are located at points (3a, 0) and (0, 4a) respectively in x-y plane. A third charge Q is kept at the origin. Find the value of Q, in terms of q and a, so that the electrostatic potential energy of the system is zero. 55/3/1",
+   "candidate_source": "2023_main_55-3-1_Q31",
+   "evidence_ids": [
+    "2020_main_55-1-2_Q37",
+    "2023_main_55-3-1_Q31",
+    "2020_main_55-1-1_Q36",
+    "2020_sqp_Q35",
+    "2023_sqp_Q15"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "P09.INSTRUMENTS|short",
+   "topic_id": "P09.INSTRUMENTS",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4365,
+   "candidate_text": "(I) a) A giant refracting telescope at an observatory has an objective lens of focal length 15 m. If an eyepiece of focal length 1.0 cm is used, what is angular magnification of the telescope in normal adjustment? b) If this telescope is used to view the moon, what is the diameter of the image of the moon formed by the objective lens? The diameter of the moon is 3.48 × 106 m, and the radius of lunar orbit is 3.8 × 108 m. OR (II) A compound microscope consists of an objective lens of focal length 2.0 cm and an eyepiece of focal length 6.25 cm separated by a distance of 15 cm. How far from the objective should an object be placed in order to obtain the final image at a) the least distance of distinct vision (25 cm) and b) infinity? What is the magnifying power of the microscope in each case?",
+   "candidate_source": "2025_sqp_Q33",
+   "evidence_ids": [
+    "2025_sqp_Q33",
+    "2022_main_55-4-1_Q08",
+    "2022_main_55-4-2_Q09",
+    "2022_main_55-4-3_Q07",
+    "2024_main_55-5-1_Q19"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "P01.COULOMB_FIELD|objective",
+   "topic_id": "P01.COULOMB_FIELD",
+   "chapter_id": "P01",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4351,
+   "candidate_text": "Two point charges Q and uniform electric field is applied in the region perpendicular to the line joining the two charges. Which one of the following angles will the direction of the net force acting on charge q make with the line joining Q and (A) tan 1 (B) cot 1 (C) tan 1 (D) cot 1",
+   "candidate_source": "2025_main_55-4-3_Q01",
+   "evidence_ids": [
+    "2025_main_55-4-3_Q01",
+    "2025_main_55-1-1_Q15",
+    "2025_main_55-1-1_Q03",
+    "2025_main_55-2-3_Q01",
+    "2025_main_55-2-1_Q01"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "P11.PHOTOELECTRIC|objective",
+   "topic_id": "P11.PHOTOELECTRIC",
+   "chapter_id": "P11",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.4318,
+   "candidate_text": "Assertion (A) : For monochromatic incident radiation, the emitted photoelectrons from a given metal have speed ranging from zero to a certain maximum value. Reason (R) : Each metal has a definite work function.",
+   "candidate_source": "2025_main_55-4-2_Q13",
+   "evidence_ids": [
+    "2024_main_55-4-1_Q03",
+    "2024_main_55-4-2_Q06",
+    "2024_main_55-4-3_Q10",
+    "2025_main_55-4-2_Q13",
+    "2025_main_55-4-3_Q14"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "P01.COULOMB_FIELD|long",
+   "topic_id": "P01.COULOMB_FIELD",
+   "chapter_id": "P01",
+   "band": "long",
+   "instance": 2,
+   "prob": 0.4302,
+   "candidate_text": "(a) Obtain an expression for the electric potential due to a small dipole of dipole moment p , at a point r from its centre, for much larger distances compared to the size of the dipole. (ii) Three point charges q, 2q and nq are placed at the vertices of an equilateral triangle. If the potential energy of the system is zero, find the value of n. OR (b) electrostatics. Apply this to obtain the electric field E at a point near a uniformly charged infinite plane sheet. (ii) Two long straight wires 1 and 2 are kept as shown in the figure. The linear charge density of the two wires are 1 = 10 C/m and experienced by an electron held at point P. 12-55/2/1",
+   "candidate_source": "2024_main_55-2-1_Q31",
+   "evidence_ids": [
+    "2025_main_55-6-3_Q31",
+    "2024_main_55-2-1_Q31",
+    "2024_main_55-2-2_Q32",
+    "2024_main_55-1-1_Q31",
+    "2024_main_55-1-3_Q32"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "P11.DE_BROGLIE|short",
+   "topic_id": "P11.DE_BROGLIE",
+   "chapter_id": "P11",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.4256,
+   "candidate_text": "(a) Briefly explain de Broglie hypothesis for wave nature of matter. (b) Find the ratio of de Broglie wavelength associated with a proton and an alpha particle when both are accelerated from rest through the same potential difference, and (ii) moving with the same kinetic energy.",
+   "candidate_source": "2024_main_55-2-2_Q26",
+   "evidence_ids": [
+    "2022_main_55-2-3_Q10",
+    "2022_main_55-2-1_Q10",
+    "2022_main_55-2-2_Q05",
+    "2024_main_55-2-2_Q26",
+    "2023_main_55-3-2_Q26"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "P07.TRANSFORMER|short",
+   "topic_id": "P07.TRANSFORMER",
+   "chapter_id": "P07",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4245,
+   "candidate_text": "(I) Explain briefly, with the help of a labelled diagram, the basic principle of the working of an a.c. generator. In an a.c. generator, coil of N turns and area A is rotated at an angular velocity ω in a uniform magnetic field B. Derive an expression for the instantaneous value of the emf induced in coil. What is the source of energy generation in this device? OR (II) a) With the help of a diagram, explain the principle of a device which changes a low ac voltage into a high voltage . Deduce the expression for the ratio of secondary voltage to the primary voltage in terms of the ratio of the number of turns of primary and secondary winding. For an ideal transformer, obtain the ratio of primary and secondary currents in terms of the ratio of the voltages in the secondary and primary coils. b) Write any two sources of the energy losses which occur in actual transformers. c) A step-up transformer converts a low input voltage into a high output voltage. Does it violate law of conservation of energy? Explain.",
+   "candidate_source": "2025_sqp_Q32",
+   "evidence_ids": [
+    "2025_sqp_Q32",
+    "2020_comptt_55-C-1_Q30",
+    "2020_comptt_55-C-3_Q33",
+    "2020_comptt_55-C-2_Q33",
+    "2024_main_55-2-3_Q24"
+   ]
+  }
+ ],
+ "record_sha256": "c9d32c5ae6529ea54d7353d85acbd1587af12ab4f618be05e4a7e1a9a6e8997b"
+}

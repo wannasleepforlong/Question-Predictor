@@ -1,0 +1,607 @@
+{
+ "target_exam": "CBSE Class X Science 2026 (main)",
+ "method": "B6_5papers_a0.0_paper5",
+ "forecast_timestamp": "2026-11-30T00:36:20",
+ "information_cutoff": "papers with exam year < 2026 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "44438ac2f923297b",
+ "code_version": "56dafc266d1c",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 39,
+  "a": 0.0,
+  "paper": 5,
+  "n_papers": 5
+ },
+ "n_history_questions": 3740,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "C03.PROPERTIES|short",
+   "topic_id": "C03.PROPERTIES",
+   "chapter_id": "C03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2469,
+   "value": 0.2469,
+   "candidate_text": "(a) 1 gram of solid sodium chloride was taken in a clean and dry test tube and concentrated sulphuric acid was added to it. Name the gas evolved in the reaction. (ii) What will be observed when this gas is tested with (I) dry, and (II) wet blue litmus paper ? Write your conclusion about the nature (acidic/basic) of this gas. OR (b) Some metals react with acids to produce salt and hydrogen gas. Illustrate it with an example. How will you test the presence of this gas ? 14-31/4/3",
+   "candidate_source": "2024_main_31-4-3_Q23",
+   "evidence_ids": [
+    "2024_main_31-4-3_Q23"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "C11.EYE_DEFECTS|short",
+   "topic_id": "C11.EYE_DEFECTS",
+   "chapter_id": "C11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4298,
+   "value": 0.1035,
+   "candidate_text": "A. What is the fundamental difference between hypermetropia and myopia in terms of the optical experience of a person? B. The diagram below shows a special case of an eye defect. (i) What is the defect that is shown in the figure? (ii) State one cause for such a defect? (iii) Explain with reason if a concave lens can be used to correct the defect. - - - - - - - - - - - - - - For visually impaired students A. What is the fundamental difference between hypermetropia and myopia in terms of the optical experience of a person? B. What are the causes of myopia in the human eye?",
+   "candidate_source": "2025_sqp_Q31",
+   "evidence_ids": [
+    "2025_sqp_Q31"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "C10.LENS_IMAGES|short",
+   "topic_id": "C10.LENS_IMAGES",
+   "chapter_id": "C10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3554,
+   "value": 0.1029,
+   "candidate_text": "(a) Out of the two lenses, one concave and the other convex, state which one will diverge a parallel beam of light falling on it. Draw a ray diagram to show the principal focus of the lens. OR (b) A ray of light after refraction from a convex lens emerges parallel to its principal axis. Draw a labelled ray diagram to show it. (ii) In this case, the incident ray before refraction from the lens passes through a point on its principal axis. Name the point.",
+   "candidate_source": "2025_main_31-2-3_Q25",
+   "evidence_ids": [
+    "2025_main_31-2-3_Q25"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "C06.NUTRITION_HUMAN|case",
+   "topic_id": "C06.NUTRITION_HUMAN",
+   "chapter_id": "C06",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.1025,
+   "value": 0.1025,
+   "candidate_text": "Human digestive system is a tube running from mouth to anus. Its main function is to breakdown complex molecules present in the food which cannot be absorbed as such into smaller molecules. These molecules are absorbed across the walls of the tube and the absorbed food reaches each and every cell of the body where it is utilised for obtaining energy. 4 (a) Name the glands present in the buccal cavity and write the components of food on which the secretion of these glands act upon. 1 (b) Two organs have a sphincter muscle at their exit. Name them. 1 (c) What will happen if : (i) mucus is not secreted by the gastric glands. (ii) Villi are absent in the small intestine. 2 OR (c) “Bile juice does not contain any enzyme, yet it has important roles in digestion.” Justify the statement. 2",
+   "candidate_source": "2024_main_31-3-2_Q38",
+   "evidence_ids": [
+    "2024_main_31-3-2_Q38"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "C03.PROPERTIES|case",
+   "topic_id": "C03.PROPERTIES",
+   "chapter_id": "C03",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.1009,
+   "value": 0.1009,
+   "candidate_text": "Three metal samples of magnesium, aluminium and iron were taken and rubbed with sand paper. These samples were then put separately in test tubes containing dilute hydrochloric acid. Thermometers were also suspended in each test tube so that their bulbs dipped in the acid. The rate of formation of bubbles was observed. The above activity was repeated with dilute nitric acid and the observations were recorded. Answer the following questions : (a) When activity was done with dilute hydrochloric acid, then in which one of the test tubes was the rate of formation of bubbles the fastest and the thermometer showed the highest temperature ? (b) Which metal did not react with dilute hydrochloric acid ? Give reason. (c) Why is hydrogen gas not evolved when a metal reacts with dilute nitric acid ? Name the ultimate products formed in the reaction. OR (c) (ii) Name the type of reaction on the basis of which reactivity of metals is decided. You have two metals X and Y. How would you decide which is more reactive than the other ? 14-31/4/1",
+   "candidate_source": "2024_main_31-4-1_Q37",
+   "evidence_ids": [
+    "2024_main_31-4-1_Q37"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "C11.EYE_DEFECTS|case",
+   "topic_id": "C11.EYE_DEFECTS",
+   "chapter_id": "C11",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.0809,
+   "value": 0.0809,
+   "candidate_text": "(a) (b) Cnm` gwPmBE : (ii) (iv) AWdm (a) (b) (a) State the role of ciliary muscles present in our eye. (b) Identify the defect of vision in each of the following cases and suggest its corrective measure : The eye lens has become milky and cloudy. (ii) The eye lens has excessive curvature. (iii) The eye lens has large focal length (longer than normal). (iv) Ciliary muscles have weakened. OR (a) With the help of diagram explain Isaac Newton’s experiment that led to the idea that the sunlight is made up of seven colours. (b) What is atmospheric refraction ? List two natural phenomena based on atmospheric refraction.",
+   "candidate_source": "2019_comptt_31-1-1_Q20",
+   "evidence_ids": [
+    "2019_comptt_31-1-1_Q20"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "C13.CURRENT_FIELD|long",
+   "topic_id": "C13.CURRENT_FIELD",
+   "chapter_id": "C13",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.0739,
+   "value": 0.0739,
+   "candidate_text": "(a) What are magnetic field lines ? How is the direction of magnetic field at a point determined ? Draw the pattern of magnetic field lines of the magnetic field produced by a current carrying circular loop. Mark on it the direction of (i) current and (ii) magnetic field lines. Name the two factors on which the magnitude of the magnetic field due to a current carrying coil depends. 5 OR (b) Why can’t two magnetic field lines cross each other ? Draw magnetic field lines showing the direction of the magnetic field due to a current carrying long straight solenoid. State the conclusion which can be drawn from the pattern of magnetic field lines inside the solenoid. Name any two factors on which the magnitude of the magnetic field due to this solenoid depends. 5",
+   "candidate_source": "2025_main_31-6-3_Q34",
+   "evidence_ids": [
+    "2025_main_31-6-3_Q34"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "C09.SEX_DETERMINATION|objective",
+   "topic_id": "C09.SEX_DETERMINATION",
+   "chapter_id": "C09",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3798,
+   "value": 0.0698,
+   "candidate_text": "Assertion (A) : Sex of the children will be determined by what they inherit from their mother. Reason (R) : Women have XX sex chromosomes.",
+   "candidate_source": "2024_main_31-5-3_Q19",
+   "evidence_ids": [
+    "2024_main_31-5-3_Q19"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "C08.REPRODUCTIVE_HEALTH|short",
+   "topic_id": "C08.REPRODUCTIVE_HEALTH",
+   "chapter_id": "C08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.0688,
+   "value": 0.0688,
+   "candidate_text": "Suggest any two contraceptive methods to control the size of human population and explain them.",
+   "candidate_source": "2022_main_31-3-1_Q05",
+   "evidence_ids": [
+    "2022_main_31-3-1_Q05"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "C06.RESPIRATION|objective",
+   "topic_id": "C06.RESPIRATION",
+   "chapter_id": "C06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4386,
+   "value": 0.0666,
+   "candidate_text": "In aerobic respiration, the steps are : breakdown of glucose to pyruvate and its further conversion to carbon dioxide. Both processes respectively occur in – (A) Vacuole and Cytoplasm (B) Chloroplast and Mitochondria (C) Mitochondria and Cytoplasm (D) Cytoplasm and Mitochondria",
+   "candidate_source": "2025_main_31-5-1_Q12",
+   "evidence_ids": [
+    "2025_main_31-5-1_Q12"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "C06.NUTRITION_PLANTS|short",
+   "topic_id": "C06.NUTRITION_PLANTS",
+   "chapter_id": "C06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2707,
+   "value": 0.0655,
+   "candidate_text": "Write any two ways by which plants obtain carbon dioxide. What causes the opening and closing of the stomata ?",
+   "candidate_source": "2023_comptt_31-C-1_Q30",
+   "evidence_ids": [
+    "2023_comptt_31-C-1_Q30"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "C06.NUTRITION_PLANTS|objective",
+   "topic_id": "C06.NUTRITION_PLANTS",
+   "chapter_id": "C06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3514,
+   "value": 0.0632,
+   "candidate_text": "A stomata closes when : (i) it needs carbon dioxide for photosynthesis. (ii) it does not need carbon dioxide for photosynthesis. (iii) water flows out of the guard cells. (iv) water flows into the guard cells. The correct reason(s) in this process is/are : 1 (a) (i) only (b) (i) and (iii) (c) (ii) and (iii) (d) (ii) and (iv)",
+   "candidate_source": "2024_main_31-1-1_Q11",
+   "evidence_ids": [
+    "2024_main_31-1-1_Q11"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "C01.BALANCING|long",
+   "topic_id": "C01.BALANCING",
+   "chapter_id": "C01",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.059,
+   "value": 0.059,
+   "candidate_text": "(a) On adding dilute HCl to a test tube containing sodium carbonate, an effervescence is observed. Explain the observation giving chemical equation for the reaction. How is the gas released tested in a school laboratory ? (ii) What happens when excess carbon dioxide passes through lime water ? Write chemical equations to explain your answer. 3+2 OR (b) A small amount of copper oxide is taken in a beaker and dilute HCl is added to it slowly. Name the compound formed and state the colour of the solution formed. Write the balanced chemical equation for the reaction that occurs. (ii) A compound ‘X’ on heating at 373 K, loses water molecules and becomes ‘Y’. Substance ‘Y’ is used by doctors for supporting fractured bones in the right position. Identify ‘X’ and ‘Y’. II. How can ‘X’ be obtained from ‘Y’ ? 3+2",
+   "candidate_source": "2025_comptt_31-S-2_Q34",
+   "evidence_ids": [
+    "2025_comptt_31-S-2_Q34"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "C09.SEX_DETERMINATION|short",
+   "topic_id": "C09.SEX_DETERMINATION",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2616,
+   "value": 0.0576,
+   "candidate_text": "How is the number of chromosomes in the progeny of sexually reproducing organisms re-established ? Explain.",
+   "candidate_source": "2022_comptt_31-6-1_Q03",
+   "evidence_ids": [
+    "2022_comptt_31-6-1_Q03"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "C07.PLANT_COORDINATION|short",
+   "topic_id": "C07.PLANT_COORDINATION",
+   "chapter_id": "C07",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2713,
+   "value": 0.0552,
+   "candidate_text": "(A) Name the part of brain which is responsible for the following actions : Maintaining posture and balance (ii) Beating of heart (iii) Thinking (iv) Blood pressure OR (B) Where are auxins synthesized in a plant ? Which organ of the plant shows : Positive phototropism (ii) Negative geotropism (iii) Positive hydrotropism",
+   "candidate_source": "2023_main_31-4-1_Q22",
+   "evidence_ids": [
+    "2023_main_31-4-1_Q22"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "C06.EXCRETION|objective",
+   "topic_id": "C06.EXCRETION",
+   "chapter_id": "C06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.158,
+   "value": 0.0541,
+   "candidate_text": "The basic filtration unit of the excretory system in human beings is : 1 (A) Nephron (B) Urethra (C) Neuron (D) Urinary bladder",
+   "candidate_source": "2025_main_31-6-2_Q09",
+   "evidence_ids": [
+    "2025_main_31-6-2_Q09"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "C09.MENDEL_INHERITANCE|long",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.0532,
+   "value": 0.0532,
+   "candidate_text": "(a) What is the law of dominance of traits ? Explain with an example. (b) Why are the traits acquired during the life time of an individual not inherited? Explain. 5",
+   "candidate_source": "2020_main_31-1-3_Q26",
+   "evidence_ids": [
+    "2020_main_31-1-3_Q26"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "C08.HUMAN_REPRODUCTION|short",
+   "topic_id": "C08.HUMAN_REPRODUCTION",
+   "chapter_id": "C08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.1966,
+   "value": 0.0493,
+   "candidate_text": "Give reasons : (a) The male reproductive organ responsible for formation of germ cells is located outside the abdominal cavity. (b) The roles of the glands, present along the path of the vas-deferens, are very significant.",
+   "candidate_source": "2025_main_31-5-1_Q22",
+   "evidence_ids": [
+    "2025_main_31-5-1_Q22"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "C11.SCATTERING|objective",
+   "topic_id": "C11.SCATTERING",
+   "chapter_id": "C11",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.2604,
+   "value": 0.0491,
+   "candidate_text": "Assertion (A) : Due to scattering of sunlight, the clear sky predominantly appears blue. Reason (R) : The wavelength of blue light is nearly 1·8 times the wavelength of red light.",
+   "candidate_source": "2025_comptt_31-S-2_Q17",
+   "evidence_ids": [
+    "2025_comptt_31-S-2_Q17"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "C06.TRANSPORT_PLANTS|objective",
+   "topic_id": "C06.TRANSPORT_PLANTS",
+   "chapter_id": "C06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.2596,
+   "value": 0.0424,
+   "candidate_text": "The process in which loss of water in the form of vapours from the aerial parts of plants takes place is X, which helps in Y. Here X and Y respectively are : (a) transpiration and photosynthesis. (b) transpiration and temperature regulation. (c) translocation and movement of soluble products of photosynthesis in phloem. (d) translocation and absorption of water and minerals from soil by roots.",
+   "candidate_source": "2023_main_31-5-2_Q12",
+   "evidence_ids": [
+    "2023_main_31-5-2_Q12"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "C10.REFRACTION_LAWS|objective",
+   "topic_id": "C10.REFRACTION_LAWS",
+   "chapter_id": "C10",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.2314,
+   "value": 0.0402,
+   "candidate_text": "Absolute refractive index of water and glass is 4 3 and 3 respectively. If the speed of light in glass is 2 108 m/s, the speed of light in water is : (A) 4 m/s (B) 3 m/s (C) 9 m/s (D) 8 m/s",
+   "candidate_source": "2025_main_31-3-2_Q13",
+   "evidence_ids": [
+    "2025_main_31-3-2_Q13"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "C04.CHEM_PROPERTIES|objective",
+   "topic_id": "C04.CHEM_PROPERTIES",
+   "chapter_id": "C04",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.2353,
+   "value": 0.0388,
+   "candidate_text": "Choose the incorrect statement about the common reaction used in hydrogenation of vegetable oils. (A) It is an addition reaction. (B) It takes place in the presence of nickel or palladium catalyst. (C) The product contains only single bonds between carbon atoms. (D) It is an addition reaction which occurs in the presence of an acid catalyst.",
+   "candidate_source": "2025_main_31-3-2_Q02",
+   "evidence_ids": [
+    "2025_main_31-3-2_Q02"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "C03.CORROSION_ALLOYS|objective",
+   "topic_id": "C03.CORROSION_ALLOYS",
+   "chapter_id": "C03",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.1783,
+   "value": 0.0373,
+   "candidate_text": "Two metals zinc and tin are dissolved separately in definite proportions in molten copper (the primary metal) to obtain two different alloys respectively known as : (A) Bronze and Brass (B) Brass and Solder (C) Brass and Bronze (D) Solder and Bronze",
+   "candidate_source": "2025_main_31-2-2_Q04",
+   "evidence_ids": [
+    "2025_main_31-2-2_Q04"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "C07.HORMONES_ANIMALS|objective",
+   "topic_id": "C07.HORMONES_ANIMALS",
+   "chapter_id": "C07",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.1688,
+   "value": 0.0372,
+   "candidate_text": "Select out of the following a gland which does NOT occur as a pair in the human body : (A) Pituitary (B) Ovary (C) Testis (D) Adrenal",
+   "candidate_source": "2024_main_31-2-3_Q09",
+   "evidence_ids": [
+    "2024_main_31-2-3_Q09"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "C02.SALTS|objective",
+   "topic_id": "C02.SALTS",
+   "chapter_id": "C02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7101,
+   "value": 0.0346,
+   "candidate_text": "In one formula unit of salt ‘X’, seven molecules of water of crystallisation are present. The salt ‘X’ is : (A) CuSO4 (B) Na2CO3 (C) FeSO4 (D) CaSO4",
+   "candidate_source": "2025_main_31-1-2_Q03",
+   "evidence_ids": [
+    "2025_main_31-1-2_Q03"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "C04.ETHANOL_ETHANOIC|objective",
+   "topic_id": "C04.ETHANOL_ETHANOIC",
+   "chapter_id": "C04",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.1207,
+   "value": 0.0346,
+   "candidate_text": "Acid present in tomato is : (a) Methanoic acid (b) Acetic acid (c) Lactic acid (d) Oxalic acid",
+   "candidate_source": "2023_main_31-4-3_Q03",
+   "evidence_ids": [
+    "2023_main_31-4-3_Q03"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "C01.BALANCING|objective",
+   "topic_id": "C01.BALANCING",
+   "chapter_id": "C01",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.6337,
+   "value": 0.032,
+   "candidate_text": "Consider the following chemical equation : p Al + q H2O To balance this chemical equation, the values of ‘p’, ‘q’, ‘r’ and ‘s’ must be respectively : (A) 3, 2, 2, 1 (B) 2, 3, 3, 1 (C) 2, 3, 1, 3 (D) 3, 1, 2, 2",
+   "candidate_source": "2025_main_31-3-1_Q01",
+   "evidence_ids": [
+    "2025_main_31-3-1_Q01"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "C03.METALLURGY|objective",
+   "topic_id": "C03.METALLURGY",
+   "chapter_id": "C03",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4777,
+   "value": 0.0267,
+   "candidate_text": "The metals obtained from their molten chlorides by the process of electrolytic reduction are : (A) Gold and silver (B) Calcium and magnesium (C) Aluminium and silver (D) Sodium and iron ECNEICS",
+   "candidate_source": "2025_main_31-1-3_Q01",
+   "evidence_ids": [
+    "2025_main_31-1-3_Q01"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "C04.SOAPS|objective",
+   "topic_id": "C04.SOAPS",
+   "chapter_id": "C04",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.1324,
+   "value": 0.0266,
+   "candidate_text": "You want to test for hardness of water but hard water is not available in the laboratory. Which of the following compounds may be dissolved in pure water to make it hard ? Hydrogen Carbonate of Sodium (ii) Sulphate of Magnesium (iii) Chloride of Calcium (iv) Carbonate of Sodium (a) (i) and (ii) (b) (ii) and (iii) (c) (iii) and (iv) (d) (i) and (iv)",
+   "candidate_source": "2023_comptt_31-C-2_Q02",
+   "evidence_ids": [
+    "2023_comptt_31-C-2_Q02"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "C04.NOMENCLATURE_SERIES|objective",
+   "topic_id": "C04.NOMENCLATURE_SERIES",
+   "chapter_id": "C04",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5023,
+   "value": 0.0259,
+   "candidate_text": "Select from the following a hydrocarbon having one C–C bond and one C≡C bond : 1 (a) Benzene (b) Cyclohexane (c) Butyne (d) Propyne",
+   "candidate_source": "2025_main_31-4-2_Q07",
+   "evidence_ids": [
+    "2025_main_31-4-2_Q07"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "C10.MIRROR_FORMULA|objective",
+   "topic_id": "C10.MIRROR_FORMULA",
+   "chapter_id": "C10",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.0959,
+   "value": 0.0232,
+   "candidate_text": "The image formed by a concave mirror of focal length 50 cm is real and of magnification – 1. In this case the distance between the object from its own image is : (A) 50 cm (B) 100 cm (C) 200 cm (D) Zero",
+   "candidate_source": "2024_comptt_31-S-2_Q12",
+   "evidence_ids": [
+    "2024_comptt_31-S-2_Q12"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "C13.FORCE_MOTOR|short",
+   "topic_id": "C13.FORCE_MOTOR",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.0778,
+   "value": 0.0105,
+   "candidate_text": "(a) State (i) right-hand thumb rule, and (ii) Fleming’s left-hand rule. (b) Using Fleming’s left-hand rule determine the direction of force experienced by a proton, which enters vertically downwards in a uniform magnetic field acting horizontally from west to east as shown in the diagram. Magnetic Field Proton",
+   "candidate_source": "2024_comptt_31-S-2_Q31",
+   "evidence_ids": [
+    "2024_comptt_31-S-2_Q31"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "C12.HEATING_POWER|short",
+   "topic_id": "C12.HEATING_POWER",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.185,
+   "value": 0.0104,
+   "candidate_text": "(a) An electric heater rated 1100 W operates at 220 V. Calculate (i) its resistance, and (ii) the current drawn by it. OR IÊS> I",
+   "candidate_source": "2022_main_31-3-2_Q07",
+   "evidence_ids": [
+    "2022_main_31-3-2_Q07"
+   ]
+  },
+  {
+   "rank": 34,
+   "family_id": "C13.DOMESTIC_CIRCUITS|short",
+   "topic_id": "C13.DOMESTIC_CIRCUITS",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2177,
+   "value": 0.0091,
+   "candidate_text": "Explain in brief the function of an electric fuse in a domestic circuit. An electric heater of current rating 3 kW; 220 V is to be operated in an electric circuit of rating 5 A. What is likely to happen when the heater is switched ‘ON’? Justify your answer with necessary calculation. 3",
+   "candidate_source": "2024_main_31-3-3_Q31",
+   "evidence_ids": [
+    "2024_main_31-3-3_Q31"
+   ]
+  },
+  {
+   "rank": 35,
+   "family_id": "C12.SERIES_PARALLEL|short",
+   "topic_id": "C12.SERIES_PARALLEL",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4566,
+   "value": 0.0062,
+   "candidate_text": "Consider the following electric circuit : Calculate the values of the following : (a) The total resistance of the circuit (b) The total current drawn from the source (c) Potential difference across the parallel combination of 10 and 15 resistors ECNEICS",
+   "candidate_source": "2025_main_31-1-3_Q28",
+   "evidence_ids": [
+    "2025_main_31-1-3_Q28"
+   ]
+  },
+  {
+   "rank": 36,
+   "family_id": "C13.FIELD_LINES|short",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3585,
+   "value": 0.0051,
+   "candidate_text": "Draw the pattern of magnetic field lines due to a current carrying straight conductor. Mark on it the direction of current in the conductor and the direction of the magnetic field developed. Name the rule that helps us to determine the direction of magnetic field lines in this case. 2 27 33 - 3",
+   "candidate_source": "2025_main_31-4-3_Q26",
+   "evidence_ids": [
+    "2025_main_31-4-3_Q26"
+   ]
+  },
+  {
+   "rank": 37,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|objective",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7542,
+   "value": 0.0004,
+   "candidate_text": "The organism occupying the fourth trophic level in a food chain operating in grassland is : (A) Green plants (B) Frog (C) Grasshopper (D) Snake",
+   "candidate_source": "2025_comptt_31-S-2_Q12",
+   "evidence_ids": [
+    "2025_comptt_31-S-2_Q12"
+   ]
+  },
+  {
+   "rank": 38,
+   "family_id": "C15.OZONE_WASTE|objective",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5218,
+   "value": 0.0003,
+   "candidate_text": "Consider the following statements about ozone : 1 (a) Ozone is poisonous gas. (b) Ozone shields the earth’s surface from the infrared radiation from the sun. (c) Ozone is a product of UV radiations acting on oxygen molecule. (d) At the lower level of the earth’s atmosphere, ozone performs most essential function. The correct statements are (A) (a) and (b) (B) (a) and (c) (C) (b) and (c) (D) (b) and (d)",
+   "candidate_source": "2024_main_31-3-3_Q15",
+   "evidence_ids": [
+    "2024_main_31-3-3_Q15"
+   ]
+  },
+  {
+   "rank": 39,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|objective",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.3137,
+   "value": 0.0001,
+   "candidate_text": "The organism occupying the fourth trophic level in a food chain operating in grassland is : (A) Green plants (B) Frog (C) Grasshopper (D) Snake",
+   "candidate_source": "2025_comptt_31-S-3_Q11",
+   "evidence_ids": [
+    "2025_comptt_31-S-3_Q11"
+   ]
+  }
+ ],
+ "record_sha256": "31d2daaa410709debdc53d705cd572583b974f42f818af8890d8645b827cd3e0"
+}

@@ -1,0 +1,1064 @@
+{
+ "target_exam": "CBSE chem12 2020 (main)",
+ "method": "B0_random_seed4",
+ "forecast_timestamp": "2026-11-30T12:02:36",
+ "information_cutoff": "papers with exam year < 2020 (main + compartment)",
+ "syllabus_version": "full-2018",
+ "data_snapshot_hash": "1326d5cad8cc4747",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 37,
+  "frozen_before": null,
+  "seed": 4,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 568,
+ "family_probabilities": {
+  "H01.SOLID_STATE|objective": [
+   0.4881,
+   0.4715,
+   0.2557
+  ],
+  "H01.SOLID_STATE|short": [
+   0.3037,
+   0.1882,
+   0.0404
+  ],
+  "H01.SOLID_STATE|long": [
+   0.4358,
+   0.401,
+   0.0873
+  ],
+  "H02.CONCENTRATION_RAOULT|objective": [
+   0.4511,
+   0.272,
+   0.2386
+  ],
+  "H02.CONCENTRATION_RAOULT|short": [
+   0.4921,
+   0.3945,
+   0.2152
+  ],
+  "H02.CONCENTRATION_RAOULT|long": [
+   0.4845,
+   0.4645,
+   0.1849
+  ],
+  "H02.COLLIGATIVE|objective": [
+   0.3524,
+   0.3044,
+   0.0888
+  ],
+  "H02.COLLIGATIVE|short": [
+   0.4714,
+   0.3328,
+   0.0667
+  ],
+  "H02.COLLIGATIVE|long": [
+   0.2501,
+   0.2489,
+   0.2468
+  ],
+  "H03.CELLS_NERNST|objective": [
+   0.4793,
+   0.175,
+   0.1119
+  ],
+  "H03.CELLS_NERNST|short": [
+   0.4696,
+   0.3206,
+   0.261
+  ],
+  "H03.CELLS_NERNST|long": [
+   0.4649,
+   0.291,
+   0.1339
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|objective": [
+   0.3379,
+   0.2459,
+   0.238
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|short": [
+   0.3853,
+   0.3463,
+   0.1085
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|long": [
+   0.23,
+   0.1809,
+   0.0954
+  ],
+  "H04.RATE_LAW_ORDER|objective": [
+   0.4813,
+   0.1107,
+   0.0854
+  ],
+  "H04.RATE_LAW_ORDER|short": [
+   0.4421,
+   0.3697,
+   0.1911
+  ],
+  "H04.RATE_LAW_ORDER|long": [
+   0.4575,
+   0.2686,
+   0.021
+  ],
+  "H04.ARRHENIUS|objective": [
+   0.4101,
+   0.1881,
+   0.138
+  ],
+  "H04.ARRHENIUS|short": [
+   0.4862,
+   0.2147,
+   0.174
+  ],
+  "H04.ARRHENIUS|long": [
+   0.478,
+   0.4516,
+   0.2498
+  ],
+  "H05.SURFACE|objective": [
+   0.4035,
+   0.1975,
+   0.1537
+  ],
+  "H05.SURFACE|short": [
+   0.4382,
+   0.1961,
+   0.0537
+  ],
+  "H05.SURFACE|long": [
+   0.4588,
+   0.1167,
+   0.0394
+  ],
+  "H06.METALLURGY|objective": [
+   0.3939,
+   0.3109,
+   0.1188
+  ],
+  "H06.METALLURGY|short": [
+   0.35,
+   0.2529,
+   0.0357
+  ],
+  "H06.METALLURGY|long": [
+   0.3523,
+   0.2634,
+   0.0441
+  ],
+  "H07.GROUP15_16|objective": [
+   0.3224,
+   0.2497,
+   0.1852
+  ],
+  "H07.GROUP15_16|short": [
+   0.317,
+   0.2841,
+   0.1677
+  ],
+  "H07.GROUP15_16|long": [
+   0.3086,
+   0.1126,
+   0.0317
+  ],
+  "H07.GROUP17_18|objective": [
+   0.2405,
+   0.1916,
+   0.036
+  ],
+  "H07.GROUP17_18|short": [
+   0.3338,
+   0.2437,
+   0.0562
+  ],
+  "H07.GROUP17_18|long": [
+   0.4674,
+   0.2987,
+   0.2502
+  ],
+  "H08.D_BLOCK|objective": [
+   0.2944,
+   0.0732,
+   0.0467
+  ],
+  "H08.D_BLOCK|short": [
+   0.3776,
+   0.3469,
+   0.1613
+  ],
+  "H08.D_BLOCK|long": [
+   0.3697,
+   0.2553,
+   0.1898
+  ],
+  "H08.F_BLOCK|objective": [
+   0.146,
+   0.1424,
+   0.0915
+  ],
+  "H08.F_BLOCK|short": [
+   0.4536,
+   0.4063,
+   0.2077
+  ],
+  "H08.F_BLOCK|long": [
+   0.4108,
+   0.3156,
+   0.0041
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|objective": [
+   0.4492,
+   0.2509,
+   0.1431
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|short": [
+   0.4243,
+   0.2753,
+   0.1819
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|long": [
+   0.374,
+   0.2975,
+   0.1707
+  ],
+  "H09.COORD_BONDING|objective": [
+   0.3149,
+   0.2627,
+   0.2424
+  ],
+  "H09.COORD_BONDING|short": [
+   0.4849,
+   0.4485,
+   0.0565
+  ],
+  "H09.COORD_BONDING|long": [
+   0.4166,
+   0.317,
+   0.1769
+  ],
+  "H10.HALOALKANES|objective": [
+   0.3947,
+   0.3854,
+   0.0311
+  ],
+  "H10.HALOALKANES|short": [
+   0.4699,
+   0.1207,
+   0.0424
+  ],
+  "H10.HALOALKANES|long": [
+   0.4816,
+   0.2677,
+   0.116
+  ],
+  "H10.HALOARENES|objective": [
+   0.4938,
+   0.4157,
+   0.3528
+  ],
+  "H10.HALOARENES|short": [
+   0.4174,
+   0.3754,
+   0.1959
+  ],
+  "H10.HALOARENES|long": [
+   0.4649,
+   0.3868,
+   0.1923
+  ],
+  "H11.ALCOHOLS|objective": [
+   0.3921,
+   0.1897,
+   0.0333
+  ],
+  "H11.ALCOHOLS|short": [
+   0.4625,
+   0.3466,
+   0.1636
+  ],
+  "H11.ALCOHOLS|long": [
+   0.3921,
+   0.3235,
+   0.3142
+  ],
+  "H11.PHENOLS_ETHERS|objective": [
+   0.4433,
+   0.2077,
+   0.16
+  ],
+  "H11.PHENOLS_ETHERS|short": [
+   0.2395,
+   0.1855,
+   0.1409
+  ],
+  "H11.PHENOLS_ETHERS|long": [
+   0.4373,
+   0.3787,
+   0.3164
+  ],
+  "H12.ALDEHYDES_KETONES|objective": [
+   0.485,
+   0.3929,
+   0.3299
+  ],
+  "H12.ALDEHYDES_KETONES|short": [
+   0.3128,
+   0.0423,
+   0.0099
+  ],
+  "H12.ALDEHYDES_KETONES|long": [
+   0.4992,
+   0.3388,
+   0.2443
+  ],
+  "H12.CARBOXYLIC_ACIDS|objective": [
+   0.4826,
+   0.4665,
+   0.0098
+  ],
+  "H12.CARBOXYLIC_ACIDS|short": [
+   0.4198,
+   0.1491,
+   0.0842
+  ],
+  "H12.CARBOXYLIC_ACIDS|long": [
+   0.1966,
+   0.0663,
+   0.0187
+  ],
+  "H13.AMINES|objective": [
+   0.3761,
+   0.3731,
+   0.0618
+  ],
+  "H13.AMINES|short": [
+   0.4484,
+   0.3113,
+   0.1288
+  ],
+  "H13.AMINES|long": [
+   0.4449,
+   0.2939,
+   0.0671
+  ],
+  "H14.CARBOHYDRATES|objective": [
+   0.4052,
+   0.3354,
+   0.2692
+  ],
+  "H14.CARBOHYDRATES|short": [
+   0.4125,
+   0.3535,
+   0.1119
+  ],
+  "H14.CARBOHYDRATES|long": [
+   0.4578,
+   0.4551,
+   0.2519
+  ],
+  "H14.PROTEINS_NUCLEIC|objective": [
+   0.4755,
+   0.367,
+   0.3493
+  ],
+  "H14.PROTEINS_NUCLEIC|short": [
+   0.4352,
+   0.1462,
+   0.0529
+  ],
+  "H14.PROTEINS_NUCLEIC|long": [
+   0.4106,
+   0.2343,
+   0.112
+  ],
+  "H15.POLYMERS|objective": [
+   0.4027,
+   0.1463,
+   0.0696
+  ],
+  "H15.POLYMERS|short": [
+   0.3977,
+   0.2366,
+   0.1857
+  ],
+  "H15.POLYMERS|long": [
+   0.4716,
+   0.4427,
+   0.2553
+  ],
+  "H16.EVERYDAY|objective": [
+   0.4968,
+   0.3857,
+   0.3563
+  ],
+  "H16.EVERYDAY|short": [
+   0.4702,
+   0.2651,
+   0.1564
+  ],
+  "H16.EVERYDAY|long": [
+   0.4623,
+   0.128,
+   0.1253
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "H12.ALDEHYDES_KETONES|long",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4992,
+   "candidate_text": "(a) (c) AWdm (a) (ii) VZw NaOH (iii) (b) Aåbr` bjU (ii) 56/3/2 (a) Predict the main product of the following reactions : (b) Give a simple chemical test to distinguish between (c) Why is alpha ( ) hydrogen of carbonyl compounds acidic in nature ? OR (a) Write the main product formed when propanal reacts with the following reagents : 2 moles of CH3OH in presence of dry HCl (ii) Dilute NaOH (iii) H2N – NH2 followed by heating with KOH in ethylene glycol (b) Arrange the following compounds in increasing order of their property as indicated : character (ii) Acetone, Acetaldehyde, Benzaldehyde, Acetophenone — reactivity towards addition of HCN",
+   "candidate_source": "2019_main_56-3-2_Q27",
+   "evidence_ids": [
+    "2019_main_56-3-2_Q27",
+    "2019_main_56-3-1_Q26",
+    "2019_main_56-3-3_Q25",
+    "2019_main_56-4-3_Q26",
+    "2019_main_56-4-2_Q25"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "H16.EVERYDAY|objective",
+   "topic_id": "H16.EVERYDAY",
+   "chapter_id": "H16",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4968,
+   "candidate_text": "Name a substance which can be used as an antiseptic as well as disinfectant. 56/1/3",
+   "candidate_source": "2019_comptt_56-1-3_Q05",
+   "evidence_ids": [
+    "2019_comptt_56-1-3_Q05",
+    "2019_comptt_56-1-2_Q01"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "H10.HALOARENES|objective",
+   "topic_id": "H10.HALOARENES",
+   "chapter_id": "H10",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4938,
+   "candidate_text": "Out of chlorobenzene and benzyl chloride, which one gets easily hydrolysed by aqueous NaOH and why ?",
+   "candidate_source": "2018_main_56-1_Q04",
+   "evidence_ids": [
+    "2018_main_56-1_Q04",
+    "2018_main_56-2_Q02",
+    "2018_main_56-3_Q03",
+    "2019_main_56-2-2_Q04"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "H02.CONCENTRATION_RAOULT|short",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4921,
+   "candidate_text": "(a) (b) AWdm Give reasons for the following : (a) Aquatic species are more comfortable in cold water than warm water. (b) At higher altitudes people suffer from anoxia resulting in inability to think. OR What type of azeotropic mixture will be formed by a solution of acetone and chloroform ? Justify on the basis of strength of intermolecular interactions that develop in the solution. 56/4/2",
+   "candidate_source": "2019_main_56-4-2_Q08",
+   "evidence_ids": [
+    "2019_main_56-4-2_Q08",
+    "2019_main_56-3-1_Q16",
+    "2019_main_56-4-1_Q06",
+    "2019_main_56-4-3_Q08",
+    "2019_main_56-3-3_Q16"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "H01.SOLID_STATE|objective",
+   "topic_id": "H01.SOLID_STATE",
+   "chapter_id": "H01",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4881,
+   "candidate_text": "AWdm Out of KCl and AgCl, which one shows Schottky defect and why ? OR Why does ZnO appear yellow on heating ? 56/2/1",
+   "candidate_source": "2019_main_56-2-1_Q01",
+   "evidence_ids": [
+    "2019_main_56-2-1_Q01",
+    "2019_comptt_56-1-1_Q02",
+    "2019_main_56-2-2_Q05",
+    "2019_main_56-2-3_Q04",
+    "2019_main_56-4-1_Q01"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "H04.ARRHENIUS|short",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4862,
+   "candidate_text": "(a) Fe2+ + MnO + H+ (b) Complete and balance the following chemical equations : (a) Fe2+ + MnO + H+ (b) 56/3",
+   "candidate_source": "2018_main_56-3_Q09",
+   "evidence_ids": [
+    "2018_main_56-3_Q09",
+    "2018_main_56-3_Q12",
+    "2018_main_56-1_Q13",
+    "2018_main_56-2_Q20",
+    "2018_main_56-2_Q06"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "H12.ALDEHYDES_KETONES|objective",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.485,
+   "candidate_text": "AWdm Draw the structure of semicarbazone of cyclopentanone. OR Draw the structure of product formed when propanal is treated with zinc amalgam and concentrated hydrochloric acid.",
+   "candidate_source": "2019_comptt_56-1-1_Q03",
+   "evidence_ids": [
+    "2019_comptt_56-1-1_Q03",
+    "2019_comptt_56-1-2_Q04",
+    "2019_comptt_56-1-3_Q03",
+    "2020_sqp_Q04",
+    "2019_main_56-1-1_Q04"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "H09.COORD_BONDING|short",
+   "topic_id": "H09.COORD_BONDING",
+   "chapter_id": "H09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4849,
+   "candidate_text": "(ii) Write the hybridization and magnetic character of the following complexes : (ii) 56/4/1",
+   "candidate_source": "2019_main_56-4-1_Q19",
+   "evidence_ids": [
+    "2019_main_56-4-1_Q19",
+    "2019_main_56-4-2_Q20",
+    "2019_main_56-4-3_Q17",
+    "2019_main_56-1-3_Q11",
+    "2019_main_56-5-1_Q19"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "H02.CONCENTRATION_RAOULT|long",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4845,
+   "candidate_text": "(a) (b) hmoVm h¡ ? (c) AWdm (a) (b) (c) (a) A 5% solution (by mass) of cane sugar in water has a freezing point of 271 K. Calculate the freezing point of 5% solution (by mass) of glucose in water. The freezing point of pure water is 273·15 K. (b) Why is osmotic pressure of 1 M KCl higher than 1 M urea solution ? (c) What type of liquids form ideal solutions ? OR 56/1/3 (a) 1·0 g of a non-electrolyte solute dissolved in 50 g of benzene lowered the freezing point of benzene by 0·40 K. The freezing point depression constant of benzene is 5·12 K kg mol–1. Find the molar mass of the solute. (b) What is the significance of Henry’s law constant, KH ? (c) What leads to anoxia ?",
+   "candidate_source": "2019_comptt_56-1-3_Q27",
+   "evidence_ids": [
+    "2019_comptt_56-1-3_Q27",
+    "2019_comptt_56-1-2_Q26",
+    "2019_comptt_56-1-1_Q25"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "H12.CARBOXYLIC_ACIDS|objective",
+   "topic_id": "H12.CARBOXYLIC_ACIDS",
+   "chapter_id": "H12",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4826,
+   "candidate_text": "CO (g) and H2 (g) react to give different products in the presence of different catalysts. Which ability of the catalyst is shown by these reactions ?",
+   "candidate_source": "2018_main_56-2_Q03",
+   "evidence_ids": [
+    "2018_main_56-2_Q03",
+    "2018_main_56-3_Q05",
+    "2019_main_56-5-2_Q03",
+    "2019_main_56-5-3_Q03"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "H10.HALOALKANES|long",
+   "topic_id": "H10.HALOALKANES",
+   "chapter_id": "H10",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4816,
+   "candidate_text": "1 3=3 (a) (b) (c) AWdm (a) (b) (c) 1 3=3 Give reasons for the following : (a) The presence of –NO2 group at ortho or para position increases the reactivity of haloarenes towards nucleophilic substitution reactions. (b) p-dicholorobenzene has higher melting point than that of ortho or meta isomer. (c) Thionyl chloride method is preferred for preparing alkyl chloride from alcohols. OR (a) Write equation for preparation of 1-iodobutane from 1-chlorobutane. (b) Out of 2-bromopentane, 2-bromo-2-methylbutane and 1-bromopentane, which compound is most reactive towards elimination reaction and why ? (c) Give IUPAC name of 56/4/1",
+   "candidate_source": "2019_main_56-4-1_Q20",
+   "evidence_ids": [
+    "2019_main_56-4-1_Q20",
+    "2019_main_56-4-3_Q24",
+    "2019_main_56-4-2_Q19",
+    "2019_main_56-3-2_Q22",
+    "2019_main_56-3-1_Q21"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "H04.RATE_LAW_ORDER|objective",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4813,
+   "candidate_text": "56/1/2",
+   "candidate_source": "2019_comptt_56-1-2_Q02",
+   "evidence_ids": [
+    "2019_comptt_56-1-2_Q02"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "H03.CELLS_NERNST|objective",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4793,
+   "candidate_text": "Zn / Zn2 = – 0·76 V; log 10 = 1) Zinc rod is dipped in 0·01 M solution of zinc sulphate when temperature is 298 K. Calculate the electrode potential of zinc. (Given : Zn / Zn2 = – 0·76 V; log 10 = 1)",
+   "candidate_source": "2019_comptt_56-1-2_Q14",
+   "evidence_ids": [
+    "2019_comptt_56-1-2_Q14",
+    "2019_comptt_56-1-3_Q16",
+    "2019_comptt_56-1-1_Q13",
+    "2019_main_56-5-3_Q16",
+    "2019_main_56-5-2_Q13"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "H04.ARRHENIUS|long",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.478,
+   "candidate_text": "A first order reaction is 50% completed in 40 minutes at 300 K and in 20 minutes at 320 K. Calculate the activation energy of the reaction. 56/3",
+   "candidate_source": "2018_main_56-3_Q12",
+   "evidence_ids": [
+    "2018_main_56-3_Q09",
+    "2018_main_56-1_Q10",
+    "2018_main_56-2_Q06",
+    "2018_main_56-3_Q12",
+    "2018_main_56-2_Q20"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "H14.PROTEINS_NUCLEIC|objective",
+   "topic_id": "H14.PROTEINS_NUCLEIC",
+   "chapter_id": "H14",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4755,
+   "candidate_text": "AWdm What is the difference between a glycosidic linkage and a peptide linkage ? OR What is the difference between Nucleotide and Nucleoside ?",
+   "candidate_source": "2019_main_56-3-1_Q04",
+   "evidence_ids": [
+    "2019_main_56-3-1_Q04",
+    "2019_main_56-3-2_Q04",
+    "2019_main_56-3-3_Q04"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "H15.POLYMERS|long",
+   "topic_id": "H15.POLYMERS",
+   "chapter_id": "H15",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4716,
+   "candidate_text": "(a) (b) ZmBbm°Z-6 Write the name of monomers and their structures for the following polymers : (a) Neoprene (b) Nylon-6",
+   "candidate_source": "2019_main_56-4-3_Q09",
+   "evidence_ids": [
+    "2019_main_56-4-3_Q09",
+    "2019_main_56-2-2_Q19",
+    "2019_main_56-3-2_Q19",
+    "2019_main_56-2-1_Q19",
+    "2019_main_56-4-1_Q11"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "H01.SOLID_STATE|objective",
+   "topic_id": "H01.SOLID_STATE",
+   "chapter_id": "H01",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.4715,
+   "candidate_text": "AWdm 56/1/1 Predict the number of unpaired electrons in the square planar OR",
+   "candidate_source": "2019_comptt_56-1-1_Q02",
+   "evidence_ids": [
+    "2019_main_56-2-1_Q01",
+    "2019_comptt_56-1-1_Q02",
+    "2019_main_56-2-2_Q05",
+    "2019_main_56-2-3_Q04",
+    "2019_main_56-4-1_Q01"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "H02.COLLIGATIVE|short",
+   "topic_id": "H02.COLLIGATIVE",
+   "chapter_id": "H02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4714,
+   "candidate_text": "Š`m hmoJr ? At 300 K, 30 g of glucose present in a litre of its solution has an osmotic pressure of 4·98 bar. If the osmotic pressure of a glucose solution is 1·52 bar at the same temperature, what would be its concentration ?",
+   "candidate_source": "2019_main_56-4-1_Q14",
+   "evidence_ids": [
+    "2019_main_56-4-1_Q14",
+    "2019_main_56-4-3_Q13",
+    "2019_main_56-4-2_Q14",
+    "2018_main_56-2_Q12",
+    "2018_main_56-3_Q14"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "H16.EVERYDAY|short",
+   "topic_id": "H16.EVERYDAY",
+   "chapter_id": "H16",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4702,
+   "candidate_text": "(ii) ? (iii) ? : - (ii) ( ) (iii) What type of drug is used in sleeping pills ? (ii) What type of detergents are used in toothpastes ? (iii) Why the use of alitame as artificial sweetener is not recommended ? OR Define the following terms with a suitable example in each : Broad-spectrum antibiotics (ii) Disinfectants (iii) Cationic detergents 56/1/1",
+   "candidate_source": "2019_main_56-1-1_Q20",
+   "evidence_ids": [
+    "2019_main_56-1-1_Q20",
+    "2019_main_56-1-3_Q19",
+    "2019_main_56-2-1_Q20",
+    "2019_main_56-2-3_Q21",
+    "2019_main_56-2-2_Q21"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "H10.HALOALKANES|short",
+   "topic_id": "H10.HALOALKANES",
+   "chapter_id": "H10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4699,
+   "candidate_text": "1 3=3 (a) (b) (c) AWdm (a) (b) (c) 1 3=3 56/4/2 Give reasons for the following : (a) The presence of –NO2 group at ortho or para position increases the reactivity of haloarenes towards nucleophilic substitution reactions. (b) p-dicholorobenzene has higher melting point than that of ortho or meta isomer. (c) Thionyl chloride method is preferred for preparing alkyl chloride from alcohols. OR (a) Write equation for preparation of 1-iodobutane from 1-chlorobutane. (b) Out of 2-bromopentane, 2-bromo-2-methylbutane and 1-bromopentane, which compound is most reactive towards elimination reaction and why ? (c) Give IUPAC name of",
+   "candidate_source": "2019_main_56-4-2_Q19",
+   "evidence_ids": [
+    "2019_main_56-4-1_Q20",
+    "2019_main_56-4-3_Q24",
+    "2019_main_56-4-2_Q19",
+    "2019_main_56-3-2_Q22",
+    "2019_main_56-2-3_Q22"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "H03.CELLS_NERNST|short",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4696,
+   "candidate_text": ") Ni / Ni ( ) Al / Al ( Calculate the emf of the following cell at 25 C : Given : ) Ni / Ni ( ) Al / Al (",
+   "candidate_source": "2019_main_56-5-3_Q16",
+   "evidence_ids": [
+    "2019_comptt_56-1-2_Q14",
+    "2019_comptt_56-1-3_Q16",
+    "2019_comptt_56-1-1_Q13",
+    "2019_main_56-5-3_Q16",
+    "2019_main_56-5-2_Q13"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "H07.GROUP17_18|long",
+   "topic_id": "H07.GROUP17_18",
+   "chapter_id": "H07",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4674,
+   "candidate_text": "1 5=5 (a) (b) (c) (d) AWdm (a) SF4 (ii) ICl3 (b) OmVr h¡ ? (ii) 2+3=5 Give reasons for the following : (a) NO2 dimerises readily. (b) Chlorine acts as a bleaching agent. (c) In spite of small size, electron gain enthalpy of oxygen is less negative as compared to sulphur. (d) Unlike chlorine, fluorine forms only one oxoacid, HOF. Noble gases have very low boiling points. OR 56/5/3 (a) Draw structure and name the shape of the following : SF4 (ii) ICl3 (b) What happens when (Support your answer with equation) Chlorine gas is passed through hot and concentrated sodium hydroxide solution ? (ii) Xenon hexafluoride is subjected to complete hydrolysis ? (iii) Concentrated sulphuric acid is poured over cane sugar ?",
+   "candidate_source": "2019_main_56-5-3_Q25",
+   "evidence_ids": [
+    "2019_main_56-5-3_Q25",
+    "2019_main_56-5-1_Q26",
+    "2019_main_56-5-2_Q27",
+    "2019_main_56-4-2_Q27",
+    "2019_main_56-4-3_Q25"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "H12.CARBOXYLIC_ACIDS|objective",
+   "topic_id": "H12.CARBOXYLIC_ACIDS",
+   "chapter_id": "H12",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.4665,
+   "candidate_text": "Oxidation of CH3 – CHO is easier than CH3 – COCH3. Why ?",
+   "candidate_source": "2019_main_56-5-2_Q03",
+   "evidence_ids": [
+    "2018_main_56-2_Q03",
+    "2018_main_56-3_Q05",
+    "2019_main_56-5-2_Q03",
+    "2019_main_56-5-3_Q03"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "H10.HALOARENES|long",
+   "topic_id": "H10.HALOARENES",
+   "chapter_id": "H10",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4649,
+   "candidate_text": "Out of Chlorobenzene and p-nitrochlorobenzene, which one is more reactive towards nucleophilic substitution reaction and why ?",
+   "candidate_source": "2019_main_56-2-2_Q04",
+   "evidence_ids": [
+    "2018_main_56-1_Q04",
+    "2018_main_56-2_Q02",
+    "2018_main_56-3_Q03",
+    "2019_main_56-2-2_Q04"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "H03.CELLS_NERNST|long",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4649,
+   "candidate_text": ") Ni / Ni ( ) Al / Al ( 56/5/1 Calculate the emf of the following cell at 25 C : Given : ) Ni / Ni ( ) Al / Al (",
+   "candidate_source": "2019_main_56-5-1_Q14",
+   "evidence_ids": [
+    "2019_comptt_56-1-2_Q14",
+    "2019_comptt_56-1-3_Q16",
+    "2019_comptt_56-1-1_Q13",
+    "2019_main_56-5-3_Q16",
+    "2019_main_56-5-2_Q13"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "H02.CONCENTRATION_RAOULT|long",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "long",
+   "instance": 2,
+   "prob": 0.4645,
+   "candidate_text": null,
+   "candidate_source": null,
+   "evidence_ids": [
+    "2019_comptt_56-1-3_Q27",
+    "2019_comptt_56-1-2_Q26",
+    "2019_comptt_56-1-1_Q25"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "H11.ALCOHOLS|short",
+   "topic_id": "H11.ALCOHOLS",
+   "chapter_id": "H11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4625,
+   "candidate_text": "(a) (b) CH3CH2OH 56/4/2 (a) Show how you will synthesise the following alcohol prepared by the reaction of a suitable Grignard reagent on methanal ? (b) Write the mechanism of the following reaction : CH3CH2OH",
+   "candidate_source": "2019_main_56-4-2_Q21",
+   "evidence_ids": [
+    "2019_main_56-4-2_Q21",
+    "2019_main_56-4-1_Q21",
+    "2019_main_56-1-1_Q22",
+    "2019_main_56-2-2_Q07"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "H16.EVERYDAY|long",
+   "topic_id": "H16.EVERYDAY",
+   "chapter_id": "H16",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4623,
+   "candidate_text": "(a) (b) (c) AWdm 56/2/2 (a) (b) (c) (a) Pick out the odd one from the following on the basis of their medicinal properties : Equanil, Seconal, Bithional, Luminal (b) What type of detergents are used in dishwashing liquids ? (c) Why is the use of aspartame limited to cold foods ? OR Define the following terms with a suitable example of each : (a) Antibiotics (b) Antiseptics (c) Anionic detergents",
+   "candidate_source": "2019_main_56-2-2_Q21",
+   "evidence_ids": [
+    "2019_main_56-1-1_Q20",
+    "2019_main_56-1-3_Q19",
+    "2019_main_56-2-2_Q21",
+    "2019_main_56-2-1_Q20",
+    "2019_main_56-2-3_Q21"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "H05.SURFACE|long",
+   "topic_id": "H05.SURFACE",
+   "chapter_id": "H05",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4588,
+   "candidate_text": "(a) (b) (c) Oob AWdm 56/3/1 (a) (b) (c) Define the following with a suitable example, of each : (a) Coagulation (b) Multimolecular colloid (c) Gel OR (a) Out of starch and ferric hydroxide sol, which one can easily be coagulated and why ? (b) What is observed when an emulsion is centrifuged ? (c) What is the role of promoters and poisons in catalysis ?",
+   "candidate_source": "2019_main_56-3-1_Q14",
+   "evidence_ids": [
+    "2019_main_56-3-1_Q14",
+    "2019_main_56-3-3_Q14",
+    "2019_main_56-2-3_Q14",
+    "2019_main_56-3-2_Q13",
+    "2019_comptt_56-1-2_Q16"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "H14.CARBOHYDRATES|long",
+   "topic_id": "H14.CARBOHYDRATES",
+   "chapter_id": "H14",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4578,
+   "candidate_text": "(a) HI (ii) gmÝÐ HNO3 (b) (a) What happens when D-glucose is treated with the following reagents : HI (ii) conc. HNO3 (b) What is the basic structural difference between starch and cellulose ? 56/1/1",
+   "candidate_source": "2019_comptt_56-1-1_Q22",
+   "evidence_ids": [
+    "2019_comptt_56-1-1_Q22",
+    "2019_comptt_56-1-2_Q24",
+    "2019_main_56-5-1_Q11",
+    "2019_comptt_56-1-3_Q21",
+    "2019_main_56-1-3_Q05"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "H04.RATE_LAW_ORDER|long",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4575,
+   "candidate_text": "(a) (b) AWdm (a) (b) (a) Define order of reaction. How does order of a reaction differ from molecularity for a complex reaction ? (b) A first order reaction is 50% complete in 25 minutes. Calculate the time for 80% completion of the reaction. OR (a) The decomposition of a hydrocarbon has value of rate constant as 2·5 104 s–1 at 27 C. At what temperature would rate constant be (b) Write a condition under which a bimolecular reaction is kinetically first order. Give an example of such a reaction. 56/3/2",
+   "candidate_source": "2019_main_56-3-2_Q26",
+   "evidence_ids": [
+    "2019_main_56-3-2_Q26",
+    "2019_main_56-4-3_Q27",
+    "2019_main_56-4-2_Q26",
+    "2019_main_56-4-1_Q25",
+    "2019_main_56-3-3_Q27"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "H14.CARBOHYDRATES|long",
+   "topic_id": "H14.CARBOHYDRATES",
+   "chapter_id": "H14",
+   "band": "long",
+   "instance": 2,
+   "prob": 0.4551,
+   "candidate_text": "1 2=2 (a) HI (b) HNO3 AWdm 56/5/1 What happens when D-glucose is treated with the following ? Give equations to support your answer. (a) HI (b) HNO3 OR Give any two points of difference between globular and fibrous proteins.",
+   "candidate_source": "2019_main_56-5-1_Q11",
+   "evidence_ids": [
+    "2019_comptt_56-1-1_Q22",
+    "2019_comptt_56-1-2_Q24",
+    "2019_main_56-5-1_Q11",
+    "2019_comptt_56-1-3_Q21",
+    "2019_main_56-1-3_Q05"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "H08.F_BLOCK|short",
+   "topic_id": "H08.F_BLOCK",
+   "chapter_id": "H08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4536,
+   "candidate_text": "1 3=3 (a) (b) (c) AWdm 1 3=3 (a) (b) (c) Give reasons for the following : (a) The only oxidation state shown by Scandium is +3. (b) (c) MnO is basic while Mn2O7 is acidic. OR 56/5/1 Answer the following : (a) What is the general electronic configuration of lanthanoids ? (b) What are the common oxidation states of Cerium (At. no. 58) ? (c) Why do actinoids show a wide range of oxidation states ?",
+   "candidate_source": "2019_main_56-5-1_Q18",
+   "evidence_ids": [
+    "2019_main_56-5-1_Q18",
+    "2019_main_56-5-3_Q17",
+    "2019_main_56-5-2_Q17",
+    "2019_main_56-1-3_Q18",
+    "2019_main_56-1-1_Q18"
+   ]
+  },
+  {
+   "rank": 34,
+   "family_id": "H04.ARRHENIUS|long",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "long",
+   "instance": 2,
+   "prob": 0.4516,
+   "candidate_text": null,
+   "candidate_source": null,
+   "evidence_ids": [
+    "2018_main_56-3_Q09",
+    "2018_main_56-1_Q10",
+    "2018_main_56-2_Q06",
+    "2018_main_56-3_Q12",
+    "2018_main_56-2_Q20"
+   ]
+  },
+  {
+   "rank": 35,
+   "family_id": "H02.CONCENTRATION_RAOULT|objective",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4511,
+   "candidate_text": "A solution 0·1 M of Na2SO4 is dissolved to the extent of 95%. What would 56/3/1",
+   "candidate_source": "2019_main_56-3-1_Q16",
+   "evidence_ids": [
+    "2019_comptt_56-1-2_Q26",
+    "2019_comptt_56-1-3_Q27",
+    "2019_comptt_56-1-1_Q25",
+    "2019_main_56-4-2_Q08",
+    "2019_main_56-4-1_Q06"
+   ]
+  },
+  {
+   "rank": 36,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|objective",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4492,
+   "candidate_text": "Write the IUPAC name of the following compound :",
+   "candidate_source": "2019_main_56-3-1_Q01",
+   "evidence_ids": [
+    "2019_main_56-3-1_Q01",
+    "2019_main_56-3-3_Q01",
+    "2019_main_56-3-2_Q03",
+    "2019_main_56-5-2_Q04",
+    "2019_main_56-1-2_Q05"
+   ]
+  },
+  {
+   "rank": 37,
+   "family_id": "H09.COORD_BONDING|short",
+   "topic_id": "H09.COORD_BONDING",
+   "chapter_id": "H09",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.4485,
+   "candidate_text": "(ii) (Fe = 26) Write the hybridization and magnetic character of following complexes : (ii) (Atomic no. of Fe = 26)",
+   "candidate_source": "2019_main_56-1-3_Q11",
+   "evidence_ids": [
+    "2019_main_56-4-1_Q19",
+    "2019_main_56-4-2_Q20",
+    "2019_main_56-4-3_Q17",
+    "2019_main_56-1-3_Q11",
+    "2019_main_56-5-1_Q19"
+   ]
+  }
+ ],
+ "record_sha256": "1977b3aecfeb112877f37feeda618487e9b8461e62073a715bb4e3cd326ffb34"
+}

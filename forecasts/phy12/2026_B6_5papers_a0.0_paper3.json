@@ -1,0 +1,514 @@
+{
+ "target_exam": "CBSE phy12 2026 (main)",
+ "method": "B6_5papers_a0.0_paper3",
+ "forecast_timestamp": "2026-11-30T12:03:11",
+ "information_cutoff": "papers with exam year < 2026 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "013de154cc579be5",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "a": 0.0,
+  "paper": 3,
+  "K": 33
+ },
+ "n_history_questions": 3569,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "P01.COULOMB_FIELD|objective",
+   "topic_id": "P01.COULOMB_FIELD",
+   "chapter_id": "P01",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.8313,
+   "value": 0.3155,
+   "candidate_text": "",
+   "candidate_source": "2025_main_55-1-1_Q15",
+   "evidence_ids": [
+    "2025_main_55-1-1_Q15"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "P12.ATOM_MODELS|objective",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7508,
+   "value": 0.3037,
+   "candidate_text": "An electron makes a transition from orbit n = 2 to orbit n = 1, in Bohr’s model of hydrogen atom. Consider change in magnitudes of its kinetic energy (K) and potential energy (U). (A) K increases and U decreases (B) K decreases and U increases (C) Both K and U decrease (D) Both K and U increase",
+   "candidate_source": "2024_comptt_55-S-1_Q10",
+   "evidence_ids": [
+    "2024_comptt_55-S-1_Q10"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "P10.DIFFRACTION_POLARISATION|objective",
+   "topic_id": "P10.DIFFRACTION_POLARISATION",
+   "chapter_id": "P10",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.2116,
+   "value": 0.2116,
+   "candidate_text": "Unpolarised light of intensity Io is incident on two crossed polaroids. The intensity of light transmitted by the combination will be _______.",
+   "candidate_source": "2020_main_55-4-1_Q14",
+   "evidence_ids": [
+    "2020_main_55-4-1_Q14"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "P11.PHOTOELECTRIC|short",
+   "topic_id": "P11.PHOTOELECTRIC",
+   "chapter_id": "P11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6792,
+   "value": 0.1734,
+   "candidate_text": "The threshold wavelength of a metal is 450 nm. Calculate (i) the work function of the metal in eV and (ii) the maximum energy of the ejected photoelectrons in eV by incident radiation of 250 nm. 2",
+   "candidate_source": "2025_main_55-2-3_Q20",
+   "evidence_ids": [
+    "2025_main_55-2-3_Q20"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "P10.HUYGENS_INTERFERENCE|objective",
+   "topic_id": "P10.HUYGENS_INTERFERENCE",
+   "chapter_id": "P10",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5425,
+   "value": 0.1227,
+   "candidate_text": "Assertion (A) : In a Young’s double-slit experiment, interference pattern is not observed when two coherent sources are infinitely close to each other. Reason (R) : The fringe width is proportional to the separation between the two sources.",
+   "candidate_source": "2024_main_55-5-1_Q15",
+   "evidence_ids": [
+    "2024_main_55-5-1_Q15"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8698,
+   "value": 0.0889,
+   "candidate_text": "(a) Draw the circuit diagrams for obtaining the V I characteristics of a p-n junction diode. Explain briefly the salient features of the V I characteristics in (i) forward biasing, and (ii) reverse biasing. OR (b) On the basis of energy band diagrams, distinguish between (i) an insulator, (ii) a semiconductor, and (iii) a conductor. 13-55/3/3 IÊS> K",
+   "candidate_source": "2024_main_55-3-3_Q28",
+   "evidence_ids": [
+    "2024_main_55-3-3_Q28"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "P06.FARADAY_LENZ|short",
+   "topic_id": "P06.FARADAY_LENZ",
+   "chapter_id": "P06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2383,
+   "value": 0.0533,
+   "candidate_text": "(a) (i) State Lenz’s Law. In a closed circuit, the induced current opposes the change in magnetic flux that produced it as per the law of conservation of energy. Justify. (ii) A metal rod of length 2 m is rotated with a frequency 60 rev/s about an axis passing through its centre and perpendicular to its length. A uniform magnetic field of 2T perpendicular to its plane of rotation is switched-on in the region. Calculate the e.m.f. induced between the centre and the end of the rod. OR",
+   "candidate_source": "2024_main_55-5-3_Q22",
+   "evidence_ids": [
+    "2024_main_55-5-3_Q22"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|objective",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7831,
+   "value": 0.0523,
+   "candidate_text": "When a p-n junction diode is forward biased (A) the barrier height and the depletion layer width both increase. (B) the barrier height increases and the depletion layer width decreases. (C) the barrier height and the depletion layer width both decrease. (D) the barrier height decreases and the depletion layer width increases.",
+   "candidate_source": "2025_main_55-1-2_Q11",
+   "evidence_ids": [
+    "2025_main_55-1-2_Q11"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "P02.POTENTIAL|short",
+   "topic_id": "P02.POTENTIAL",
+   "chapter_id": "P02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2172,
+   "value": 0.0492,
+   "candidate_text": "Two point charges of 10 mC and 20 mC are located at points (– 4 cm, 0, 0) and (5 cm, 0, 0) respectively, in a region with electric field E = A , where A = 2 ´ 106 NC–1 m2 and r®is the position vector of the point under consideration. Calculate the electrostatic potential energy of the system.",
+   "candidate_source": "2024_comptt_55-S-2_Q25",
+   "evidence_ids": [
+    "2024_comptt_55-S-2_Q25"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "P01.GAUSS|short",
+   "topic_id": "P01.GAUSS",
+   "chapter_id": "P01",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2589,
+   "value": 0.0476,
+   "candidate_text": "(a) Two small solid metal balls A and B of radii R and 2R having charge densities 2 and 3 respectively are kept far apart. Find the charge densities on A and B after they are connected by a conducting wire. OR (b) apart, parallel to each other, as shown in the figure. They are uniformly charged having charge densities and respectively. electric field is zero and identify the region in which it lies.",
+   "candidate_source": "2025_main_55-5-3_Q26",
+   "evidence_ids": [
+    "2025_main_55-5-3_Q26"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "P09.REFLECTION_REFRACTION|short",
+   "topic_id": "P09.REFLECTION_REFRACTION",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7346,
+   "value": 0.0422,
+   "candidate_text": "(a) A plano-convex lens of refractive index 1 is placed coaxially in contact with a biconcave lens of refractive index 2 as shown in the figure. All curved faces are of radius of curvature R each. Obtain the expression for the focal length of the combined lens. OR (b) A convex lens is kept coaxially on the left side of a concave mirror at a distance of 5f from it where f is focal length of each of them. An object is kept at a distance of 2f on the left side of the convex lens. Draw the ray diagram showing the formation of the image by the combination. Find the distance of the final image from the mirror.",
+   "candidate_source": "2025_comptt_55-S-2_Q19",
+   "evidence_ids": [
+    "2025_comptt_55-S-2_Q19"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "P10.HUYGENS_INTERFERENCE|short",
+   "topic_id": "P10.HUYGENS_INTERFERENCE",
+   "chapter_id": "P10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6257,
+   "value": 0.0299,
+   "candidate_text": "1·0 mm and the screen is 1·0 m away from the slits. A beam of light consisting of two wavelengths 500 nm and 600 nm is used to obtain interference fringes. Calculate : (a) the distance between the first maxima for the two wavelengths. (b) the least distance from the central maximum, where the bright fringes due to both the wavelengths coincide. 55/5/1",
+   "candidate_source": "2025_main_55-5-1_Q24",
+   "evidence_ids": [
+    "2025_main_55-5-1_Q24"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "P05.MAGNETISM|long",
+   "topic_id": "P05.MAGNETISM",
+   "chapter_id": "P05",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.0289,
+   "value": 0.0289,
+   "candidate_text": "(a) Show that a current carrying solenoid behaves like a small bar magnet. Obtain the expression for the magnetic field at an external point lying on its axis. (b) A steady current of 2A flows through a circular coil having 5 turns of radius 7 cm. The coil lies in X-Y plane with its centre at the origin. Find the magnitude and direction of the magnetic dipole moment of the coil. OR (a) Derive the expression for the force acting between two long parallel current carrying conductors. Hence, define 1 A current. (b) A bar magnet of dipole moment 3 Am2 rests with its centre on a frictionless pivot. A force F is applied at right angles to the axis of the magnet, 10 cm from the pivot. It is observed that an external magnetic field of 0.25 T is required to hold the magnet in equilibrium at an angle of 30° with the field. Calculate the value of F. How will the equilibrium be effected if F is withdrawn ? .55/4/1.",
+   "candidate_source": "2020_main_55-4-1_Q35",
+   "evidence_ids": [
+    "2020_main_55-4-1_Q35"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "P09.PRISM|short",
+   "topic_id": "P09.PRISM",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3035,
+   "value": 0.0281,
+   "candidate_text": "A ray of monochromatic light passes through an equilateral glass prism in such a way that the angle of incidence is equal to the angle of emergence and each of these angles is 3/4 times the angle of the prism. Determine the angle of deviation and the refractive index of the glass prism.",
+   "candidate_source": "2024_sqp_Q19",
+   "evidence_ids": [
+    "2024_sqp_Q19"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "P07.TRANSFORMER|short",
+   "topic_id": "P07.TRANSFORMER",
+   "chapter_id": "P07",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.1273,
+   "value": 0.0279,
+   "candidate_text": "(a) Write the principle of working of an ac generator. Derive the expression for the induced emf generated in it. (b) Write the function of slip rings in an ac generator. OR In a step-up voltage transformer, explain giving reasons, the following facts : (a) The output current is less than the input current. (b) The iron core is laminated. (c) The input power is more than the output power.",
+   "candidate_source": "2020_comptt_55-C-1_Q30",
+   "evidence_ids": [
+    "2020_comptt_55-C-1_Q30"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "P03.OHM_DRIFT|short",
+   "topic_id": "P03.OHM_DRIFT",
+   "chapter_id": "P03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5568,
+   "value": 0.0257,
+   "candidate_text": "(a) conductor. (b) A conductor of length l and area of cross-section A is connected across an ideal battery of emf V. Derive the formula for the current density in terms of relaxation time .",
+   "candidate_source": "2025_main_55-6-2_Q22",
+   "evidence_ids": [
+    "2025_main_55-6-2_Q22"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "P03.CELLS_KIRCHHOFF|short",
+   "topic_id": "P03.CELLS_KIRCHHOFF",
+   "chapter_id": "P03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5704,
+   "value": 0.0251,
+   "candidate_text": "The figure shows a network of resistors connected across a battery. Find the current supplied by the battery of emf 5 V and internal resistance .",
+   "candidate_source": "2025_comptt_55-S-3_Q20",
+   "evidence_ids": [
+    "2025_comptt_55-S-3_Q20"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "P01.COULOMB_FIELD|short",
+   "topic_id": "P01.COULOMB_FIELD",
+   "chapter_id": "P01",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.36,
+   "value": 0.025,
+   "candidate_text": "Define electric field. Write its SI unit. A point charge q = 25 mC is located at the point (0, 0) in x-y plane. Find (i) the magnitude of electric field at point (3 cm , 4 cm), and (ii) the angle the field makes with the x-axis.",
+   "candidate_source": "2025_comptt_55-S-3_Q22",
+   "evidence_ids": [
+    "2025_comptt_55-S-3_Q22"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "P03.COMBINATION_POWER|short",
+   "topic_id": "P03.COMBINATION_POWER",
+   "chapter_id": "P03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.417,
+   "value": 0.0226,
+   "candidate_text": "Find the equivalent resistance between points A and B for the network shown in the figure.",
+   "candidate_source": "2025_main_55-6-1_Q17",
+   "evidence_ids": [
+    "2025_main_55-6-1_Q17"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "P09.INSTRUMENTS|short",
+   "topic_id": "P09.INSTRUMENTS",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4025,
+   "value": 0.0212,
+   "candidate_text": "(a) Draw a labelled ray diagram showing the formation of the image at infinity by an astronomical telescope. (ii) A telescope consists of an objective of focal length 150 cm and an eyepiece of focal length 6·0 cm. If the final image is formed at infinity, then calculate : the length of the tube in this adjustment, and (II) the magnification produced. OR (b) Draw a labelled ray diagram showing the formation of the image at least distance of distinct vision by a compound microscope. (ii) A small object is placed at a distance of 3·0 cm from a magnifier of focal length 4·0 cm. Find : the position of the image formed, and (II) the linear magnification produced. .55/4/2",
+   "candidate_source": "2022_main_55-4-2_Q09",
+   "evidence_ids": [
+    "2022_main_55-4-2_Q09"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "P07.AC_CIRCUITS|short",
+   "topic_id": "P07.AC_CIRCUITS",
+   "chapter_id": "P07",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.417,
+   "value": 0.0171,
+   "candidate_text": "(a) Draw the graphs showing the variation of the following with the frequency of ac source in a circuit : Resistance (ii) Capacitive reactance (iii) Inductive reactance (b) Can the voltage drop across the inductor or the capacitor in a series LCR circuit be greater than the applied voltage of the ac source ? Justify your answer. 11-55/1/3",
+   "candidate_source": "2024_main_55-1-3_Q25",
+   "evidence_ids": [
+    "2024_main_55-1-3_Q25"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "P10.DIFFRACTION_POLARISATION|short",
+   "topic_id": "P10.DIFFRACTION_POLARISATION",
+   "chapter_id": "P10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3877,
+   "value": 0.0164,
+   "candidate_text": "(a) In a diffraction experiment, the slit is illuminated by light of wavelength 600 nm. The first minimum of the pattern falls at $\\theta = 30^\\circ$. Calculate the width of the slit. 2 OR (b) In a Young’s double-slit experiment, two light waves, each of intensity $I_0$, interfere at a point, having a path difference $\\frac{\\lambda}{8}$ on the screen. Find the intensity at this point.",
+   "candidate_source": "2025_main_55-1-1_Q18",
+   "evidence_ids": [
+    "2025_main_55-1-1_Q18"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "P04.FORCE_TORQUE|short",
+   "topic_id": "P04.FORCE_TORQUE",
+   "chapter_id": "P04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4861,
+   "value": 0.0068,
+   "candidate_text": "(a) Briefly describe how the current sensitivity of a moving coil galvanometer can be increased. (b) A galvanometer shows full scale deflection for current $I_g$. A resistance $R_1$ is required to convert it into a voltmeter of range (0 – V) and a resistance $R_2$ to convert it into a voltmeter of range (0 – 2V). Find the resistance of the galvanometer.",
+   "candidate_source": "2023_main_55-5-1_Q29",
+   "evidence_ids": [
+    "2023_main_55-5-1_Q29"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "P05.MAGNETISM|short",
+   "topic_id": "P05.MAGNETISM",
+   "chapter_id": "P05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.1274,
+   "value": 0.0064,
+   "candidate_text": "Two identical bars, one of a paramagnetic material and another of a diamagnetic material are kept in a uniform magnetic field. Show diagrammatically the modifications in the pattern of magnetic field in each case. How are the two materials affected by increase in temperature ?",
+   "candidate_source": "2023_comptt_55-C-3_Q20",
+   "evidence_ids": [
+    "2023_comptt_55-C-3_Q20"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "P04.BIOT_AMPERE|short",
+   "topic_id": "P04.BIOT_AMPERE",
+   "chapter_id": "P04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5276,
+   "value": 0.006,
+   "candidate_text": "A circular coil of wire having 200 turns, each of radius 4·0 cm is placed in a horizontal plane. It carries a current of 0·40 A in clockwise direction. Find the magnitude and direction of the magnetic field at the centre of the coil.",
+   "candidate_source": "2025_main_55-5-2_Q19",
+   "evidence_ids": [
+    "2025_main_55-5-2_Q19"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "P08.EM_WAVES|short",
+   "topic_id": "P08.EM_WAVES",
+   "chapter_id": "P08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6831,
+   "value": 0.0024,
+   "candidate_text": "(a) Depict a plane electromagnetic wave propagating along the x-axis. Write the expressions for its oscillating electric and magnetic fields. (ii) Write three characteristics of electromagnetic waves. OR (b) Name the electromagnetic waves which are produced by the following : Radioactive decays of nucleus (ii) Welding arcs (iii) Hot bodies Write one use each of these waves. .55/2/1",
+   "candidate_source": "2022_main_55-2-1_Q04",
+   "evidence_ids": [
+    "2022_main_55-2-1_Q04"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "P04.FORCE_TORQUE|short",
+   "topic_id": "P04.FORCE_TORQUE",
+   "chapter_id": "P04",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.1432,
+   "value": 0.002,
+   "candidate_text": "(a) Write an expression of magnetic moment associated with a current (I) carrying circular coil of radius r having N turns. (b) Consider the above mentioned coil placed in YZ plane with its centre at the origin. Derive expression for the value of magnetic field due to it at point (x, 0, 0). OR (a) Define current sensitivity of a galvanometer. Write its expression. (b) A galvanometer has resistance G and shows full scale deflection for current Ig. How can it be converted into an ammeter to measure current up to I0 (I0 > Ig) ? (ii) What is the effective resistance of this ammeter ?",
+   "candidate_source": "2020_main_55-1-3_Q33",
+   "evidence_ids": [
+    "2020_main_55-1-3_Q33"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "P12.ATOM_MODELS|short",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6534,
+   "value": 0.0011,
+   "candidate_text": "(a) An electron in a hydrogen atom jumps from second excited state to the first excited state. Name the spectral series in the spectrum of hydrogen atom to which the emitted radiation belongs. (ii) of Hydrogen spectrum. OR (b) An -particle having kinetic energy K approaches a nucleus of atomic number Z. It gets close to the nucleus and then approaches a distance (d) and reverses its direction. Obtain an expression for the distance of closest approach (d) in terms of kinetic energy of the -particle. (ii) A proton and an alpha particle approach a target nucleus in head-on position, with equal velocities. Find the ratio of their distances of closest approach to the target nucleus. 55/C/1 IÊS> K",
+   "candidate_source": "2023_comptt_55-C-1_Q30",
+   "evidence_ids": [
+    "2023_comptt_55-C-1_Q30"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "P13.NUCLEI|short",
+   "topic_id": "P13.NUCLEI",
+   "chapter_id": "P13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.803,
+   "value": 0.001,
+   "candidate_text": "(a) (i) Distinguish between nuclear fission and fusion giving an example of each. (ii) Explain the release of energy in nuclear fission and fusion on the basis of binding energy per nucleon curve. 3 OR (b) (i) How is the size of a nucleus found experimentally ? Write the relation between the radius and mass number of a nucleus. (ii) Prove that the density of a nucleus is independent of its mass number.",
+   "candidate_source": "2023_main_55-2-3_Q27",
+   "evidence_ids": [
+    "2023_main_55-2-3_Q27"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "P08.EM_WAVES|short",
+   "topic_id": "P08.EM_WAVES",
+   "chapter_id": "P08",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.1118,
+   "value": 0.0007,
+   "candidate_text": "(a) Depict a plane electromagnetic wave propagating along the x-axis. Write the expressions for its oscillating electric and magnetic fields. (ii) Write three characteristics of electromagnetic waves. OR (b) Name the electromagnetic waves which are produced by the following : Radioactive decays of nucleus (ii) Welding arcs (iii) Hot bodies Write one use each of these waves.",
+   "candidate_source": "2022_main_55-2-2_Q07",
+   "evidence_ids": [
+    "2022_main_55-2-2_Q07"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "P12.ATOM_MODELS|short",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.2008,
+   "value": 0.0003,
+   "candidate_text": "(a) An electron in a hydrogen atom jumps from second excited state to the first excited state. Name the spectral series in the spectrum of hydrogen atom to which the emitted radiation belongs. (ii) tic of Hydrogen spectrum. OR (b) An -particle having kinetic energy K approaches a nucleus of atomic number Z. It gets close to the nucleus and then approaches a distance (d) and reverses its direction. Obtain an expression for the distance of closest approach (d) in terms of kinetic energy of the -particle. (ii) A proton and an alpha particle approach a target nucleus in head-on position, with equal velocities. Find the ratio of their distances of closest approach to the target nucleus. 55/C/3",
+   "candidate_source": "2023_comptt_55-C-3_Q27",
+   "evidence_ids": [
+    "2023_comptt_55-C-3_Q27"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "P13.NUCLEI|short",
+   "topic_id": "P13.NUCLEI",
+   "chapter_id": "P13",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.2097,
+   "value": 0.0003,
+   "candidate_text": "(a) (i) Distinguish between nuclear fission and fusion giving an example of each. (ii) Explain the release of energy in nuclear fission and fusion on the basis of binding energy per nucleon curve. 3 OR (b) (i) How is the size of a nucleus found experimentally ? Write the relation between the radius and mass number of a nucleus. (ii) Prove that the density of a nucleus is independent of its mass number.",
+   "candidate_source": "2023_main_55-2-2_Q28",
+   "evidence_ids": [
+    "2023_main_55-2-2_Q28"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "P12.ATOM_MODELS|short",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "short",
+   "instance": 3,
+   "prob": 0.0403,
+   "value": 0.0001,
+   "candidate_text": "ory of the hydrogen atom. Using them prove that, for an electron revolving in the nth orbit, (a) the radius of the orbit is proportional to n2, and (b) the total energy of the atom is proportional to .",
+   "candidate_source": "2025_main_55-7-1_Q27",
+   "evidence_ids": [
+    "2025_main_55-7-1_Q27"
+   ]
+  }
+ ],
+ "record_sha256": "77293df37dd3fe600b1875381118c2a4362ae12cf46e8cdc5adc351e0bfe9922"
+}

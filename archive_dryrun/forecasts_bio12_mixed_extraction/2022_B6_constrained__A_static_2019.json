@@ -1,0 +1,340 @@
+{
+ "target_exam": "CBSE bio12 2022 (main)",
+ "method": "B6_constrained__A_static_2019",
+ "forecast_timestamp": "2026-11-30T01:37:15",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "997871992a50e549",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 13,
+  "frozen_before": 2020,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": true,
+  "scoped": true
+ },
+ "n_history_questions": 459,
+ "family_probabilities": {
+  "B08.DISEASES_IMMUNITY|short": [
+   0.9057,
+   0.3216,
+   0.1184
+  ],
+  "B08.DISEASES_IMMUNITY|case": [
+   0.7529,
+   0.2635,
+   0.0753
+  ],
+  "B10.MICROBES|short": [
+   0.6943,
+   0.2447,
+   0.0567
+  ],
+  "B10.MICROBES|case": [
+   0.5647,
+   0.1976,
+   0.0565
+  ],
+  "B11.BIOTECH_TOOLS|short": [
+   0.9598,
+   0.4639,
+   0.1226
+  ],
+  "B11.BIOTECH_TOOLS|case": [
+   0.8,
+   0.28,
+   0.08
+  ],
+  "B12.BIOTECH_APPLICATIONS|short": [
+   0.7184,
+   0.215,
+   0.0614
+  ],
+  "B12.BIOTECH_APPLICATIONS|case": [
+   0.6118,
+   0.2141,
+   0.0612
+  ],
+  "B13.POPULATIONS|short": [
+   0.8235,
+   0.3357,
+   0.0661
+  ],
+  "B13.POPULATIONS|case": [
+   0.6588,
+   0.2306,
+   0.0659
+  ],
+  "B14.ECOSYSTEM|short": [
+   0.9064,
+   0.3225,
+   0.0756
+  ],
+  "B14.ECOSYSTEM|case": [
+   0.7529,
+   0.2635,
+   0.0753
+  ],
+  "B15.BIODIVERSITY|short": [
+   0.4118,
+   0.1505,
+   0.0446
+  ],
+  "B15.BIODIVERSITY|case": [
+   0.3294,
+   0.1153,
+   0.0329
+  ],
+  "B16.ENVIRONMENTAL_ISSUES|short": [
+   0.4507,
+   0.1294,
+   0.037
+  ],
+  "B16.ENVIRONMENTAL_ISSUES|case": [
+   0.5176,
+   0.1812,
+   0.0518
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "B11.BIOTECH_TOOLS|short",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.9598,
+   "candidate_text": "(a) (b) OmVm h¡ ? AWdm (a) Name the most commonly used bioreactor. Why are these bioreactors used ? (b) How is the operation in a bioreactor carried out so as to achieve the desired end product ? OR Explain the process of amplification of genes of interest using PCR technique. 57/1/3",
+   "candidate_source": "2019_comptt_57-1-3_Q21",
+   "evidence_ids": [
+    "2019_comptt_57-1-3_Q21",
+    "2019_comptt_57-1-1_Q24",
+    "2019_comptt_57-1-2_Q22",
+    "2019_main_57-1_Q21",
+    "2019_main_57-4-2_Q21"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "B14.ECOSYSTEM|short",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.9064,
+   "candidate_text": "(a) (b) AWdm (a) (b) (a) What is the primary productivity of an ecosystem and how is it expressed ? (b) Explain what does the equation given below show : OR (a) Name the type of detritus that decomposes faster. List any two factors that enhance the rate of decomposition. (b) Write the different steps taken in humification and mineralisation during the process of decomposition.",
+   "candidate_source": "2019_main_57-3-3_Q23",
+   "evidence_ids": [
+    "2019_main_57-3-3_Q23",
+    "2019_main_57-3-1_Q14",
+    "2019_main_57-3-2_Q23",
+    "2019_main_57-2-2_Q24",
+    "2019_comptt_57-1-2_Q19"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "B08.DISEASES_IMMUNITY|short",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.9057,
+   "candidate_text": "(a) (b) (c) AWdm (a) bjU (ii) (iii) amBZmodm¶ag (iv) (b) Give reasons for the following : (a) Antibody mediated immunity is called humoral immunity. (b) How is a child protected from a disease for which he/she is vaccinated ? (c) Name the type of cells the AIDS virus enters after getting into the human body. OR 57/5/1 (a) Identify the nos. (i) to (iv) in the following table : Name of Disease Causative Organism Symptoms Pneumonia Streptococcus Typhoid (ii) High fever, weakness, headache, stomach pain (iii) Rhinoviruses Nasal congestion and discharge, sore throat, cough, headache Ascariasis Ascaris (iv) (b) Which ones of the above mentioned diseases are transmitted through mechanical carriers ?",
+   "candidate_source": "2019_main_57-5-1_Q14",
+   "evidence_ids": [
+    "2019_main_57-5-1_Q14",
+    "2019_main_57-5-3_Q17",
+    "2019_main_57-5-2_Q18",
+    "2019_comptt_57-1-1_Q08",
+    "2019_comptt_57-1-2_Q07"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "B13.POPULATIONS|short",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8235,
+   "candidate_text": "(a) (b) AWdm (a) How will you measure population density of fish in a lake ? (b) In a pond there are 100 frogs. 20 more were born in a year. Calculate the birth rate of this population. OR Draw a ‘‘stable’’ human age pyramid. Comment on the population growth rate that is depicted by it.",
+   "candidate_source": "2019_main_57-5-2_Q07",
+   "evidence_ids": [
+    "2019_main_57-5-2_Q07",
+    "2019_main_57-5-1_Q09",
+    "2019_main_57-5-3_Q10",
+    "2019_comptt_57-1-1_Q22",
+    "2019_comptt_57-1-2_Q21"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "B11.BIOTECH_TOOLS|case",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.8,
+   "candidate_text": "(a) (b) OmVm h¡ ? AWdm 57/1/2 (a) Name the most commonly used bioreactor. Why are these bioreactors used ? (b) How is the operation in a bioreactor carried out so as to achieve the desired end product ? OR Explain the process of amplification of genes of interest using PCR technique.",
+   "candidate_source": "2019_comptt_57-1-2_Q22",
+   "evidence_ids": [
+    "2019_comptt_57-1-3_Q21",
+    "2019_comptt_57-1-1_Q24",
+    "2019_comptt_57-1-2_Q22",
+    "2019_main_57-1_Q21",
+    "2019_main_57-4-2_Q21"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "B08.DISEASES_IMMUNITY|case",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.7529,
+   "candidate_text": "AWdm Write the functions of bone marrow as the primary lymphoid organ and lymph nodes as the secondary lymphoid organs. OR What is a vaccine ? State the type of immunity that it induces. 57/1/3",
+   "candidate_source": "2019_comptt_57-1-3_Q06",
+   "evidence_ids": [
+    "2019_comptt_57-1-3_Q06",
+    "2019_comptt_57-1-2_Q07",
+    "2019_comptt_57-1-1_Q08",
+    "2019_main_57-2-2_Q27",
+    "2019_main_57-2-3_Q27"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "B14.ECOSYSTEM|case",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.7529,
+   "candidate_text": "(a) (b) (c) 1+2+2=5 AWdm (a) (b) 1+4=5 (a) State what is an ecological succession. (b) Write one similarity and one difference between hydrarch and xerarch sucessions. (c) Explain the mechanism of co-evolution as seen in orchid Ophrys and bee. OR (a) List any two ways the biodiversity loss affects any region. (b) Explain any two causes of biodiversity loss, with the help of suitable examples.",
+   "candidate_source": "2019_main_57-5-1_Q27",
+   "evidence_ids": [
+    "2019_main_57-3-3_Q23",
+    "2019_main_57-3-1_Q14",
+    "2019_main_57-3-2_Q23",
+    "2019_main_57-5-1_Q27",
+    "2019_main_57-5-2_Q27"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "B12.BIOTECH_APPLICATIONS|short",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7184,
+   "candidate_text": "AWdm Why has the Indian Government set up the organisation named GEAC ? Give any two reasons. OR Give a schematic representation of the transformation of a pro-insulin into insulin. 57/3/3",
+   "candidate_source": "2019_main_57-3-3_Q10",
+   "evidence_ids": [
+    "2019_main_57-3-3_Q10",
+    "2019_main_57-3-2_Q10",
+    "2019_main_57-3-1_Q09",
+    "2019_main_57-2-2_Q11",
+    "2019_main_57-1_Q11"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "B10.MICROBES|short",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6943,
+   "candidate_text": "AWdm Write any two biochemical/molecular diagnostic procedures for early detection of viral infection. Explain the principle of any one of them. OR Describe the steps that are followed during secondary treatment of sewage. 57/3/3",
+   "candidate_source": "2019_main_57-3-3_Q22",
+   "evidence_ids": [
+    "2019_main_57-3-3_Q22",
+    "2019_main_57-3-2_Q24",
+    "2019_main_57-3-1_Q16",
+    "2019_main_57-3_Q23",
+    "2019_main_57-1_Q18"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "B13.POPULATIONS|case",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.6588,
+   "candidate_text": "Explain with the help of an example each any three ways the ecologists use to measure population density of different organisms rather than by calculating their absolute number.",
+   "candidate_source": "2019_comptt_57-1-1_Q22",
+   "evidence_ids": [
+    "2019_main_57-5-2_Q07",
+    "2019_main_57-5-1_Q09",
+    "2019_main_57-5-3_Q10",
+    "2019_comptt_57-1-1_Q22",
+    "2019_comptt_57-1-2_Q21"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "B12.BIOTECH_APPLICATIONS|case",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.6118,
+   "candidate_text": "AWdm Biotechnological techniques can help to diagnose the pathogen much before the symptoms of the disease appear in the patient. Suggest any two such techniques. OR Mention the form in which inactive protein toxin is produced by Bacillus thuringiensis. How does it get activated in the pest body to kill it ? IÊS> B",
+   "candidate_source": "2019_main_57-5-2_Q05",
+   "evidence_ids": [
+    "2019_main_57-5-2_Q05",
+    "2019_main_57-5-1_Q01",
+    "2019_main_57-5-3_Q04",
+    "2019_main_57-3-3_Q10",
+    "2019_main_57-3-2_Q10"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "B10.MICROBES|case",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.5647,
+   "candidate_text": "Name the group of bacteria involved in setting milk into curd. Explain the process they carry in doing so. Write another beneficial role of such bacteria.",
+   "candidate_source": "2019_main_57-1_Q18",
+   "evidence_ids": [
+    "2019_main_57-3-3_Q22",
+    "2019_main_57-3-2_Q24",
+    "2019_main_57-3-1_Q16",
+    "2019_main_57-1_Q18",
+    "2019_main_57-3_Q23"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "B16.ENVIRONMENTAL_ISSUES|case",
+   "topic_id": "B16.ENVIRONMENTAL_ISSUES",
+   "chapter_id": "B16",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.5176,
+   "candidate_text": "AWdm Explain any three remedial measures to overcome the acute air pollution in our cities. OR Write any three ways by which noise pollution affects the human body adversely. List any three steps that should be followed in order to reduce noise pollution. 57/3/3 IÊS X",
+   "candidate_source": "2019_main_57-3-3_Q24",
+   "evidence_ids": [
+    "2019_main_57-3-3_Q24",
+    "2019_main_57-3-1_Q13",
+    "2019_main_57-3-3_Q02",
+    "2019_main_57-3-2_Q02",
+    "2019_main_57-4-2_Q25"
+   ]
+  }
+ ],
+ "record_sha256": "e5e0011aefce253c782852741cb3189f2c496d22adae302a1a3ee46e1d5e6466"
+}

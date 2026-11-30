@@ -1,0 +1,556 @@
+{
+ "target_exam": "CBSE sci10 2022 (main)",
+ "method": "B7_adaptive__A_no_comptt",
+ "forecast_timestamp": "2026-11-30T01:54:39",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "e8868fb57ee82cf1",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.4,
+  "m": 1.0,
+  "K": 15,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": false,
+  "constrained": true,
+  "scoped": true
+ },
+ "n_history_questions": 966,
+ "family_probabilities": {
+  "C04.BONDING_ALLOTROPES|short": [
+   0.2192,
+   0.0589,
+   0.0168
+  ],
+  "C04.BONDING_ALLOTROPES|case": [
+   0.5122,
+   0.1793,
+   0.0512
+  ],
+  "C04.NOMENCLATURE_SERIES|short": [
+   0.283,
+   0.0604,
+   0.0173
+  ],
+  "C04.NOMENCLATURE_SERIES|case": [
+   0.5252,
+   0.1838,
+   0.0525
+  ],
+  "C04.CHEM_PROPERTIES|short": [
+   0.1276,
+   0.0306,
+   0.0088
+  ],
+  "C04.CHEM_PROPERTIES|case": [
+   0.2662,
+   0.0932,
+   0.0266
+  ],
+  "C04.ETHANOL_ETHANOIC|short": [
+   0.1445,
+   0.0316,
+   0.009
+  ],
+  "C04.ETHANOL_ETHANOIC|case": [
+   0.2748,
+   0.0962,
+   0.0275
+  ],
+  "C04.SOAPS|short": [
+   0.0782,
+   0.0215,
+   0.0062
+  ],
+  "C04.SOAPS|case": [
+   0.1871,
+   0.0655,
+   0.0187
+  ],
+  "C05.EARLY_CLASSIFICATION|short": [
+   0.1478,
+   0.0318,
+   0.0091
+  ],
+  "C05.EARLY_CLASSIFICATION|case": [
+   0.2532,
+   0.0886,
+   0.0253
+  ],
+  "C05.MODERN_PERIODIC|short": [
+   0.377,
+   0.102,
+   0.0253
+  ],
+  "C05.MODERN_PERIODIC|case": [
+   0.705,
+   0.2468,
+   0.0705
+  ],
+  "C08.ASEXUAL|short": [
+   0.2098,
+   0.0538,
+   0.0142
+  ],
+  "C08.ASEXUAL|case": [
+   0.3252,
+   0.1138,
+   0.0325
+  ],
+  "C08.DNA_VARIATION|short": [
+   0.0193,
+   0.0044,
+   0.0013
+  ],
+  "C08.DNA_VARIATION|case": [
+   0.0288,
+   0.0101,
+   0.0029
+  ],
+  "C08.PLANT_SEXUAL|short": [
+   0.2321,
+   0.0618,
+   0.0138
+  ],
+  "C08.PLANT_SEXUAL|case": [
+   0.3165,
+   0.1108,
+   0.0317
+  ],
+  "C08.HUMAN_REPRODUCTION|short": [
+   0.1798,
+   0.0454,
+   0.013
+  ],
+  "C08.HUMAN_REPRODUCTION|case": [
+   0.2964,
+   0.1037,
+   0.0296
+  ],
+  "C08.REPRODUCTIVE_HEALTH|short": [
+   0.1133,
+   0.0397,
+   0.0113
+  ],
+  "C08.REPRODUCTIVE_HEALTH|case": [
+   0.259,
+   0.0906,
+   0.0259
+  ],
+  "C09.MENDEL_INHERITANCE|short": [
+   0.5414,
+   0.1368,
+   0.0391
+  ],
+  "C09.MENDEL_INHERITANCE|case": [
+   0.4978,
+   0.1742,
+   0.0498
+  ],
+  "C09.SEX_DETERMINATION|short": [
+   0.1464,
+   0.0395,
+   0.0113
+  ],
+  "C09.SEX_DETERMINATION|case": [
+   0.1439,
+   0.0504,
+   0.0144
+  ],
+  "C09.EVOLUTION|short": [
+   0.4609,
+   0.1028,
+   0.0294
+  ],
+  "C09.EVOLUTION|case": [
+   0.3741,
+   0.1309,
+   0.0374
+  ],
+  "C12.CURRENT_PD|short": [
+   0.2599,
+   0.062,
+   0.0297
+  ],
+  "C12.CURRENT_PD|case": [
+   0.4676,
+   0.1637,
+   0.0468
+  ],
+  "C12.OHMS_RESISTIVITY|short": [
+   0.1347,
+   0.0439,
+   0.0114
+  ],
+  "C12.OHMS_RESISTIVITY|case": [
+   0.4115,
+   0.144,
+   0.0412
+  ],
+  "C12.SERIES_PARALLEL|short": [
+   0.1976,
+   0.0678,
+   0.0194
+  ],
+  "C12.SERIES_PARALLEL|case": [
+   0.6993,
+   0.2447,
+   0.0699
+  ],
+  "C12.HEATING_POWER|short": [
+   0.1012,
+   0.0237,
+   0.0068
+  ],
+  "C12.HEATING_POWER|case": [
+   0.2446,
+   0.0856,
+   0.0245
+  ],
+  "C13.FIELD_LINES|short": [
+   0.3304,
+   0.079,
+   0.0207
+  ],
+  "C13.FIELD_LINES|case": [
+   0.3094,
+   0.1083,
+   0.0309
+  ],
+  "C13.CURRENT_FIELD|short": [
+   0.2721,
+   0.0707,
+   0.0202
+  ],
+  "C13.CURRENT_FIELD|case": [
+   0.3022,
+   0.1058,
+   0.0302
+  ],
+  "C13.FORCE_MOTOR|short": [
+   0.099,
+   0.0323,
+   0.0092
+  ],
+  "C13.FORCE_MOTOR|case": [
+   0.1381,
+   0.0483,
+   0.0138
+  ],
+  "C13.EMI_GENERATOR|short": [
+   0.261,
+   0.0656,
+   0.0187
+  ],
+  "C13.EMI_GENERATOR|case": [
+   0.2806,
+   0.0982,
+   0.0281
+  ],
+  "C13.DOMESTIC_CIRCUITS|short": [
+   0.0481,
+   0.0168,
+   0.0048
+  ],
+  "C13.DOMESTIC_CIRCUITS|case": [
+   0.0719,
+   0.0252,
+   0.0072
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|short": [
+   0.6981,
+   0.1659,
+   0.0474
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|case": [
+   0.7266,
+   0.2543,
+   0.0727
+  ],
+  "C15.OZONE_WASTE|short": [
+   0.1524,
+   0.0414,
+   0.0118
+  ],
+  "C15.OZONE_WASTE|case": [
+   0.1813,
+   0.0635,
+   0.0181
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "C12.SERIES_PARALLEL|case",
+   "topic_id": "C12.SERIES_PARALLEL",
+   "chapter_id": "C12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.6993,
+   "candidate_text": "Draw a schematic diagram of a circuit consisting of a battery of 3 cells of 2 V each, a combination of three resistors of 10 $\\Omega$, 20 $\\Omega$ and 30 $\\Omega$ connected in parallel, a plug key and an ammeter, all connected in series. Use this circuit to find the value of the following : (a) Current through each resistor (b) Total current in the circuit (c) Total effective resistance of the circuit OR Two identical resistors, each of resistance 15 $\\Omega$, are connected in (i) series, and (ii) parallel, in turn to a battery of 6 V. Calculate the ratio of the power consumed in the combination of resistors in each case.",
+   "candidate_source": "2020_main_31-4-2_Q27",
+   "evidence_ids": [
+    "2020_main_31-4-2_Q27",
+    "2020_main_31-4-3_Q30",
+    "2020_main_31-4-1_Q29",
+    "2019_main_31-4-3_Q21",
+    "2019_main_31-3-1_Q20"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|short",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6981,
+   "candidate_text": "(a) Create a food chain of the following organisms : Insect, Hawk, Grass, Snake, Frog (b) Name the organism at the third trophic level of the created food chain. (c) Which organism of this food chain will have the highest concentration of non-biodegradable chemicals ? (d) Name the phenomenon associated with it. If 10,000 joules of energy is available to frogs, how much energy will be available to snakes in this food chain ? OR (a) What is an ecosystem ? (b) List any two natural ecosystems. (c) We do not clean ponds or lakes, but an aquarium needs to be cleaned regularly. Why ?",
+   "candidate_source": "2020_main_31-5-3_Q18",
+   "evidence_ids": [
+    "2020_main_31-5-3_Q18",
+    "2019_main_31-5-2_Q14",
+    "2020_main_31-2-2_Q19",
+    "2019_main_31-5-1_Q09",
+    "2019_main_31-5-3_Q06"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "C09.MENDEL_INHERITANCE|short",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5414,
+   "candidate_text": ": 3 (a) - (b) F1 F2 ( ) 3 Explain the following : (a) Speciation (b) Natural Selection OR Mendel, in one of his experiments with pea plants, crossed a variety of pea plant having round seeds with one having wrinkled seeds. State Mendel’s observations giving reasons of F1 and F2 progeny of this cross. Also, list any two contrasting characters, other than round seeds of pea plants that Mendel used in his experiments.",
+   "candidate_source": "2019_main_31-3-3_Q13",
+   "evidence_ids": [
+    "2019_main_31-3-3_Q13",
+    "2020_main_31-5-1_Q20",
+    "2020_main_31-5-3_Q21",
+    "2019_main_31-3-2_Q09",
+    "2019_main_31-3-1_Q12"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "C09.MENDEL_INHERITANCE|case",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4978,
+   "candidate_text": "(a) Why is the F1 progeny always of tall plants when a tall pea plant is crossed with a short pea plant ? (b) How is F2 progeny obtained by self-pollination of F1 progeny different from F1 progeny ? Give reason for this observation. (c) State a conclusion that can be drawn on the basis of this observation.",
+   "candidate_source": "2020_main_31-5-3_Q21",
+   "evidence_ids": [
+    "2020_main_31-5-3_Q21",
+    "2020_main_31-5-1_Q20",
+    "2020_main_31-2-2_Q21",
+    "2019_main_31-3-3_Q13",
+    "2019_main_31-3-1_Q12"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "C09.EVOLUTION|short",
+   "topic_id": "C09.EVOLUTION",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4609,
+   "candidate_text": "Explain giving an example how the following provide evidences in favour of evolution in organisms. (i) Homologous organs (ii) Fossils 3",
+   "candidate_source": "2020_main_31-2-3_Q21",
+   "evidence_ids": [
+    "2020_main_31-2-3_Q21",
+    "2020_main_31-2-1_Q20",
+    "2020_main_31-4-2_Q17",
+    "2020_main_31-4-1_Q20",
+    "2020_main_31-2-2_Q20"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "C05.MODERN_PERIODIC|short",
+   "topic_id": "C05.MODERN_PERIODIC",
+   "chapter_id": "C05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.377,
+   "candidate_text": "(a) the most electro positive element. (b) a noble gas. (c) a metalloid. (d) an element which will gain 2 electrons to attain nearest noble gas configuration. (e) formula of compound formed between A and C. (f) elements belonging to same period. 3",
+   "candidate_source": "2020_main_31-2-3_Q15",
+   "evidence_ids": [
+    "2020_main_31-2-3_Q15",
+    "2020_main_31-2-1_Q17",
+    "2019_main_31-1-1_Q08",
+    "2019_main_31-1-2_Q07",
+    "2019_main_31-1-3_Q14"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "C13.FIELD_LINES|short",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3304,
+   "candidate_text": "(a) A coil of insulated wire is connected to a galvanometer. What would be observed if a strong bar magnet with its south pole towards one face of the coil is moved quickly toward it ? (ii) moved quickly away from it ? (iii) held stationary near it ? (b) Name the phenomena involved. (c) State the conclusion based on the observations in (i), (ii) and (iii).",
+   "candidate_source": "2020_main_31-5-2_Q24",
+   "evidence_ids": [
+    "2020_main_31-5-2_Q24",
+    "2020_main_31-5-1_Q23",
+    "2020_main_31-5-3_Q24",
+    "2020_main_31-1-1_Q02",
+    "2020_main_31-1-2_Q02"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "C04.NOMENCLATURE_SERIES|short",
+   "topic_id": "C04.NOMENCLATURE_SERIES",
+   "chapter_id": "C04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.283,
+   "candidate_text": "What is a homologous series of carbon compounds ? Give an example and list its three characteristics.",
+   "candidate_source": "2019_main_31-2-1_Q09",
+   "evidence_ids": [
+    "2019_main_31-2-1_Q09",
+    "2019_main_31-2-3_Q12",
+    "2020_main_31-1-2_Q16",
+    "2020_main_31-1-1_Q20",
+    "2020_main_31-1-3_Q24"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "C13.CURRENT_FIELD|short",
+   "topic_id": "C13.CURRENT_FIELD",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2721,
+   "candidate_text": "Give reasons for the following : (i) There is either a convergence or a divergence of magnetic field lines near the ends of a current carrying straight solenoid. (ii) The current carrying solenoid when suspended freely rests along a particular direction. (iii) The burnt out fuse should be replaced by another fuse of identical rating. 3",
+   "candidate_source": "2020_main_31-3-1_Q23",
+   "evidence_ids": [
+    "2020_main_31-3-1_Q23",
+    "2020_main_31-3-2_Q24",
+    "2020_main_31-3-3_Q24",
+    "2019_main_31-4-2_Q04",
+    "2019_main_31-5-2_Q07"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "C13.EMI_GENERATOR|short",
+   "topic_id": "C13.EMI_GENERATOR",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.261,
+   "candidate_text": "Two coils of insulated copper wire are wound over a non-conducting cylinder as shown. Coil 1 has comparative large number of turns. State your observations, when drawing: circuit diagram showing two coils (Coil 1 and Coil 2) connected to a battery and a galvanometer (G), with a key (K) in series with the battery. (i) Key K is closed. (ii) Key K is opened. Give reason for each of your observations. 3",
+   "candidate_source": "2020_main_31-2-1_Q23",
+   "evidence_ids": [
+    "2020_main_31-2-1_Q23",
+    "2020_main_31-2-3_Q24",
+    "2020_main_31-2-2_Q22",
+    "2019_main_31-5-1_Q11",
+    "2020_main_31-1-3_Q02"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "C12.CURRENT_PD|short",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2599,
+   "candidate_text": ": 2 drawing: mA meter scale drawing: V meter scale The current flowing through a resistor connected in a circuit and the potential difference developed across its ends are as shown in the diagram by milliammeter and voltmeter readings respectively : (a) What are the least counts of these meters ? (b) What is the resistance of the resistor ? drawing: mA meter scale drawing: V meter scale",
+   "candidate_source": "2019_main_31-2-2_Q24",
+   "evidence_ids": [
+    "2019_main_31-2-2_Q24",
+    "2019_main_31-2-1_Q27",
+    "2019_main_31-2-3_Q22",
+    "2019_main_31-3-2_Q22",
+    "2019_main_31-3-1_Q27"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "C08.PLANT_SEXUAL|short",
+   "topic_id": "C08.PLANT_SEXUAL",
+   "chapter_id": "C08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2321,
+   "candidate_text": ": 2 , , Draw labelled diagram to show the following parts in an embryo of a pea seed : Cotyledon, Plumule, Radical OR A student observed a permanent slide showing asexual reproduction in Hydra. Draw labelled diagram in proper sequence of the observations that must have been made by the student. Name the process of reproduction also.",
+   "candidate_source": "2019_main_31-5-3_Q24",
+   "evidence_ids": [
+    "2019_main_31-5-3_Q24",
+    "2019_main_31-5-2_Q22",
+    "2019_main_31-5-1_Q27",
+    "2019_main_31-2-1_Q24",
+    "2019_main_31-2-3_Q27"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "C04.BONDING_ALLOTROPES|short",
+   "topic_id": "C04.BONDING_ALLOTROPES",
+   "chapter_id": "C04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2192,
+   "candidate_text": "(b) (a) Why are most carbon compounds poor conductors of electricity ? (b) Write the name and structure of a saturated compound in which the carbon atoms are arranged in a ring. Give the number of single bonds present in this compound.",
+   "candidate_source": "2018_main_31-1_Q08",
+   "evidence_ids": [
+    "2018_main_31-1_Q08",
+    "2018_main_31-2_Q11",
+    "2018_main_31-3_Q13",
+    "2020_main_31-4-2_Q20",
+    "2020_main_31-4-1_Q17"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "C08.ASEXUAL|short",
+   "topic_id": "C08.ASEXUAL",
+   "chapter_id": "C08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2098,
+   "candidate_text": "( ) Name the process by which an amoeba reproduces. Draw the various stages of its reproduction in a proper sequence. OR A student is viewing under a microscope a permanent slide showing various stages of asexual reproduction by budding in yeast. Draw diagrams of what he observes. (in proper sequence)",
+   "candidate_source": "2018_main_31-1_Q25",
+   "evidence_ids": [
+    "2018_main_31-1_Q25",
+    "2018_main_31-2_Q22",
+    "2018_main_31-3_Q26",
+    "2019_main_31-2-3_Q15",
+    "2019_main_31-4-3_Q23"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|short",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.1659,
+   "candidate_text": "What is a food chain ? Why is the flow of energy in an ecosystem unidirectional ? Explain briefly. What is a food chain ? Why is the flow of energy in an ecosystem unidirectional ? Explain briefly. OR (a) Why should National Parks be allowed to remain in their pristine form ? (b) Why is reuse of materials better than recycling ?",
+   "candidate_source": "2019_main_31-5-2_Q14",
+   "evidence_ids": [
+    "2020_main_31-5-3_Q18",
+    "2019_main_31-5-2_Q14",
+    "2020_main_31-2-2_Q19",
+    "2019_main_31-5-1_Q09",
+    "2019_main_31-5-3_Q06"
+   ]
+  }
+ ],
+ "record_sha256": "e18a88a33f8b2a7e347fd54e1a1a8379179e18dfa58a5c2c186d459b7843816e"
+}

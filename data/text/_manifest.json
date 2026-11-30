@@ -1,0 +1,692 @@
+{
+ "2018_main_31-1": {
+  "src": "data\\papers\\2018_X_Science\\Science\\Science\\31-1 (Science) SET-1.pdf",
+  "pages": 12,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2018_main_31-2": {
+  "src": "data\\papers\\2018_X_Science\\Science\\Science\\31-2 (Science) SET-2.pdf",
+  "pages": 12,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2018_main_31-3": {
+  "src": "data\\papers\\2018_X_Science\\Science\\Science\\31-3 (Science) SET-3.pdf",
+  "pages": 12,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2019_comptt_31-1-1": {
+  "src": "data\\papers\\2019-COMPTT_X_Science\\SCIENCE\\31-1-1 SCIENCE.pdf",
+  "pages": 16,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2019_comptt_31-1-2": {
+  "src": "data\\papers\\2019-COMPTT_X_Science\\SCIENCE\\31-1-2 SCIENCE.pdf",
+  "pages": 16,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2019_comptt_31-1-3": {
+  "src": "data\\papers\\2019-COMPTT_X_Science\\SCIENCE\\31-1-3 SCIENCE.pdf",
+  "pages": 16,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2019_main_31-1-1": {
+  "src": "data\\papers\\2019_X_Science\\31-1-1 Science.pdf",
+  "pages": 15,
+  "extractor": "llamaparse"
+ },
+ "2019_main_31-1-2": {
+  "src": "data\\papers\\2019_X_Science\\31-1-2 Science.pdf",
+  "pages": 15,
+  "extractor": "llamaparse"
+ },
+ "2019_main_31-1-3": {
+  "src": "data\\papers\\2019_X_Science\\31-1-3 Science.pdf",
+  "pages": 15,
+  "extractor": "llamaparse"
+ },
+ "2019_main_31-2-1": {
+  "src": "data\\papers\\2019_X_Science\\31-2-1 SCIENCE.pdf",
+  "pages": 11,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2019_main_31-2-2": {
+  "src": "data\\papers\\2019_X_Science\\31-2-2 SCIENCE.pdf",
+  "pages": 11,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2019_main_31-2-3": {
+  "src": "data\\papers\\2019_X_Science\\31-2-3 SCIENCE.pdf",
+  "pages": 11,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2019_main_31-3-1": {
+  "src": "data\\papers\\2019_X_Science\\31-3-1 SCIENCE.pdf",
+  "pages": 11,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2019_main_31-3-2": {
+  "src": "data\\papers\\2019_X_Science\\31-3-2 SCIENCE.pdf",
+  "pages": 11,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2019_main_31-3-3": {
+  "src": "data\\papers\\2019_X_Science\\31-3-3 SCIENCE.pdf",
+  "pages": 11,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2019_main_31-4-1": {
+  "src": "data\\papers\\2019_X_Science\\31-4-1 SCIENCE.pdf",
+  "pages": 15,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2019_main_31-4-2": {
+  "src": "data\\papers\\2019_X_Science\\31-4-2 SCIENCE.pdf",
+  "pages": 15,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2019_main_31-4-3": {
+  "src": "data\\papers\\2019_X_Science\\31-4-3 SCIENCE.pdf",
+  "pages": 15,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2019_main_31-5-1": {
+  "src": "data\\papers\\2019_X_Science\\31-5-1 SCIENCE.pdf",
+  "pages": 15,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2019_main_31-5-2": {
+  "src": "data\\papers\\2019_X_Science\\31-5-2 SCIENCE.pdf",
+  "pages": 15,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2019_main_31-5-3": {
+  "src": "data\\papers\\2019_X_Science\\31-5-3 SCIENCE.pdf",
+  "pages": 15,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2020_comptt_31-C-1": {
+  "src": "data\\papers\\2020-COMPTT_X_Science\\31-C-1 - Science.pdf",
+  "pages": 23,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2020_comptt_31-C-2": {
+  "src": "data\\papers\\2020-COMPTT_X_Science\\31-C-2 - Science.pdf",
+  "pages": 23,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2020_comptt_31-C-3": {
+  "src": "data\\papers\\2020-COMPTT_X_Science\\31-C-3 - Science.pdf",
+  "pages": 23,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2020_main_31-1-1": {
+  "src": "data\\papers\\2020_X_Science\\31-1-1_Science.pdf",
+  "pages": 15,
+  "extractor": "llamaparse"
+ },
+ "2020_main_31-1-2": {
+  "src": "data\\papers\\2020_X_Science\\31-1-2_Science.pdf",
+  "pages": 15,
+  "extractor": "llamaparse"
+ },
+ "2020_main_31-1-3": {
+  "src": "data\\papers\\2020_X_Science\\31-1-3_Science.pdf",
+  "pages": 15,
+  "extractor": "llamaparse"
+ },
+ "2020_main_31-2-1": {
+  "src": "data\\papers\\2020_X_Science\\31-2-1_Science.pdf",
+  "pages": 24,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2020_main_31-2-2": {
+  "src": "data\\papers\\2020_X_Science\\31-2-2_Science.pdf",
+  "pages": 24,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2020_main_31-2-3": {
+  "src": "data\\papers\\2020_X_Science\\31-2-3_Science.pdf",
+  "pages": 24,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2020_main_31-3-1": {
+  "src": "data\\papers\\2020_X_Science\\31-3-1_Science.pdf",
+  "pages": 24,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2020_main_31-3-2": {
+  "src": "data\\papers\\2020_X_Science\\31-3-2_Science.pdf",
+  "pages": 24,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2020_main_31-3-3": {
+  "src": "data\\papers\\2020_X_Science\\31-3-3_Science.pdf",
+  "pages": 24,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2020_main_31-4-1": {
+  "src": "data\\papers\\2020_X_Science\\31-4-1_Science.pdf",
+  "pages": 23,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2020_main_31-4-2": {
+  "src": "data\\papers\\2020_X_Science\\31-4-2_Science.pdf",
+  "pages": 23,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2020_main_31-4-3": {
+  "src": "data\\papers\\2020_X_Science\\31-4-3_Science.pdf",
+  "pages": 23,
+  "extractor": "llamaparse",
+  "reparsed": "2026-11-30"
+ },
+ "2020_main_31-5-1": {
+  "src": "data\\papers\\2020_X_Science\\31-5-1_Science.pdf",
+  "pages": 23,
+  "extractor": "pymupdf"
+ },
+ "2020_main_31-5-2": {
+  "src": "data\\papers\\2020_X_Science\\31-5-2_Science.pdf",
+  "pages": 23,
+  "extractor": "pymupdf"
+ },
+ "2020_main_31-5-3": {
+  "src": "data\\papers\\2020_X_Science\\31-5-3_Science.pdf",
+  "pages": 23,
+  "extractor": "pymupdf"
+ },
+ "2022_comptt_31-6-1": {
+  "src": "data\\papers\\2022-COMPTT_X_SCIENCE\\SCIENCE\\31-6-1 SCIENCE.pdf",
+  "pages": 15,
+  "extractor": "pymupdf"
+ },
+ "2022_comptt_31-6-2": {
+  "src": "data\\papers\\2022-COMPTT_X_SCIENCE\\SCIENCE\\31-6-2 SCIENCE.pdf",
+  "pages": 15,
+  "extractor": "pymupdf"
+ },
+ "2022_comptt_31-6-3": {
+  "src": "data\\papers\\2022-COMPTT_X_SCIENCE\\SCIENCE\\31-6-3 SCIENCE.pdf",
+  "pages": 15,
+  "extractor": "pymupdf"
+ },
+ "2022_main_31-1-1": {
+  "src": "data\\papers\\2022_X_Scince\\Scince\\31-1-1 Science.pdf",
+  "pages": 16,
+  "extractor": "pymupdf"
+ },
+ "2022_main_31-1-2": {
+  "src": "data\\papers\\2022_X_Scince\\Scince\\31-1-2 Science.pdf",
+  "pages": 16,
+  "extractor": "pymupdf"
+ },
+ "2022_main_31-1-3": {
+  "src": "data\\papers\\2022_X_Scince\\Scince\\31-1-3 Science.pdf",
+  "pages": 16,
+  "extractor": "pymupdf"
+ },
+ "2022_main_31-2-1": {
+  "src": "data\\papers\\2022_X_Scince\\Scince\\31-2-1 Science.pdf",
+  "pages": 12,
+  "extractor": "llamaparse"
+ },
+ "2022_main_31-2-2": {
+  "src": "data\\papers\\2022_X_Scince\\Scince\\31-2-2 Science.pdf",
+  "pages": 12,
+  "extractor": "llamaparse"
+ },
+ "2022_main_31-2-3": {
+  "src": "data\\papers\\2022_X_Scince\\Scince\\31-2-3 Science.pdf",
+  "pages": 12,
+  "extractor": "llamaparse"
+ },
+ "2022_main_31-3-1": {
+  "src": "data\\papers\\2022_X_Scince\\Scince\\31-3-1 Science.pdf",
+  "pages": 15,
+  "extractor": "pymupdf"
+ },
+ "2022_main_31-3-2": {
+  "src": "data\\papers\\2022_X_Scince\\Scince\\31-3-2 Science.pdf",
+  "pages": 15,
+  "extractor": "pymupdf"
+ },
+ "2022_main_31-3-3": {
+  "src": "data\\papers\\2022_X_Scince\\Scince\\31-3-3 Science.pdf",
+  "pages": 15,
+  "extractor": "pymupdf"
+ },
+ "2022_main_31-4-1": {
+  "src": "data\\papers\\2022_X_Scince\\Scince\\31-4-1 Science.pdf",
+  "pages": 16,
+  "extractor": "llamaparse"
+ },
+ "2022_main_31-4-2": {
+  "src": "data\\papers\\2022_X_Scince\\Scince\\31-4-2 Science.pdf",
+  "pages": 16,
+  "extractor": "llamaparse"
+ },
+ "2022_main_31-4-3": {
+  "src": "data\\papers\\2022_X_Scince\\Scince\\31-4-3 Science.pdf",
+  "pages": 16,
+  "extractor": "llamaparse"
+ },
+ "2023_comptt_31-C-1": {
+  "src": "data\\papers\\2023-COMPTT_X_Science\\Science\\31_C_1 SCIENCE.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2023_comptt_31-C-2": {
+  "src": "data\\papers\\2023-COMPTT_X_Science\\Science\\31_C_2 SCIENCE.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2023_comptt_31-C-3": {
+  "src": "data\\papers\\2023-COMPTT_X_Science\\Science\\31_C_3 SCIENCE.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2023_main_31-1-1": {
+  "src": "data\\papers\\2023_X_SCIENCE\\SCIENCE\\31_1_1_Science.pdf",
+  "pages": 32,
+  "extractor": "llamaparse"
+ },
+ "2023_main_31-1-2": {
+  "src": "data\\papers\\2023_X_SCIENCE\\SCIENCE\\31_1_2_Science.pdf",
+  "pages": 32,
+  "extractor": "llamaparse"
+ },
+ "2023_main_31-1-3": {
+  "src": "data\\papers\\2023_X_SCIENCE\\SCIENCE\\31_1_3_Science.pdf",
+  "pages": 32,
+  "extractor": "llamaparse"
+ },
+ "2023_main_31-2-1": {
+  "src": "data\\papers\\2023_X_SCIENCE\\SCIENCE\\31_2_1_Science.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2023_main_31-2-2": {
+  "src": "data\\papers\\2023_X_SCIENCE\\SCIENCE\\31_2_2_Science.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2023_main_31-2-3": {
+  "src": "data\\papers\\2023_X_SCIENCE\\SCIENCE\\31_2_3_Science.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2023_main_31-4-1": {
+  "src": "data\\papers\\2023_X_SCIENCE\\SCIENCE\\31_4_1_ Science.pdf",
+  "pages": 24,
+  "extractor": "pymupdf"
+ },
+ "2023_main_31-4-2": {
+  "src": "data\\papers\\2023_X_SCIENCE\\SCIENCE\\31_4_2_Science.pdf",
+  "pages": 24,
+  "extractor": "pymupdf"
+ },
+ "2023_main_31-4-3": {
+  "src": "data\\papers\\2023_X_SCIENCE\\SCIENCE\\31_4_3_Science.pdf",
+  "pages": 24,
+  "extractor": "pymupdf"
+ },
+ "2023_main_31-5-1": {
+  "src": "data\\papers\\2023_X_SCIENCE\\SCIENCE\\31_5_1_Science.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2023_main_31-5-2": {
+  "src": "data\\papers\\2023_X_SCIENCE\\SCIENCE\\31_5_2_Science.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2023_main_31-5-3": {
+  "src": "data\\papers\\2023_X_SCIENCE\\SCIENCE\\31_5_3_Science.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2023_main_31-6-1": {
+  "src": "data\\papers\\2023_X_SCIENCE\\SCIENCE\\31_6_1_Science.pdf",
+  "pages": 32,
+  "extractor": "llamaparse"
+ },
+ "2023_main_31-6-2": {
+  "src": "data\\papers\\2023_X_SCIENCE\\SCIENCE\\31_6_2_Science.pdf",
+  "pages": 32,
+  "extractor": "llamaparse"
+ },
+ "2023_main_31-6-3": {
+  "src": "data\\papers\\2023_X_SCIENCE\\SCIENCE\\31_6_3_Science.pdf",
+  "pages": 32,
+  "extractor": "llamaparse"
+ },
+ "2024_comptt_31-S-1": {
+  "src": "data\\papers\\2024-COMPTT_X_SCIENCE\\31-S-1 SCIENCE.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2024_comptt_31-S-2": {
+  "src": "data\\papers\\2024-COMPTT_X_SCIENCE\\31-S-2 SCIENCE.pdf",
+  "pages": 31,
+  "extractor": "pymupdf"
+ },
+ "2024_comptt_31-S-3": {
+  "src": "data\\papers\\2024-COMPTT_X_SCIENCE\\31-S-3 SCIENCE.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2024_main_31-1-1": {
+  "src": "data\\papers\\2024_X_SCIENCE\\SCIENCE\\31_1_1_Science.pdf",
+  "pages": 24,
+  "extractor": "llamaparse"
+ },
+ "2024_main_31-1-2": {
+  "src": "data\\papers\\2024_X_SCIENCE\\SCIENCE\\31_1_2_Science.pdf",
+  "pages": 24,
+  "extractor": "llamaparse"
+ },
+ "2024_main_31-1-3": {
+  "src": "data\\papers\\2024_X_SCIENCE\\SCIENCE\\31_1_3_Science.pdf",
+  "pages": 24,
+  "extractor": "llamaparse"
+ },
+ "2024_main_31-2-1": {
+  "src": "data\\papers\\2024_X_SCIENCE\\SCIENCE\\31_2_1_Science.pdf",
+  "pages": 24,
+  "extractor": "llamaparse"
+ },
+ "2024_main_31-2-2": {
+  "src": "data\\papers\\2024_X_SCIENCE\\SCIENCE\\31_2_2_Science.pdf",
+  "pages": 24,
+  "extractor": "llamaparse"
+ },
+ "2024_main_31-2-3": {
+  "src": "data\\papers\\2024_X_SCIENCE\\SCIENCE\\31_2_3_Science.pdf",
+  "pages": 24,
+  "extractor": "llamaparse"
+ },
+ "2024_main_31-3-1": {
+  "src": "data\\papers\\2024_X_SCIENCE\\SCIENCE\\31_3_1_Science.pdf",
+  "pages": 32,
+  "extractor": "llamaparse"
+ },
+ "2024_main_31-3-2": {
+  "src": "data\\papers\\2024_X_SCIENCE\\SCIENCE\\31_3_2_Science.pdf",
+  "pages": 32,
+  "extractor": "llamaparse"
+ },
+ "2024_main_31-3-3": {
+  "src": "data\\papers\\2024_X_SCIENCE\\SCIENCE\\31_3_3_Science.pdf",
+  "pages": 32,
+  "extractor": "llamaparse"
+ },
+ "2024_main_31-4-1": {
+  "src": "data\\papers\\2024_X_SCIENCE\\SCIENCE\\31_4_1_Science.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2024_main_31-4-2": {
+  "src": "data\\papers\\2024_X_SCIENCE\\SCIENCE\\31_4_2_Science.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2024_main_31-4-3": {
+  "src": "data\\papers\\2024_X_SCIENCE\\SCIENCE\\31_4_3_Science.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2024_main_31-5-1": {
+  "src": "data\\papers\\2024_X_SCIENCE\\SCIENCE\\31_5_1_Science.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2024_main_31-5-2": {
+  "src": "data\\papers\\2024_X_SCIENCE\\SCIENCE\\31_5_2_Science.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2024_main_31-5-3": {
+  "src": "data\\papers\\2024_X_SCIENCE\\SCIENCE\\31_5_3_Science.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2025_comptt_31-S-1": {
+  "src": "data\\papers\\2025-COMPTT_X_Science\\Science\\31-S-1_Science.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2025_comptt_31-S-2": {
+  "src": "data\\papers\\2025-COMPTT_X_Science\\Science\\31-S-2_Science.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2025_comptt_31-S-3": {
+  "src": "data\\papers\\2025-COMPTT_X_Science\\Science\\31-S-3 Scince.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2025_main_31-1-1": {
+  "src": "data\\papers\\2025_X_086_Science\\086_Science\\31-1-1_Science.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2025_main_31-1-2": {
+  "src": "data\\papers\\2025_X_086_Science\\086_Science\\31-1-2_Science.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2025_main_31-1-3": {
+  "src": "data\\papers\\2025_X_086_Science\\086_Science\\31-1-3_Science.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2025_main_31-2-1": {
+  "src": "data\\papers\\2025_X_086_Science\\086_Science\\31-2-1_Science.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2025_main_31-2-2": {
+  "src": "data\\papers\\2025_X_086_Science\\086_Science\\31-2-2_Science.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2025_main_31-2-3": {
+  "src": "data\\papers\\2025_X_086_Science\\086_Science\\31-2-3_Science.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2025_main_31-3-1": {
+  "src": "data\\papers\\2025_X_086_Science\\086_Science\\31-3-1_Science.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2025_main_31-3-2": {
+  "src": "data\\papers\\2025_X_086_Science\\086_Science\\31-3-2_Science.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2025_main_31-3-3": {
+  "src": "data\\papers\\2025_X_086_Science\\086_Science\\31-3-3_Science.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2025_main_31-4-1": {
+  "src": "data\\papers\\2025_X_086_Science\\086_Science\\31-4-1_Science.pdf",
+  "pages": 24,
+  "extractor": "llamaparse"
+ },
+ "2025_main_31-4-2": {
+  "src": "data\\papers\\2025_X_086_Science\\086_Science\\31-4-2_Science.pdf",
+  "pages": 24,
+  "extractor": "llamaparse"
+ },
+ "2025_main_31-4-3": {
+  "src": "data\\papers\\2025_X_086_Science\\086_Science\\31-4-3_Science.pdf",
+  "pages": 24,
+  "extractor": "llamaparse"
+ },
+ "2025_main_31-5-1": {
+  "src": "data\\papers\\2025_X_086_Science\\086_Science\\31-5-1_Science.pdf",
+  "pages": 32,
+  "extractor": "llamaparse"
+ },
+ "2025_main_31-5-2": {
+  "src": "data\\papers\\2025_X_086_Science\\086_Science\\31-5-2_Science.pdf",
+  "pages": 32,
+  "extractor": "llamaparse"
+ },
+ "2025_main_31-5-3": {
+  "src": "data\\papers\\2025_X_086_Science\\086_Science\\31-5-3_Science.pdf",
+  "pages": 32,
+  "extractor": "llamaparse"
+ },
+ "2025_main_31-6-1": {
+  "src": "data\\papers\\2025_X_086_Science\\086_Science\\31-6-1_Science.pdf",
+  "pages": 32,
+  "extractor": "llamaparse"
+ },
+ "2025_main_31-6-2": {
+  "src": "data\\papers\\2025_X_086_Science\\086_Science\\31-6-2_Science.pdf",
+  "pages": 32,
+  "extractor": "llamaparse"
+ },
+ "2025_main_31-6-3": {
+  "src": "data\\papers\\2025_X_086_Science\\086_Science\\31-6-3_Science.pdf",
+  "pages": 32,
+  "extractor": "llamaparse"
+ },
+ "2026_second_31-7-1": {
+  "src": "data\\papers\\2026-COMPTT_Second_Board_X_Science\\Science\\31-7-1_Science_E2_May 2026.pdf",
+  "pages": 15,
+  "extractor": "pymupdf"
+ },
+ "2026_second_31-7-2": {
+  "src": "data\\papers\\2026-COMPTT_Second_Board_X_Science\\Science\\31-7-2_Science_E2_May 2026.pdf",
+  "pages": 14,
+  "extractor": "pymupdf"
+ },
+ "2026_second_31-7-3": {
+  "src": "data\\papers\\2026-COMPTT_Second_Board_X_Science\\Science\\31-7-3_Science_E2_May 2026.pdf",
+  "pages": 27,
+  "extractor": "pymupdf"
+ },
+ "2026_second_31-8-1": {
+  "src": "data\\papers\\2026-COMPTT_Second_Board_X_Science\\Science\\31-8-1_Science_E2_May 2026.pdf",
+  "pages": 32,
+  "extractor": "llamaparse"
+ },
+ "2026_second_31-8-2": {
+  "src": "data\\papers\\2026-COMPTT_Second_Board_X_Science\\Science\\31-8-2_Science_E2_May 2026.pdf",
+  "pages": 32,
+  "extractor": "llamaparse"
+ },
+ "2026_second_31-8-3": {
+  "src": "data\\papers\\2026-COMPTT_Second_Board_X_Science\\Science\\31-8-3_Science_E2_May 2026.pdf",
+  "pages": 32,
+  "extractor": "llamaparse"
+ },
+ "2026_main_31-4-1": {
+  "src": "data\\papers\\2026_X_Science\\Science\\1190-1_31-4-1_Science.pdf",
+  "pages": 32,
+  "extractor": "pymupdf"
+ },
+ "2026_main_31-4-2": {
+  "src": "data\\papers\\2026_X_Science\\Science\\1190-2_31-4-2_Science.pdf",
+  "pages": 32,
+  "extractor": "pymupdf"
+ },
+ "2026_main_31-4-3": {
+  "src": "data\\papers\\2026_X_Science\\Science\\1190-3_31-4-3_Science.pdf",
+  "pages": 32,
+  "extractor": "pymupdf"
+ },
+ "2026_main_31-5-1": {
+  "src": "data\\papers\\2026_X_Science\\Science\\1191-1_31-5-1_Science.pdf",
+  "pages": 32,
+  "extractor": "pymupdf"
+ },
+ "2026_main_31-5-2": {
+  "src": "data\\papers\\2026_X_Science\\Science\\1191-2_31-5-2_Science.pdf",
+  "pages": 32,
+  "extractor": "pymupdf"
+ },
+ "2026_main_31-5-3": {
+  "src": "data\\papers\\2026_X_Science\\Science\\1191-3_31-5-3_Science.pdf",
+  "pages": 32,
+  "extractor": "pymupdf"
+ },
+ "2026_main_31-2-1": {
+  "src": "data\\papers\\2026_X_Science\\Science\\31-2-1.pdf",
+  "pages": 31,
+  "extractor": "pymupdf"
+ },
+ "2026_main_31-2-2": {
+  "src": "data\\papers\\2026_X_Science\\Science\\31-2-2.pdf",
+  "pages": 31,
+  "extractor": "pymupdf"
+ },
+ "2026_main_31-2-3": {
+  "src": "data\\papers\\2026_X_Science\\Science\\31-2-3.pdf",
+  "pages": 31,
+  "extractor": "pymupdf"
+ },
+ "2026_main_31-3-1": {
+  "src": "data\\papers\\2026_X_Science\\Science\\31-3-1.pdf",
+  "pages": 31,
+  "extractor": "pymupdf"
+ },
+ "2026_main_31-3-2": {
+  "src": "data\\papers\\2026_X_Science\\Science\\31-3-2.pdf",
+  "pages": 31,
+  "extractor": "pymupdf"
+ },
+ "2026_main_31-3-3": {
+  "src": "data\\papers\\2026_X_Science\\Science\\31-3-3.pdf",
+  "pages": 31,
+  "extractor": "pymupdf"
+ },
+ "2026_main_31-1-1": {
+  "src": "data\\papers\\2026_X_Science\\Science\\31_1_1_Science.pdf",
+  "pages": 24,
+  "extractor": "llamaparse"
+ },
+ "2026_main_31-1-2": {
+  "src": "data\\papers\\2026_X_Science\\Science\\31_1_2_Science.pdf",
+  "pages": 24,
+  "extractor": "llamaparse"
+ },
+ "2026_main_31-1-3": {
+  "src": "data\\papers\\2026_X_Science\\Science\\31_1_3_Science.pdf",
+  "pages": 24,
+  "extractor": "llamaparse"
+ }
+}

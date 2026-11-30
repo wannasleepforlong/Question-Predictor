@@ -1,0 +1,604 @@
+{
+ "target_exam": "CBSE sci10 2026 (main)",
+ "method": "B6_5papers_a0.0_paper4",
+ "forecast_timestamp": "2026-11-30T01:55:12",
+ "information_cutoff": "papers with exam year < 2026 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "1e55814f41ffd362",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "a": 0.0,
+  "paper": 4,
+  "K": 39
+ },
+ "n_history_questions": 3739,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "C03.METALLURGY|short",
+   "topic_id": "C03.METALLURGY",
+   "chapter_id": "C03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2894,
+   "value": 0.2894,
+   "candidate_text": "Name the ore of mercury and state the form in which it is found in nature. Write the chemical equations along with the condition required for the reactions involved in the extraction of mercury from its ore.",
+   "candidate_source": "2024_main_31-5-3_Q30",
+   "evidence_ids": [
+    "2024_main_31-5-3_Q30"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "C11.SCATTERING|short",
+   "topic_id": "C11.SCATTERING",
+   "chapter_id": "C11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.1694,
+   "value": 0.1694,
+   "candidate_text": "(a) When and where does a rainbow appear in the sky ? Draw a labelled ray diagram to show its formation. OR (b) What is scattering of light ? Why does the clear sky appear blue ?",
+   "candidate_source": "2023_main_31-2-3_Q25",
+   "evidence_ids": [
+    "2023_main_31-2-3_Q25"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "C07.NERVOUS|case",
+   "topic_id": "C07.NERVOUS",
+   "chapter_id": "C07",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.1264,
+   "value": 0.1264,
+   "candidate_text": "In life there are certain changes in the environment called ‘stimuli’ to which we respond appropriately. Touching a flame suddenly is a dangerous situation for us. One way is to think consciously about the possibility of burning and then moving the hand. But our body has been designed in such a way that we save ourself from such situations immediately. (i) Name the action by which we protect ourself in the situation mentioned above and define it. 1 (ii) Write the role of (a) motor and (b) relay neuron. 1 (iii) (A) What are the two types of nervous system in human body? Name the components of each of them. 2 OR (iii) (B) Which part of the human brain is responsible for : 2 (a) thinking (b) picking up a pencil (c) controlling blood pressure (d) controlling hunger 24 | icon: arrow",
+   "candidate_source": "2025_main_31-4-3_Q39",
+   "evidence_ids": [
+    "2025_main_31-4-3_Q39"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "C11.PRISM_DISPERSION|short",
+   "topic_id": "C11.PRISM_DISPERSION",
+   "chapter_id": "C11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4998,
+   "value": 0.1207,
+   "candidate_text": "(a) Study the diagram given below and answer the questions that follow : Name the defect of vision depicted in this diagram stating the part of the eye responsible for this condition. (ii) List two causes of this defect. (iii) Name the type of lens used to correct this defect and state its role in this case. OR (b) What is dispersion of white light ? State its cause. Draw a diagram to show dispersion of a beam of white light by a glass prism.",
+   "candidate_source": "2024_main_31-5-1_Q31",
+   "evidence_ids": [
+    "2024_main_31-5-1_Q31"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "C11.PRISM_DISPERSION|case",
+   "topic_id": "C11.PRISM_DISPERSION",
+   "chapter_id": "C11",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.1207,
+   "value": 0.1207,
+   "candidate_text": "A person allowed a narrow beam of white light from the sun to enter a dark room through a small aperture and placed a glass prism in its path in such a manner that the beam falls on the face AB of the prism as shown in the figure. A screen S is placed on the other side of the prism, facing AC. On turning the prism slowly, a beautiful band of colours is obtained on the screen. It is the spectrum of sunlight. (a) Name the phenomenon due to which a prism splits the incident white light into a band of colours. (b) State the reason of getting a band of seven colours in the above case. (c) Explain with the help of a labelled ray diagram, an experimental arrangement to show the recombination of the spectrum of white light. OR (c) (ii) Draw a labelled ray diagram to show the formation of a rainbow. ECNEICS",
+   "candidate_source": "2025_main_31-2-3_Q38",
+   "evidence_ids": [
+    "2025_main_31-2-3_Q38"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "C04.BONDING_ALLOTROPES|case",
+   "topic_id": "C04.BONDING_ALLOTROPES",
+   "chapter_id": "C04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.118,
+   "value": 0.118,
+   "candidate_text": "The combining capacity of various elements depends on the number of valence electrons. Also the reactivity of elements is explained as their tendency to attain a completely filled outer shell, that is, to attain a noble gas configuration. This may be either through gain of electrons or loss of electrons or sharing of electrons. (a) An element A has atomic number 16, how will it attain its nearest noble gas configuration ? (b) Write the number of (i) single and (ii) double covalent bonds in a molecule of butene (C4H8). (c) (B) ? <hr/> (c) (A) Explain the formation of a molecule of ammonia (NH3), using electron dot structure. (Atomic number of nitrogen is 7) OR (c) (B) Why does carbon share its valence electrons with other atoms of carbon or with atoms of other elements ? ----",
+   "candidate_source": "2025_main_31-5-2_Q39",
+   "evidence_ids": [
+    "2025_main_31-5-2_Q39"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "C08.PLANT_SEXUAL|objective",
+   "topic_id": "C08.PLANT_SEXUAL",
+   "chapter_id": "C08",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4446,
+   "value": 0.1135,
+   "candidate_text": "The correct/true statement(s) for a bisexual flower is/are : They possess both stamen and pistil. (ii) They possess either stamen or pistil. (iii) They exhibit either self-pollination or cross-pollination. (iv) They cannot produce fruits on their own. (A) (i) only (B) (iv) only (C) (i) and (iii) (D) (i) and (iv) ECNEICS",
+   "candidate_source": "2025_main_31-1-3_Q10",
+   "evidence_ids": [
+    "2025_main_31-1-3_Q10"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "C08.DNA_VARIATION|short",
+   "topic_id": "C08.DNA_VARIATION",
+   "chapter_id": "C08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.1094,
+   "value": 0.1094,
+   "candidate_text": "List two ways due to which variations arise in a population. State the importance of variation.",
+   "candidate_source": "2024_comptt_31-S-1_Q22",
+   "evidence_ids": [
+    "2024_comptt_31-S-1_Q22"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "C08.ASEXUAL|objective",
+   "topic_id": "C08.ASEXUAL",
+   "chapter_id": "C08",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.564,
+   "value": 0.1079,
+   "candidate_text": "In which of the following organisms, multiple fission is a means of asexual reproduction ? 1 (a) Yeast (b) Leishmania (c) Paramoecium (d) Plasmodium",
+   "candidate_source": "2024_main_31-1-2_Q12",
+   "evidence_ids": [
+    "2024_main_31-1-2_Q12"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "C07.NERVOUS|short",
+   "topic_id": "C07.NERVOUS",
+   "chapter_id": "C07",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4437,
+   "value": 0.1065,
+   "candidate_text": "(a) In the diagram given below, name the labelled parts X and Y. Mention one function for each. OR (b) Name the parts of the nervous system which are involved in the following activities : Maintaining body posture (ii) Salivation (iii) Hunger (iv) Answering a question",
+   "candidate_source": "2024_comptt_31-S-3_Q24",
+   "evidence_ids": [
+    "2024_comptt_31-S-3_Q24"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "C06.NUTRITION_HUMAN|objective",
+   "topic_id": "C06.NUTRITION_HUMAN",
+   "chapter_id": "C06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.496,
+   "value": 0.0998,
+   "candidate_text": "In human alimentary canal, the digestive juice secreted by the gastric glands are 1 (A) Bile, Trypsin, Pepsin (B) Hydrochloric acid, Pepsin, Mucus (C) Lipase, Bile, Mucus (D) Salivary amylase, Pepsin, Bile",
+   "candidate_source": "2025_main_31-6-3_Q12",
+   "evidence_ids": [
+    "2025_main_31-6-3_Q12"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "C06.TRANSPORT_HUMAN|objective",
+   "topic_id": "C06.TRANSPORT_HUMAN",
+   "chapter_id": "C06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4411,
+   "value": 0.0987,
+   "candidate_text": "Which of the following statement(s) is (are) true about human heart ? 1 (a) Right atrium receives oxygenated blood from lungs through pulmonary artery. (b) Left atrium transfers oxygenated blood to left ventricle which sends it to various parts of the body. (c) Right atrium receives deoxygenated blood through vena cava from upper and lower body. (d) Left atrium transfers oxygenated blood to aorta which sends it to different parts of the body. (A) (a) (B) (a) and (d) (C) (b) and (c) (D) (b) and (d)",
+   "candidate_source": "2024_main_31-2-2_Q10",
+   "evidence_ids": [
+    "2024_main_31-2-2_Q10"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "C08.HUMAN_REPRODUCTION|objective",
+   "topic_id": "C08.HUMAN_REPRODUCTION",
+   "chapter_id": "C08",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.491,
+   "value": 0.0916,
+   "candidate_text": "Consider the following statements : (i) The sex of a child is determined by what it inherits from the mother. (ii) The sex of a child is determined by what it inherits from the father. (iii) The probability of having a male child is more than that of a female child. (iv) The sex of a child is determined at the time of fertilisation when male and female gametes fuse to form a zygote. The correct statements are : 1 (a) (i) and (iii) (b) (ii) and (iv) (c) (iii) and (iv) (d) (i), (iii) and (iv)",
+   "candidate_source": "2024_main_31-1-3_Q11",
+   "evidence_ids": [
+    "2024_main_31-1-3_Q11"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "C01.REDOX|objective",
+   "topic_id": "C01.REDOX",
+   "chapter_id": "C01",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3084,
+   "value": 0.0898,
+   "candidate_text": "The reaction given above is a redox reaction because in this case : 1 (a) MnO2 is oxidised and HCl is reduced. (b) HCl is oxidised. (c) MnO2 is reduced. (d) MnO2 is reduced and HCl is oxidised.",
+   "candidate_source": "2024_main_31-1-1_Q07",
+   "evidence_ids": [
+    "2024_main_31-1-1_Q07"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "C06.RESPIRATION|short",
+   "topic_id": "C06.RESPIRATION",
+   "chapter_id": "C06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.327,
+   "value": 0.087,
+   "candidate_text": "(a) Give reasons for the following : 3 (i) Alveoli in lungs are richly supplied with blood capillaries. (ii) Respiratory pigment in the blood takes up oxygen and not carbon dioxide. (iii) During anaerobic respiration, a 3-carbon molecule is formed as an end product instead of CO2 in human beings. OR",
+   "candidate_source": "2024_main_31-2-3_Q30",
+   "evidence_ids": [
+    "2024_main_31-2-3_Q30"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "C06.NUTRITION_HUMAN|short",
+   "topic_id": "C06.NUTRITION_HUMAN",
+   "chapter_id": "C06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4011,
+   "value": 0.0857,
+   "candidate_text": "(a) With the help of an activity, explain the action of saliva on the food we eat. (b) Why is bile juice important in the process of digestion ?",
+   "candidate_source": "2023_main_31-5-1_Q29",
+   "evidence_ids": [
+    "2023_main_31-5-1_Q29"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "C11.EYE_DEFECTS|objective",
+   "topic_id": "C11.EYE_DEFECTS",
+   "chapter_id": "C11",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3769,
+   "value": 0.0841,
+   "candidate_text": "The part of the human eye which can modify the curvature of the eye lens to some extent is : (A) Pupil (B) Cornea (C) Ciliary muscles (D) Aqueous humour",
+   "candidate_source": "2025_main_31-2-3_Q13",
+   "evidence_ids": [
+    "2025_main_31-2-3_Q13"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "C02.PH|objective",
+   "topic_id": "C02.PH",
+   "chapter_id": "C02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3849,
+   "value": 0.0808,
+   "candidate_text": "You have three aqueous solutions A, B and C as given below : 1 A - Potassium nitrate B - Ammonium chloride C - Sodium carbonate The ascending order of the pH of these solutions is :",
+   "candidate_source": "2025_main_31-6-1_Q02",
+   "evidence_ids": [
+    "2025_main_31-6-1_Q02"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "C12.CURRENT_PD|long",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.0777,
+   "value": 0.0777,
+   "candidate_text": "How is electric current related to the potential difference across the terminals of a conductor ? Draw a labelled circuit diagram to verify this relationship. (ii) Why should an ammeter have low resistance ? (iii) Two V - I graphs A and B for series and parallel combinations of two resistors are as shown. Giving reason state which graph shows (a) series, (b) parallel combination of the resistors.",
+   "candidate_source": "2023_main_31-4-2_Q34",
+   "evidence_ids": [
+    "2023_main_31-4-2_Q34"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "C06.TRANSPORT_HUMAN|short",
+   "topic_id": "C06.TRANSPORT_HUMAN",
+   "chapter_id": "C06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.363,
+   "value": 0.077,
+   "candidate_text": "(a) Besides minimising the loss of blood, why is it essential to plug any leak in a blood vessel ? Name the component of blood which helps in this process and state how this component perform this function. OR (b) The transport system in plants is relatively slower than in animals. Give reasons. (ii) State the role of phloem in the transport of materials in plants. ECNEICS",
+   "candidate_source": "2025_main_31-1-1_Q23",
+   "evidence_ids": [
+    "2025_main_31-1-1_Q23"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "C07.PLANT_COORDINATION|objective",
+   "topic_id": "C07.PLANT_COORDINATION",
+   "chapter_id": "C07",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4306,
+   "value": 0.0768,
+   "candidate_text": "The plant hormones promoting rapid cell division in seeds and wilting of leaves respectively are (A) Auxins and Abscisic acid (B) Cytokinins and Abscisic acid (C) Gibberellins and Auxins (D) Abscisic acid and Gibberellins",
+   "candidate_source": "2025_main_31-5-2_Q10",
+   "evidence_ids": [
+    "2025_main_31-5-2_Q10"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "C07.NERVOUS|long",
+   "topic_id": "C07.NERVOUS",
+   "chapter_id": "C07",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.0757,
+   "value": 0.0757,
+   "candidate_text": "(a) Define a reflex arc. Why have reflex arcs evolved in animals ? Trace the sequence of events which occur, when you suddenly touch a hot object. (ii) Name the part of nervous system which helps in communication between the central nervous system and other parts of the body. What are the two components of this system ? OR (b) Leaves of chhui-mui plant begin to fold up and droop in response to a stimulus. Name the stimulus and write the cause for such a rapid movement. Is there any growth involved in the movement ? (ii) Define geotropism in plants. What is meant by positive and negative geotropism ? Give one example of each type.",
+   "candidate_source": "2024_main_31-4-3_Q34",
+   "evidence_ids": [
+    "2024_main_31-4-3_Q34"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "C04.BONDING_ALLOTROPES|long",
+   "topic_id": "C04.BONDING_ALLOTROPES",
+   "chapter_id": "C04",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.0728,
+   "value": 0.0728,
+   "candidate_text": "- 5 (ii) (ii) ? ? Write the chemical formula and name of the compound which is the active ingredient of all alcoholic drinks. List its two uses. Write chemical equation and name of the product formed when this compound reacts with - (i) sodium metal (ii) hot concentrated sulphuric acid OR What is methane? Draw its electron dot structure. Name the type of bonds formed in this compound. Why are such compounds? (i) Poor conductors of electricity and (ii) Have low melting and boiling points? What happens when this compound burns in oxygen?",
+   "candidate_source": "2019_main_31-1-2_Q16",
+   "evidence_ids": [
+    "2019_main_31-1-2_Q16"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "C10.LENS_FORMULA_POWER|objective",
+   "topic_id": "C10.LENS_FORMULA_POWER",
+   "chapter_id": "C10",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.0701,
+   "value": 0.0701,
+   "candidate_text": "To get an image of magnification –1 on a screen using a lens of focal length 20 cm, the object distance must be : 1 (a) Less than 20 cm (b) 30 cm (c) 40 cm (d) 80 cm",
+   "candidate_source": "2025_main_31-4-1_Q10",
+   "evidence_ids": [
+    "2025_main_31-4-1_Q10"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "C01.CORROSION_RANCIDITY|objective",
+   "topic_id": "C01.CORROSION_RANCIDITY",
+   "chapter_id": "C01",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.0661,
+   "value": 0.0661,
+   "candidate_text": "Which of the following metals <u>do not</u> corrode in moist air ? 1 (a) Copper (b) Iron (c) Gold (d) Silver",
+   "candidate_source": "2023_main_31-1-3_Q10",
+   "evidence_ids": [
+    "2023_main_31-1-3_Q10"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "C10.LENS_IMAGES|objective",
+   "topic_id": "C10.LENS_IMAGES",
+   "chapter_id": "C10",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.2734,
+   "value": 0.0644,
+   "candidate_text": "When an object is placed beyond 2F of a convex lens, the nature of the image formed is : (a) Real, inverted and diminished (b) Real, erect and magnified (c) Virtual, erect and magnified (d) Real, inverted and magnified",
+   "candidate_source": "2023_comptt_31-C-2_Q07",
+   "evidence_ids": [
+    "2023_comptt_31-C-2_Q07"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "C03.PROPERTIES|objective",
+   "topic_id": "C03.PROPERTIES",
+   "chapter_id": "C03",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4899,
+   "value": 0.0583,
+   "candidate_text": "Oxides of aluminium and zinc are : 1 (a) acidic (b) basic (c) amphoteric (d) neutral",
+   "candidate_source": "2024_main_31-1-1_Q06",
+   "evidence_ids": [
+    "2024_main_31-1-1_Q06"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "C02.INDICATORS_PROPERTIES|objective",
+   "topic_id": "C02.INDICATORS_PROPERTIES",
+   "chapter_id": "C02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5341,
+   "value": 0.0573,
+   "candidate_text": "A few drops of turmeric solution are added to a colourless liquid. If the liquid becomes red, the liquid may be : (A) Hydrochloric acid (B) Distilled water (C) Ammonium hydroxide (D) Lemon juice",
+   "candidate_source": "2024_comptt_31-S-1_Q02",
+   "evidence_ids": [
+    "2024_comptt_31-S-1_Q02"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "C04.BONDING_ALLOTROPES|objective",
+   "topic_id": "C04.BONDING_ALLOTROPES",
+   "chapter_id": "C04",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.33,
+   "value": 0.0562,
+   "candidate_text": "The number of single and double bonds present in a molecule of benzene (C6H6) respectively, are : (A) 3 and 3 (B) 3 and 6 (C) 6 and 9 (D) 3 and 9",
+   "candidate_source": "2025_comptt_31-S-2_Q04",
+   "evidence_ids": [
+    "2025_comptt_31-S-2_Q04"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "C01.REACTION_TYPES|objective",
+   "topic_id": "C01.REACTION_TYPES",
+   "chapter_id": "C01",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7271,
+   "value": 0.0517,
+   "candidate_text": "Which of the following is an endothermic reaction? A. Burning of candle. B. Cooking of food. C. Decomposition of Vegetable matter. D. Reaction of Sodium with air",
+   "candidate_source": "2025_sqp_Q07",
+   "evidence_ids": [
+    "2025_sqp_Q07"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "C03.REACTIVITY_SERIES|objective",
+   "topic_id": "C03.REACTIVITY_SERIES",
+   "chapter_id": "C03",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.252,
+   "value": 0.0413,
+   "candidate_text": "The colour of the solution observed after about 1 hour of placing iron nails in copper sulphate solution is 1 (A) Blue (B) Pale green (C) Yellow (D) Reddish brown",
+   "candidate_source": "2025_main_31-6-2_Q07",
+   "evidence_ids": [
+    "2025_main_31-6-2_Q07"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "C12.SERIES_PARALLEL|short",
+   "topic_id": "C12.SERIES_PARALLEL",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4506,
+   "value": 0.0204,
+   "candidate_text": "Three resistors of 2 , 3 and 6 are connected in (i) series, and (ii) parallel. Draw the arrangements of the resistors and find the equivalent resistance of each arrangement.",
+   "candidate_source": "2025_main_31-2-3_Q32",
+   "evidence_ids": [
+    "2025_main_31-2-3_Q32"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "C13.FIELD_LINES|short",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3576,
+   "value": 0.0168,
+   "candidate_text": "(a) Draw a labelled diagram to show the pattern of magnetic field lines produced due to a current carrying straight conductor. Mark on it the direction of current in the conductor and the direction of magnetic field lines. 2 OR",
+   "candidate_source": "2024_main_31-3-2_Q23",
+   "evidence_ids": [
+    "2024_main_31-3-2_Q23"
+   ]
+  },
+  {
+   "rank": 34,
+   "family_id": "C12.CURRENT_PD|short",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3129,
+   "value": 0.0147,
+   "candidate_text": "(a) Define one volt potential difference between two points in an electric field. (b) Draw a schematic diagram of an electric circuit of a cell of 1·5 V, 5 and 10 resistor and a plug key, all connected in series. Calculate the current drawn from the cell when the key is closed.",
+   "candidate_source": "2025_main_31-1-3_Q27",
+   "evidence_ids": [
+    "2025_main_31-1-3_Q27"
+   ]
+  },
+  {
+   "rank": 35,
+   "family_id": "C13.CURRENT_FIELD|short",
+   "topic_id": "C13.CURRENT_FIELD",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2943,
+   "value": 0.0138,
+   "candidate_text": "(a) Differentiate between a solenoid and a circular coil. (ii) Explain how a solenoid can be made in a school laboratory. (iii) Write one use of the strong magnetic field produced inside a current carrying solenoid. OR (b) With the help of a labelled circuit diagram, illustrate the pattern of the magnetic field lines of the magnetic field produced around a straight current carrying conductor. Explain how, with the help of right-hand thumb rule, we can determine and mark the direction of magnetic field lines due to a current.",
+   "candidate_source": "2023_comptt_31-C-1_Q32",
+   "evidence_ids": [
+    "2023_comptt_31-C-1_Q32"
+   ]
+  },
+  {
+   "rank": 36,
+   "family_id": "C12.OHMS_RESISTIVITY|short",
+   "topic_id": "C12.OHMS_RESISTIVITY",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2706,
+   "value": 0.0136,
+   "candidate_text": "(a) Write the relationship between resistivity and resistance of a cylindrical conductor of length l and area of cross-section A. Hence derive the SI unit of resistivity. (b) Why are alloys used in electrical heating devices ? Questions no. 34 to 36 are Long Answer Type questions.",
+   "candidate_source": "2025_main_31-1-1_Q33",
+   "evidence_ids": [
+    "2025_main_31-1-1_Q33"
+   ]
+  },
+  {
+   "rank": 37,
+   "family_id": "C15.OZONE_WASTE|objective",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5251,
+   "value": 0.003,
+   "candidate_text": "Identify from the following a group containing all non-biodegradable substances. (A) Leather, Glass, Plastic (B) Cotton, Wood, Nylon (C) DDT, Polyester, Glass (D) Leather, Silk, Wool For Questions number 17 to 20, two statements are given — one labelled as Assertion (A) and the other labelled as Reason (R). Select the correct answer to these questions from the codes (A), (B), (C) and (D) as given below. (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A). (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A). (C) Assertion (A) is true, but Reason (R) is false. (D) Assertion (A) is false, but Reason (R) is true. ECNEICS",
+   "candidate_source": "2025_main_31-2-3_Q16",
+   "evidence_ids": [
+    "2025_main_31-2-3_Q16"
+   ]
+  },
+  {
+   "rank": 38,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|objective",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7545,
+   "value": 0.0013,
+   "candidate_text": "Consider the following statements : Every step in a food chain is called a trophic level. II. Decomposers convert complex inorganic matter in dead remains of organisms into simple substances that go into the soil. III. In a food chain, energy level increases from lower trophic level to higher trophic level. IV. Linkages between various food chains constitute a food web. The correct statements is/are : (A) I only (B) I and IV (C) For Questions number 17 to 20, two statements are given — one labelled as Assertion (A) and the other labelled as Reason (R). Select the correct answer to these questions from the codes (A), (B), (C) and (D) as given below. (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A). (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A). (C) Assertion (A) is true, but Reason (R) is false. (D) Assertion (A) is false, but Reason (R) is true.",
+   "candidate_source": "2024_comptt_31-S-3_Q16",
+   "evidence_ids": [
+    "2024_comptt_31-S-3_Q16"
+   ]
+  },
+  {
+   "rank": 39,
+   "family_id": "C15.OZONE_WASTE|objective",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.1208,
+   "value": 0.0009,
+   "candidate_text": "Identify from the following a group containing all non-biodegradable substances. (A) Leather, Glass, Plastic (B) Cotton, Wood, Nylon (C) DDT, Polyester, Glass (D) Leather, Silk, Wool For Questions number 17 to 20, two statements are given — one labelled as Assertion (A) and the other labelled as Reason (R). Select the correct answer to these questions from the codes (A), (B), (C) and (D) as given below. (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A). (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A). (C) Assertion (A) is true, but Reason (R) is false. (D) Assertion (A) is false, but Reason (R) is true. ECNEICS",
+   "candidate_source": "2025_main_31-2-2_Q16",
+   "evidence_ids": [
+    "2025_main_31-2-2_Q16"
+   ]
+  }
+ ],
+ "record_sha256": "130520b6108cab6fc7b61915d4fd71afc8a565949da012d55a154c7374855cf3"
+}

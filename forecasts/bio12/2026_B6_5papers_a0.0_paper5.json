@@ -1,0 +1,514 @@
+{
+ "target_exam": "CBSE bio12 2026 (main)",
+ "method": "B6_5papers_a0.0_paper5",
+ "forecast_timestamp": "2026-11-30T12:02:41",
+ "information_cutoff": "papers with exam year < 2026 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "31b8423cd91c4a13",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "a": 0.0,
+  "paper": 5,
+  "K": 33
+ },
+ "n_history_questions": 2922,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "B09.TISSUE_CULTURE|objective",
+   "topic_id": "B09.TISSUE_CULTURE",
+   "chapter_id": "B09",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.1346,
+   "value": 0.1346,
+   "candidate_text": "Assertion (A) : To generate only a part of the plant from a cell is totipotency. Reason (R) : Suitable special nutrient media and sterile conditions are required in r conditions for the division of cells in explants.",
+   "candidate_source": "2025_main_57-5-1_Q13",
+   "evidence_ids": [
+    "2025_main_57-5-1_Q13"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "B08.DISEASES_IMMUNITY|short",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8872,
+   "value": 0.1318,
+   "candidate_text": "Student to attempt either option (A) or (B). (A) Describe any two situations where a medical doctor would recommend injection of a pre-formed antibodies (antitoxins) into the body of a patient. OR (B) The symptoms of malaria do not appear immediately after the entry of sporozoites into the human body when bitten by female <u>Anopheles</u> mosquito. Explain why it happens.",
+   "candidate_source": "2025_main_57-2-1_Q19",
+   "evidence_ids": [
+    "2025_main_57-2-1_Q19"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "B14.ECOSYSTEM|objective",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3916,
+   "value": 0.083,
+   "candidate_text": "Assertion (A) : Some aquatic ecosystems have inverted biomass pyramids. 1 Reason (R) : More energy is required by the organisms occupying higher trophic levels.",
+   "candidate_source": "2024_main_57-4-1_Q16",
+   "evidence_ids": [
+    "2024_main_57-4-1_Q16"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "B11.BIOTECH_TOOLS|short",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.789,
+   "value": 0.072,
+   "candidate_text": "The basic scheme of the essential steps involved in the process of recombinant DNA technology is summarized below in the form of a flow diagram. Study the given flow diagram and answer the questions that follow. (a) Name the enzyme used in Step-1 to join the cut plasmid and alien DNA. (b) State the technical term used for Step-3. (c) Justify the use of same Restriction Enzyme EcoR I to cut both the vector DNA and the alien DNA.",
+   "candidate_source": "2025_main_57-4-1_Q20",
+   "evidence_ids": [
+    "2025_main_57-4-1_Q20"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "B12.BIOTECH_APPLICATIONS|objective",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5553,
+   "value": 0.0535,
+   "candidate_text": "Assertion (A) : Biotechnology produces transgenic microorganisms that function as microfactories for proteins. Reason (R) : Transgenic microorganisms can be developed to produce proteins of human use, like insulin.",
+   "candidate_source": "2025_main_57-7-3_Q14",
+   "evidence_ids": [
+    "2025_main_57-7-3_Q14"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "B06.GENOME_FINGERPRINTING|long",
+   "topic_id": "B06.GENOME_FINGERPRINTING",
+   "chapter_id": "B06",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.0495,
+   "value": 0.0495,
+   "candidate_text": "(a) Name the type of DNA that forms the basis of DNA fingerprinting and mention two features of this DNA. (b) Write the steps carried out in the process of DNA fingerprinting technique, and mention its application. OR Explain the role of different genes in a lac operon, when in a ‘Switched On’ state. .57/3/2",
+   "candidate_source": "2020_main_57-3-2_Q25",
+   "evidence_ids": [
+    "2020_main_57-3-2_Q25"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "B02.POLLINATION|objective",
+   "topic_id": "B02.POLLINATION",
+   "chapter_id": "B02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5347,
+   "value": 0.0305,
+   "candidate_text": "Select the statements that are true for outbreeding devices in the flowering plants. They discourage cross-pollination and ensure self-pollination. (ii) They are advantageous as they lead to inbreeding depression. (iii) Self-incompatibility prevents self-pollen from fertilising the ovules. (iv) To prevent self-pollination in some species pollen release and stigma receptivity are not synchronised. Choose the correct answer : (A) (i) and (ii) (B) (ii) and (iii) (C) (iii) and (iv) (D) (i) and (iv) 57/4/3 8| P a g e",
+   "candidate_source": "2025_main_57-4-3_Q06",
+   "evidence_ids": [
+    "2025_main_57-4-3_Q06"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "B14.ECOSYSTEM|short",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.72,
+   "value": 0.0304,
+   "candidate_text": "Student to attempt either option-(A) or (B) : (A) Analyse the following ecosystems and discuss which will be more productive in terms of primary productivity : A young forest, a natural old forest, a shallow polluted lake. OR (B) -",
+   "candidate_source": "2025_main_57-1-3_Q20",
+   "evidence_ids": [
+    "2025_main_57-1-3_Q20"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "B03.HUMAN_REPRODUCTION|objective",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7059,
+   "value": 0.0287,
+   "candidate_text": "Given below are few statements with reference to oogenesis in a human female : An unequal division of the primary oocyte forms a large secondary oocyte and a tiny first polar body. (ii) A couple of thousands of oogonia are formed within each fetal ovary during embryonic development. (iii) Primary oocytes start meiosis-I but it gets arrested temporarily at prophase-I during fetal development. (iv) Fertilisation induces the completion of the meiotic division of the secondary oocyte. A primary oocyte on meiosis forms an ovum and a polar body. Choose the option with all true statements from the given options : (A) (i), (ii), (iv) (B) (ii), (iii), (v) (C) (ii), (iv), (v) (D) (i), (iii), (iv)",
+   "candidate_source": "2025_main_57-4-3_Q02",
+   "evidence_ids": [
+    "2025_main_57-4-3_Q02"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "B02.POLLINATION|short",
+   "topic_id": "B02.POLLINATION",
+   "chapter_id": "B02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4662,
+   "value": 0.0189,
+   "candidate_text": "Flowering plants with hermaphrodite flowers have developed many reproductive strategies to ensure cross-pollination. Study the given outbreeding devices adopted by certain flowering plants and answer the questions that follow. Pollen grains Stigma Pollen grains of Plant A Pollen grains of Plant B Pollen grains of Plant C Stigma of Plant A Stigma of Plant B Stigma of Plant C Note : All plants belong to the same species. No pollen tube growth/inhibition of pollen germination on stigma. Pollen germination on stigma. (a) Name and define the outbreeding device described in the above table. (b) Explain what would have been the disadvantage to the plant in the absence of the given strategy. 57/6/3 20| P a g e - - -",
+   "candidate_source": "2025_main_57-6-3_Q28",
+   "evidence_ids": [
+    "2025_main_57-6-3_Q28"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "B02.FERTILISATION_SEED|objective",
+   "topic_id": "B02.FERTILISATION_SEED",
+   "chapter_id": "B02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3534,
+   "value": 0.0177,
+   "candidate_text": "The diagram given below shows labelling of four parts of a dicot embryo during its development as P, Q, R and S. drawing: diagram of a dicot embryo development Choose the option that indicates correct labelling of ‘P’, ‘Q’, ‘R’ and ‘S’ of embryo in different stages of its development :",
+   "candidate_source": "2025_main_57-1-1_Q07",
+   "evidence_ids": [
+    "2025_main_57-1-1_Q07"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "B13.POPULATIONS|long",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.1171,
+   "value": 0.0174,
+   "candidate_text": "(a) Describe the population growth curve applicable in a population of any species in nature that has limited resources at its disposal. (ii) Give the equation of this growth curve. (iii) Name the growth curve and depict a graphical plot for this type of population growth. OR (b) Explain the Species-Area relationship within a natural forest and also predict the nature of graph when species richness is plotted against the area for a wide variety of taxa. (ii) Depict the graphical relationship between species richness and area. (iii) Give the equation of the Species-Area relationship for a wide variety of taxa on a logarithmic scale.",
+   "candidate_source": "2025_main_57-4-3_Q32",
+   "evidence_ids": [
+    "2025_main_57-4-3_Q32"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "B15.BIODIVERSITY|short",
+   "topic_id": "B15.BIODIVERSITY",
+   "chapter_id": "B15",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5727,
+   "value": 0.0168,
+   "candidate_text": "(a) Alien species are highly invasive and are a threat to indigenous species. Substantiate this statement with the help of any two examples. (b) State any two criteria for determining biodiversity hotspots. 57/6/3 18| P a g e",
+   "candidate_source": "2025_main_57-6-3_Q25",
+   "evidence_ids": [
+    "2025_main_57-6-3_Q25"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "B02.FLOWER_GAMETOPHYTES|short",
+   "topic_id": "B02.FLOWER_GAMETOPHYTES",
+   "chapter_id": "B02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.311,
+   "value": 0.0163,
+   "candidate_text": "(a) A bilobed dithecous anther has 200 microspore mother cells per microsporangium. How many male gametophytes can be produced by this anther ? (b) Write the composition of intine and exine layers of a pollen grains.",
+   "candidate_source": "2025_main_57-2-3_Q23",
+   "evidence_ids": [
+    "2025_main_57-2-3_Q23"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "B02.FERTILISATION_SEED|short",
+   "topic_id": "B02.FERTILISATION_SEED",
+   "chapter_id": "B02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.1893,
+   "value": 0.0139,
+   "candidate_text": "(a) (b) (a) You are given castor and bean seeds. Which one of the two would you select to observe the endosperm ? (b) The development of endosperm precedes that of embryo in plants. Justify. 57/2/1",
+   "candidate_source": "2019_main_57-2-1_Q07",
+   "evidence_ids": [
+    "2019_main_57-2-1_Q07"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "B02.FERTILISATION_SEED|case",
+   "topic_id": "B02.FERTILISATION_SEED",
+   "chapter_id": "B02",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.012,
+   "value": 0.012,
+   "candidate_text": "Given below is a set of information about some fruits and seeds. Fruit Fruit and seed formation P Nucellar cells surrounding the embryo sac develop into embryos. Q Ovary develops into the fruit by the application of growth hormones. R Thalamus contributes to fruit formation. S Ovary matures into a fruit after fertilisation. On the basis of the information provided above, answer the following questions with justification for each answer. A. How many embryo sacs will be present in each ovule of S before maturation and how many egg(s) will be present in each embryo sac when the embryo sac is developed from a single megaspore? (1) B. (i) Which of these fruits exhibits polyembryony? Will their embryos exhibit genetic variation? Justify. (ii) What will be ploidy of the embryonic cells in the above case? (2) Attempt either subpart C or D. C. Which of these fruits can be considered as parthenocarpic? Give a reason. (1) OR D. Which of the fruits P, Q, R or S is a true fruit with seeds? Give reason. (1)",
+   "candidate_source": "2026_sqp_Q29",
+   "evidence_ids": [
+    "2026_sqp_Q29"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "B12.BIOTECH_APPLICATIONS|long",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.2042,
+   "value": 0.0082,
+   "candidate_text": "(a) Draw a schematic diagram of the cloning vector pBR 322 and label (1) Bam HI site (2) gene for ampicillin resistance (3) ‘ori’ (4) ‘rop’ gene. (ii) State the role of ‘rop’ gene. (iii) A cloning vector does not have a selectable marker. How will it affect the process of cloning ? (iv) Why is insertional inactivation preferred over the use of selectable markers in cloning vectors ? OR (b) Name the nematode (scientific name) that infects the roots of tobacco plant and reduces its yield. (ii) Name the vector that is used to introduce nematode-specific genes into the host plant (tobacco). (iii) How do sense and anti-sense RNAs function ? (iv) Why could parasite not survive in a transgenic tobacco plant ?",
+   "candidate_source": "2024_main_57-5-3_Q32",
+   "evidence_ids": [
+    "2024_main_57-5-3_Q32"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "B05.CHROMOSOMAL_DISORDERS|short",
+   "topic_id": "B05.CHROMOSOMAL_DISORDERS",
+   "chapter_id": "B05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4463,
+   "value": 0.0063,
+   "candidate_text": "(a) Name the sex-linked genetic disorder shown in the diagram given below : Normal Blood vessel (b) Is it a recessive or a dominant disorder ? (c) Why do only human males generally suffer from this disease ?",
+   "candidate_source": "2025_comptt_57-S-3_Q21",
+   "evidence_ids": [
+    "2025_comptt_57-S-3_Q21"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "B08.DISEASES_IMMUNITY|case",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.2494,
+   "value": 0.006,
+   "candidate_text": "Read the following passage and answer the questions that follow. Prevention is the frontline response to drug use. Effective interventions address the underlying conditions contributing to drug use, such as a lack of connection to family or community, instability, insecurity, trauma, mental health issues, etc. When addressed, these factors can effectively prevent the initiation of drug use and the progression to drug use disorders. Study the few key figures of drug use given below and answer the questions that follow. People with drug use disorders, 2022 (in millions) People who use drugs 2022 292 20% 3% million people over 10 years (over 5 years 2018 2022) in treatment (among women who inject drugs in treatment) 1·6 million 1 in 7 living with HIV (among men 1·4 million living with in treatment) HIV & Hepatitis C Table No. 1 Table No. 2 (a) What do you infer from the figures in Table No. 1 about the people with drug use disorders, 2022 (in million) ? State any two of your observations. (b) How are Hepatitis C and HIV related to drug use disorders by people, as shown in Table No. 2 ? State the correlation between the two. (c) Give the scientific name of (p) shown in Table No. 1. OR (c) (ii) Give the scientific name of (q) shown in Table No. 1. 57/6/1 26| P a g e",
+   "candidate_source": "2025_main_57-6-1_Q30",
+   "evidence_ids": [
+    "2025_main_57-6-1_Q30"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "B06.TRANSCRIPTION_TRANSLATION|short",
+   "topic_id": "B06.TRANSCRIPTION_TRANSLATION",
+   "chapter_id": "B06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4343,
+   "value": 0.0059,
+   "candidate_text": "(a) Explain the process by which amino acid gets attached to the tRNA molecule during translation process. (b) How does the translation process get terminated ? (c) Expand Where are they located ? 57/2/1-12",
+   "candidate_source": "2024_main_57-2-1_Q24",
+   "evidence_ids": [
+    "2024_main_57-2-1_Q24"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "B06.DNA_STRUCTURE_REPLICATION|short",
+   "topic_id": "B06.DNA_STRUCTURE_REPLICATION",
+   "chapter_id": "B06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4451,
+   "value": 0.0055,
+   "candidate_text": "Given below are the diagrammatic representations of the replicating fork of DNA in E. coli. Study the diagrams and answer the questions that follow. (i) (ii) (iii) (a) Which one of the three diagrams (i), (ii) or (iii) is the correct representation of the replicating fork of DNA replication ? Explain your answer. (b) Name the enzyme used in E. coli to join the newly synthesised fragments of DNA.",
+   "candidate_source": "2025_main_57-5-1_Q18",
+   "evidence_ids": [
+    "2025_main_57-5-1_Q18"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "B05.MENDELIAN|short",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6597,
+   "value": 0.0049,
+   "candidate_text": "(a) A man with blood group ‘A’ marries a woman with blood group ‘AB’. The first child born to them has blood group ‘B’. Work out a cross to find the genotype of the father. Give the possible blood groups and their genotypes of the children that could be born to this couple. (Use a Punnet square). (b) State the basis of ‘ABO’ blood grouping in humans.",
+   "candidate_source": "2024_main_57-4-1_Q23",
+   "evidence_ids": [
+    "2024_main_57-4-1_Q23"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "B06.GENOME_FINGERPRINTING|short",
+   "topic_id": "B06.GENOME_FINGERPRINTING",
+   "chapter_id": "B06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3819,
+   "value": 0.0045,
+   "candidate_text": "(a) Name and write two characteristics of the type of DNA that forms the basis of DNA fingerprinting technique. 1+1 (b) Mention any two applications of this technique. 1 +",
+   "candidate_source": "2024_main_57-1-2_Q25",
+   "evidence_ids": [
+    "2024_main_57-1-2_Q25"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "B05.MENDELIAN|objective",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.8336,
+   "value": 0.0004,
+   "candidate_text": "A child with blood group A has father with blood group B and the mother with blood group AB. Choose the option that gives the correct genotypes of father, mother and the child :",
+   "candidate_source": "2025_main_57-2-3_Q08",
+   "evidence_ids": [
+    "2025_main_57-2-3_Q08"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "B07.EVOLUTION|objective",
+   "topic_id": "B07.EVOLUTION",
+   "chapter_id": "B07",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7549,
+   "value": 0.0003,
+   "candidate_text": "Which of the following combinations is a correct example of convergent evolution in Australian marsupials and Placental mammals ? Australian Marsupials Placental Mammals (A) Lemur Spotted cuscus (B) Tasmanian tiger cat Anteater (C) Bobcat Lemur (D) Numbat Anteater",
+   "candidate_source": "2025_main_57-5-1_Q07",
+   "evidence_ids": [
+    "2025_main_57-5-1_Q07"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "B06.DNA_STRUCTURE_REPLICATION|objective",
+   "topic_id": "B06.DNA_STRUCTURE_REPLICATION",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.6708,
+   "value": 0.0002,
+   "candidate_text": "The correct depiction of the experiment performed by Matthew Meselson and Franklin Stahl to prove that DNA replicates semi-conservatively on separation of DNA by centrifugation after 40 minutes is :",
+   "candidate_source": "2025_main_57-4-3_Q10",
+   "evidence_ids": [
+    "2025_main_57-4-3_Q10"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "B06.TRANSCRIPTION_TRANSLATION|objective",
+   "topic_id": "B06.TRANSCRIPTION_TRANSLATION",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7771,
+   "value": 0.0002,
+   "candidate_text": "The following diagram shows a fragment of DNA which is going to be transcribed, the upper strand with polarity 3’ to 5’ is the template strand: 3´ ATTGCC 5´ 5´ TAACGG 3´ After transcription the mRNA can be represented by: A. 5´ AUUGCC 3´ B. 5´ AUUGCC 3’ C. 5´ UAACGG 3´ D. 5´ GGCAAU 3´",
+   "candidate_source": "2025_sqp_Q08",
+   "evidence_ids": [
+    "2025_sqp_Q08"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "B06.GENOME_FINGERPRINTING|objective",
+   "topic_id": "B06.GENOME_FINGERPRINTING",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.473,
+   "value": 0.0002,
+   "candidate_text": "DNA profiles of the child and three individuals 1, 2 and 3 who claim to be the parents of the child are given below. Select the option that shows the correct actual parent/parents of the child. Child Individual Individual Individual (a) Individual 1 and 3 (b) Individual 1 and 2 (c) Individual 2 and 3 (d) Individual 1 is the only parent of the child amongst 1, 2 and 3 57/3/3 JJJJ",
+   "candidate_source": "2023_main_57-3-3_Q06",
+   "evidence_ids": [
+    "2023_main_57-3-3_Q06"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "B05.CHROMOSOMAL_DISORDERS|objective",
+   "topic_id": "B05.CHROMOSOMAL_DISORDERS",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.747,
+   "value": 0.0002,
+   "candidate_text": "A man with a certain disease marries a normal woman. They have four children (three daughters and one son). All the daughters suffer from their father’s disease but the son is not affected. Which of the following mode of inheritance do you suggest for this disease ? (A) Autosome Linked Recessive (B) Sex-linked Dominant (C) Autosome Linked Dominant (D) Sex-linked Recessive 4| P a g e",
+   "candidate_source": "2025_comptt_57-S-2_Q02",
+   "evidence_ids": [
+    "2025_comptt_57-S-2_Q02"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "B05.MENDELIAN|objective",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.4256,
+   "value": 0.0001,
+   "candidate_text": "A child with blood group A has father with blood group B and the mother with blood group AB. Choose the option that gives the correct genotypes of father, mother and the child :",
+   "candidate_source": "2025_main_57-2-2_Q05",
+   "evidence_ids": [
+    "2025_main_57-2-2_Q05"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "B07.EVOLUTION|objective",
+   "topic_id": "B07.EVOLUTION",
+   "chapter_id": "B07",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.2201,
+   "value": 0.0001,
+   "candidate_text": "Which of the following combinations is a correct example of convergent evolution in Placental mammals and Australian marsupials ? Placental Mammals Australian Marsupials (A) Anteater Lemur (B) Numbat Bobcat (C) Tasmanian tiger cat Anteater (D) Lemur Spotted cuscus 57/5/2 8| P a g e",
+   "candidate_source": "2025_main_57-5-2_Q07",
+   "evidence_ids": [
+    "2025_main_57-5-2_Q07"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "B06.DNA_STRUCTURE_REPLICATION|objective",
+   "topic_id": "B06.DNA_STRUCTURE_REPLICATION",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.2864,
+   "value": 0.0001,
+   "candidate_text": "In the double helical structure of DNA molecule, the strands are : (A) identical and complementary (B) identical and non-complementary (C) anti-parallel and complementary (D)",
+   "candidate_source": "2024_main_57-2-2_Q03",
+   "evidence_ids": [
+    "2024_main_57-2-2_Q03"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "B06.TRANSCRIPTION_TRANSLATION|objective",
+   "topic_id": "B06.TRANSCRIPTION_TRANSLATION",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.2487,
+   "value": 0.0001,
+   "candidate_text": "The sequence of nitrogenous bases in a segment of a coding strand of DNA is 5' – AATGCTAGGCAC – 3'. Choose the option that shows the correct sequence of nitrogenous bases in the mRNA transcribed by the DNA.",
+   "candidate_source": "2025_main_57-1-1_Q09",
+   "evidence_ids": [
+    "2025_main_57-1-1_Q09"
+   ]
+  }
+ ],
+ "record_sha256": "6c48cfffb305823566251fe94a2bb8b2689454903ad976acaf3fc85d90971b19"
+}

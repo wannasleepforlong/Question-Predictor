@@ -1,0 +1,514 @@
+{
+ "target_exam": "CBSE chem12 2026 (main)",
+ "method": "B6_5papers_a0.2_paper3",
+ "forecast_timestamp": "2026-11-30T12:03:04",
+ "information_cutoff": "papers with exam year < 2026 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "8f6572080efb7629",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "a": 0.2,
+  "paper": 3,
+  "K": 33
+ },
+ "n_history_questions": 3536,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "H04.ARRHENIUS|short",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3836,
+   "value": 0.3836,
+   "candidate_text": "The rate of a reaction quadruples when the temperature changes from 293 K to 313 K. Calculate the energy of activation of the reaction assuming that it does not change with temperature. 3 <hr/>",
+   "candidate_source": "2025_main_56-1-3_Q24",
+   "evidence_ids": [
+    "2025_main_56-1-3_Q24"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|short",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7231,
+   "value": 0.3525,
+   "candidate_text": "(a) Write IUPAC names of the following coordination compounds : 1+1=2 (ii) OR (b) Differentiate between : 1+1=2 Double salt and Complex compound (ii) Didentate ligand and Ambidentate ligand",
+   "candidate_source": "2025_main_56-6-1_Q19",
+   "evidence_ids": [
+    "2025_main_56-6-1_Q19"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "H11.PHENOLS_ETHERS|objective",
+   "topic_id": "H11.PHENOLS_ETHERS",
+   "chapter_id": "H11",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7049,
+   "value": 0.34,
+   "candidate_text": "Choose the compound which is more acidic than phenol : (a) o-nitrophenol (b) ethanol (c) o-methylphenol (d) o-methoxyphenol",
+   "candidate_source": "2023_comptt_56-C-3_Q06",
+   "evidence_ids": [
+    "2023_comptt_56-C-3_Q06"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|objective",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5924,
+   "value": 0.2903,
+   "candidate_text": "Assertion (A) : Conductivity decreases with decrease in concentration of electrolyte. Reason (R) : Number of ions per unit volume that carry the current in a solution decreases on dilution.",
+   "candidate_source": "2023_main_56-2-1_Q16",
+   "evidence_ids": [
+    "2023_main_56-2-1_Q16"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "H10.HALOALKANES|objective",
+   "topic_id": "H10.HALOALKANES",
+   "chapter_id": "H10",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7518,
+   "value": 0.2596,
+   "candidate_text": "Which of the following haloalkanes is most reactive towards SN2 reaction ? (A) (B) (C) (D) 56/7/3",
+   "candidate_source": "2025_main_56-7-3_Q07",
+   "evidence_ids": [
+    "2025_main_56-7-3_Q07"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "H08.D_BLOCK|objective",
+   "topic_id": "H08.D_BLOCK",
+   "chapter_id": "H08",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.8762,
+   "value": 0.2427,
+   "candidate_text": "The transition element which shows both +1 and +2 oxidation states is : (A) Sc (B) Mn (C) Cu (D) Zn",
+   "candidate_source": "2025_comptt_56-S-3_Q10",
+   "evidence_ids": [
+    "2025_comptt_56-S-3_Q10"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|short",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6258,
+   "value": 0.2281,
+   "candidate_text": "(a) Write anode, cathode and overall reaction of fuel cell. OR (b) (ii) Why does the conductivity of a solution decrease with dilution ? 2 1=2",
+   "candidate_source": "2023_comptt_56-C_Q20",
+   "evidence_ids": [
+    "2023_comptt_56-C_Q20"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|objective",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.626,
+   "value": 0.2002,
+   "candidate_text": "Which type of isomerism is shown by the given complex ? (a) Coordination isomerism (b) Optical isomerism (c) Linkage isomerism (d) Ionisation isomerism",
+   "candidate_source": "2023_comptt_56-C-3_Q08",
+   "evidence_ids": [
+    "2023_comptt_56-C-3_Q08"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "H10.HALOALKANES|short",
+   "topic_id": "H10.HALOALKANES",
+   "chapter_id": "H10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8018,
+   "value": 0.1915,
+   "candidate_text": "(a) In the following pair of halogen compounds, which compound undergoes SN1 reaction faster and why ? 1 drawing: chemical structures of two halogen compounds (b) Arrange the following compounds in increasing order of their reactivity towards SN2 displacement : 1 <hr/>",
+   "candidate_source": "2025_main_56-2-1_Q21",
+   "evidence_ids": [
+    "2025_main_56-2-1_Q21"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "H13.AMINES|objective",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.8731,
+   "value": 0.1811,
+   "candidate_text": "Which of the following amines gives carbylamine reaction ? (A) C2H5NH2 (B) (C2H5)2NH (C) (C2H5)3N (D)",
+   "candidate_source": "2024_main_56-3-2_Q08",
+   "evidence_ids": [
+    "2024_main_56-3-2_Q08"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "H02.CONCENTRATION_RAOULT|short",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6093,
+   "value": 0.18,
+   "candidate_text": "Vapour pressure of pure water at 298 K is 24·8 mm Hg. Calculate the lowering in vapour pressure of an aqueous solution which freezes at 56/6/3 -",
+   "candidate_source": "2025_main_56-6-3_Q28",
+   "evidence_ids": [
+    "2025_main_56-6-3_Q28"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "H14.PROTEINS_NUCLEIC|objective",
+   "topic_id": "H14.PROTEINS_NUCLEIC",
+   "chapter_id": "H14",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.633,
+   "value": 0.1728,
+   "candidate_text": "Proteins are polymers of (a) Nucleic acids (b) Amino acids (c) Monosaccharides (d) Amines",
+   "candidate_source": "2023_main_56-2-2_Q05",
+   "evidence_ids": [
+    "2023_main_56-2-2_Q05"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "H14.CARBOHYDRATES|objective",
+   "topic_id": "H14.CARBOHYDRATES",
+   "chapter_id": "H14",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7096,
+   "value": 0.1665,
+   "candidate_text": "On hydrolysis, which of the following carbohydrates gives only glucose ? (a) Starch (b) Fructose (c) Lactose (d) Sucrose",
+   "candidate_source": "2023_main_56-3-1_Q05",
+   "evidence_ids": [
+    "2023_main_56-3-1_Q05"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "H02.CONCENTRATION_RAOULT|objective",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.6281,
+   "value": 0.1617,
+   "candidate_text": "An azeotropic solution of two liquids has boiling point lower than either of them when it : (A) is saturated (B) shows positive deviation from Ra (C) (D)",
+   "candidate_source": "2024_main_56-2-1_Q08",
+   "evidence_ids": [
+    "2024_main_56-2-1_Q08"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "H11.PHENOLS_ETHERS|short",
+   "topic_id": "H11.PHENOLS_ETHERS",
+   "chapter_id": "H11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.631,
+   "value": 0.1536,
+   "candidate_text": "(a) Write the equations of the reactions involved in the following : Reimer-Tiemann reaction (ii) (b) Name the reagent used in the bromination of phenol to form 2,4,6-Tribromophenol. 2+1=3",
+   "candidate_source": "2024_main_56-3-1_Q26",
+   "evidence_ids": [
+    "2024_main_56-3-1_Q26"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "H02.COLLIGATIVE|short",
+   "topic_id": "H02.COLLIGATIVE",
+   "chapter_id": "H02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6198,
+   "value": 0.1472,
+   "candidate_text": "0 3 g of acetic acid (Molar mass = 60 g mol–1) dissolved in 30 g of benzene shows a depression in freezing point equal to 0 45 C. Calculate the percentage association of acid if it forms a dimer in the solution. (Given : Kf for benzene = 5 12 K kg mol–1)",
+   "candidate_source": "2025_main_56-7-1_Q22",
+   "evidence_ids": [
+    "2025_main_56-7-1_Q22"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "H02.COLLIGATIVE|objective",
+   "topic_id": "H02.COLLIGATIVE",
+   "chapter_id": "H02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5713,
+   "value": 0.1454,
+   "candidate_text": "Isotonic solutions have : (a) same osmotic pressure (b) same boiling point (c) same melting point (d) same vapour pressure",
+   "candidate_source": "2023_main_56-3-2_Q10",
+   "evidence_ids": [
+    "2023_main_56-3-2_Q10"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "H13.AMINES|short",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5697,
+   "value": 0.1308,
+   "candidate_text": "(a) Arrange the following compounds in increasing order of their boiling point : (1 + 2 = 3) (b) Give plausible explanation for each of the following : (i) Aromatic primary amines cannot be prepared by Gabriel Phthalimide synthesis. (ii) Amides are less basic than amines.",
+   "candidate_source": "2025_main_56-1-3_Q27",
+   "evidence_ids": [
+    "2025_main_56-1-3_Q27"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "H08.F_BLOCK|objective",
+   "topic_id": "H08.F_BLOCK",
+   "chapter_id": "H08",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5124,
+   "value": 0.1274,
+   "candidate_text": "Assertion (A) : Actinoids show wide range of oxidation states. Reason (R) : This is due to comparable energies of 5f, 6d and 7s orbitals.",
+   "candidate_source": "2025_main_56-6-2_Q13",
+   "evidence_ids": [
+    "2025_main_56-6-2_Q13"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "H12.ALDEHYDES_KETONES|objective",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5443,
+   "value": 0.1145,
+   "candidate_text": "Which of the following, on reaction with CH3MgI and subsequent hydrolysis, will form a primary alcohol ? (a) HCHO (b) CH3CHO (c) CH3COCH3 (d) Benzaldehyde",
+   "candidate_source": "2023_comptt_56-C_Q08",
+   "evidence_ids": [
+    "2023_comptt_56-C_Q08"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "H09.COORD_BONDING|objective",
+   "topic_id": "H09.COORD_BONDING",
+   "chapter_id": "H09",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3648,
+   "value": 0.0896,
+   "candidate_text": "Assertion (A) : Low spin tetrahedral complexes are rarely observed. Reason (R) : Crystal field splitting energy is less than pairing energy for tetrahedral complexes. .56/5/1.",
+   "candidate_source": "2020_main_56-5-1_Q18",
+   "evidence_ids": [
+    "2020_main_56-5-1_Q18"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "H12.CARBOXYLIC_ACIDS|objective",
+   "topic_id": "H12.CARBOXYLIC_ACIDS",
+   "chapter_id": "H12",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3444,
+   "value": 0.0866,
+   "candidate_text": "The product formed as a result of reaction of CH3MgBr and CO2 followed by hydrolysis is : (A) CH3CHO (B) CH3COCH3 (C) HCOOH (D) CH3COOH 56/1/2-11",
+   "candidate_source": "2024_main_56-1-2_Q02",
+   "evidence_ids": [
+    "2024_main_56-1-2_Q02"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "H11.ALCOHOLS|short",
+   "topic_id": "H11.ALCOHOLS",
+   "chapter_id": "H11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3341,
+   "value": 0.0818,
+   "candidate_text": "(a) PCl AgCN OH (b) CH3CH2CH2Cl + KOH ethanol HBr n the above reactions. 1+1=2 56/1/1",
+   "candidate_source": "2023_main_56-1-1_Q22",
+   "evidence_ids": [
+    "2023_main_56-1-1_Q22"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "H13.AMINES|objective",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.3809,
+   "value": 0.0781,
+   "candidate_text": "Ammonolysis of ethyl chloride followed by reaction of the amine so formed with 1 mole of methyl chloride gives an amine that a. reacts with Hinsberg reagent to form a product soluble in an alkali. b. on reaction with Nitrous acid, produced nitrogen gas. c. reacts with Benzenesulphonyl chloride to form a product that is insoluble in alkali. d. does not react with Hinsberg reagent.",
+   "candidate_source": "2025_sqp_Q01",
+   "evidence_ids": [
+    "2025_sqp_Q01"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "H08.D_BLOCK|short",
+   "topic_id": "H08.D_BLOCK",
+   "chapter_id": "H08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3682,
+   "value": 0.0769,
+   "candidate_text": "The elements of 3d transition series are given below : Sc Ti V Cr Mn Fe Co Ni Cu Zn Answer the following questions : 3 1=3 (a) Which element is a strong reducing agent in +2 oxidation state and why ? (b) Which element has the highest melting point and why ? (c) Which element of the first transition series has the highest third ionisation enthalpy ? OR Define transition elements. Write two characteristics of transition elements.",
+   "candidate_source": "2022_comptt_56-6-3_Q10",
+   "evidence_ids": [
+    "2022_comptt_56-6-3_Q10"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|case",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.1884,
+   "value": 0.0643,
+   "candidate_text": "In coordination compounds, metals show two types of linkages, primary and secondary. Primary valencies are ionisable and are satisfied by negatively charged ions. Secondary valencies are non-ionisable and are satisfied by neutral or negative ions having lone pair of electrons. Primary valencies are non-directional while secondary valencies decide the shape of the complexes. If PtCl2 . 2NH3 does not react with AgNO3, what will be its formula ? (ii) (iii) (1) Write the formula of Iron(III)hexacyanidoferrate(II). 2 1=2 OR (iii) Write the hybridization and magnetic behaviour of [Ni(CN)4]2 .",
+   "candidate_source": "2023_main_56-1-2_Q31",
+   "evidence_ids": [
+    "2023_main_56-1-2_Q31"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "H08.F_BLOCK|short",
+   "topic_id": "H08.F_BLOCK",
+   "chapter_id": "H08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.1803,
+   "value": 0.0429,
+   "candidate_text": "Give explanation for each of the following observations : (a) With the same d-orbital configuration (d4), Mn3+ ion is an oxidising agent whereas Cr2+ ion is a reducing agent. (b) Actinoid contraction is greater from element to element than that among lanthanoids. (c) Transition metals form large number of interstitial compounds 56/4/1",
+   "candidate_source": "2025_main_56-4-1_Q24",
+   "evidence_ids": [
+    "2025_main_56-4-1_Q24"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "H12.ALDEHYDES_KETONES|objective",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.2032,
+   "value": 0.0423,
+   "candidate_text": "Which of the following does not undergo Aldol condensation ? (A) CH3CHO (B) CH3COCH3 (C) CH3CH2CHO (D) C6H5CHO",
+   "candidate_source": "2024_comptt_56-S-2_Q10",
+   "evidence_ids": [
+    "2024_comptt_56-S-2_Q10"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "H13.AMINES|long",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.1656,
+   "value": 0.0378,
+   "candidate_text": "(a) In a chemistry practical class, the teacher gave his students an amine ‘X’ having molecular formula C2H7N, and asked the students to identify the type of amine. One of the students, Neeta, observed that it reacts with C6H5SO2Cl, to give a compound which dissolves in NaOH solution. Can you help Neeta to identify the compound ‘X’ ? (ii) Arrange the following in the increasing order of their pKb value in aqueous phase : (iii) Aniline on nitration gives considerable amount of meta product along with ortho and para products. Why ? (iv) Convert aniline to : p-bromoaniline (II) phenol OR (b) Arun heated a mixture of ethylamine and CHCl3 with ethanolic KOH, which forms a foul smelling gas. Write the chemical equation involved. (ii) Identify A and B in the following reactions : (iii) Convert aniline to : benzene (II) sulphanilic acid 56/5/2",
+   "candidate_source": "2025_main_56-5-2_Q31",
+   "evidence_ids": [
+    "2025_main_56-5-2_Q31"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "H08.D_BLOCK|short",
+   "topic_id": "H08.D_BLOCK",
+   "chapter_id": "H08",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.1301,
+   "value": 0.027,
+   "candidate_text": "Attempt any five of the following: (a) Which of the following ions will have a magnetic moment value of 1.73 BM. Sc3+, Ti3+, Ti2+, Cu2+, Zn2+ (b) In order to protect iron from corrosion, which one will you prefer as a sacrificial electrode, Ni or Zn? Why? (Given standard electrode potentials of Ni, Fe and Zn are -0.25 V, -0.44 V and -0.76 V respectively.) (c) The second ionization enthalpies of chromium and manganese are 1592 and 1509 kJ/mol respectively. Explain the lower value of Mn. (d) Give two similarities in the properties of Sc and Zn. (e) What is actinoid contraction? What causes actinoid contraction? (f) What is the oxidation state of chromium in chromate ion and dichromate ion? (g) Write the ionic equation for reaction of KI with acidified KMnO 4.",
+   "candidate_source": "2024_sqp_Q31",
+   "evidence_ids": [
+    "2024_sqp_Q31"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|case",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.071,
+   "value": 0.0224,
+   "candidate_text": "Read the passage given below and answer the questions that follow : 1+1+1+2=5 Oxidation-reduction reactions are commonly known as redox reactions. They involve transfer of electrons from one species to another. In a spontaneous reaction, energy is released which can be used to do useful work. The reaction is split into two half reactions. Two different containers are used and a wire is used to drive the electrons from one side to the other and a Voltaic/Galvanic cell is created. It is an electrochemical cell that uses spontaneous redox reactions to generate electricity. A salt bridge also connects to the half cells. The reading of the voltmeter gives the cell voltage or cell potential or electromotive force. If $E_{cell}^0$ is positive the reaction is spontaneous and if it is negative the reaction is non-spontaneous and is referred to as electrolytic cell. Electrolysis refers to the decomposition of a substance by an electric current. One mole of electric charge when passed through a cell will discharge half a mole of a divalent metal ion such as Cu^2+. This was first formulated by Faraday in the form of laws of electrolysis. The conductance of material is the property of materials due to which a material allows the flow of ions through itself and thus conducts electricity. Conductivity is represented by k and it depends upon nature and concentration of electrolyte, temperature etc. A more common term molar conductivity of a solution at a given concentration is conductance of the volume of solution containing one mole of electrolyte kept between two electrodes with the unit area of cross-section and distance of unit length. Limiting molar conductivity of weak electrolytes cannot be obtained graphically. drawing: A diagram of a galvanic cell showing two beakers, one with a Zinc Plate and the other with a Silver Plate, connected by a wire and a salt bridge. (ii) ? (a) Is silver plate the anode or cathode? 1 (b) What will happen if the salt bridge is removed? 1 (c) When does electrochemical cell behaves like an electrolytic cell? 1 (ii) Why does conductivity of a solution decreases with dilution? OR icon: decorative banner with text 56/5/2",
+   "candidate_source": "2022_main_56-5-2_Q12",
+   "evidence_ids": [
+    "2022_main_56-5-2_Q12"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "H04.RATE_LAW_ORDER|long",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.0827,
+   "value": 0.0182,
+   "candidate_text": "(a) A first order reaction is 25% complete in 40 minutes. Calculate the value of rate constant. In what time will the reaction be 80% completed ? (b) Define order of reaction. Write the condition under which a bimolecular reaction follows first order kinetics. 3 + 2 = 5 OR (a) A first order reaction is 50% complete in 30 minutes at 300 K and in 10 minutes at 320 K. Calculate activation energy (Ea) for the reaction. (b) Write the two conditions for collisions to be effective collisions. (c) How order of reaction and molecularity differ towards a complex reaction ? 3 + 1 + 1 = 5",
+   "candidate_source": "2020_main_56-5-3_Q36",
+   "evidence_ids": [
+    "2020_main_56-5-3_Q36"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "H14.CARBOHYDRATES|long",
+   "topic_id": "H14.CARBOHYDRATES",
+   "chapter_id": "H14",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.0166,
+   "value": 0.0052,
+   "candidate_text": "(H$) (i) (ii) MnO 3+2=5 AWdm 56/2/2-12 Answer the following questions : (a) What are reducing sugars ? (b) Classify the following into monosaccharide and disaccharide : Fructose, Sucrose, Lactose, Galactose (c) it called animal starch ? OR (c) Name the isomers of glucose which in the cyclic form differ only in the configuration of the OH group at C 1. (ii) Presence of which functional group was detected when glucose reacted with Br2 water ? 2 1=2",
+   "candidate_source": "2024_main_56-2-2_Q31",
+   "evidence_ids": [
+    "2024_main_56-2-2_Q31"
+   ]
+  }
+ ],
+ "record_sha256": "de58099811fa9f53b0e76477f702b9316550810a7950fd6f588a2e8020795118"
+}

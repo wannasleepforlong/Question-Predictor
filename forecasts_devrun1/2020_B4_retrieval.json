@@ -1,0 +1,505 @@
+{
+ "target_exam": "CBSE Class X Science 2020 (main)",
+ "method": "B4_retrieval",
+ "forecast_timestamp": "2026-11-30T00:15:11",
+ "information_cutoff": "papers with exam year < 2020 (main + compartment)",
+ "syllabus_version": "full-2018",
+ "data_snapshot_hash": "f874633270d7e7e2",
+ "code_version": "729d4b0ebcbd",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 30,
+  "frozen_hist_before": null,
+  "seed": 0
+ },
+ "n_history_questions": 567,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "C10.MIRROR_IMAGES|short",
+   "topic_id": "C10.MIRROR_IMAGES",
+   "chapter_id": "C10",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "AWdm A concave mirror has a focal length of 20 cm. At what distance from the mirror should a 4 cm tall object be placed so that it forms an image at a distance of 30 cm from the mirror ? Also calculate the size of the image formed. OR A real image 2/3rd of the size of an object is formed by a convex lens when the object is at a distance of 12 cm from it. Find the focal length of the lens.",
+   "candidate_source": "2019_main_31-5-1_Q07",
+   "evidence_ids": [
+    "2019_comptt_31-1-1_Q11",
+    "2019_comptt_31-1-2_Q13",
+    "2019_comptt_31-1-3_Q06",
+    "2019_main_31-2-3_Q16",
+    "2019_main_31-5-1_Q07"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "C13.CURRENT_FIELD|long",
+   "topic_id": "C13.CURRENT_FIELD",
+   "chapter_id": "C13",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Draw the pattern of magnetic field lines produced around a current carrying straight conductor passing perpendicularly through a horizontal cardboard. State and apply right-hand thumb rule to mark the direction of the field lines. How will the strength of the magnetic field change when the point where magnetic field is to be determined is moved away from the straight conductor ? Give reason to justify your answer.",
+   "candidate_source": "2019_main_31-2-3_Q17",
+   "evidence_ids": [
+    "2019_main_31-1-3_Q17",
+    "2019_main_31-2-1_Q21",
+    "2019_main_31-2-2_Q19",
+    "2019_main_31-2-3_Q17"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "C10.LENS_IMAGES|long",
+   "topic_id": "C10.LENS_IMAGES",
+   "chapter_id": "C10",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "30 cm 60 cm (ii) ( , , , / ) (iii) (ii) An object is placed at a distance of 60 cm from a concave lens of focal length 30 cm. (i) Use lens formula to find the distance of the image from the lens. (ii) List four characteristics of the image (nature, position, size, erect/inverted) formed by the lens in this case. (iii) Draw ray diagram to justify your answer of part (ii).",
+   "candidate_source": "2019_main_31-1-3_Q18",
+   "evidence_ids": [
+    "2019_main_31-1-1_Q19",
+    "2019_main_31-1-2_Q18",
+    "2019_main_31-1-3_Q18",
+    "2019_main_31-5-2_Q16"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "C06.NUTRITION_PLANTS|short",
+   "topic_id": "C06.NUTRITION_PLANTS",
+   "chapter_id": "C06",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "In the experiment ‘‘To prepare a temporary mount of a leaf peel to show stomata’’, glycerine and safranin are used. When and why are these two liquids used ? Explain.",
+   "candidate_source": "2019_main_31-5-3_Q25",
+   "evidence_ids": [
+    "2019_main_31-5-1_Q26",
+    "2019_main_31-5-2_Q23",
+    "2019_main_31-5-3_Q25"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "C01.REACTION_TYPES|short",
+   "topic_id": "C01.REACTION_TYPES",
+   "chapter_id": "C01",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "What would you observe on adding zinc granules to freshly prepared ferrous sulphate solution ? Give reason for your answer.",
+   "candidate_source": "2019_main_31-5-1_Q22",
+   "evidence_ids": [
+    "2019_main_31-5-1_Q22",
+    "2019_main_31-5-2_Q25",
+    "2019_main_31-5-3_Q26"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "C02.INDICATORS_PROPERTIES|short",
+   "topic_id": "C02.INDICATORS_PROPERTIES",
+   "chapter_id": "C02",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "OmVm h¡ ? AWdm (ii) (iii) How is the presence of an acid tested with a strip of red litmus paper ? OR A student is performing an experiment to study the properties of acetic acid. Answer the following questions : Name the substance he must add to acetic acid to produce carbon dioxide. (ii) Give the relevant chemical equation for the reaction. (iii) How would he test CO2 gas in the laboratory ?",
+   "candidate_source": "2019_main_31-5-1_Q23",
+   "evidence_ids": [
+    "2019_main_31-5-1_Q23",
+    "2019_main_31-5-2_Q24",
+    "2019_main_31-5-3_Q27"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "C08.PLANT_SEXUAL|short",
+   "topic_id": "C08.PLANT_SEXUAL",
+   "chapter_id": "C08",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "AWdm Draw labelled diagram to show the following parts in an embryo of a pea seed : Cotyledon, Plumule, Radical OR A student observed a permanent slide showing asexual reproduction in Hydra. Draw labelled diagram in proper sequence of the observations that must have been made by the student. Name the process of reproduction also.",
+   "candidate_source": "2019_main_31-5-1_Q27",
+   "evidence_ids": [
+    "2019_main_31-5-1_Q27",
+    "2019_main_31-5-2_Q22",
+    "2019_main_31-5-3_Q24"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "C01.REACTION_TYPES|short",
+   "topic_id": "C01.REACTION_TYPES",
+   "chapter_id": "C01",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "AWdm (a) (b) A student mixes sodium sulphate powder in barium chloride powder. What change would the student observe on mixing the two powders ? Justify your answer and explain how he can obtain the desired change. OR (a) Arrange the following metals in the increasing order of their reactivities : Copper, Zinc, Aluminium and Iron (b) List two observations you would record in your notebook 30 minutes after adding iron filings to copper sulphate solution.",
+   "candidate_source": "2019_main_31-4-2_Q26",
+   "evidence_ids": [
+    "2019_main_31-4-1_Q22",
+    "2019_main_31-4-2_Q26",
+    "2019_main_31-4-3_Q24"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "C02.PH|short",
+   "topic_id": "C02.PH",
+   "chapter_id": "C02",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A solution ‘X’ gives orange colour when a drop of it falls on pH paper, while another solution ‘Y’ gives bluish colour when a drop of it falls on pH paper. What is the nature of both the solutions ? Determine the pH of solutions ‘X’ and ‘Y’.",
+   "candidate_source": "2019_main_31-4-2_Q27",
+   "evidence_ids": [
+    "2019_main_31-4-1_Q23",
+    "2019_main_31-4-2_Q27",
+    "2019_main_31-4-3_Q25"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "C12.SERIES_PARALLEL|long",
+   "topic_id": "C12.SERIES_PARALLEL",
+   "chapter_id": "C12",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "AWdm Compare the power used in 2 resistor in each of the following circuits : OR A bulb is rated 40 W; 220 V. Find the current drawn by it, when it is connected to a 220 V supply. Also find its resistance. If the given bulb is replaced by a bulb of rating 25 W; 220 V, will there be any change in the value of current and resistance ? Justify your answer and determine the change.",
+   "candidate_source": "2019_main_31-5-3_Q19",
+   "evidence_ids": [
+    "2019_main_31-5-1_Q19",
+    "2019_main_31-5-2_Q17",
+    "2019_main_31-5-3_Q19"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "C08.PLANT_SEXUAL|long",
+   "topic_id": "C08.PLANT_SEXUAL",
+   "chapter_id": "C08",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) (b) AWdm (a) (ii) (b) (c) (a) Distinguish between cross-pollination and self-pollination. Mention the site and product of fertilization in a flower. (b) Draw labelled diagram of a pistil showing the following parts : Stigma, Style, Ovary, Female germ cell OR (a) Draw a diagram of human female reproductive system and label the parts : which produce an egg. (ii) where fertilization takes place. (b) List two bacterial diseases which are transmitted sexually. (c) What are contraceptive devices ? Give two reasons for adopting contraceptive devices in humans.",
+   "candidate_source": "2019_main_31-5-3_Q16",
+   "evidence_ids": [
+    "2019_main_31-5-1_Q20",
+    "2019_main_31-5-2_Q21",
+    "2019_main_31-5-3_Q16"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "C01.REACTION_TYPES|short",
+   "topic_id": "C01.REACTION_TYPES",
+   "chapter_id": "C01",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) (b) (c) AWdm (a) (b) (c) (d) 2 g of ferrous sulphate crystals are heated in a dry boiling tube. (a) List any two observations. (b) Name the type of chemical reaction taking place. (c) Write balanced chemical equation for the reaction and name the products formed. OR You might have noted that when copper powder is heated in a china dish, the reddish brown surface of copper powder becomes coated with a black substance. (a) Why has this black substance formed ? (b) What is this black substance ? (c) Write the chemical equation of the reaction that takes place. (d) How can the black coating on the surface be turned reddish brown ?",
+   "candidate_source": "2019_main_31-5-1_Q08",
+   "evidence_ids": [
+    "2019_main_31-5-1_Q08",
+    "2019_main_31-5-2_Q09",
+    "2019_main_31-5-3_Q11"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|short",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "AWdm (a) (b) What is a food chain ? Why is the flow of energy in an ecosystem unidirectional ? Explain briefly. OR (a) Why should National Parks be allowed to remain in their pristine form ? (b) Why is reuse of materials better than recycling ?",
+   "candidate_source": "2019_main_31-5-1_Q09",
+   "evidence_ids": [
+    "2019_main_31-5-1_Q09",
+    "2019_main_31-5-2_Q14",
+    "2019_main_31-5-3_Q06"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "C04.NOMENCLATURE_SERIES|long",
+   "topic_id": "C04.NOMENCLATURE_SERIES",
+   "chapter_id": "C04",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) (ii) (b) AWdm (a) (b) (c) (ii) (a) State the reason why carbon can neither form C4+ cations nor C4– anions, but forms covalent bonds. Also state reasons to explain why covalent compounds are bad conductors of electricity. (ii) have low melting and boiling points. (b) Write the structural formula of benzene, C6H6. OR (a) Define the term ‘isomer’. (b) Two compounds have same molecular formula C3H6O. Write the name of these compounds and their structural formula. (c) How would you bring the following conversions : Ethanol to ethene (ii) Propanol to propanoic acid",
+   "candidate_source": "2019_main_31-5-1_Q16",
+   "evidence_ids": [
+    "2019_main_31-5-1_Q16",
+    "2019_main_31-5-2_Q18",
+    "2019_main_31-5-3_Q21"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "C08.PLANT_SEXUAL|short",
+   "topic_id": "C08.PLANT_SEXUAL",
+   "chapter_id": "C08",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "AWdm (ii) (iii) Write four sequential steps of the procedure of the experiment ‘‘Preparing a temporary mount of a leaf peel to show stomata.’’ OR In the experimental set-up to show that ‘‘the germinating seeds give out carbon dioxide’’, answer the following questions : Why do we keep the conical flask airtight ? (ii) Name the substance kept in the small test tube inside the conical flask. Write its role. (iii) Why does water rise in the delivery tube ?",
+   "candidate_source": "2019_main_31-4-3_Q22",
+   "evidence_ids": [
+    "2019_main_31-4-1_Q26",
+    "2019_main_31-4-2_Q25",
+    "2019_main_31-4-3_Q22"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "C08.ASEXUAL|short",
+   "topic_id": "C08.ASEXUAL",
+   "chapter_id": "C08",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "List two observations on the basis of which it may be concluded that the given slide shows binary fission in Amoeba.",
+   "candidate_source": "2019_main_31-4-3_Q23",
+   "evidence_ids": [
+    "2019_main_31-4-1_Q27",
+    "2019_main_31-4-2_Q24",
+    "2019_main_31-4-3_Q23"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "C11.PRISM_DISPERSION|short",
+   "topic_id": "C11.PRISM_DISPERSION",
+   "chapter_id": "C11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "AWdm Study the following ray diagram and list two mistakes committed by the student while tracing it. Rectify these mistakes by drawing the correct ray diagram to show the real position and size of the image corresponding to the position of the object AB. OR A student has to trace the path of a ray of light through a glass prism. List four precautions he should observe for better results.",
+   "candidate_source": "2019_main_31-4-3_Q26",
+   "evidence_ids": [
+    "2019_main_31-4-1_Q24",
+    "2019_main_31-4-2_Q23",
+    "2019_main_31-4-3_Q26"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "C12.CURRENT_PD|short",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A B C D Which one of the following is the correct set-up for studying the dependence of the current on the potential difference across a resistor and why ? A B C D",
+   "candidate_source": "2019_main_31-4-3_Q27",
+   "evidence_ids": [
+    "2019_main_31-4-1_Q25",
+    "2019_main_31-4-2_Q22",
+    "2019_main_31-4-3_Q27"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "C07.PLANT_COORDINATION|short",
+   "topic_id": "C07.PLANT_COORDINATION",
+   "chapter_id": "C07",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) (b) (ii) (a) Plants do not have any nervous system but yet, if we touch a sensitive plant, some observable changes take place in its leaves. Explain how could this plant respond to the external stimuli and how it is communicated. (b) Name the hormone that needs to be administered to increase the height of a dwarf plant. (ii) cause rapid cell division in fruits and seeds.",
+   "candidate_source": "2019_main_31-4-2_Q07",
+   "evidence_ids": [
+    "2019_main_31-4-1_Q13",
+    "2019_main_31-4-2_Q07",
+    "2019_main_31-4-3_Q14"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "C01.REACTION_TYPES|short",
+   "topic_id": "C01.REACTION_TYPES",
+   "chapter_id": "C01",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) AgNO3(aq) + NaCl(aq) AgCl(s) + NaNO3(aq) (ii) CaO(s) + H2O(l) Ca(OH)2(aq) (iii) 2KClO3(s) 2KCl(aq) + 3O2(g) (iv) Zn + CuSO4 ZnSO4 + Cu (b) AWdm (a) (b) (c) (a) Classify the following reactions into different types : AgNO3(aq) + NaCl(aq) AgCl(s) + NaNO3(aq) (ii) CaO(s) + H2O(l) Ca(OH)2(aq) (iii) 2KClO3(s) 2KCl(aq) + 3O2(g) (iv) Zn + CuSO4 ZnSO4 + Cu (b) Translate the following statement into a balanced chemical equation : ‘‘Barium chloride reacts with aluminium sulphate to give aluminium chloride and barium sulphate.’’ OR When potassium iodide solution is added to a solution of lead (II) nitrate in a test tube, a precipitate is formed. (a) What is the colour of this precipitate ? Name the compound precipitated. (b) Write the balanced chemical equation for this reaction. (c) List two types of reactions in which this reaction can be placed.",
+   "candidate_source": "2019_main_31-4-2_Q10",
+   "evidence_ids": [
+    "2019_main_31-4-1_Q08",
+    "2019_main_31-4-2_Q10",
+    "2019_main_31-4-3_Q12"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "C11.PRISM_DISPERSION|short",
+   "topic_id": "C11.PRISM_DISPERSION",
+   "chapter_id": "C11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "AWdm What is the cause of dispersion of white light through a glass prism ? Draw a ray diagram to show the path of light when two identical glass prisms are arranged together in inverted position with respect to each other and a narrow beam of white light is allowed to fall obliquely on one of the faces of the prisms. OR What is scattering of light ? Use this phenomenon to explain why (i) the Sun appears reddish at sun-rise, and (ii) the clear sky appears blue.",
+   "candidate_source": "2019_main_31-4-2_Q13",
+   "evidence_ids": [
+    "2019_main_31-4-1_Q07",
+    "2019_main_31-4-2_Q13",
+    "2019_main_31-4-3_Q09"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|short",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) (b) AWdm (a) Natural water bodies are not regularly cleaned whereas an aquarium needs regular cleaning. Why ? (b) What are decomposers ? What will be the consequence if the decomposers are completely eradicated from an ecosystem ? Give justification in support of your answer. OR How is ozone formed in the upper atmosphere ? State its importance. What is responsible for its depletion ? Write one harmful effect of ozone depletion.",
+   "candidate_source": "2019_main_31-4-2_Q14",
+   "evidence_ids": [
+    "2019_main_31-4-1_Q09",
+    "2019_main_31-4-2_Q14",
+    "2019_main_31-4-3_Q07"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "C08.ASEXUAL|long",
+   "topic_id": "C08.ASEXUAL",
+   "chapter_id": "C08",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) (b) (c) AWdm (a) Define vegetative propagation. List its two methods. (b) Why is this mode practised for growing some types of plants ? (c) Explain the process of budding in Hydra with the help of labelled diagrams. OR What is contraception ? List its four different methods. State four reasons for adopting contraceptive methods.",
+   "candidate_source": "2019_main_31-4-2_Q17",
+   "evidence_ids": [
+    "2019_main_31-4-1_Q20",
+    "2019_main_31-4-2_Q17",
+    "2019_main_31-4-3_Q16"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "C04.SOAPS|long",
+   "topic_id": "C04.SOAPS",
+   "chapter_id": "C04",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) (b) AWdm (a) Distinguish between esterification and saponification reactions with the help of chemical equations for each. (b) With a labelled diagram describe in brief an activity to show the formation of an ester. OR What is the difference between soaps and detergents ? State in brief the cleansing action of soaps in removing an oily spot from a fabric. Why are soaps not very effective when a fabric is washed in hard water ? How is this problem resolved ?",
+   "candidate_source": "2019_main_31-4-2_Q19",
+   "evidence_ids": [
+    "2019_main_31-4-1_Q16",
+    "2019_main_31-4-2_Q19",
+    "2019_main_31-4-3_Q18"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "C11.EYE_DEFECTS|long",
+   "topic_id": "C11.EYE_DEFECTS",
+   "chapter_id": "C11",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) (b) (c) (d) A person is unable to see objects distinctly placed within 50 cm from his eyes. (a) Name the defect of vision the person is suffering from and list its two possible causes. (b) Draw a ray diagram to show the defect in the above case. (c) Mention the type of lens used by him for the correction of the defect and calculate its power. Assume that the near point for the normal eye is 25 cm. (d) Draw a labelled diagram for the correction of the defect in the above case.",
+   "candidate_source": "2019_main_31-4-2_Q21",
+   "evidence_ids": [
+    "2019_main_31-4-1_Q17",
+    "2019_main_31-4-2_Q21",
+    "2019_main_31-4-3_Q20"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "C08.ASEXUAL|long",
+   "topic_id": "C08.ASEXUAL",
+   "chapter_id": "C08",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) (b) (c) AWdm (a) (b) (c) (a) Although Amoeba and Leishmania, both show same mode of reproduction, but the process of reproduction is carried out in different ways. Identify their mode of reproduction and mention the way it is carried out in the two species. (b) What is regeneration ? Explain with the help of a diagram how this process is carried out in Planaria. (c) Name the part of Rhizopus in which spores are formed. State the condition under which spores grow into a new individual. OR (a) Name any two bacterial infections that are sexually transmitted. How can they be prevented ? (b) List three different ways, other than the one stated in (a) above, that help an individual to avoid unwanted pregnancies. (c) List three advantages for adopting contraceptive measures.",
+   "candidate_source": "2019_comptt_31-1-1_Q18",
+   "evidence_ids": [
+    "2019_comptt_31-1-1_Q18",
+    "2019_comptt_31-1-2_Q20",
+    "2019_comptt_31-1-3_Q17"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "C01.REACTION_TYPES|short",
+   "topic_id": "C01.REACTION_TYPES",
+   "chapter_id": "C01",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) (b) A pale green solution of ferrous sulphate was taken in four separate test tubes marked I, II, III and IV. Pieces of Cu, Zn and Al were dropped in test tubes II, III and IV respectively. In which case(s) (a) the colour of ferrous sulphate solution will match with the colour in test tube (I) ? Give reason. (b) the colour of ferrous sulphate solution will fade and black mass will be deposited on the surface of the metal ?",
+   "candidate_source": "2019_comptt_31-1-1_Q23",
+   "evidence_ids": [
+    "2019_comptt_31-1-1_Q23",
+    "2019_comptt_31-1-2_Q24",
+    "2019_comptt_31-1-3_Q26"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "C13.FORCE_MOTOR|long",
+   "topic_id": "C13.FORCE_MOTOR",
+   "chapter_id": "C13",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) (b) (a) Name and state the rule to determine the direction of force experienced by a current carrying straight conductor placed in a uniform magnetic field which is perpendicular to it. (b) Draw a labelled diagram of an electric motor.",
+   "candidate_source": "2019_main_31-3-3_Q20",
+   "evidence_ids": [
+    "2019_main_31-3-1_Q21",
+    "2019_main_31-3-2_Q18",
+    "2019_main_31-3-3_Q20"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "C08.REPRODUCTIVE_HEALTH|long",
+   "topic_id": "C08.REPRODUCTIVE_HEALTH",
+   "chapter_id": "C08",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) (b) hmoVr h¢ ? AWdm (a) (b) (a) What is reproduction ? List its two types. (b) How are the modes of reproduction different in unicellular and multicellular organisms ? OR (a) What are Sexually Transmitted Diseases (STD) ? List two viral and two bacterial STDs. (b) What is contraception ? List three reasons for adopting contraceptive methods.",
+   "candidate_source": "2019_main_31-3-3_Q21",
+   "evidence_ids": [
+    "2019_main_31-3-1_Q18",
+    "2019_main_31-3-2_Q19",
+    "2019_main_31-3-3_Q21"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "C02.INDICATORS_PROPERTIES|short",
+   "topic_id": "C02.INDICATORS_PROPERTIES",
+   "chapter_id": "C02",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) (b) AWdm On adding a few drops of universal indicator in three colourless solutions X, Y and Z taken separately in three test tubes, a student observed the changes in colour as green in X, red in Y and blue in Z. (a) Arrange X, Y and Z in increasing order of their pH values. (b) Which one of the three, X, Y and Z, will change the colour of phenolphthalein ? Why ? OR State the observation and inference made by a student when he brings (i) a wet blue litmus paper and (ii) a wet red litmus paper in contact with the gas liberated during thermal decomposition of ferrous sulphate.",
+   "candidate_source": "2019_comptt_31-1-1_Q22",
+   "evidence_ids": [
+    "2019_comptt_31-1-1_Q22",
+    "2019_comptt_31-1-2_Q25",
+    "2019_comptt_31-1-3_Q27"
+   ]
+  }
+ ],
+ "record_sha256": "2fa763453989b361d5dc67c9e81bfb4f118e972d9c470e7495b6b1d48afedd10"
+}

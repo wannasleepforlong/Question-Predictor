@@ -1,0 +1,602 @@
+{
+ "target_exam": "CBSE Class X Science 2024 (main)",
+ "method": "B4_retrieval",
+ "forecast_timestamp": "2026-11-30T00:23:43",
+ "information_cutoff": "papers with exam year < 2024 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "6cd3b8cd1015d672",
+ "code_version": "56dafc266d1c",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 39,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 2141,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "C13.CURRENT_FIELD|short",
+   "topic_id": "C13.CURRENT_FIELD",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "What is a Solenoid ? Draw the pattern of the magnetic field lines around a current carrying solenoid. Mark on the pattern the region where the magnetic field is uniform.",
+   "candidate_source": "2022_main_31-3-1_Q11",
+   "evidence_ids": [
+    "2020_comptt_31-C-3_Q24",
+    "2022_main_31-3-1_Q11",
+    "2023_main_31-2-2_Q32",
+    "2023_main_31-6-1_Q32",
+    "2023_main_31-6-2_Q27"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "C07.NERVOUS|objective",
+   "topic_id": "C07.NERVOUS",
+   "chapter_id": "C07",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Receptors are usually located in sense organs. Gustatory receptors are present in a) tongue b) nose c) eye d) ear",
+   "candidate_source": "2024_sqp_Q09",
+   "evidence_ids": [
+    "2023_main_31-5-1_Q11",
+    "2023_main_31-5-2_Q09",
+    "2023_main_31-5-3_Q11",
+    "2024_sqp_Q09"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "C01.BALANCING|short",
+   "topic_id": "C01.BALANCING",
+   "chapter_id": "C01",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "H 13 H For questions number 17 to 20, two statements are given one labelled as Assertion (A) and the other labelled as Reason (R). Select the correct answer to these questions from the codes (a), (b), (c) and (d) as given below : (a) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). (b) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A). (c) Assertion (A) is true, but Reason (R) is false. (d) Assertion (A) is false, but Reason (R) is true.",
+   "candidate_source": "2023_main_31-5-2_Q21",
+   "evidence_ids": [
+    "2020_comptt_31-C-2_Q15",
+    "2020_comptt_31-C-3_Q15",
+    "2020_main_31-1-2_Q18",
+    "2020_main_31-2-3_Q05",
+    "2020_main_31-3-1_Q15"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "C10.LENS_FORMULA_POWER|short",
+   "topic_id": "C10.LENS_FORMULA_POWER",
+   "chapter_id": "C10",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) The image of an object formed by a lens is of same size but inverted. If the object distance is 30 cm, calculate 3 (i) The distance between the object and its image. (ii) Focal length of the lens. (b) Draw a ray diagram to show the image formed in above case.",
+   "candidate_source": "2023_main_31-1-2_Q30",
+   "evidence_ids": [
+    "2019_main_31-1-1_Q19",
+    "2019_main_31-1-2_Q18",
+    "2019_main_31-1-3_Q18",
+    "2023_main_31-1-2_Q30"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "C09.MENDEL_INHERITANCE|case",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "In order to trace the inheritance of traits Mendel crossed pea plants having one contrasting character or a pair of contrasting characters. When he crossed pea plants having round and yellow seeds with pea plants having wrinkled and green seeds, he observed that no plants with wrinkled and green seeds were obtained in the F1 generation. When the F1 generation pea plants were cross-bred by self-pollination, the F2 generation had seeds with different combinations of shape and colour also. (a) Write any two pairs of contrasting characteristics of pea plant used by Mendel other than those mentioned above. 1 (b) Differentiate between dominant and recessive traits. 1 (c) State the ratio of the combinations observed in the seeds of F2 generation (in the above case). What do you interpret from this result ? 2 OR (c) Given below is a cross between a pure violet flowered pea plant (V) and a pure white flowered pea plant (v). Diagrammatically explain what type of progeny is obtained in F1 generation and F2 generation : Pure violet flowered plant × Pure white flowered plant. 2 (V V) (v v)",
+   "candidate_source": "2023_main_31-1-2_Q38",
+   "evidence_ids": [
+    "2022_main_31-3-1_Q06",
+    "2023_main_31-1-1_Q38",
+    "2023_main_31-1-2_Q38"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "C01.REACTION_TYPES|short",
+   "topic_id": "C01.REACTION_TYPES",
+   "chapter_id": "C01",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "State the change in colour observed in each of the following cases mentioning the reason : (a) Silver chloride is exposed to sunlight. (b) A piece of zinc is dipped in ferrous sulphate solution. (c) Copper powder is strongly heated in air. 34 36 -",
+   "candidate_source": "2023_main_31-6-3_Q33",
+   "evidence_ids": [
+    "2020_main_31-3-2_Q16",
+    "2023_main_31-6-3_Q33"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "C08.HUMAN_REPRODUCTION|objective",
+   "topic_id": "C08.HUMAN_REPRODUCTION",
+   "chapter_id": "C08",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : Testes in human males are located outside the abdominal cavity in scrotum. 1 Reason (R) : Scrotum provides a lower temperature than the normal body temperature for sperm formation.",
+   "candidate_source": "2023_main_31-6-3_Q19",
+   "evidence_ids": [
+    "2020_comptt_31-C-3_Q14",
+    "2023_main_31-6-3_Q19"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "C01.REACTION_TYPES|objective",
+   "topic_id": "C01.REACTION_TYPES",
+   "chapter_id": "C01",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Select endothermic reaction from the following : 1 (a) Decomposition of vegetable matter into compost. (b) Decomposition of calcium carbonate to form quick lime and carbon dioxide. (c) Burning of a candle. (d) Process of respiration.",
+   "candidate_source": "2023_main_31-1-2_Q08",
+   "evidence_ids": [
+    "2023_main_31-1-2_Q08",
+    "2020_sqp_Q10"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "C10.MIRROR_IMAGES|objective",
+   "topic_id": "C10.MIRROR_IMAGES",
+   "chapter_id": "C10",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A student wants to obtain an erect image of an object using a concave mirror of 10 cm focal length. What will be the distance of the object from mirror ? (a) Less than 10 cm (b) 10 cm (c) between 10 cm and 20 cm (d) more than 20 cm",
+   "candidate_source": "2023_main_31-6-1_Q07",
+   "evidence_ids": [
+    "2023_main_31-6-1_Q07",
+    "2020_sqp_Q22"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|short",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "We do not clean ponds or lakes but an aquarium needs to be cleaned regularly. Why ? H 16 H IÊS> J",
+   "candidate_source": "2023_main_31-2-1_Q26",
+   "evidence_ids": [
+    "2019_main_31-3-3_Q02",
+    "2023_main_31-2-1_Q26"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "C12.CURRENT_PD|short",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Name the parts A, B and C of the diagram given below. Write a function of the part B.",
+   "candidate_source": "2022_comptt_31-6-3_Q03",
+   "evidence_ids": [
+    "2019_comptt_31-1-1_Q04",
+    "2022_comptt_31-6-1_Q04",
+    "2022_comptt_31-6-3_Q03"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "C09.MENDEL_INHERITANCE|case",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Mendel blended his knowledge of Science and mathematics to keep the count of the individuals exhibiting a particular trait in each generation. He observed a number of contrasting visible characters controlled in pea plants in a field. He conducted many experiments to arrive at the laws of inheritance. (a) What do the F1 progeny of tall plants with round seeds and short plants with wrinkled seeds look like ? (b) Name the recessive traits in above case. (c) Mention the type of the new combinations of plants obtained in F2 progeny along with their ratio, if F1 progeny was allowed to self pollinate. 1+1+2 = 4 OR (ii)",
+   "candidate_source": "2022_main_31-2-1_Q14",
+   "evidence_ids": [
+    "2020_main_31-2-2_Q21",
+    "2022_main_31-2-1_Q14",
+    "2022_main_31-2-2_Q15"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "C09.SEX_DETERMINATION|short",
+   "topic_id": "C09.SEX_DETERMINATION",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "What are Chromosomes ? Explain how stability of the DNA of the species is ensured in sexually reproducing organisms. 3",
+   "candidate_source": "2022_main_31-2-3_Q11",
+   "evidence_ids": [
+    "2020_main_31-2-1_Q21",
+    "2020_main_31-2-3_Q20",
+    "2022_main_31-2-3_Q11"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "C13.FIELD_LINES|short",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Draw the pattern of magnetic field lines produced by a current carrying circular loop showing the direction of current in the loop and the direction of the magnetic field lines. (b) State the rule which can be applied to know the direction of magnetic field lines in the above case.",
+   "candidate_source": "2022_main_31-3-3_Q12",
+   "evidence_ids": [
+    "2020_main_31-5-3_Q24",
+    "2022_main_31-3-3_Q12"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "C07.HORMONES_ANIMALS|short",
+   "topic_id": "C07.HORMONES_ANIMALS",
+   "chapter_id": "C07",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Write in tabular form the location and function of the hormones secreted by each of the following glands present in the human body : (a) Pituitary gland (b) Thyroid gland (c) Pancreas",
+   "candidate_source": "2020_main_31-4-2_Q18",
+   "evidence_ids": [
+    "2018_main_31-1_Q09",
+    "2018_main_31-2_Q09",
+    "2018_main_31-3_Q08",
+    "2020_main_31-4-2_Q18"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "C09.MENDEL_INHERITANCE|case",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Figures (a) to (d) given below represent the type of ear lobes present in a family consisting of 2 children – Rahul, Nisha and their parents. Excited by his observation of different types of ear lobes present in his family, Rahul conducted a survey of the type of ear lobes found {Figure (e) and (f)} in his classmates. He found two types of ear lobes in his classmates as per the frequency given below: Sex Free Attached Male 36 14 Female 31 19 On the basis of above data answer the following questions. a) Which of the two characteristics - ‘free ear lobe’ or ‘attached ear lobe’ appears to be dominant in this case? Why? b) Is the inheritance of the free ear lobe linked with sex of the individual? Give reason for your answer. c) What type of ear lobe is present in father, mother, Rahul and his sister Nisha? Write the genetic constitution of each of these family members which explains the inheritance of this character in this family? (Gene for Free ear lobe is represented by F and gene for attached ear lobe is represented by f for writing the genetic constitution). OR 8 Suresh’s parents have attached earl obes. What type of ear lobe can be seen in Suresh and his sister Siya? Explain by giving the genetic composition of all.",
+   "candidate_source": "2024_sqp_Q38",
+   "evidence_ids": [
+    "2024_sqp_Q38"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "C10.REFRACTION_LAWS|short",
+   "topic_id": "C10.REFRACTION_LAWS",
+   "chapter_id": "C10",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The refractive indices of three media are given below: Medium Refractive Index A 1.6 B 1.8 C 1.5 A ray of light is travelling from A to B and another ray is travelling from B to C. (a) In which of the two cases the refracted ray bends towards the normal? (b) In which case does the speed of light increase in the second medium? Give reasons for your answer.",
+   "candidate_source": "2024_sqp_Q24",
+   "evidence_ids": [
+    "2024_sqp_Q24"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "C06.EXCRETION|short",
+   "topic_id": "C06.EXCRETION",
+   "chapter_id": "C06",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "What is the purpose of making urine in the human body? Name the organs that stores and releases the urine. OR Why do arteries have thick and elastic walls whereas veins have valves?",
+   "candidate_source": "2024_sqp_Q23",
+   "evidence_ids": [
+    "2024_sqp_Q23"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "C15.OZONE_WASTE|objective",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "In 1987, an agreement was formulated by the United Nations Environment Programme (UNEP) to freeze the production of “X” to prevent depletion of “Y”. “X” and “Y” respectively referred here are: a) Ozone; CFCs b) CFCs; rays UV c) CFCs; Ozone d) UV rays; Diatomic oxygen",
+   "candidate_source": "2024_sqp_Q15",
+   "evidence_ids": [
+    "2024_sqp_Q15"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "C15.OZONE_WASTE|objective",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which of the following features relates to biodegradable substances? a) Broken down by biological processes b) Remain inert c) Persist in environment for long time d) May harm the ecosystem Question No. 17 to 20 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below: a) Both A and R are true, and R is the correct explanation of A. b) Both A and R are true, and R is not the correct explanation of A. c) A is true but R is false. d) A is false but R is true.",
+   "candidate_source": "2024_sqp_Q16",
+   "evidence_ids": [
+    "2024_sqp_Q16"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "C06.NUTRITION_HUMAN|objective",
+   "topic_id": "C06.NUTRITION_HUMAN",
+   "chapter_id": "C06",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Generally food is broken and absorbed within the body of organisms. In which of the following organisms is it done outside the body? a) Amoeba b) Mushroom c) Paramoecium d) Lice",
+   "candidate_source": "2024_sqp_Q08",
+   "evidence_ids": [
+    "2024_sqp_Q08"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "C08.ASEXUAL|objective",
+   "topic_id": "C08.ASEXUAL",
+   "chapter_id": "C08",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A farmer wants to grow banana plants genetically similar enough to the plants already available in his field. Which one of the following methods would you suggest for this purpose? a) Regeneration b) Budding c) Vegetative propagation d) Sexual reproduction",
+   "candidate_source": "2024_sqp_Q10",
+   "evidence_ids": [
+    "2024_sqp_Q10"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "C07.HORMONES_ANIMALS|objective",
+   "topic_id": "C07.HORMONES_ANIMALS",
+   "chapter_id": "C07",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Height of a plant is regulated by: a) DNA which is directly influenced by growth hormone. b) Genes which regulate the proteins directly. c) Growth hormones under the influence of the enzymes coded by a gene. d) Growth hormones directly under the influence a gene.",
+   "candidate_source": "2024_sqp_Q11",
+   "evidence_ids": [
+    "2024_sqp_Q11"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "C06.RESPIRATION|objective",
+   "topic_id": "C06.RESPIRATION",
+   "chapter_id": "C06",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A sportsman, after a long break of his routine exercise, suffered muscular cramps during a heavy exercise session. This happened due to: a) lack of carbon dioxide and formation of pyruvate. b) presence of oxygen and formation of ethanol. c) lack of oxygen and formation of lactic acid. d) lack of oxygen and formation of carbon dioxide.",
+   "candidate_source": "2024_sqp_Q12",
+   "evidence_ids": [
+    "2024_sqp_Q12"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "C10.MIRROR_IMAGES|objective",
+   "topic_id": "C10.MIRROR_IMAGES",
+   "chapter_id": "C10",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "An object is placed in front of a convex mirror. Its image is formed : a) at a distance equal to the object distance in front of the mirror. b) at twice the distance of the object in front of the mirror. c) half the distance of the object in front of the mirror. d) behind the mirror and it’s position varies according to the object distance.",
+   "candidate_source": "2024_sqp_Q13",
+   "evidence_ids": [
+    "2024_sqp_Q13"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "C15.OZONE_WASTE|objective",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion: Biodegradable substances result in the formation of compost and natural replenishment. Reason: It is due to breakdown of complex inorganic substances into simple organic substances.",
+   "candidate_source": "2024_sqp_Q20",
+   "evidence_ids": [
+    "2024_sqp_Q20"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "C10.MIRROR_IMAGES|long",
+   "topic_id": "C10.MIRROR_IMAGES",
+   "chapter_id": "C10",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The above image shows a thin lens of focal length 5m. (i) What is the kind of lens shown in the above figure? (ii) If a real inverted image is to be formed by this lens at a distance of 7m from the optical centre, then show with calculation where should the object be placed? (iii) Draw a neatly labelled diagram of the image formation mentioned in (ii) OR A 10 cm long pencil is placed 5 cm in front of a concave mirror having a radius of curvature of 40 cm. 1+2+2 2+1+2 7 (i) Determine the position of the image formed by this mirror. (ii) What is the size of the image? (iii) Draw a ray diagram to show the formation of the image as mentioned in the part (i).",
+   "candidate_source": "2024_sqp_Q36",
+   "evidence_ids": [
+    "2024_sqp_Q36"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "C04.CHEM_PROPERTIES|case",
+   "topic_id": "C04.CHEM_PROPERTIES",
+   "chapter_id": "C04",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The table given below shows the hints given by the quiz master in a quiz. S.NO HINT (i) Substance ‘C’ is used as a preservative. (ii) ‘C’ has two carbon atoms; ‘C’ is obtained by the reaction of ‘A’ in presence of alkaline Potassium permanganate followed by acidification. (iii) Misuse of ‘A’ in industries is prevented by adding Methanol, Benzene, and pyridine to ‘A’. (iv) ‘F’ is formed on heating ‘A’ in presence of conc Sulphuric acid. (v) ‘F’ reacts with Hydrogen gas in presence of Nickel and Palladium catalyst. Based on the above hints answer the following questions a) Give the IUPAC names of A and F b) Illustrate with the help of chemical equations the changes taking place. (A  C and A F) OR Name the chemical reactions which occur in steps 2 and 5. Identify the compounds formed in these steps if ‘A’ is replaced with its next homologue.",
+   "candidate_source": "2024_sqp_Q37",
+   "evidence_ids": [
+    "2024_sqp_Q37"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "C02.SALTS|long",
+   "topic_id": "C02.SALTS",
+   "chapter_id": "C02",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "a) Rehmat classified the reaction between Methane and Chlorine in presence of sunlight as a substitution reaction. Support Rehmat’s view with suitable justification and illustrate the reaction with the help of a balanced chemical equation. b) Chlorine gas was prepared using electrolysis of brine solution. Write the chemical equation to represent the change. Identify the other products formed in the process and give one application of each. OR Raina while doing certain reactions observed that heating of substance ‘X’ with vinegar like smell with a substance ‘Y’ (which is used as an industrial solvent) in presence of conc. Sulphuric acid on a water bath gives a sweet-smelling liquid ‘Z’ having molecular formula C4H8O2. When heated with caustic soda (NaOH), ‘Z’ gives back the sodium salt of and the compound ‘Y’. Identify ‘X’, ‘Y’, and ‘Z’. Illustrate the changes with the help of suitable chemical equations.",
+   "candidate_source": "2024_sqp_Q34",
+   "evidence_ids": [
+    "2024_sqp_Q34"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "C06.TRANSPORT_PLANTS|short",
+   "topic_id": "C06.TRANSPORT_PLANTS",
+   "chapter_id": "C06",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "State the post-fertilisation changes that lead to fruit formation in plants.",
+   "candidate_source": "2024_sqp_Q22",
+   "evidence_ids": [
+    "2024_sqp_Q22"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "C12.SERIES_PARALLEL|short",
+   "topic_id": "C12.SERIES_PARALLEL",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A piece of wire of resistance R is cut into three equal parts. These parts are then connected in parallel. If the equivalent resistance of this parallel combination is R1, what is the value of the ratio R1 : R? OR Refer to the image below and state how the magnetic field pattern indicates regions where the magnetic field is stronger outside the magnet? What happens to the magnetic field when the current in the circuit is reversed?",
+   "candidate_source": "2024_sqp_Q25",
+   "evidence_ids": [
+    "2024_sqp_Q25"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "C08.HUMAN_REPRODUCTION|long",
+   "topic_id": "C08.HUMAN_REPRODUCTION",
+   "chapter_id": "C08",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Given below are certain situations. Analyze and describe its possible impact on a person: a) Testes of a male boy are not able to descend into scrotum during his embryonic development. b) Vas deferens of a man is plugged. c) Prostate and seminal vesicles are not functional. d) Egg is not fertilised in a human female. e) Placenta does not attach to the uterus optimally. OR a) A doctor has advised Sameer to reduce sugar intake in his diet and do regular exercise after checking his blood test reports. Which disease do you think Sameer is suffering from? Name the hormone responsible for this disease and the organ producing the hormone. b) Which hormone is present in the areas of rapid cell division in a plant and which hormone inhibits the growth? 3+2",
+   "candidate_source": "2024_sqp_Q35",
+   "evidence_ids": [
+    "2024_sqp_Q35"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "C12.CURRENT_PD|case",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Vinita and Ahmed demonstrated a circuit that operates the two headlights and the two sidelights of a car, in their school exhibition. Based on their demonstrated circuit, answer the following questions. (i) State what happens when switch A is connected to a) Position 2 b) Position 3 (ii) Find the potential difference across each lamp when lit. (iii) Calculate the current a) in each 12 Ω lamp when lit. b) In each 4 Ω lamp when lit. OR (iv) Show, with calculations, which type of lamp, 4.0 Ω or 12 Ω, has the higher power. 1+1+2 *******",
+   "candidate_source": "2024_sqp_Q39",
+   "evidence_ids": [
+    "2024_sqp_Q39"
+   ]
+  },
+  {
+   "rank": 34,
+   "family_id": "C12.OHMS_RESISTIVITY|short",
+   "topic_id": "C12.OHMS_RESISTIVITY",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(i) State the law that explains the heating effect of current with respect to the measurable properties in an electrical circuit. (ii) List the factors on which the resistance of a conductor depends. 2+1 6",
+   "candidate_source": "2024_sqp_Q32",
+   "evidence_ids": [
+    "2024_sqp_Q32"
+   ]
+  },
+  {
+   "rank": 35,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|short",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Study the food chain given below and answer the questions that follow: a) If the amount of energy available at the third trophic level is 100 joules, then how much energy will be available at the producer level? Justify your answer. b) Is it possible to have 2 more trophic levels in this food chain just before the fourth trophic level? Justify your answer.",
+   "candidate_source": "2024_sqp_Q26",
+   "evidence_ids": [
+    "2024_sqp_Q26"
+   ]
+  },
+  {
+   "rank": 36,
+   "family_id": "C03.METALLURGY|short",
+   "topic_id": "C03.METALLURGY",
+   "chapter_id": "C03",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The given reaction shows one of the processes to extract the metals like Iron and Manganese. MnO₂ (s) + Al(s) → Mn(l) + Al₂O₃(s) + Heat a) Give reason why the above reaction is known as a thermite reaction. b) Identify the substance oxidised and reduced in the above reaction. c) Give a reason why Aluminium is preferably used in thermite reactions.",
+   "candidate_source": "2024_sqp_Q27",
+   "evidence_ids": [
+    "2024_sqp_Q27"
+   ]
+  },
+  {
+   "rank": 37,
+   "family_id": "C03.METALLURGY|short",
+   "topic_id": "C03.METALLURGY",
+   "chapter_id": "C03",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "An element ‘M’ with electronic configuration 2 8 3 combines separately with Cl-, SO4-2 anions. Write the chemical formulae of the compounds formed. Predict with the suitable reason the nature of the bond formed by element ‘M’ in general. How will the electrical conductivity of the compounds formed vary with respect to ‘M’? OR A reddish-brown metal ‘X’, when heated in air, gives a black compound ‘Y’, which when heated in presence of H₂ gas gives ‘X’ back. ‘X’ is refined by the process of electrolysis; this refined form of ‘X’ is used in electrical wiring. Identify ‘X’ and ‘Y’. Draw a well-labeled diagram to represent the process of refining ‘X’.",
+   "candidate_source": "2024_sqp_Q28",
+   "evidence_ids": [
+    "2024_sqp_Q28"
+   ]
+  },
+  {
+   "rank": 38,
+   "family_id": "C07.HORMONES_ANIMALS|short",
+   "topic_id": "C07.HORMONES_ANIMALS",
+   "chapter_id": "C07",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "We are advised to take iodised salt in our diet by doctors. Justify it's importance in our body.",
+   "candidate_source": "2024_sqp_Q29",
+   "evidence_ids": [
+    "2024_sqp_Q29"
+   ]
+  },
+  {
+   "rank": 39,
+   "family_id": "C10.REFRACTION_LAWS|short",
+   "topic_id": "C10.REFRACTION_LAWS",
+   "chapter_id": "C10",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(i) Explain why the refractive index of any material with respect to air is always greater 1. (ii) In the figure below a light ray travels from air into the semi-circular plastic block. Give a reason why the ray does not deviate at the semi-circular boundary of the plastic block. (iii) Complete the ray diagram of the above scenario when the light ray comes out of the plastic block from the top flat end. 1+1+1",
+   "candidate_source": "2024_sqp_Q31",
+   "evidence_ids": [
+    "2024_sqp_Q31"
+   ]
+  }
+ ],
+ "record_sha256": "74fa618d88127443248d48d11f57310f9a405cd0c2466630fb90a29383617c94"
+}

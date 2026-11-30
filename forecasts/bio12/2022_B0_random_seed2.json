@@ -1,0 +1,340 @@
+{
+ "target_exam": "CBSE bio12 2022 (main)",
+ "method": "B0_random_seed2",
+ "forecast_timestamp": "2026-11-30T12:02:16",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "9b9a3d3f879785e1",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 13,
+  "frozen_before": null,
+  "seed": 2,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 972,
+ "family_probabilities": {
+  "B08.DISEASES_IMMUNITY|short": [
+   0.4071,
+   0.1492,
+   0.1308
+  ],
+  "B08.DISEASES_IMMUNITY|case": [
+   0.3643,
+   0.3001,
+   0.046
+  ],
+  "B10.MICROBES|short": [
+   0.1375,
+   0.094,
+   0.0276
+  ],
+  "B10.MICROBES|case": [
+   0.3287,
+   0.2811,
+   0.075
+  ],
+  "B11.BIOTECH_TOOLS|short": [
+   0.3346,
+   0.2163,
+   0.2114
+  ],
+  "B11.BIOTECH_TOOLS|case": [
+   0.4837,
+   0.3415,
+   0.3166
+  ],
+  "B12.BIOTECH_APPLICATIONS|short": [
+   0.1958,
+   0.173,
+   0.0936
+  ],
+  "B12.BIOTECH_APPLICATIONS|case": [
+   0.4456,
+   0.3878,
+   0.2555
+  ],
+  "B13.POPULATIONS|short": [
+   0.4621,
+   0.2355,
+   0.1591
+  ],
+  "B13.POPULATIONS|case": [
+   0.3469,
+   0.0536,
+   0.0523
+  ],
+  "B14.ECOSYSTEM|short": [
+   0.4422,
+   0.3399,
+   0.101
+  ],
+  "B14.ECOSYSTEM|case": [
+   0.4246,
+   0.3222,
+   0.2033
+  ],
+  "B15.BIODIVERSITY|short": [
+   0.4311,
+   0.2967,
+   0.2583
+  ],
+  "B15.BIODIVERSITY|case": [
+   0.4461,
+   0.3069,
+   0.2191
+  ],
+  "B16.ENVIRONMENTAL_ISSUES|short": [
+   0.4147,
+   0.3463,
+   0.249
+  ],
+  "B16.ENVIRONMENTAL_ISSUES|case": [
+   0.2614,
+   0.1695,
+   0.1081
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "B11.BIOTECH_TOOLS|case",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4837,
+   "candidate_text": "(a) Write the palindromic nucleotide sequence EcoRI recognises. (b) Draw the vector DNA and a foreign DNA showing the sites where EcoRI has acted to form the sticky ends. (c) Name the enzyme that helps in forming recombinant DNA.",
+   "candidate_source": "2020_main_57-5-3_Q13",
+   "evidence_ids": [
+    "2020_main_57-5-3_Q13",
+    "2020_main_57-1-1_Q19",
+    "2020_main_57-1-2_Q18",
+    "2020_comptt_57-C-3_Q12",
+    "2019_main_57-1_Q21"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "B13.POPULATIONS|short",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4621,
+   "candidate_text": "(a) (b) AWdm (a) How will you measure population density of fish in a lake ? (b) In a pond there are 100 frogs. 20 more were born in a year. Calculate the birth rate of this population. OR Draw a ‘‘stable’’ human age pyramid. Comment on the population growth rate that is depicted by it. 57/5/3",
+   "candidate_source": "2019_main_57-5-3_Q10",
+   "evidence_ids": [
+    "2019_main_57-5-3_Q10",
+    "2019_main_57-5-1_Q09",
+    "2019_main_57-5-2_Q07",
+    "2020_comptt_57-C-1_Q24",
+    "2020_comptt_57-C-2_Q24"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "B15.BIODIVERSITY|case",
+   "topic_id": "B15.BIODIVERSITY",
+   "chapter_id": "B15",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4461,
+   "candidate_text": "(a) According to ecologists, tropical regions in the world account for greater biological diversity. Justify. (b) Why are habitat loss and alien species invasion considered as the causes of biodiversity loss ? Explain with the help of an example of each. OR .57/3/3 (a) (b) (c)",
+   "candidate_source": "2020_main_57-3-3_Q26",
+   "evidence_ids": [
+    "2020_main_57-3-3_Q26",
+    "2020_main_57-5-3_Q14",
+    "2020_main_57-5-1_Q20",
+    "2020_main_57-5-2_Q21",
+    "2020_main_57-3-1_Q25"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "B12.BIOTECH_APPLICATIONS|case",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4456,
+   "candidate_text": "(a) Name the insect that attacks cotton crops and causes lot of damage to the crop. How has Bt cotton plants overcome this problem and saved the crop ? Explain. (b) Write the role of gene Cry IAb. OR (a) Explain the different steps carried out in Polymerase Chain Reaction, and the specific roles of the enzymes used. (b) Mention application of PCR in the field of Biotechnology (ii) Diagnostics",
+   "candidate_source": "2020_main_57-5-3_Q25",
+   "evidence_ids": [
+    "2020_main_57-5-3_Q25",
+    "2020_main_57-5-2_Q26",
+    "2020_main_57-5-1_Q27",
+    "2020_main_57-2-2_Q01",
+    "2020_main_57-2-3_Q01"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "B14.ECOSYSTEM|short",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4422,
+   "candidate_text": "(a) (b) AWdm (a) (b) (a) What is the primary productivity of an ecosystem and how is it expressed ? (b) Explain what does the equation given below show : OR (a) Name the type of detritus that decomposes faster. List any two factors that enhance the rate of decomposition. (b) Write the different steps taken in humification and mineralisation during the process of decomposition.",
+   "candidate_source": "2019_main_57-3-3_Q23",
+   "evidence_ids": [
+    "2019_main_57-3-3_Q23",
+    "2019_main_57-3-1_Q14",
+    "2019_main_57-3-2_Q23",
+    "2020_main_57-4-2_Q14",
+    "2020_main_57-4-3_Q13"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "B15.BIODIVERSITY|short",
+   "topic_id": "B15.BIODIVERSITY",
+   "chapter_id": "B15",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4311,
+   "candidate_text": "Differentiate between “Pioneer-species”; “Climax-community” and “Seres”. OR Explain any three ways other than zoological parks, botanical gardens and wildlife safaries, by which threatened species of plants and animals are being conserved ‘ex situ’.",
+   "candidate_source": "2020_main_57-5-1_Q20",
+   "evidence_ids": [
+    "2020_main_57-5-1_Q20",
+    "2020_main_57-5-2_Q21",
+    "2020_main_57-5-3_Q14",
+    "2019_main_57-1_Q23",
+    "2019_main_57-3_Q17"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "B14.ECOSYSTEM|case",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4246,
+   "candidate_text": "(a) Construct a pyramid of biomass of grassland ecosystem. How is the pyramid of biomass in sea different from it ? (b) Name the primary producer and primary consumer in sea. (c) What is standing crop ? OR (a) What is eutrophication ? Enumerate the steps leading to eutrophication. (b) How is accelerated eutrophication different from eutrophication ?",
+   "candidate_source": "2020_comptt_57-C-1_Q27",
+   "evidence_ids": [
+    "2019_main_57-3-3_Q23",
+    "2019_main_57-3-1_Q14",
+    "2019_main_57-3-2_Q23",
+    "2020_comptt_57-C-1_Q27",
+    "2019_main_57-5-1_Q27"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "B16.ENVIRONMENTAL_ISSUES|short",
+   "topic_id": "B16.ENVIRONMENTAL_ISSUES",
+   "chapter_id": "B16",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4147,
+   "candidate_text": "AWdm Explain any three remedial measures to overcome the acute air pollution in our cities. OR Write any three ways by which noise pollution affects the human body adversely. List any three steps that should be followed in order to reduce noise pollution. 57/3/3 IÊS X",
+   "candidate_source": "2019_main_57-3-3_Q24",
+   "evidence_ids": [
+    "2019_main_57-3-3_Q24",
+    "2019_main_57-3-1_Q13",
+    "2019_main_57-3-2_Q22",
+    "2019_main_57-4-1_Q12",
+    "2019_main_57-4-3_Q07"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "B08.DISEASES_IMMUNITY|short",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4071,
+   "candidate_text": "Name the types of acquired immune responses, and the special types of lymphocytes involved in providing them. OR Name two organisms belonging to two different kingdoms, that are commonly used as biofertilizers, and how ?",
+   "candidate_source": "2020_main_57-4-1_Q08",
+   "evidence_ids": [
+    "2020_main_57-4-1_Q08",
+    "2020_main_57-4-2_Q11",
+    "2020_main_57-4-3_Q10",
+    "2020_main_57-3-2_Q18",
+    "2020_main_57-3-1_Q16"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "B12.BIOTECH_APPLICATIONS|case",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "case",
+   "instance": 2,
+   "prob": 0.3878,
+   "candidate_text": "Which one of the following is not the product of transgenic experiments ? (A) Pest-resistant crop variety (B) High nutritional value in grains (C) Production of insulin by rDNA technique (D) Drought-resistant crops",
+   "candidate_source": "2020_main_57-2-2_Q01",
+   "evidence_ids": [
+    "2020_main_57-5-3_Q25",
+    "2020_main_57-5-2_Q26",
+    "2020_main_57-5-1_Q27",
+    "2020_main_57-2-2_Q01",
+    "2020_main_57-2-3_Q01"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "B08.DISEASES_IMMUNITY|case",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.3643,
+   "candidate_text": "(a) (b) (c) AWdm (a) bjU (ii) (iii) amBZmodm¶ag (iv) (b) Give reasons for the following : (a) Antibody mediated immunity is called humoral immunity. (b) How is a child protected from a disease for which he/she is vaccinated ? (c) Name the type of cells the AIDS virus enters after getting into the human body. OR 57/5/1 (a) Identify the nos. (i) to (iv) in the following table : Name of Disease Causative Organism Symptoms Pneumonia Streptococcus Typhoid (ii) High fever, weakness, headache, stomach pain (iii) Rhinoviruses Nasal congestion and discharge, sore throat, cough, headache Ascariasis Ascaris (iv) (b) Which ones of the above mentioned diseases are transmitted through mechanical carriers ?",
+   "candidate_source": "2019_main_57-5-1_Q14",
+   "evidence_ids": [
+    "2020_main_57-4-3_Q10",
+    "2020_main_57-4-1_Q08",
+    "2020_main_57-4-2_Q11",
+    "2019_main_57-5-1_Q14",
+    "2020_comptt_57-C-3_Q21"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "B13.POPULATIONS|case",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.3469,
+   "candidate_text": "Explain the logistic growth pattern of a population. Why do population growth patterns of all organisms ultimately follow it ? 57/1/1",
+   "candidate_source": "2019_comptt_57-1-1_Q19",
+   "evidence_ids": [
+    "2019_main_57-5-2_Q07",
+    "2019_main_57-5-1_Q09",
+    "2019_main_57-5-3_Q10",
+    "2019_comptt_57-1-1_Q19",
+    "2020_comptt_57-C-1_Q24"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "B16.ENVIRONMENTAL_ISSUES|short",
+   "topic_id": "B16.ENVIRONMENTAL_ISSUES",
+   "chapter_id": "B16",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.3463,
+   "candidate_text": "AWdm 57/3/2 Explain any three remedial measures to overcome the acute air pollution in our cities. OR Write any three ways by which noise pollution affects the human body adversely. List any three steps that should be followed in order to reduce noise pollution.",
+   "candidate_source": "2019_main_57-3-2_Q22",
+   "evidence_ids": [
+    "2019_main_57-3-3_Q24",
+    "2019_main_57-3-1_Q13",
+    "2019_main_57-3-2_Q22",
+    "2019_main_57-4-1_Q12",
+    "2019_main_57-4-3_Q07"
+   ]
+  }
+ ],
+ "record_sha256": "38c4a7e110a13ab926053f8ff2fc6e19e10c2a918ab7507fd7c1813fda387c6e"
+}

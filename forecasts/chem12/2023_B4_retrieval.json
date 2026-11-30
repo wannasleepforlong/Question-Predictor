@@ -1,0 +1,543 @@
+{
+ "target_exam": "CBSE chem12 2023 (main)",
+ "method": "B4_retrieval",
+ "forecast_timestamp": "2026-11-30T12:02:41",
+ "information_cutoff": "papers with exam year < 2023 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "dd8b68c42a07737d",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 35,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1485,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "H04.ARRHENIUS|short",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(b) Write the main product in the following reactions :",
+   "candidate_source": "2022_main_56-3-3_Q10",
+   "evidence_ids": [
+    "2018_main_56-2_Q13",
+    "2018_main_56-3_Q21",
+    "2020_main_56-3-2_Q30",
+    "2020_main_56-3-3_Q29",
+    "2022_main_56-3-3_Q10"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "H03.CELLS_NERNST|short",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "",
+   "candidate_source": "2022_main_56-3-3_Q03",
+   "evidence_ids": [
+    "2020_main_56-2-1_Q08",
+    "2020_main_56-2-2_Q09",
+    "2020_main_56-2-3_Q07",
+    "2020_main_56-3-3_Q07",
+    "2020_main_56-5-1_Q31"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "H13.AMINES|short",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Arrange the following compounds as directed : (any Two ) (i) In decreasing order of basic strength in aqueous solution : (ii) In increasing order of solubility in water : (iii) In decreasing order of their pKb values : 1 × 2 = 2",
+   "candidate_source": "2022_main_56-1-2_Q03",
+   "evidence_ids": [
+    "2020_main_56-4-1_Q33",
+    "2020_main_56-4-2_Q32",
+    "2020_main_56-4-3_Q34",
+    "2022_main_56-1-1_Q02",
+    "2022_main_56-1-2_Q03"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "H13.AMINES|short",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Give reasons : (i) Ammonolysis of alkyl halides is not a good method to prepare pure primary amines. (ii) Aniline does not give Friedel-Crafts reaction. (iii) Although –NH2 group is o/p directing in electrophilic substitution reactions, yet aniline on nitration gives good yield of m-nitroaniline. 1 × 3 = 3",
+   "candidate_source": "2022_main_56-3-3_Q06",
+   "evidence_ids": [
+    "2020_main_56-3-3_Q35",
+    "2022_main_56-3-1_Q10",
+    "2022_main_56-3-2_Q09",
+    "2022_main_56-3-3_Q06"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|short",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Define conductivity for the solution of an electrolyte. Why does the conductivity of a solution decrease with dilution ? 2",
+   "candidate_source": "2022_main_56-3-2_Q03",
+   "evidence_ids": [
+    "2019_comptt_56-1-1_Q06",
+    "2019_comptt_56-1-2_Q07",
+    "2019_comptt_56-1-3_Q12",
+    "2022_main_56-3-2_Q03"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "H09.COORD_BONDING|short",
+   "topic_id": "H09.COORD_BONDING",
+   "chapter_id": "H09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Using valence bond theory, predict the hybridization and magnetic character of following : (b) Write IUPAC name of the following complex :",
+   "candidate_source": "2022_main_56-3-1_Q06",
+   "evidence_ids": [
+    "2019_main_56-5-1_Q19",
+    "2019_main_56-5-2_Q19",
+    "2022_main_56-3-1_Q06"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|short",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The conductivity of 2·5 10 4 M methanoic acid is 5·25 10 5 S cm 1 and its has a value 400 S cm2 mol 1. Calculate its molar conductivity and degree of dissociation.",
+   "candidate_source": "2022_comptt_56-6-3_Q07",
+   "evidence_ids": [
+    "2020_main_56-2-1_Q33",
+    "2022_comptt_56-6-3_Q07"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|short",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Define molar conductivity for the solution of an electrolyte. How does it vary with concentration ?",
+   "candidate_source": "2022_main_56-2-2_Q02",
+   "evidence_ids": [
+    "2019_comptt_56-1-2_Q07",
+    "2022_main_56-2-2_Q02"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "H08.D_BLOCK|short",
+   "topic_id": "H08.D_BLOCK",
+   "chapter_id": "H08",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Complete and balance the following chemical equations : (a) Fe MnO (b) Mn MnO",
+   "candidate_source": "2020_main_56-2-3_Q23",
+   "evidence_ids": [
+    "2018_main_56-1_Q10",
+    "2018_main_56-2_Q06",
+    "2018_main_56-3_Q09",
+    "2020_main_56-2-1_Q23",
+    "2020_main_56-2-2_Q23"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|objective",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Write the IUPAC name of .",
+   "candidate_source": "2020_main_56-5-2_Q07",
+   "evidence_ids": [
+    "2019_main_56-4-3_Q04",
+    "2019_main_56-5-3_Q02",
+    "2020_main_56-5-2_Q07"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "H03.CELLS_NERNST|long",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Henna is investigating the melting point of different salt solutions. She makes a salt solution using 10 mL of water with a known mass of NaCl salt. She puts the salt solution into a freezer and leaves it to freeze. She takes the frozen salt solution out of the freezer and measures the temperature when the frozen salt solution melts. She repeats each experiment. S.No Mass of the salt used in g Melting point in 0C Readings Set 1 Reading Set 2 0.3 -1.9 -1.9 0.4 -2.5 -2.6 0.5 -3.0 -5.5 0.6 -3.8 -3.8 0.8 -5.1 -5.0 6 1.0 -6.4 -6.3 Assuming the melting point of pure water as 0oC, answer the following questions: a. One temperature in the second set of results does not fit the pattern. Which temperature is that? Justify your answer. b. Why did Henna collect two sets of results? c. In place of NaCl, if Henna had used glucose, what would have been the melting point of the solution with 0.6 g glucose in it? OR What is the predicted melting point if 1.2 g of salt is added to 10 mL of water? Justify your answer.",
+   "candidate_source": "2023_sqp_Q32",
+   "evidence_ids": [
+    "2023_sqp_Q32"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "H08.D_BLOCK|short",
+   "topic_id": "H08.D_BLOCK",
+   "chapter_id": "H08",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Answer the following: a. Why are all copper halides known except that copper iodide? b. Why is the Eo(V3+/V2+) value for vanadium comparatively low? c. Why HCl should not be used for potassium permanganate titrations? 11 d. Explain the observation, at the end of each period, there is a slight increase in the atomic radius of d block elements. e. What is the effect of pH on dichromate ion solution?",
+   "candidate_source": "2023_sqp_Q35",
+   "evidence_ids": [
+    "2023_sqp_Q35"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|objective",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The CFSE of [CoCl6]3- is 18000 cm-1 the CFSE for [CoCl4]- will be: a. 18000 cm-1 b. 8000cm-1 c. 2000 cm-1 d. 16000 cm-1",
+   "candidate_source": "2023_sqp_Q08",
+   "evidence_ids": [
+    "2023_sqp_Q08"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "H04.ARRHENIUS|objective",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Arrhenius equation can be represented graphically as follows: The (i) intercept and (ii) slope of the graph are: a. (i) ln A (ii) Ea/R b. (i) A (ii) Ea c. (i)ln A (ii) - Ea/R d. (i) A (ii) -Ea *FOR VISUALLY CHALLENGED LEARNERS *12. The unit of rate constant for the reaction 2A + 2B → A2B2 which has rate = k [A]2[B] is: a. mol L-1s-1 b. s-1 c. mol L-1 d. mol-2 L2 s-1",
+   "candidate_source": "2023_sqp_Q12",
+   "evidence_ids": [
+    "2023_sqp_Q12"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "H12.ALDEHYDES_KETONES|objective",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which of the following tests/ reactions is given by aldehydes as well as ketones? a. Fehling’s test b. Tollen’s test c. 2,4 DNP test d. Cannizzaro reaction",
+   "candidate_source": "2023_sqp_Q11",
+   "evidence_ids": [
+    "2023_sqp_Q11"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "H13.AMINES|objective",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which of the following statements is not correct for amines? a. Most alkyl amines are more basic than ammonia solution. b. pKb value of ethylamine is lower than benzylamine. c. CH3NH2 on reaction with nitrous acid releases NO2 gas. d. Hinsberg’s reagent reacts with secondary amines to form sulphonamides.",
+   "candidate_source": "2023_sqp_Q10",
+   "evidence_ids": [
+    "2023_sqp_Q10"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "H14.PROTEINS_NUCLEIC|long",
+   "topic_id": "H14.PROTEINS_NUCLEIC",
+   "chapter_id": "H14",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Strengthening the Foundation: Chargaff Formulates His \"Rules\" Many people believe that James Watson and Francis Crick discovered DNA in the 1950s. In reality, this is not the case. Rather, DNA was first identified in the late 1860s by Swiss chemist Friedrich Miescher. Then, in the decades following Miescher's discovery, other scientists--notably, Phoebus Levene and Erwin Chargaff--carried out a series of research efforts that revealed additional details about the DNA molecule, including its primary chemical components and the ways in which they joined with one another. Without the scientific foundation provided by these pioneers, Watson and Crick may never have reached their groundbreaking conclusion of 1953: that the DNA molecule exists in the form of a three-dimensional double helix. Chargaff, an Austrian biochemist, as his first step in this DNA research, set out to see whether there were any differences in DNA among different species. After developing a new paper chromatography method for separating and identifying small amounts of organic material, Chargaff reached two major conclusions: (i) the nucleotide composition of DNA varies among species. (ii) Almost all DNA, no matter what organism or tissue type it comes from maintains certain properties, even as its composition varies. In particular, the amount of adenine (A) is similar to the amount of thymine (T), and the amount of guanine (G) approximates the amount of cytosine (C). In other words, the total amount of purines (A + G) and the total amount of pyrimidines (C + T) are usually nearly equal. This conclusion is now known as \"Chargaff's rule.\" Chargaff’s rule is not obeyed in some viruses. These either have single- stranded DNA or RNA as their genetic material. Answer the following questions: a. A segment of DNA has 100 adenine and 150 cytosine bases. What is the total number of nucleotides present in this segment of DNA? b. A sample of hair and blood was found at two sites. Scientists claim that the samples belong to same species. How did the scientists arrive at this conclusion? c. The sample of a virus was tested and it was found to contain 20% adenine, 20% thymine, 20 % guanine and the rest cytosine. Is the genetic material of this virus (a) DNA- double helix (b) DNA-single helix (c) RNA? What do you infer from this data? 9 OR How can Chargaff’s rule be used to infer that the genetic material of an organism is double- helix or single- helix?",
+   "candidate_source": "2023_sqp_Q31",
+   "evidence_ids": [
+    "2023_sqp_Q31"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "H08.F_BLOCK|objective",
+   "topic_id": "H08.F_BLOCK",
+   "chapter_id": "H08",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Given below are two statements labelled as Assertion (A) and Reason (R) Assertion : Magnetic moment values of actinides are lesser than the theoretically predicted values. Reason : Actinide elements are strongly paramagnetic. Select the most appropriate answer from the options given below: a. Both A and R are true and R is the correct explanation of A b. Both A and R are true but R is not the correct explanation of A. c. A is true but R is false. d. A is false but R is true.",
+   "candidate_source": "2023_sqp_Q17",
+   "evidence_ids": [
+    "2023_sqp_Q17"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "H13.AMINES|objective",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Given below are two statements labelled as Assertion (A) and Reason (R) Assertion (A): Tertiary amines are more basic than corresponding secondary and primary amines in gaseous state. Reason (R): Tertiary amines have three alkyl groups which cause +I effect. Select the most appropriate answer from the options given below: a. Both A and R are true and R is the correct explanation of A b. Both A and R are true but R is not the correct explanation of A. c. A is true but R is false. d. A is false but R is true.",
+   "candidate_source": "2023_sqp_Q18",
+   "evidence_ids": [
+    "2023_sqp_Q18"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "H04.RATE_LAW_ORDER|short",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A first-order reaction takes 69.3 min for 50% completion. What is the time needed for 80% of the reaction to get completed? (Given: log 5 =0.6990, log 8 = 0.9030, log 2 = 0.3010)",
+   "candidate_source": "2023_sqp_Q19",
+   "evidence_ids": [
+    "2023_sqp_Q19"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "H14.CARBOHYDRATES|short",
+   "topic_id": "H14.CARBOHYDRATES",
+   "chapter_id": "H14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Account for the following: a. There are 5 OH groups in glucose b. Glucose is a reducing sugar OR What happens when D – glucose is treated with the following reagents a. Bromine water b. HNO3",
+   "candidate_source": "2023_sqp_Q20",
+   "evidence_ids": [
+    "2023_sqp_Q20"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|objective",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The number of ions formed on dissolving one molecule of FeSO4.(NH4)2SO4.6H2O in water is: a. 3 b. 4 c. 5 d. 6",
+   "candidate_source": "2023_sqp_Q13",
+   "evidence_ids": [
+    "2023_sqp_Q13"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "H12.ALDEHYDES_KETONES|objective",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The oxidation of toluene to benzaldehyde by chromyl chloride is called a. Etard reaction b. Riemer-Tiemann reaction c. Stephen’s reaction d. Cannizzaro’s reaction",
+   "candidate_source": "2023_sqp_Q14",
+   "evidence_ids": [
+    "2023_sqp_Q14"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "H11.PHENOLS_ETHERS|objective",
+   "topic_id": "H11.PHENOLS_ETHERS",
+   "chapter_id": "H11",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Given below are two statements labelled as Assertion (A) and Reason (R) Assertion (A): An ether is more volatile than an alcohol of comparable molecular mass. Reason (R): Ethers are polar in nature. Select the most appropriate answer from the options given below: a. Both A and R are true and R is the correct explanation of A b. Both A and R are true but R is not the correct explanation of A. c. A is true but R is false. d. A is false but R is true.",
+   "candidate_source": "2023_sqp_Q15",
+   "evidence_ids": [
+    "2023_sqp_Q15"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "H14.PROTEINS_NUCLEIC|objective",
+   "topic_id": "H14.PROTEINS_NUCLEIC",
+   "chapter_id": "H14",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Given below are two statements labelled as Assertion (A) and Reason (R) Assertion (A): Proteins are found to have two different types of secondary structures viz alpha-helix and beta-pleated sheet structure. Reason (R): The secondary structure of proteins is stabilized by hydrogen bonding. Select the most appropriate answer from the options given below: a. Both A and R are true and R is the correct explanation of A b. Both A and R are true but R is not the correct explanation of A. c. A is true but R is false. d. A is false but R is true.",
+   "candidate_source": "2023_sqp_Q16",
+   "evidence_ids": [
+    "2023_sqp_Q16"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "H10.HALOALKANES|short",
+   "topic_id": "H10.HALOALKANES",
+   "chapter_id": "H10",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Give reason for the following: a. During the electrophilic substitution reaction of haloarenes, para substituted derivative is the major product. b. The product formed during SN1 reaction is a racemic mixture. OR a. Name the suitable alcohol and reagent, from which 2-Chloro-2-methyl propane can be prepared. b. Out of the Chloromethane and Fluoromethane , which one is has higher dipole moment and why?",
+   "candidate_source": "2023_sqp_Q21",
+   "evidence_ids": [
+    "2023_sqp_Q21"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|short",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The formula Co(NH3)5CO3Cl could represent a carbonate or a chloride. Write the structures and names of possible isomers.",
+   "candidate_source": "2023_sqp_Q22",
+   "evidence_ids": [
+    "2023_sqp_Q22"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|short",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Corrosion is an electrochemical phenomenon. The oxygen in moist air reacts as follows: O2(g) + 2H2O(l) + 4e– → 4OH– (aq). Write down the possible reactions for corrosion of zinc occurring at anode, cathode, and overall reaction to form a white layer of zinc hydroxide.",
+   "candidate_source": "2023_sqp_Q23",
+   "evidence_ids": [
+    "2023_sqp_Q23"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "H04.RATE_LAW_ORDER|short",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Explain how and why will the rate of reaction for a given reaction be affected when a. a catalyst is added b. the temperature at which the reaction was taking place is decreased",
+   "candidate_source": "2023_sqp_Q24",
+   "evidence_ids": [
+    "2023_sqp_Q24"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "H12.CARBOXYLIC_ACIDS|objective",
+   "topic_id": "H12.CARBOXYLIC_ACIDS",
+   "chapter_id": "H12",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "What would be the major product of the following reaction? C6H5 -CH2-OC6H5 + HBr  A + B a. A= C6H5CH2OH , B= C6H6 b. A=C6H5CH2OH ,B= C6H5Br c. A=C6H5CH3 ,B= C6H5Br d. A=C6H5CH2Br , B= C6H5OH",
+   "candidate_source": "2023_sqp_Q09",
+   "evidence_ids": [
+    "2023_sqp_Q09"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "H12.ALDEHYDES_KETONES|short",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A hydrocarbon (A) with molecular formula C5H10 on ozonolysis gives two products (B) and ( C). Both (B) and (C) give a yellow precipitate when heated with iodine in presence of NaOH while only (B) give a silver mirror on reaction with Tollen’s reagent. a. Identify (A), (B) and (C). b. Write the reaction of B with Tollen’s reagent c. Write the equation for iodoform test for C d. Write down the equation for aldol condensation reaction of B and C. OR An organic compound (A) with molecular formula C2Cl3O2H is obtained when (B) reacts with Red P and Cl2. The organic compound (B) can be obtained on the reaction of methyl magnesium chloride with dry ice followed by acid hydrolysis. a. Identify A and B b. Write down the reaction for the formation of A from B. What is this reaction called? c. Give any one method by which organic compound B can be prepared from its corresponding acid chloride. d. Which will be the more acidic compound (A) or (B)? Why? e. Write down the reaction to prepare methane from the compound (B).",
+   "candidate_source": "2023_sqp_Q34",
+   "evidence_ids": [
+    "2023_sqp_Q34"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|long",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "a. Why does the cell voltage of a mercury cell remain constant during its 10 lifetime? b. Write the reaction occurring at anode and cathode and the products of electrolysis of aq KCl. c. What is the pH of HCl solution when the hydrogen gas electrode shows a potential of -0.59 V at standard temperature and pressure? OR a. Molar conductivity of substance “A” is 5.9×103 S/m and “B” is 1 x 10-16 S/m. Which of the two is most likely to be copper metal and why? b. What is the quantity of electricity in Coulombs required to produce 4.8 g of Mg from molten MgCl2? How much Ca will be produced if the same amount of electricity was passed through molten CaCl2? (Atomic mass of Mg = 24 u, atomic mass of Ca = 40 u). c. What is the standard free energy change for the following reaction at room temperature? Is the reaction spontaneous? Sn(s) + 2Cu2+ (aq) à Sn2+ (aq) + 2Cu+ (s)",
+   "candidate_source": "2023_sqp_Q33",
+   "evidence_ids": [
+    "2023_sqp_Q33"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "H10.HALOALKANES|short",
+   "topic_id": "H10.HALOALKANES",
+   "chapter_id": "H10",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "a. Identify the major product formed when 2-cyclohexylchloroethane undergoes a dehydrohalogenation reaction. Name the reagent which is used to carry out the reaction. b. Why are haloalkanes more reactive towards nucleophilic substitution reactions than haloarenes and vinylic halides? OR a. Name the possible alkenes which will yield 1-chloro-1-methylcyclohexane on their reaction with HCl. Write the reactions involved. b. Allyl chloride is hydrolysed more readily than n-propyl chloride. Why? 8",
+   "candidate_source": "2023_sqp_Q30",
+   "evidence_ids": [
+    "2023_sqp_Q30"
+   ]
+  },
+  {
+   "rank": 34,
+   "family_id": "H11.ALCOHOLS|objective",
+   "topic_id": "H11.ALCOHOLS",
+   "chapter_id": "H11",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The major product of acid catalysed dehydration of 1-methylcyclohexanol is: a. 1-methylcyclohexane b. 1-methylcyclohexene c. 1-cyclohexylmethanol d. 1-methylenecyclohexane",
+   "candidate_source": "2023_sqp_Q01",
+   "evidence_ids": [
+    "2023_sqp_Q01"
+   ]
+  },
+  {
+   "rank": 35,
+   "family_id": "H10.HALOALKANES|objective",
+   "topic_id": "H10.HALOALKANES",
+   "chapter_id": "H10",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which one of the following compounds is more reactive towards SN1 reaction? a. CH2=CHCH2Br b. C6H5CH2Br c. C6H5CH (C6H5)Br d. C6H5CH(CH3) Br",
+   "candidate_source": "2023_sqp_Q02",
+   "evidence_ids": [
+    "2023_sqp_Q02"
+   ]
+  }
+ ],
+ "record_sha256": "1ddd00fe5e9fda83d50e8b7ade736a3f0f263cf14389346514495ddf863ff56f"
+}

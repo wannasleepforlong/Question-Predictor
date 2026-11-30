@@ -1,0 +1,220 @@
+{
+ "target_exam": "CBSE phy12 2022 (main)",
+ "method": "B4_retrieval",
+ "forecast_timestamp": "2026-11-30T12:02:47",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "d83ed1557aa41d39",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 12,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1267,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "P12.ATOM_MODELS|short",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Calculate the de-Broglie wavelength associated with the electron in the 2nd excited state of hydrogen atom. The ground state energy of the hydrogen atom is 13.6 eV. .55/5/3.",
+   "candidate_source": "2020_main_55-5-3_Q30",
+   "evidence_ids": [
+    "2019_main_55-1-3_Q11",
+    "2020_main_55-5-1_Q29",
+    "2020_main_55-5-2_Q31",
+    "2020_main_55-5-3_Q30"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "P11.DE_BROGLIE|short",
+   "topic_id": "P11.DE_BROGLIE",
+   "chapter_id": "P11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The de Broglie wavelengths associated with an electron and a proton are equal. Prove that the kinetic energy of the electron is greater than that of the proton.",
+   "candidate_source": "2020_main_55-3-2_Q26",
+   "evidence_ids": [
+    "2019_main_55-2-1_Q07",
+    "2019_main_55-2-2_Q06",
+    "2020_main_55-3-2_Q26"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "P13.NUCLEI|short",
+   "topic_id": "P13.NUCLEI",
+   "chapter_id": "P13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Draw the curve showing the variation of binding energy per nucleon with the mass number of nuclei. Using it explain the fusion of nuclei lying on ascending part and fission of nuclei lying on descending part of this curve.",
+   "candidate_source": "2020_main_55-5-2_Q33",
+   "evidence_ids": [
+    "2019_main_55-4-1_Q21",
+    "2020_main_55-5-2_Q33"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Explain the formation of energy bands in crystalline solids. (b) Draw the energy band diagrams of (i) a metal and (ii) a semiconductor. .55/4/3.",
+   "candidate_source": "2020_main_55-4-3_Q25",
+   "evidence_ids": [
+    "2020_main_55-3-3_Q34",
+    "2020_main_55-4-1_Q27",
+    "2020_main_55-4-2_Q24",
+    "2020_main_55-4-3_Q25"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Explain the terms ‘depletion layer’ and ‘potential barrier’ in a p-n junction diode. How are the (a) width of depletion layer, and (b) value of potential barrier affected when the p-n junction is forward biased ?",
+   "candidate_source": "2020_main_55-1-3_Q21",
+   "evidence_ids": [
+    "2020_main_55-1-1_Q27",
+    "2020_main_55-1-2_Q25",
+    "2020_main_55-1-3_Q21",
+    "2020_main_55-5-3_Q29"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "P09.REFLECTION_REFRACTION|short",
+   "topic_id": "P09.REFLECTION_REFRACTION",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "An object is placed in front of a concave mirror of focal length of 12 cm. There are two possible positions of the object for which the image formed is three times the size of the object. (a) Draw the ray diagram for the each case, and (b) Find the distance between the two positions of the object.",
+   "candidate_source": "2020_main_55-4-2_Q33",
+   "evidence_ids": [
+    "2020_comptt_55-C-3_Q30",
+    "2020_main_55-2-3_Q25",
+    "2020_main_55-4-1_Q34",
+    "2020_main_55-4-2_Q33"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "P08.EM_WAVES|short",
+   "topic_id": "P08.EM_WAVES",
+   "chapter_id": "P08",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Gamma rays and radio waves travel with the same velocity in free space. Distinguish between them in terms of their origin and the main application.",
+   "candidate_source": "2020_main_55-5-1_Q22",
+   "evidence_ids": [
+    "2020_main_55-5-1_Q22",
+    "2020_main_55-5-2_Q24",
+    "2020_main_55-5-3_Q27"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "P09.REFLECTION_REFRACTION|short",
+   "topic_id": "P09.REFLECTION_REFRACTION",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Using the necessary ray diagram, derive the mirror formula for a concave mirror. (b) In the magnified image of a measuring scale (with equidistant markings) lying along the principal axis of a concave mirror, the markings are not equidistant. Explain.",
+   "candidate_source": "2020_main_55-3-2_Q32",
+   "evidence_ids": [
+    "2020_main_55-3-1_Q30",
+    "2020_main_55-3-2_Q32",
+    "2020_main_55-3-3_Q33"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Briefly explain how a potential barrier is set up across a p-n junction as a result of diffusion and drift of the charge carriers.",
+   "candidate_source": "2020_main_55-4-1_Q25",
+   "evidence_ids": [
+    "2020_main_55-4-1_Q25",
+    "2020_main_55-4-2_Q26",
+    "2020_main_55-4-3_Q21"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "P09.INSTRUMENTS|short",
+   "topic_id": "P09.INSTRUMENTS",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A converging lens of focal length f1 is placed coaxially in contact with a diverging lens of focal length f2 (f1 > f2). Determine the power and nature of the combination in terms of f1 and f2. OR How is the resolving power of a compound microscope affected if (a) wavelength of light used is decreased, and (b) the diameter of its objective lens is increased ? Justify your answers.",
+   "candidate_source": "2020_main_55-3-3_Q22",
+   "evidence_ids": [
+    "2020_main_55-3-1_Q25",
+    "2020_main_55-3-2_Q22",
+    "2020_main_55-3-3_Q22"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "P10.HUYGENS_INTERFERENCE|short",
+   "topic_id": "P10.HUYGENS_INTERFERENCE",
+   "chapter_id": "P10",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Two coherent light waves of intensity 5 × 10–2 Wm–2 each super-impose and produce the interference pattern on a screen. At a point where the path difference between the waves is /6, being wavelength of the wave, find the (a) phase difference between the waves. (b) resultant intensity at the point. (c) resultant intensity in terms of the intensity at the maximum.",
+   "candidate_source": "2020_main_55-4-3_Q28",
+   "evidence_ids": [
+    "2020_main_55-4-1_Q33",
+    "2020_main_55-4-2_Q32",
+    "2020_main_55-4-3_Q28"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "P08.EM_WAVES|short",
+   "topic_id": "P08.EM_WAVES",
+   "chapter_id": "P08",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Write the expression for the speed of light in a material medium of relative permittivity r and relative magnetic permeability r. (b) Write the wavelength range and name of the electromagnetic waves which are used in (i) radar systems for aircraft navigation, and (ii) Earth satellites to observe the growth of the crops.",
+   "candidate_source": "2020_main_55-1-1_Q32",
+   "evidence_ids": [
+    "2020_main_55-1-1_Q32",
+    "2020_main_55-1-2_Q31",
+    "2020_main_55-1-3_Q28"
+   ]
+  }
+ ],
+ "record_sha256": "fd6b96d19778655a58ab1efa4b66c3694d5440413bca0cfbc7bd1da353728967"
+}

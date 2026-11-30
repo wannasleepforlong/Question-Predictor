@@ -1,0 +1,535 @@
+{
+ "target_exam": "CBSE sci10 2022 (main)",
+ "method": "B0_random_seed3",
+ "forecast_timestamp": "2026-11-30T01:54:37",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "44a7ddd2d8aea595",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 15,
+  "frozen_before": null,
+  "seed": 3,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1136,
+ "family_probabilities": {
+  "C04.BONDING_ALLOTROPES|short": [
+   0.4006,
+   0.1184,
+   0.0428
+  ],
+  "C04.BONDING_ALLOTROPES|case": [
+   0.2911,
+   0.2166,
+   0.0471
+  ],
+  "C04.NOMENCLATURE_SERIES|short": [
+   0.3673,
+   0.2395,
+   0.0799
+  ],
+  "C04.NOMENCLATURE_SERIES|case": [
+   0.2584,
+   0.1956,
+   0.0568
+  ],
+  "C04.CHEM_PROPERTIES|short": [
+   0.3689,
+   0.2934,
+   0.2153
+  ],
+  "C04.CHEM_PROPERTIES|case": [
+   0.4781,
+   0.3243,
+   0.1421
+  ],
+  "C04.ETHANOL_ETHANOIC|short": [
+   0.3481,
+   0.1464,
+   0.0007
+  ],
+  "C04.ETHANOL_ETHANOIC|case": [
+   0.4867,
+   0.157,
+   0.1492
+  ],
+  "C04.SOAPS|short": [
+   0.4459,
+   0.2926,
+   0.2357
+  ],
+  "C04.SOAPS|case": [
+   0.3866,
+   0.3535,
+   0.0152
+  ],
+  "C05.EARLY_CLASSIFICATION|short": [
+   0.3303,
+   0.1871,
+   0.0454
+  ],
+  "C05.EARLY_CLASSIFICATION|case": [
+   0.4657,
+   0.315,
+   0.1036
+  ],
+  "C05.MODERN_PERIODIC|short": [
+   0.3709,
+   0.3611,
+   0.1491
+  ],
+  "C05.MODERN_PERIODIC|case": [
+   0.4149,
+   0.3288,
+   0.1094
+  ],
+  "C08.ASEXUAL|short": [
+   0.41,
+   0.3414,
+   0.2143
+  ],
+  "C08.ASEXUAL|case": [
+   0.4392,
+   0.3794,
+   0.0512
+  ],
+  "C08.DNA_VARIATION|short": [
+   0.4249,
+   0.2398,
+   0.197
+  ],
+  "C08.DNA_VARIATION|case": [
+   0.3492,
+   0.146,
+   0.0732
+  ],
+  "C08.PLANT_SEXUAL|short": [
+   0.4356,
+   0.2809,
+   0.1377
+  ],
+  "C08.PLANT_SEXUAL|case": [
+   0.3065,
+   0.1998,
+   0.0983
+  ],
+  "C08.HUMAN_REPRODUCTION|short": [
+   0.3761,
+   0.3734,
+   0.0901
+  ],
+  "C08.HUMAN_REPRODUCTION|case": [
+   0.4605,
+   0.2835,
+   0.1029
+  ],
+  "C08.REPRODUCTIVE_HEALTH|short": [
+   0.4822,
+   0.4255,
+   0.0845
+  ],
+  "C08.REPRODUCTIVE_HEALTH|case": [
+   0.4853,
+   0.3118,
+   0.3034
+  ],
+  "C09.MENDEL_INHERITANCE|short": [
+   0.395,
+   0.3935,
+   0.027
+  ],
+  "C09.MENDEL_INHERITANCE|case": [
+   0.1846,
+   0.0968,
+   0.0424
+  ],
+  "C09.SEX_DETERMINATION|short": [
+   0.4293,
+   0.1069,
+   0.0634
+  ],
+  "C09.SEX_DETERMINATION|case": [
+   0.4247,
+   0.2464,
+   0.1484
+  ],
+  "C09.EVOLUTION|short": [
+   0.4826,
+   0.3541,
+   0.1068
+  ],
+  "C09.EVOLUTION|case": [
+   0.353,
+   0.2725,
+   0.0259
+  ],
+  "C12.CURRENT_PD|short": [
+   0.3399,
+   0.2949,
+   0.1841
+  ],
+  "C12.CURRENT_PD|case": [
+   0.3348,
+   0.3346,
+   0.2615
+  ],
+  "C12.OHMS_RESISTIVITY|short": [
+   0.2774,
+   0.2476,
+   0.0991
+  ],
+  "C12.OHMS_RESISTIVITY|case": [
+   0.2681,
+   0.2404,
+   0.0627
+  ],
+  "C12.SERIES_PARALLEL|short": [
+   0.3871,
+   0.1968,
+   0.0098
+  ],
+  "C12.SERIES_PARALLEL|case": [
+   0.3706,
+   0.2639,
+   0.1026
+  ],
+  "C12.HEATING_POWER|short": [
+   0.4547,
+   0.1943,
+   0.1902
+  ],
+  "C12.HEATING_POWER|case": [
+   0.1965,
+   0.1744,
+   0.174
+  ],
+  "C13.FIELD_LINES|short": [
+   0.2734,
+   0.2404,
+   0.0466
+  ],
+  "C13.FIELD_LINES|case": [
+   0.4607,
+   0.372,
+   0.2815
+  ],
+  "C13.CURRENT_FIELD|short": [
+   0.4736,
+   0.4211,
+   0.372
+  ],
+  "C13.CURRENT_FIELD|case": [
+   0.4101,
+   0.4066,
+   0.1269
+  ],
+  "C13.FORCE_MOTOR|short": [
+   0.241,
+   0.1714,
+   0.1309
+  ],
+  "C13.FORCE_MOTOR|case": [
+   0.3093,
+   0.2858,
+   0.1589
+  ],
+  "C13.EMI_GENERATOR|short": [
+   0.2912,
+   0.2212,
+   0.0522
+  ],
+  "C13.EMI_GENERATOR|case": [
+   0.3533,
+   0.1949,
+   0.0441
+  ],
+  "C13.DOMESTIC_CIRCUITS|short": [
+   0.2563,
+   0.2023,
+   0.0845
+  ],
+  "C13.DOMESTIC_CIRCUITS|case": [
+   0.3327,
+   0.1664,
+   0.0986
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|short": [
+   0.4659,
+   0.1219,
+   0.0735
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|case": [
+   0.1699,
+   0.1399,
+   0.1126
+  ],
+  "C15.OZONE_WASTE|short": [
+   0.4685,
+   0.2682,
+   0.063
+  ],
+  "C15.OZONE_WASTE|case": [
+   0.4424,
+   0.3341,
+   0.2076
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "C04.ETHANOL_ETHANOIC|case",
+   "topic_id": "C04.ETHANOL_ETHANOIC",
+   "chapter_id": "C04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4867,
+   "candidate_text": "(a) - (b) : (i) C2H6O (ii) C2H4O (a) : (ii) (iii) (a) Draw electron dot structure of methane molecule. (b) Identify the functional groups present in the following compounds : (i) C2H6O (ii) C2H4O (c) A mixture of oxygen and ethyne is burnt for welding. Why do you think a mixture of ethyne and air is not used for welding ? OR (a) Carry out the following conversions giving complete conditions for the reaction to take place in each case : (i) Ethanoic acid from Ethanol (ii) Ethane from Ethene (iii) Ester from Ethanoic acid and ethanol Also state the names given to all the above conversions. (b) Detergents are preferred over soaps. Why ? (Give one reason)",
+   "candidate_source": "2019_comptt_31-1-3_Q20",
+   "evidence_ids": [
+    "2019_comptt_31-1-3_Q20",
+    "2019_comptt_31-1-1_Q17",
+    "2019_comptt_31-1-2_Q18"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "C08.REPRODUCTIVE_HEALTH|case",
+   "topic_id": "C08.REPRODUCTIVE_HEALTH",
+   "chapter_id": "C08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4853,
+   "candidate_text": "(a) (STD) ? (a) What is reproduction ? List its two types. (b) How are the modes of reproduction different in unicellular and multicellular organisms ? OR (a) What are Sexually Transmitted Diseases (STD) ? List two viral and two bacterial STDs. (b) What is contraception ? List three reasons for adopting contraceptive methods.",
+   "candidate_source": "2019_main_31-3-1_Q18",
+   "evidence_ids": [
+    "2019_main_31-3-1_Q18",
+    "2019_main_31-3-2_Q19",
+    "2019_main_31-3-3_Q21",
+    "2020_main_31-2-1_Q28",
+    "2020_main_31-2-2_Q27"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "C09.EVOLUTION|short",
+   "topic_id": "C09.EVOLUTION",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4826,
+   "candidate_text": "Explain giving an example how the following provide evidences in favour of evolution in organisms. (i) Homologous organs (ii) Fossils 3",
+   "candidate_source": "2020_main_31-2-3_Q21",
+   "evidence_ids": [
+    "2020_main_31-2-3_Q21",
+    "2020_main_31-2-1_Q20",
+    "2020_main_31-4-2_Q17",
+    "2020_main_31-4-1_Q20",
+    "2020_main_31-2-2_Q20"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "C08.REPRODUCTIVE_HEALTH|short",
+   "topic_id": "C08.REPRODUCTIVE_HEALTH",
+   "chapter_id": "C08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4822,
+   "candidate_text": "What are sexually transmitted diseases? Name one sexually transmitted disease each, caused by a virus and a bacterium. List two benefits of using mechanical barriers during the sexual act. 3 OR Name the type of asexual reproduction in which two individuals are formed from a single parent and the parental identity is lost. Draw the initial and final stages of this type of reproduction. Write the event with which this process starts and draw its labelled diagram. 3",
+   "candidate_source": "2020_comptt_31-C-2_Q21",
+   "evidence_ids": [
+    "2020_comptt_31-C-2_Q21"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "C04.CHEM_PROPERTIES|case",
+   "topic_id": "C04.CHEM_PROPERTIES",
+   "chapter_id": "C04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4781,
+   "candidate_text": "(a) Define isomerism. Draw all possible isomers of butane. (b) ‘‘A compound ‘X’ on combustion gives a yellow flame with lots of smoke.’’ What inference would you draw from this statement ? (c) State the role of alkaline KMnO4 in the reaction involving conversion of an alcohol to corresponding carboxylic acid.",
+   "candidate_source": "2020_main_31-5-3_Q25",
+   "evidence_ids": [
+    "2020_main_31-5-3_Q25",
+    "2020_main_31-5-1_Q26",
+    "2020_main_31-3-2_Q26",
+    "2020_main_31-1-2_Q21",
+    "2020_main_31-1-1_Q17"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "C13.CURRENT_FIELD|short",
+   "topic_id": "C13.CURRENT_FIELD",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4736,
+   "candidate_text": "Give reasons for the following : (i) There is either a convergence or a divergence of magnetic field lines near the ends of a current carrying straight solenoid. (ii) The current carrying solenoid when suspended freely rests along a particular direction. (iii) The burnt out fuse should be replaced by another fuse of identical rating. 3",
+   "candidate_source": "2020_main_31-3-3_Q24",
+   "evidence_ids": [
+    "2020_main_31-3-3_Q24",
+    "2020_main_31-3-1_Q23",
+    "2020_main_31-3-2_Q24",
+    "2019_main_31-4-2_Q04",
+    "2020_comptt_31-C-3_Q24"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "C15.OZONE_WASTE|short",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4685,
+   "candidate_text": "Write the essential function performed by ozone at the higher levels of the Earth’s atmosphere ? How is it produced ? Name the synthetic chemicals mainly responsible for the drop of amount of ozone in the atmosphere. How can the use of these chemicals be reduced ?",
+   "candidate_source": "2019_main_31-2-2_Q11",
+   "evidence_ids": [
+    "2019_main_31-2-2_Q11",
+    "2019_main_31-2-1_Q15",
+    "2020_main_31-2-3_Q18",
+    "2018_main_31-1_Q14",
+    "2018_main_31-2_Q14"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|short",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4659,
+   "candidate_text": "(a) Create a food chain of the following organisms : Insect, Hawk, Grass, Snake, Frog (b) Name the organism at the third trophic level of the created food chain. (c) Which organism of this food chain will have the highest concentration of non-biodegradable chemicals ? (d) Name the phenomenon associated with it. If 10,000 joules of energy is available to frogs, how much energy will be available to snakes in this food chain ? OR (a) What is an ecosystem ? (b) List any two natural ecosystems. (c) We do not clean ponds or lakes, but an aquarium needs to be cleaned regularly. Why ?",
+   "candidate_source": "2020_main_31-5-3_Q18",
+   "evidence_ids": [
+    "2020_main_31-5-3_Q18",
+    "2020_main_31-2-2_Q19",
+    "2019_main_31-5-2_Q14",
+    "2020_main_31-2-1_Q18",
+    "2019_main_31-5-3_Q06"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "C05.EARLY_CLASSIFICATION|case",
+   "topic_id": "C05.EARLY_CLASSIFICATION",
+   "chapter_id": "C05",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4657,
+   "candidate_text": "Answer question numbers 3(a) – 3(d) on the basis of your understanding of the following paragraph and the related studied concepts : Around the year 1800, only 30 elements were known. Dobereiner in 1817 and Newlands in 1866 tried to arrange the then known elements and framed laws which were rejected by the scientists. Even after the rejection of the proposed laws, many scientists continued to search for a pattern that correlated the properties of elements with their atomic masses. , , , 3(a) 1 3(c) ‘R’ , ? 1 3(d) 1 (ii) - (iii) (iv) - The main credit for classifying elements goes to Mendeleev for his most important contribution to the early development of a Periodic table of elements wherein he arranged the elements on the basis of their fundamental property, the atomic mass and also on the similarity of chemical properties. The formulae of their hydrides and oxides were treated as basic criteria for the classification of the elements. However, Mendeleev’s classification also had some limitations as it could not assign the position to isotopes. He also left some gaps in the periodic table. 3(b) Why did Mendeleev leave some gaps in the Periodic table? $1$ 3(c) If the letter ‘R’ was used to represent any of the elements in the group, then the hydride and oxide of carbon would respectively be represented as $1$ (i) Atoms of an element with similar chemical properties but different atomic masses. (ii) Atoms of different elements with similar chemical properties but different atomic masses. (iii) Atoms of an element with different chemical properties but same atomic masses. (iv) Atoms of different elements with different chemical properties but same atomic masses.",
+   "candidate_source": "2020_main_31-4-1_Q03",
+   "evidence_ids": [
+    "2020_main_31-4-1_Q03",
+    "2020_main_31-4-2_Q03",
+    "2020_main_31-4-3_Q03"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "C13.FIELD_LINES|case",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4607,
+   "candidate_text": "(a) Draw the pattern of magnetic field lines due to a magnetic field through and around a current carrying circular loop. (b) Name and state the rule to find out the direction of magnetic field inside and around the loop. IÊS> J",
+   "candidate_source": "2020_main_31-5-3_Q24",
+   "evidence_ids": [
+    "2020_main_31-5-3_Q24",
+    "2020_main_31-5-2_Q24",
+    "2020_main_31-5-1_Q23",
+    "2020_comptt_31-C-1_Q24",
+    "2020_comptt_31-C-2_Q23"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "C08.HUMAN_REPRODUCTION|case",
+   "topic_id": "C08.HUMAN_REPRODUCTION",
+   "chapter_id": "C08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4605,
+   "candidate_text": "Draw a neat diagram showing fertilisation in a flower and label (a) Pollen tube, (b) Male germ cell and (c) Female germ cell, on it. Explain the process of fertilisation in a flower. What happens to the (i) ovary and (ii) ovule after fertilisation ? OR (a) What is puberty ? (b) Describe in brief the functions of the following parts in the human male reproductive system : (i) Testes (ii) Seminal vesicle (iii) Vas deferens (iv) Urethra (c) Why are testes located outside the abdominal cavity ? (d) State how sperms move towards the female germ cell.",
+   "candidate_source": "2020_main_31-4-2_Q26",
+   "evidence_ids": [
+    "2020_main_31-4-2_Q26",
+    "2020_main_31-4-1_Q28",
+    "2020_main_31-2-2_Q30",
+    "2018_main_31-1_Q19",
+    "2018_main_31-3_Q18"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "C12.HEATING_POWER|short",
+   "topic_id": "C12.HEATING_POWER",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4547,
+   "candidate_text": "Answer question numbers 5(a) – 5(d) on the basis of your understanding of the following paragraph and the related studied concepts : Solar power in India is a fast developing industry. The country’s solar installed capacity reached 30·071 GW as of 31 July, 2019. India has the lowest capital cost per MW to install solar power plants. Solar electricity generation recorded nearly 3·4% of total utility electricity generation in January 2019. The following table shows Annual Solar Power Generation of the last six years. Year Solar Power Generation (TWh) Our country is lucky to receive solar energy for the greater part of the year. It is estimated that during a year India receives the energy equivalent to more than 5000 trillion kWh from the Sun.",
+   "candidate_source": "2020_main_31-5-3_Q05",
+   "evidence_ids": [
+    "2020_main_31-5-3_Q05",
+    "2020_sqp_Q23"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "C04.SOAPS|short",
+   "topic_id": "C04.SOAPS",
+   "chapter_id": "C04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4459,
+   "candidate_text": "(a) How is a soap different from a detergent in composition ? (b) Design an activity to show that a detergent works well with all types of water while a soap does not. 3",
+   "candidate_source": "2020_main_31-4-3_Q17",
+   "evidence_ids": [
+    "2020_main_31-4-3_Q17"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "C15.OZONE_WASTE|case",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4424,
+   "candidate_text": "Answer question numbers 4(a) – 4(d) on the basis of your understanding of the following paragraph and the related studied concepts : India today is facing the problem of overuse of resources, contamination of water and soil and lack of methods of processing the waste. The time has come for the world to say goodbye to “single-use plastics”. Steps must be undertaken to develop environment-friendly substitutes, effective plastic waste collection and methods of its disposal. Indore treated 15 lakh metric tonnes of waste in just 3 years, through biomining and bioremediation techniques. Bioremediation involves introducing microbes into a landfill to naturally ‘break’ it down and biomining involves using trommel machines to sift through the waste to separate the ‘soil’ and the waste component. The city managed to chip away 15 lakh metric tonnes of waste at a cost of around ₹ 10 crore. A similar experiment was successfully carried out in Ahmedabad also. 4(a) State two methods of effective plastic waste collection in your school. 1 4(b) Name any two uses of “single-use plastic” in daily life. 1 4(c) If we discontinue the use of plastic, how can an environment-friendly substitute be provided ? 1 4(d) Do you think microbes will work similarly in landfill sites as they work in the laboratory ? Justify your answer. 1 82PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417PXS8417P",
+   "candidate_source": "2020_main_31-4-1_Q04",
+   "evidence_ids": [
+    "2020_main_31-4-1_Q04",
+    "2020_main_31-4-2_Q04",
+    "2020_main_31-4-3_Q04"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "C08.ASEXUAL|case",
+   "topic_id": "C08.ASEXUAL",
+   "chapter_id": "C08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4392,
+   "candidate_text": "Based on the given diagram answer the questions given below : B Testis (a) Label the parts A, B, C and D. (b) Name the hormone secreted by testis and mention its role. (c) State the functions of B and C in the process of reproduction. OR (a) Name the mode of reproduction of the following organisms and state the important feature of each mode : Planaria (ii) Hydra (iii) Rhizopus (b) We can develop new plants from the leaves of Bryophyllum. Comment. (c) List two advantages of vegetative propagation over other modes of reproduction. A Bladder D C",
+   "candidate_source": "2020_main_31-5-1_Q28",
+   "evidence_ids": [
+    "2020_main_31-5-1_Q28"
+   ]
+  }
+ ],
+ "record_sha256": "efb5519fb29c0b28d8b5c3ce98f8b4340d2521f6f10efaef968f7ac80bdb9bcb"
+}

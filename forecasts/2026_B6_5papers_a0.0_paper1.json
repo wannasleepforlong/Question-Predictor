@@ -1,0 +1,607 @@
+{
+ "target_exam": "CBSE Class X Science 2026 (main)",
+ "method": "B6_5papers_a0.0_paper1",
+ "forecast_timestamp": "2026-11-30T00:36:20",
+ "information_cutoff": "papers with exam year < 2026 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "44438ac2f923297b",
+ "code_version": "56dafc266d1c",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 39,
+  "a": 0.0,
+  "paper": 1,
+  "n_papers": 5
+ },
+ "n_history_questions": 3740,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|objective",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7542,
+   "value": 0.7542,
+   "candidate_text": "Identify the food chain in which the organisms of the second trophic level are missing : (a) Grass, goat, lion (b) Zooplankton, Phytoplankton, small fish, large fish (c) Tiger, grass, snake, frog (d) Grasshopper, grass, snake, frog, eagle For Q. Nos. 17 to 20 , two statements are given – One labelled as Assertion (A) and the other labelled as Reason (R) . Select the correct answer to these questions from the codes (a), (b), (c) and (d) as given below : (a) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). (b) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A). (c) Assertion (A) is true, but Reason (R) is false. (d) Assertion (A) is false, but Reason (R) is true.",
+   "candidate_source": "2024_main_31-1-3_Q16",
+   "evidence_ids": [
+    "2024_main_31-1-3_Q16"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "C01.REACTION_TYPES|objective",
+   "topic_id": "C01.REACTION_TYPES",
+   "chapter_id": "C01",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.724,
+   "value": 0.724,
+   "candidate_text": "Which of the following reactions is an endothermic reaction ? 1 (A) Burning of coal (B) Decomposition of vegetable matter into compost (C) Process of respiration (D) Decomposition of calcium carbonate to form quick lime and carbon dioxide.",
+   "candidate_source": "2024_main_31-2-3_Q03",
+   "evidence_ids": [
+    "2024_main_31-2-3_Q03"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "C02.SALTS|objective",
+   "topic_id": "C02.SALTS",
+   "chapter_id": "C02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7101,
+   "value": 0.7101,
+   "candidate_text": "Which among the following has minimum number of water of crystallisation ? (A) Washing soda (B) Gypsum (C) Ferrous sulphate (D) Copper sulphate",
+   "candidate_source": "2024_comptt_31-S-2_Q06",
+   "evidence_ids": [
+    "2024_comptt_31-S-2_Q06"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "C01.BALANCING|objective",
+   "topic_id": "C01.BALANCING",
+   "chapter_id": "C01",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.6337,
+   "value": 0.6337,
+   "candidate_text": "Consider the following chemical equation : p Al + q H2O To balance this chemical equation, the values of ‘p’, ‘q’, ‘r’ and ‘s’ must be respectively : (A) 3, 2, 2, 1 (B) 2, 3, 3, 1 (C) 2, 3, 1, 3 (D) 3, 1, 2, 2",
+   "candidate_source": "2025_main_31-3-2_Q03",
+   "evidence_ids": [
+    "2025_main_31-3-2_Q03"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "C09.MENDEL_INHERITANCE|objective",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.6013,
+   "value": 0.6013,
+   "candidate_text": "Select the correct statements regarding the cross between a pure tall pea plant and a pure short pea plant in Mendelian experiments : For the same trait, two copies of genes are present in individuals that reproduce sexually. II. The tall plants of F1 generation were exactly the same as the tall plants of the parent generation genetically. III. One-quarter of the plants of F2 generation were short. IV. Traits like tallness and shortness both were inherited in the plants of F1 generation. (A) I and II (B) (C) (D)",
+   "candidate_source": "2024_comptt_31-S-3_Q11",
+   "evidence_ids": [
+    "2024_comptt_31-S-3_Q11"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "C01.REACTION_TYPES|short",
+   "topic_id": "C01.REACTION_TYPES",
+   "chapter_id": "C01",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5864,
+   "value": 0.5864,
+   "candidate_text": "(a) Copper powder is taken in a china dish and heated over a burner. Name the product formed and state its colour. Write the chemical equation for the reaction involved. OR (b) Write chemical equation for the chemical reaction which occurs when the aqueous solutions of barium chloride and sodium sulphate react together. Write the symbols of the ions present in the compound precipitated in the reaction.",
+   "candidate_source": "2024_main_31-5-1_Q21",
+   "evidence_ids": [
+    "2024_main_31-5-1_Q21"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "C08.ASEXUAL|objective",
+   "topic_id": "C08.ASEXUAL",
+   "chapter_id": "C08",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5645,
+   "value": 0.5645,
+   "candidate_text": "In which of the following organisms, multiple fission is a means of asexual reproduction ? 1 (a) Yeast (b) Leishmania (c) Paramoecium (d) Plasmodium",
+   "candidate_source": "2024_main_31-1-3_Q13",
+   "evidence_ids": [
+    "2024_main_31-1-3_Q13"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "C02.INDICATORS_PROPERTIES|objective",
+   "topic_id": "C02.INDICATORS_PROPERTIES",
+   "chapter_id": "C02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.537,
+   "value": 0.537,
+   "candidate_text": "An aqueous solution of a salt turns blue litmus to red. The salt could be the one obtained by the reaction of : (A) (B) (C) (D)",
+   "candidate_source": "2024_main_31-4-2_Q06",
+   "evidence_ids": [
+    "2024_main_31-4-2_Q06"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "C15.OZONE_WASTE|objective",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5218,
+   "value": 0.5218,
+   "candidate_text": "Which one of the following statements is incorrect about the effect on our environment as a result of our activities ? (A) Improvement in our lifestyle has resulted in greater amounts of waste. (B) Packaging of materials has resulted in lesser amount of non-biodegradable waste. (C) Use of disposable cups/kulhads results in loss of fertile topsoil. (D) Harmful wastes that are non-biodegradable persist in the environment for a long time. For Questions number 17 to 20, two statements are given — one labelled as Assertion (A) and the other labelled as Reason (R). Select the correct answer to these questions from the codes (A), (B), (C) and (D) as given below. (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A). (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A). (C) Assertion (A) is true, but Reason (R) is false. (D) Assertion (A) is false, but Reason (R) is true.",
+   "candidate_source": "2025_comptt_31-S-1_Q16",
+   "evidence_ids": [
+    "2025_comptt_31-S-1_Q16"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "C04.NOMENCLATURE_SERIES|objective",
+   "topic_id": "C04.NOMENCLATURE_SERIES",
+   "chapter_id": "C04",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5023,
+   "value": 0.5023,
+   "candidate_text": "Select from the following a hydrocarbon having one C–C bond and one C≡C bond : (a) Benzene (b) Cyclohexane (c) Butyne (d) Propyne",
+   "candidate_source": "2025_main_31-4-1_Q04",
+   "evidence_ids": [
+    "2025_main_31-4-1_Q04"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "C11.PRISM_DISPERSION|short",
+   "topic_id": "C11.PRISM_DISPERSION",
+   "chapter_id": "C11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4946,
+   "value": 0.4946,
+   "candidate_text": "(a) Study the diagram given below and answer the questions that follow : Name the defect of vision depicted in this diagram stating the part of the eye responsible for this condition. (ii) List two causes of this defect. (iii) Name the type of lens used to correct this defect and state its role in this case. OR (b) What is dispersion of white light ? State its cause. Draw a diagram to show dispersion of a beam of white light by a glass prism.",
+   "candidate_source": "2024_main_31-5-2_Q27",
+   "evidence_ids": [
+    "2024_main_31-5-2_Q27"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "C09.MENDEL_INHERITANCE|short",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4935,
+   "value": 0.4935,
+   "candidate_text": "Mendel crossed pure tall pea plants (TT) with pure short pea plants (tt) and obtained F1 progeny. When the plants of F1 progeny were self-pollinated, plants of F2 progeny were obtained. (a) What did the plants of F1 progeny look like ? Give their gene combination. (b) Why could the gene for shortness not be expressed in plants of F1 progeny ? (c) Write the ratio of the plants obtained in F2 progeny and state the conclusion that can be drawn from this experiment. 15-31/5/3",
+   "candidate_source": "2024_main_31-5-3_Q31",
+   "evidence_ids": [
+    "2024_main_31-5-3_Q31"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "C06.NUTRITION_HUMAN|objective",
+   "topic_id": "C06.NUTRITION_HUMAN",
+   "chapter_id": "C06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4933,
+   "value": 0.4933,
+   "candidate_text": "In human alimentary canal, the digestive juice secreted by the gastric glands are 1 (A) Bile, Trypsin, Pepsin (B) Hydrochloric acid, Pepsin, Mucus (C) Lipase, Bile, Mucus (D) Salivary amylase, Pepsin, Bile",
+   "candidate_source": "2025_main_31-6-1_Q12",
+   "evidence_ids": [
+    "2025_main_31-6-1_Q12"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "C03.PROPERTIES|objective",
+   "topic_id": "C03.PROPERTIES",
+   "chapter_id": "C03",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4901,
+   "value": 0.4901,
+   "candidate_text": "Oxides of aluminium and zinc are : (A) Acidic (B) Amphoteric (C) Basic (D) Neutral",
+   "candidate_source": "2025_comptt_31-S-3_Q05",
+   "evidence_ids": [
+    "2025_comptt_31-S-3_Q05"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "C08.HUMAN_REPRODUCTION|objective",
+   "topic_id": "C08.HUMAN_REPRODUCTION",
+   "chapter_id": "C08",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4895,
+   "value": 0.4895,
+   "candidate_text": "Consider the following statements : (i) The sex of a child is determined by what it inherits from the mother. (ii) The sex of a child is determined by what it inherits from the father. (iii) The probability of having a male child is more than that of a female child. (iv) The sex of a child is determined at the time of fertilisation when male and female gametes fuse to form a zygote. The correct statements are : 1 (a) (i) and (iii) (b) (ii) and (iv) (c) (iii) and (iv) (d) (i), (iii) and (iv)",
+   "candidate_source": "2024_main_31-1-1_Q08",
+   "evidence_ids": [
+    "2024_main_31-1-1_Q08"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "C03.METALLURGY|objective",
+   "topic_id": "C03.METALLURGY",
+   "chapter_id": "C03",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4777,
+   "value": 0.4777,
+   "candidate_text": "The metals obtained from their molten chlorides by the process of electrolytic reduction are : (A) Gold and silver (B) Calcium and magnesium (C) Aluminium and silver (D) Sodium and iron",
+   "candidate_source": "2025_main_31-1-2_Q02",
+   "evidence_ids": [
+    "2025_main_31-1-2_Q02"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "C07.NERVOUS|objective",
+   "topic_id": "C07.NERVOUS",
+   "chapter_id": "C07",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4768,
+   "value": 0.4768,
+   "candidate_text": "Receptors are usually located in sense organs. Gustatory receptors are present in a) tongue b) nose c) eye d) ear",
+   "candidate_source": "2024_sqp_Q09",
+   "evidence_ids": [
+    "2024_sqp_Q09"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "C12.SERIES_PARALLEL|short",
+   "topic_id": "C12.SERIES_PARALLEL",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4566,
+   "value": 0.4566,
+   "candidate_text": "(A) Show how you would connect three resistors each of resistance 6 Ω, so that the combination has a resistance of 9 Ω. Also justify your answer. 2 (B) 2 Ω ( ) : 2 drawing: circuit diagram with 1Ω and 2Ω resistors and a 6V battery",
+   "candidate_source": "2024_main_31-1-1_Q25",
+   "evidence_ids": [
+    "2024_main_31-1-1_Q25"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "C08.PLANT_SEXUAL|objective",
+   "topic_id": "C08.PLANT_SEXUAL",
+   "chapter_id": "C08",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.445,
+   "value": 0.445,
+   "candidate_text": "The correct/true statement(s) for a bisexual flower is/are : They possess both stamen and pistil. (ii) They possess either stamen or pistil. (iii) They exhibit either self-pollination or cross-pollination. (iv) They cannot produce fruits on their own. (A) (i) only (B) (iv) only (C) (i) and (iii) (D) (i) and (iv) ECNEICS",
+   "candidate_source": "2025_main_31-1-2_Q11",
+   "evidence_ids": [
+    "2025_main_31-1-2_Q11"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "C07.NERVOUS|short",
+   "topic_id": "C07.NERVOUS",
+   "chapter_id": "C07",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4437,
+   "value": 0.4437,
+   "candidate_text": "(a) In the diagram given below, name the labelled parts X and Y. Mention one function for each. OR (b) Name the parts of the nervous system which are involved in the following activities : Maintaining body posture (ii) Salivation (iii) Hunger (iv) Answering a question",
+   "candidate_source": "2024_comptt_31-S-1_Q23",
+   "evidence_ids": [
+    "2024_comptt_31-S-1_Q23"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "C11.EYE_DEFECTS|short",
+   "topic_id": "C11.EYE_DEFECTS",
+   "chapter_id": "C11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4298,
+   "value": 0.4298,
+   "candidate_text": "A person is suffering from an eye defect in which the far point of the eye is much nearer than infinity. Name the defect of vision the person is suffering from. List two main causes of this defect. Write the type of the corrective lens and draw a ray diagram to show the function of the corrective lens.",
+   "candidate_source": "2025_main_31-3-3_Q31",
+   "evidence_ids": [
+    "2025_main_31-3-3_Q31"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "C10.MIRROR_IMAGES|objective",
+   "topic_id": "C10.MIRROR_IMAGES",
+   "chapter_id": "C10",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4109,
+   "value": 0.4109,
+   "candidate_text": "An object is placed at a distance of 30 cm from the pole of a concave mirror. If its real and inverted image is formed at 60 cm in front of the mirror, the focal length of the mirror is : (A) – 15 cm (B) – 20 cm (C) + 20 cm (D) + 15 cm",
+   "candidate_source": "2025_main_31-2-2_Q15",
+   "evidence_ids": [
+    "2025_main_31-2-2_Q15"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "C06.NUTRITION_HUMAN|short",
+   "topic_id": "C06.NUTRITION_HUMAN",
+   "chapter_id": "C06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3918,
+   "value": 0.3918,
+   "candidate_text": "The digestion of food in human alimentary canal is a complex process. State the enzyme/salt present in the following and mention their function in the process of digestion : (i) Saliva (ii) Bile Juice (iii) Pancreatic Juice",
+   "candidate_source": "2025_main_31-4-1_Q29",
+   "evidence_ids": [
+    "2025_main_31-4-1_Q29"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "C02.PH|objective",
+   "topic_id": "C02.PH",
+   "chapter_id": "C02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3846,
+   "value": 0.3846,
+   "candidate_text": "The following table shows the pH values of four solutions A, B, C and D on a pH scale : The solutions A, B, C and D respectively are of a (A) Strong acid, weak acid, neutral, strong base (B) Weak acid, neutral, weak base, strong base (C) Weak acid, neutral, strong base, weak base (D) Weak acid, neutral, strong base, strong acid",
+   "candidate_source": "2025_main_31-1-1_Q03",
+   "evidence_ids": [
+    "2025_main_31-1-1_Q03"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "C11.EYE_DEFECTS|objective",
+   "topic_id": "C11.EYE_DEFECTS",
+   "chapter_id": "C11",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3772,
+   "value": 0.3772,
+   "candidate_text": "Consider the following statements in the context of human eye : (a) The diameter of the eye ball is about 2.3 cm. (b) Iris is a dark muscular diaphragm that controls the size of the pupil. (c) Most of the refraction for the light rays entering the eye occurs at the crystalline lens. (d) While focusing on the objects at different distances the distance between the crystalline lens and the retina is adjusted by ciliary muscles. The correct statements are – (A) (a) and (b) (B) (a), (b) and (c) (C) (b), (c) and (d) (D) (a), (c) and (d)",
+   "candidate_source": "2024_main_31-2-1_Q13",
+   "evidence_ids": [
+    "2024_main_31-2-1_Q13"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "C11.PRISM_DISPERSION|objective",
+   "topic_id": "C11.PRISM_DISPERSION",
+   "chapter_id": "C11",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3691,
+   "value": 0.3691,
+   "candidate_text": "The Phenomena of light involved in the formation of a rainbow in the sky are 1 (A) Refraction, dispersion and reflection (B) Refraction, dispersion and total internal reflection (C) Dispersion, scattering and reflection (D) Dispersion, refraction and internal reflection",
+   "candidate_source": "2024_main_31-3-1_Q13",
+   "evidence_ids": [
+    "2024_main_31-3-1_Q13"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "C06.TRANSPORT_HUMAN|short",
+   "topic_id": "C06.TRANSPORT_HUMAN",
+   "chapter_id": "C06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3623,
+   "value": 0.3623,
+   "candidate_text": "(a) Besides minimising the loss of blood, why is it essential to plug any leak in a blood vessel ? Name the component of blood which helps in this process and state how this component perform this function. OR (b) The transport system in plants is relatively slower than in animals. Give reasons. (ii) State the role of phloem in the transport of materials in plants. ECNEICS",
+   "candidate_source": "2025_main_31-1-2_Q24",
+   "evidence_ids": [
+    "2025_main_31-1-2_Q24"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "C13.FIELD_LINES|short",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3585,
+   "value": 0.3585,
+   "candidate_text": "(a) Draw a labelled diagram to show the pattern of magnetic field lines produced due to a current carrying straight conductor. Mark on it the direction of current in the conductor and the direction of magnetic field lines. 2 OR",
+   "candidate_source": "2024_main_31-3-3_Q24",
+   "evidence_ids": [
+    "2024_main_31-3-3_Q24"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "C06.RESPIRATION|short",
+   "topic_id": "C06.RESPIRATION",
+   "chapter_id": "C06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3265,
+   "value": 0.3265,
+   "candidate_text": "(a) Give reasons for the following : 3 (i) Alveoli in lungs are richly supplied with blood capillaries. (ii) Respiratory pigment in the blood takes up oxygen and not carbon dioxide. (iii) During anaerobic respiration, a 3-carbon molecule is formed as an end product instead of CO2 in human beings. OR",
+   "candidate_source": "2024_main_31-2-2_Q27",
+   "evidence_ids": [
+    "2024_main_31-2-2_Q27"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "C12.CURRENT_PD|short",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3226,
+   "value": 0.3226,
+   "candidate_text": "(a) Explain the statement “Potential difference between two points is 1 volt”. (b) What do the symbols given below represent in an electric circuit ? Write one function of each. drawing: circuit symbols (i) Ammeter and (ii) variable resistor",
+   "candidate_source": "2025_main_31-6-2_Q31",
+   "evidence_ids": [
+    "2025_main_31-6-2_Q31"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|objective",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.3137,
+   "value": 0.3137,
+   "candidate_text": "In an ecosystem, 10% of energy available for transfer from one trophic level to the next in a food chain is in the form of : (A) heat energy (B) chemical energy (C) mechanical energy (D) light energy For Questions number 17 to 20, two statements are given — one labelled as Assertion (A) and the other labelled as Reason (R). Select the correct answer to these questions from the codes (A), (B), (C) and (D) as given below. (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A). (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A). (C) Assertion (A) is true, but Reason (R) is false. (D) Assertion (A) is false, but Reason (R) is true.",
+   "candidate_source": "2025_comptt_31-S-3_Q16",
+   "evidence_ids": [
+    "2025_comptt_31-S-3_Q16"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "C13.CURRENT_FIELD|short",
+   "topic_id": "C13.CURRENT_FIELD",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2932,
+   "value": 0.2932,
+   "candidate_text": "State the rule to determine the direction of a (a) magnetic field produced around a straight conductor carrying current and (b) force experienced by a current carrying straight conductor placed in a magnetic field which is perpendicular to it. 2",
+   "candidate_source": "2023_main_31-6-2_Q23",
+   "evidence_ids": [
+    "2023_main_31-6-2_Q23"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "C12.OHMS_RESISTIVITY|short",
+   "topic_id": "C12.OHMS_RESISTIVITY",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2715,
+   "value": 0.2715,
+   "candidate_text": "(a) Define one ampere. (b) The resistance of a wire of 0·01 cm radius is 14 . If the resistivity of the material of the wire is 44 10–8 m, find the length of the wire. (Given = 22",
+   "candidate_source": "2025_main_31-1-2_Q27",
+   "evidence_ids": [
+    "2025_main_31-1-2_Q27"
+   ]
+  },
+  {
+   "rank": 34,
+   "family_id": "C10.MIRROR_IMAGES|case",
+   "topic_id": "C10.MIRROR_IMAGES",
+   "chapter_id": "C10",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.2616,
+   "value": 0.2616,
+   "candidate_text": "A highly polished surface such as a mirror reflects most of the light falling on it. In our daily life we use two types of mirrors plane and spherical. The reflecting surface of a spherical mirrors may be curved inwards or outwards. In concave mirrors, reflection takes place from the inner surface, while in convex mirrors reflection takes place from the outer surface. (a) Define the principal axis of a concave mirror. (b) A ray of light is incident on a concave mirror, parallel to its principal axis. If this ray after reflection from the mirror passes through the principal axis from a point at a distance of 10 cm from the pole of the mirror, find the radius of curvature of the mirror. (c) An object is placed at a distance of 10 cm from the pole of a convex mirror of focal length 15 cm. Find the position of the image. OR (c) (ii) A mirror forms a virtual, erect and diminished image of an object. Identify the type of this mirror. Draw a ray diagram to show the image formation in this case.",
+   "candidate_source": "2024_main_31-5-3_Q37",
+   "evidence_ids": [
+    "2024_main_31-5-3_Q37"
+   ]
+  },
+  {
+   "rank": 35,
+   "family_id": "C04.NOMENCLATURE_SERIES|long",
+   "topic_id": "C04.NOMENCLATURE_SERIES",
+   "chapter_id": "C04",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.2431,
+   "value": 0.2431,
+   "candidate_text": "(a) A saturated organic compound ‘A’ with two carbon atoms belongs to the homologous series of alcohols. On oxidation, it forms an organic acid ‘B’ with molecular mass 60 u. On heating ‘A’ with excess concentrated sulphuric acid at 443 K, an unsaturated hydrocarbon ‘C’ is formed. (ii) Calculate molecular mass of C. (iii) What happens when a pinch of sodium carbonate is added to compound B ? Write chemical equation for the reaction. (iv) Draw electron dot structure of compound B. OR (b) What is a homologous series of carbon compounds ? Write the name and formula of three successive members of the homologous series of compounds having functional group – COOH. (ii) Write the name of two carbon compounds in which carbon atoms are arranged in the form of a ring. Draw the structure of any one of the two.",
+   "candidate_source": "2025_main_31-1-2_Q35",
+   "evidence_ids": [
+    "2025_main_31-1-2_Q35"
+   ]
+  },
+  {
+   "rank": 36,
+   "family_id": "C09.MENDEL_INHERITANCE|case",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.2267,
+   "value": 0.2267,
+   "candidate_text": "Mendel worked out the rules of heredity by working on garden pea using a number of visible contrasting characters. He conducted several experiments by making a cross with one or two pairs of contrasting characters of pea plant. On the basis of his observations he gave some interpretations which helped to study the mechanism of inheritance. (i) When Mendel crossed pea plants with pure tall and pure short characteristics to produce F1 progeny, which two observations were made by him in F1 plants ? 1 (ii) Write one difference between dominant and recessive trait. 1 (iii) (A) In a cross with two pairs of contrasting characters RRYY × rryy (Round Yellow) (Wrinkled Green) Mendel observed 4 types of combinations in F2 generation. By which method did he obtain F2 generation ? Write the ratio of the parental combinations obtained and what conclusions were drawn from this experiment. 2 (iii) (B) :",
+   "candidate_source": "2024_main_31-1-2_Q38",
+   "evidence_ids": [
+    "2024_main_31-1-2_Q38"
+   ]
+  },
+  {
+   "rank": 37,
+   "family_id": "C08.ASEXUAL|long",
+   "topic_id": "C08.ASEXUAL",
+   "chapter_id": "C08",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.2077,
+   "value": 0.2077,
+   "candidate_text": "(a) Name the method by which Amoeba and Leishmania reproduce. Write a major difference in the way they divide to produce new individuals. (b) What is asexual reproduction ? Explain the process of budding in Hydra. (c) Give two methods used to grow rose and jasmine plants by vegetative propagation. 5 OR (a) Write one function each of the parts – (i) petals (ii) anther (iii) style and (iv) ovary of a bisexual flower. (b) Give one example each of a unisexual flower and a bisexual flower. Mention the changes which a flower undergoes after fertilization. 5",
+   "candidate_source": "2025_main_31-6-3_Q35",
+   "evidence_ids": [
+    "2025_main_31-6-3_Q35"
+   ]
+  },
+  {
+   "rank": 38,
+   "family_id": "C02.SALTS|case",
+   "topic_id": "C02.SALTS",
+   "chapter_id": "C02",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.1866,
+   "value": 0.1866,
+   "candidate_text": "Common salt is a very important chemical compound for our daily life. It’s chemical name is sodium chloride and it is used as a raw material in the manufacture of caustic soda, washing soda, baking soda etc. It is also used in the preservation of pickles, butter, meat etc. (i) Name the acid and the base from which common salt can be obtained. 1 (ii) State the nature (acidic/basic/neutral) of sodium chloride. Give reason for the justification for your answer. 1 (iii) (A) What happens when electric current is passed through an aqueous solution of sodium chloride (called brine)? Name the products obtained along with the corresponding places in the electrolytic cell where each of these products is obtained. 2 OR (iii) (B) How is washing soda obtained from sodium chloride? Give chemical equation of the reactions involved in the process. 2",
+   "candidate_source": "2025_main_31-4-1_Q37",
+   "evidence_ids": [
+    "2025_main_31-4-1_Q37"
+   ]
+  },
+  {
+   "rank": 39,
+   "family_id": "C12.SERIES_PARALLEL|long",
+   "topic_id": "C12.SERIES_PARALLEL",
+   "chapter_id": "C12",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.1436,
+   "value": 0.1436,
+   "candidate_text": "(A) (i) State whether the currents and potential difference in all the bulbs will be same or different when in a circuit three bulbs of : (a) same wattage are connected in series. (b) same wattage are connected in parallel. (c) different wattage are connected in series. (d) different wattage are connected in parallel. (ii) Two identical resistors of 24 $\\Omega$ each are connected to a battery of 6 V. Calculate the ratio of the power consumed by the resulting combinations with (a) minimum resistance and (b) maximum resistance. OR (B) Draw a schematic diagram of a circuit consisting of a battery of six 2V cells, a 6 $\\Omega$ resistor, a 12 $\\Omega$ resistor and a 18 $\\Omega$ resistor and a plug key all connected in series. Calculate the following (when key is closed) : (i) Electric current flowing in the circuit.",
+   "candidate_source": "2024_main_31-1-3_Q34",
+   "evidence_ids": [
+    "2024_main_31-1-3_Q34"
+   ]
+  }
+ ],
+ "record_sha256": "a623115839a9f935427fe159ba14a53c48b16fe8d7b3ca6158a4ebd69a622dbe"
+}

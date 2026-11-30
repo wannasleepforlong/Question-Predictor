@@ -1,0 +1,362 @@
+{
+ "target_exam": "CBSE chem12 2022 (main)",
+ "method": "B0_random_seed7",
+ "forecast_timestamp": "2026-11-30T12:02:38",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "087a6603c05f5283",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 12,
+  "frozen_before": null,
+  "seed": 7,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1234,
+ "family_probabilities": {
+  "H03.CELLS_NERNST|short": [
+   0.4486,
+   0.3878,
+   0.3125
+  ],
+  "H03.CELLS_NERNST|case": [
+   0.4368,
+   0.1501,
+   0.1126
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|short": [
+   0.4106,
+   0.3985,
+   0.0026
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|case": [
+   0.234,
+   0.1515,
+   0.1392
+  ],
+  "H04.RATE_LAW_ORDER|short": [
+   0.2523,
+   0.2225,
+   0.1274
+  ],
+  "H04.RATE_LAW_ORDER|case": [
+   0.4978,
+   0.3963,
+   0.2767
+  ],
+  "H04.ARRHENIUS|short": [
+   0.4945,
+   0.3111,
+   0.1077
+  ],
+  "H04.ARRHENIUS|case": [
+   0.3063,
+   0.0801,
+   0.022
+  ],
+  "H05.SURFACE|short": [
+   0.2574,
+   0.2331,
+   0.0178
+  ],
+  "H05.SURFACE|case": [
+   0.4586,
+   0.3146,
+   0.2571
+  ],
+  "H08.D_BLOCK|short": [
+   0.2484,
+   0.1238,
+   0.0059
+  ],
+  "H08.D_BLOCK|case": [
+   0.346,
+   0.1003,
+   0.0962
+  ],
+  "H08.F_BLOCK|short": [
+   0.415,
+   0.1848,
+   0.0019
+  ],
+  "H08.F_BLOCK|case": [
+   0.4402,
+   0.1338,
+   0.0772
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|short": [
+   0.4236,
+   0.3199,
+   0.2549
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|case": [
+   0.3709,
+   0.2706,
+   0.0457
+  ],
+  "H09.COORD_BONDING|short": [
+   0.4357,
+   0.2539,
+   0.1806
+  ],
+  "H09.COORD_BONDING|case": [
+   0.2991,
+   0.1938,
+   0.0296
+  ],
+  "H12.ALDEHYDES_KETONES|short": [
+   0.4082,
+   0.1615,
+   0.0751
+  ],
+  "H12.ALDEHYDES_KETONES|case": [
+   0.4894,
+   0.295,
+   0.1897
+  ],
+  "H12.CARBOXYLIC_ACIDS|short": [
+   0.3382,
+   0.319,
+   0.3025
+  ],
+  "H12.CARBOXYLIC_ACIDS|case": [
+   0.2202,
+   0.1198,
+   0.0754
+  ],
+  "H13.AMINES|short": [
+   0.4839,
+   0.2012,
+   0.0484
+  ],
+  "H13.AMINES|case": [
+   0.3359,
+   0.1502,
+   0.1075
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "H04.RATE_LAW_ORDER|case",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4978,
+   "candidate_text": "(a) A first order reaction is 25% complete in 40 minutes. Calculate the value of rate constant. In what time will the reaction be 80% completed ? (b) Define order of reaction. Write the condition under which a bimolecular reaction follows first order kinetics. 3 + 2 = 5 OR (a) A first order reaction is 50% complete in 30 minutes at 300 K and in 10 minutes at 320 K. Calculate activation energy (Ea) for the reaction. (b) Write the two conditions for collisions to be effective collisions. (c) How order of reaction and molecularity differ towards a complex reaction ? 3 + 1 + 1 = 5 .56/5/1.",
+   "candidate_source": "2020_main_56-5-1_Q37",
+   "evidence_ids": [
+    "2020_main_56-5-1_Q37",
+    "2020_main_56-5-2_Q35",
+    "2020_main_56-5-3_Q36",
+    "2020_main_56-2-3_Q37",
+    "2020_main_56-2-2_Q36"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "H04.ARRHENIUS|short",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4945,
+   "candidate_text": "Write the major product(s) of the following reactions :",
+   "candidate_source": "2020_main_56-3-2_Q30",
+   "evidence_ids": [
+    "2020_main_56-3-2_Q30",
+    "2020_main_56-3-3_Q29",
+    "2020_main_56-3-1_Q31",
+    "2018_main_56-3_Q09",
+    "2018_main_56-2_Q06"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "H12.ALDEHYDES_KETONES|case",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4894,
+   "candidate_text": "(a) An organic compound (A) having molecular formula C4H8O gives orange red precipitate with 2, 4-DNP reagent. It does not reduce Tollens’ reagent but gives yellow precipitate of iodoform on heating with NaOH and I2. Compound (A) on reduction with NaBH4 gives compound (B) which undergoes dehydration reaction on heating with conc. H2SO4 to form compound (C). Compound (C) on Ozonolysis gives two molecules of ethanal. Identify (A), (B) and (C) and write their structures. Write the reactions of compound (A) with (i) NaOH/I2 and (ii) NaBH4. (b) Give reasons : Oxidation of propanal is easier than propanone. (ii) -hydrogen of aldehydes and ketones is acidic in nature. 3 + 2 = 5 OR (a) Draw structures of the following derivatives : Cyanohydrin of cyclobutanone (ii) Hemiacetal of ethanal (b) Write the major product(s) in the following : CH3–CH=CH–CH2–CN (i) DIBAL–H (ii) H3O+ (ii) CH3–CH2–OH CrO3 (c) How can you distinguish between propanal and propanone ? 2 + 2 + 1 = 5 .56/4/2.",
+   "candidate_source": "2020_main_56-4-2_Q37",
+   "evidence_ids": [
+    "2020_main_56-4-2_Q37",
+    "2020_main_56-4-3_Q35",
+    "2020_main_56-4-1_Q36",
+    "2019_main_56-3-2_Q27",
+    "2020_main_56-2-1_Q37"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "H13.AMINES|short",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4839,
+   "candidate_text": "Account for the following : 1 3=3 (a) Aniline is a weaker base compared to ethanamine. (b) Aniline does not undergo Friedel-Crafts reaction. (c) Only aliphatic primary amines can be prepared by Gabriel Phthalimide synthesis.",
+   "candidate_source": "2020_main_56-2-3_Q32",
+   "evidence_ids": [
+    "2020_main_56-2-3_Q32",
+    "2020_main_56-2-1_Q29",
+    "2020_main_56-2-2_Q31",
+    "2019_main_56-4-1_Q22",
+    "2020_main_56-5-2_Q34"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "H05.SURFACE|case",
+   "topic_id": "H05.SURFACE",
+   "chapter_id": "H05",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4586,
+   "candidate_text": "(a) (b) (c) (a) Write the dispersed phase and dispersion medium of butter. (b) Why does physisorption decrease with increase in temperature ? 56/2/3 (c) A colloidal sol is prepared by the method given in the figure. What is the charge on AgI colloidal particles formed in the test tube ? How is this sol represented ?",
+   "candidate_source": "2019_main_56-2-3_Q14",
+   "evidence_ids": [
+    "2019_main_56-2-3_Q14",
+    "2020_main_56-3-1_Q23",
+    "2020_main_56-3-2_Q24",
+    "2020_main_56-3-3_Q22",
+    "2020_main_56-5-1_Q34"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "H03.CELLS_NERNST|short",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4486,
+   "candidate_text": "For an electrochemical cell Cu2+ (aq) + Ni (s) Ni2+ (aq) + Cu (s), give the cell representation. Also write the Nernst equation for the above cell at 25 C.",
+   "candidate_source": "2020_main_56-2-2_Q26",
+   "evidence_ids": [
+    "2020_main_56-2-2_Q26",
+    "2020_main_56-2-3_Q22",
+    "2020_main_56-2-1_Q26",
+    "2020_main_56-5-1_Q29",
+    "2020_main_56-5-3_Q32"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "H08.F_BLOCK|case",
+   "topic_id": "H08.F_BLOCK",
+   "chapter_id": "H08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4402,
+   "candidate_text": "1 3=3 (a) (b) (c) AWdm 1 3=3 (a) (b) (c) Give reasons for the following : (a) The only oxidation state shown by Scandium is +3. (b) (c) MnO is basic while Mn2O7 is acidic. OR 56/5/3 Answer the following : (a) What is the general electronic configuration of lanthanoids ? (b) What are the common oxidation states of Cerium (At. no. 58) ? (c) Why do actinoids show a wide range of oxidation states ?",
+   "candidate_source": "2019_main_56-5-3_Q17",
+   "evidence_ids": [
+    "2019_main_56-5-3_Q17",
+    "2019_main_56-5-2_Q17",
+    "2019_main_56-5-1_Q18",
+    "2020_comptt_56-C-1_Q13",
+    "2020_comptt_56-C-3_Q14"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "H03.CELLS_NERNST|case",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4368,
+   "candidate_text": "For an electrochemical cell give the cell representation. Also write the Nernst equation for the above cell at 25 C.",
+   "candidate_source": "2020_main_56-2-3_Q22",
+   "evidence_ids": [
+    "2020_main_56-2-3_Q22",
+    "2020_main_56-2-2_Q26",
+    "2020_main_56-2-1_Q26",
+    "2020_main_56-5-1_Q29",
+    "2020_main_56-5-2_Q31"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "H09.COORD_BONDING|short",
+   "topic_id": "H09.COORD_BONDING",
+   "chapter_id": "H09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4357,
+   "candidate_text": "(ii) Write the hybridization and magnetic character of the following complexes : (ii) 56/4/1",
+   "candidate_source": "2019_main_56-4-1_Q19",
+   "evidence_ids": [
+    "2019_main_56-4-1_Q19",
+    "2019_main_56-4-2_Q20",
+    "2019_main_56-4-3_Q17",
+    "2019_main_56-1-3_Q11",
+    "2019_main_56-5-1_Q19"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|short",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4236,
+   "candidate_text": "(a) (b) (c) 56/3 (a) Write the formula of the following coordination compound : Iron(III) hexacyanoferrate(II) (b) What type of isomerism is exhibited by the complex (c) Write the hybridisation and number of unpaired electrons in the",
+   "candidate_source": "2018_main_56-3_Q19",
+   "evidence_ids": [
+    "2018_main_56-3_Q19",
+    "2018_main_56-2_Q14",
+    "2018_main_56-1_Q22",
+    "2019_main_56-2-3_Q10",
+    "2019_main_56-2-2_Q10"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "H08.F_BLOCK|short",
+   "topic_id": "H08.F_BLOCK",
+   "chapter_id": "H08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.415,
+   "candidate_text": "(ii) (iii) Give reasons for the following : The transition metals generally form coloured compounds. (ii) (iii) The chemistry of actinoids elements is not so smooth as that of the lanthanoids.",
+   "candidate_source": "2019_main_56-1-3_Q18",
+   "evidence_ids": [
+    "2019_main_56-5-1_Q18",
+    "2019_main_56-5-3_Q17",
+    "2019_main_56-5-2_Q17",
+    "2019_main_56-1-3_Q18",
+    "2019_main_56-1-1_Q18"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|short",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4106,
+   "candidate_text": "(a) Zn (s) + Ag2O (s) + H2O (l) ) Zn / Zn ( ) Ag / Ag ( (b) (a) Following reaction takes place in the cell : Zn (s) + Ag2O (s) + H2O (l) Calculate rGo of the reaction. ) Zn / Zn ( ) Ag / Ag ( (b) How can you determine limiting molar conductivity, ( o m ) for strong electrolyte and weak electrolyte ?",
+   "candidate_source": "2019_main_56-3-1_Q13",
+   "evidence_ids": [
+    "2019_main_56-3-1_Q13",
+    "2019_main_56-3-3_Q13",
+    "2019_main_56-3-2_Q14",
+    "2020_comptt_56-C-1_Q28",
+    "2020_comptt_56-C-3_Q30"
+   ]
+  }
+ ],
+ "record_sha256": "61a3a8810e89d9d98c68be5e2ee5dbc8b202ac45662ab6f66805e15fd9421050"
+}

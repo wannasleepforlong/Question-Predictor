@@ -1,0 +1,403 @@
+{
+ "target_exam": "CBSE phy12 2022 (main)",
+ "method": "B0_random_seed3",
+ "forecast_timestamp": "2026-11-30T12:02:47",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "d83ed1557aa41d39",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 12,
+  "frozen_before": null,
+  "seed": 3,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1267,
+ "family_probabilities": {
+  "P08.EM_WAVES|short": [
+   0.4006,
+   0.1184,
+   0.0428
+  ],
+  "P08.EM_WAVES|case": [
+   0.2911,
+   0.2166,
+   0.0471
+  ],
+  "P08.EM_WAVES|long": [
+   0.3673,
+   0.2395,
+   0.0799
+  ],
+  "P09.REFLECTION_REFRACTION|short": [
+   0.2584,
+   0.1956,
+   0.0568
+  ],
+  "P09.REFLECTION_REFRACTION|case": [
+   0.3689,
+   0.2934,
+   0.2153
+  ],
+  "P09.REFLECTION_REFRACTION|long": [
+   0.4781,
+   0.3243,
+   0.1421
+  ],
+  "P09.PRISM|short": [
+   0.3481,
+   0.1464,
+   0.0007
+  ],
+  "P09.PRISM|case": [
+   0.4867,
+   0.157,
+   0.1492
+  ],
+  "P09.PRISM|long": [
+   0.4459,
+   0.2926,
+   0.2357
+  ],
+  "P09.INSTRUMENTS|short": [
+   0.3866,
+   0.3535,
+   0.0152
+  ],
+  "P09.INSTRUMENTS|case": [
+   0.3303,
+   0.1871,
+   0.0454
+  ],
+  "P09.INSTRUMENTS|long": [
+   0.4657,
+   0.315,
+   0.1036
+  ],
+  "P10.HUYGENS_INTERFERENCE|short": [
+   0.3709,
+   0.3611,
+   0.1491
+  ],
+  "P10.HUYGENS_INTERFERENCE|case": [
+   0.4149,
+   0.3288,
+   0.1094
+  ],
+  "P10.HUYGENS_INTERFERENCE|long": [
+   0.41,
+   0.3414,
+   0.2143
+  ],
+  "P10.DIFFRACTION_POLARISATION|short": [
+   0.4392,
+   0.3794,
+   0.0512
+  ],
+  "P10.DIFFRACTION_POLARISATION|case": [
+   0.4249,
+   0.2398,
+   0.197
+  ],
+  "P10.DIFFRACTION_POLARISATION|long": [
+   0.3492,
+   0.146,
+   0.0732
+  ],
+  "P11.PHOTOELECTRIC|short": [
+   0.4356,
+   0.2809,
+   0.1377
+  ],
+  "P11.PHOTOELECTRIC|case": [
+   0.3065,
+   0.1998,
+   0.0983
+  ],
+  "P11.PHOTOELECTRIC|long": [
+   0.3761,
+   0.3734,
+   0.0901
+  ],
+  "P11.DE_BROGLIE|short": [
+   0.4605,
+   0.2835,
+   0.1029
+  ],
+  "P11.DE_BROGLIE|case": [
+   0.4822,
+   0.4255,
+   0.0845
+  ],
+  "P11.DE_BROGLIE|long": [
+   0.4853,
+   0.3118,
+   0.3034
+  ],
+  "P12.ATOM_MODELS|short": [
+   0.395,
+   0.3935,
+   0.027
+  ],
+  "P12.ATOM_MODELS|case": [
+   0.1846,
+   0.0968,
+   0.0424
+  ],
+  "P12.ATOM_MODELS|long": [
+   0.4293,
+   0.1069,
+   0.0634
+  ],
+  "P13.NUCLEI|short": [
+   0.4247,
+   0.2464,
+   0.1484
+  ],
+  "P13.NUCLEI|case": [
+   0.4826,
+   0.3541,
+   0.1068
+  ],
+  "P13.NUCLEI|long": [
+   0.353,
+   0.2725,
+   0.0259
+  ],
+  "P14.SEMICONDUCTORS_DIODES|short": [
+   0.3399,
+   0.2949,
+   0.1841
+  ],
+  "P14.SEMICONDUCTORS_DIODES|case": [
+   0.3348,
+   0.3346,
+   0.2615
+  ],
+  "P14.SEMICONDUCTORS_DIODES|long": [
+   0.2774,
+   0.2476,
+   0.0991
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "P09.PRISM|case",
+   "topic_id": "P09.PRISM",
+   "chapter_id": "P09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4867,
+   "candidate_text": "A ray of light on passing through an equilateral glass prism, suffers a minimum deviation equal to the angle of the prism. The value of refractive index of the material of the prism is ___________ .",
+   "candidate_source": "2020_main_55-1-3_Q13",
+   "evidence_ids": [
+    "2020_main_55-1-3_Q13",
+    "2020_main_55-1-2_Q11",
+    "2020_main_55-1-1_Q15",
+    "2020_sqp_Q15",
+    "2020_main_55-1-2_Q05"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "P11.DE_BROGLIE|long",
+   "topic_id": "P11.DE_BROGLIE",
+   "chapter_id": "P11",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4853,
+   "candidate_text": "The kinetic energy of a proton and that of an -particle are 4 eV and 1 eV, respectively. The ratio of the de-Broglie wavelengths associated with them, will be (a) 2:1 (b) 1:1 (c) 1:2 (d) 4:1",
+   "candidate_source": "2020_main_55-4-1_Q05",
+   "evidence_ids": [
+    "2020_main_55-4-1_Q05",
+    "2020_main_55-4-3_Q09",
+    "2020_main_55-4-2_Q07",
+    "2019_main_55-5-1_Q03",
+    "2020_main_55-3-2_Q26"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "P13.NUCLEI|case",
+   "topic_id": "P13.NUCLEI",
+   "chapter_id": "P13",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4826,
+   "candidate_text": "(a) (b) (a) Explain the processes of nuclear fission and nuclear fusion by using the plot of binding energy per nucleon (BE/A) versus the mass number A. (b) A radioactive isotope has a half-life of 10 years. How long will it take for the activity to reduce to 3·125% ?",
+   "candidate_source": "2018_main_55-1_Q19",
+   "evidence_ids": [
+    "2018_main_55-1_Q19",
+    "2018_main_55-2_Q21",
+    "2018_main_55-3_Q13",
+    "2020_main_55-1-3_Q34",
+    "2020_main_55-1-1_Q33"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "P11.DE_BROGLIE|case",
+   "topic_id": "P11.DE_BROGLIE",
+   "chapter_id": "P11",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4822,
+   "candidate_text": "Plot a graph of the de-Broglie wavelength associated with a proton versus its momentum.",
+   "candidate_source": "2019_main_55-5-1_Q03",
+   "evidence_ids": [
+    "2020_main_55-4-1_Q05",
+    "2020_main_55-4-3_Q09",
+    "2020_main_55-4-2_Q07",
+    "2019_main_55-5-1_Q03",
+    "2020_main_55-3-2_Q26"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "P09.REFLECTION_REFRACTION|long",
+   "topic_id": "P09.REFLECTION_REFRACTION",
+   "chapter_id": "P09",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4781,
+   "candidate_text": "(a) Draw the ray diagram to show use of total internal reflection in optical fiber, and (ii) a prism that bends the ray by 90 . B .55/B/3 (b) AWdm (a) (b) .55/B/3 (b) A composite prism ABC is made up of two identical right-angled prisms ABD and ADC made up of different materials of refractive indices 3 and respectively. A ray of light is incident on face AB of this prism at 60 as shown in the figure. It is observed that the final emergent ray grazes along face AC. Find the value of . OR (a) A point object is kept on the principal axis of a convex spherical surface of radius of curvature R, separating a medium of refractive index 2 from a medium of refractive index 1 (in which the object is kept). A real image of the object is formed by this surface. Draw the ray diagram to show the image formation and derive the relation between the object distance and image distance in terms of 1, 2 and R. (b) A beam of unpolarised light of intensity 2 mW passes successively through two parallel polarizing sheets P1 and P2. If the angle between the pass axes of P1 and P2 is made 60 , find the intensity of light transmitted by P1 and P2. .55/B/3",
+   "candidate_source": "2020_comptt_55-C-3_Q36",
+   "evidence_ids": [
+    "2020_comptt_55-C-3_Q36",
+    "2020_comptt_55-C-1_Q37",
+    "2020_main_55-5-3_Q37",
+    "2020_main_55-5-1_Q35",
+    "2020_main_55-5-2_Q36"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "P09.INSTRUMENTS|long",
+   "topic_id": "P09.INSTRUMENTS",
+   "chapter_id": "P09",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4657,
+   "candidate_text": "(a) Draw the ray diagram of an astronomical telescope when the final image is formed at infinity. Write the expression for the resolving power of the telescope. (b) An astronomical telescope has an objective lens of focal length 20 m and eyepiece of focal length 1 cm. Find the angular magnification of the telescope. (ii) If this telescope is used to view the Moon, find the diameter of the image formed by the objective lens. Given the diameter of the Moon is 3·5 106 m and radius of lunar orbit is 3·8 108 m. OR .55/1/1 (a) (b) .55/1/1 (a) An object is placed in front of a concave mirror. It is observed that a virtual image is formed. Draw the ray diagram to show the image formation and hence derive the mirror equation . (b) An object is placed 30 cm in front of a plano-convex lens with its spherical surface of radius of curvature 20 cm. If the refractive index of the material of the lens is 1·5, find the position and nature of the image formed.",
+   "candidate_source": "2020_main_55-1-1_Q37",
+   "evidence_ids": [
+    "2020_main_55-1-1_Q37",
+    "2020_main_55-1-3_Q35",
+    "2019_main_55-5-3_Q26",
+    "2019_main_55-5-2_Q25",
+    "2019_main_55-5-1_Q27"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "P11.DE_BROGLIE|short",
+   "topic_id": "P11.DE_BROGLIE",
+   "chapter_id": "P11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4605,
+   "candidate_text": "(a) (b) AWdm (a) (ii) (b) 55/4/3 (a) State briefly, with what purpose was Davisson and Germer experiment performed and what inference was drawn from this. (b) Obtain an expression for the ratio of the accelerating potentials required to accelerate a proton and an -particle to have the same de-Broglie wavelength associated with them. OR (a) An electron and a proton are accelerated through the same potential. Which one of the two has greater value of de-Broglie wavelength associated with it, and (ii) lesser momentum ? Justify your answer in each case. (b) How is the momentum of a particle related with its de-Broglie wavelength ? Show the variation on a graph.",
+   "candidate_source": "2019_main_55-4-3_Q22",
+   "evidence_ids": [
+    "2019_main_55-4-3_Q22",
+    "2019_main_55-4-1_Q19",
+    "2020_main_55-3-2_Q26",
+    "2019_main_55-4-2_Q22",
+    "2019_main_55-2-1_Q07"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "P09.PRISM|long",
+   "topic_id": "P09.PRISM",
+   "chapter_id": "P09",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4459,
+   "candidate_text": "(a) Draw the ray diagram showing refraction of ray of light through a glass prism. Derive the expression for the refractive index of the material of prism in terms of the angle of prism A and angle of minimum deviation m. (b) A ray of light PQ enters an isosceles right angled prism ABC of refractive index 1.5 as shown in figure. Trace the path of the ray through the prism. (ii) What will be the effect on the path of the ray if the refractive index of the prism is 1.4 ? OR (a) Two thin lenses are placed coaxially in contact. Obtain the expression for the focal length of this combination in terms of the focal lengths of the two lenses. (b) A converging lens of refractive index 1.5 has a power of 10 D. When it is completely immersed in a liquid, it behaves as a diverging lens of focal length 50 cm. Find the refractive index of the liquid. .55/4/2.",
+   "candidate_source": "2020_main_55-4-2_Q37",
+   "evidence_ids": [
+    "2020_main_55-4-2_Q37",
+    "2020_main_55-4-1_Q36",
+    "2020_main_55-4-3_Q35"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "P10.DIFFRACTION_POLARISATION|short",
+   "topic_id": "P10.DIFFRACTION_POLARISATION",
+   "chapter_id": "P10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4392,
+   "candidate_text": "Light from a sodium lamp (S) passes through two polaroid sheets P1 and P2 as shown in fig. What will be the effect on the intensity of the light transmitted (i) by P1 and (ii) by P2 on rotating polaroid P1 about the direction of propagation of light ? Justify your answer in both cases. OR Define the term ‘wave front of light’. A plane wave front AB propagating from denser medium (1) into a rarer medium (2) is incident on the surface P1P2 separating the two media as shown in fig. Using Huygen’s principle, draw the secondary wavelets and obtain the refracted wave front in the diagram. .55/5/3.",
+   "candidate_source": "2020_main_55-5-3_Q23",
+   "evidence_ids": [
+    "2020_main_55-5-3_Q23",
+    "2019_main_55-3-3_Q16",
+    "2019_main_55-3-1_Q21",
+    "2019_main_55-3-2_Q24",
+    "2020_main_55-5-1_Q23"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "P11.PHOTOELECTRIC|short",
+   "topic_id": "P11.PHOTOELECTRIC",
+   "chapter_id": "P11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4356,
+   "candidate_text": "(a) (b) AWdm 55/3/2 (a) (b) (c) (a) Plot a graph to show the variation of stopping potential with frequency of incident radiation in relation to photoelectric effect. (b) Use Einstein’s photoelectric equation to show how from this graph, (i) Threshold frequency, and (ii) Planck’s constant can be determined. OR (a) How does one explain the emission of electrons from a photosensitive surface with the help of Einstein’s photoelectric equation ? (b) Work function of aluminium is 4·2 eV. If two photons each of energy 2·5 eV are incident on its surface, will the emission of electrons take place ? Justify your answer. (c) The stopping potential in an experiment on photoelectric effect is 1·5 V. What is the maximum kinetic energy of the photoelectrons emitted ? Calculate in Joules.",
+   "candidate_source": "2019_main_55-3-2_Q19",
+   "evidence_ids": [
+    "2019_main_55-3-2_Q19",
+    "2019_main_55-3-1_Q22",
+    "2019_main_55-3-3_Q15",
+    "2020_comptt_55-C-3_Q34",
+    "2020_comptt_55-C-1_Q33"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "P12.ATOM_MODELS|long",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4293,
+   "candidate_text": "(a) Derive the law of radioactive decay N = No e– t (b) The half life of 92U undergoing -decay is 4.5 × 109 years. Find its mean life. (c) What fraction of the initial mass of a radioactive substance will decay in five half – life periods ? OR (a) State the postulates of Bohr’s model of hydrogen atom and derive the expression for Bohr radius. (b) Find the ratio of the longest and the shortest wavelengths amongst the spectral lines of Balmer series in the spectrum of hydrogen atom. .55/4/2.",
+   "candidate_source": "2020_main_55-4-2_Q35",
+   "evidence_ids": [
+    "2020_main_55-4-2_Q35",
+    "2020_main_55-4-1_Q37",
+    "2020_main_55-4-3_Q36"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "P11.DE_BROGLIE|case",
+   "topic_id": "P11.DE_BROGLIE",
+   "chapter_id": "P11",
+   "band": "case",
+   "instance": 2,
+   "prob": 0.4255,
+   "candidate_text": "The de Broglie wavelengths associated with an electron and a proton are equal. Prove that the kinetic energy of the electron is greater than that of the proton.",
+   "candidate_source": "2020_main_55-3-2_Q26",
+   "evidence_ids": [
+    "2020_main_55-4-1_Q05",
+    "2020_main_55-4-3_Q09",
+    "2020_main_55-4-2_Q07",
+    "2019_main_55-5-1_Q03",
+    "2020_main_55-3-2_Q26"
+   ]
+  }
+ ],
+ "record_sha256": "6e155c7341d68a81b695a338cf08f0dbd671ad6b25590d68099cd3e4d7defdd4"
+}

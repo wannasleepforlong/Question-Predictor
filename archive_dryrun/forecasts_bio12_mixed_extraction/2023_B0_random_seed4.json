@@ -1,0 +1,982 @@
+{
+ "target_exam": "CBSE bio12 2023 (main)",
+ "method": "B0_random_seed4",
+ "forecast_timestamp": "2026-11-30T01:37:15",
+ "information_cutoff": "papers with exam year < 2023 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "6edfc1d0ee360aaf",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 33,
+  "frozen_before": null,
+  "seed": 4,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1239,
+ "family_probabilities": {
+  "B02.FLOWER_GAMETOPHYTES|objective": [
+   0.4881,
+   0.4715,
+   0.2557
+  ],
+  "B02.FLOWER_GAMETOPHYTES|short": [
+   0.3037,
+   0.1882,
+   0.0404
+  ],
+  "B02.FLOWER_GAMETOPHYTES|case": [
+   0.4358,
+   0.401,
+   0.0873
+  ],
+  "B02.FLOWER_GAMETOPHYTES|long": [
+   0.4511,
+   0.272,
+   0.2386
+  ],
+  "B02.POLLINATION|objective": [
+   0.4921,
+   0.3945,
+   0.2152
+  ],
+  "B02.POLLINATION|short": [
+   0.4845,
+   0.4645,
+   0.1849
+  ],
+  "B02.POLLINATION|case": [
+   0.3524,
+   0.3044,
+   0.0888
+  ],
+  "B02.POLLINATION|long": [
+   0.4714,
+   0.3328,
+   0.0667
+  ],
+  "B02.FERTILISATION_SEED|objective": [
+   0.2501,
+   0.2489,
+   0.2468
+  ],
+  "B02.FERTILISATION_SEED|short": [
+   0.4793,
+   0.175,
+   0.1119
+  ],
+  "B02.FERTILISATION_SEED|case": [
+   0.4696,
+   0.3206,
+   0.261
+  ],
+  "B02.FERTILISATION_SEED|long": [
+   0.4649,
+   0.291,
+   0.1339
+  ],
+  "B03.HUMAN_REPRODUCTION|objective": [
+   0.3379,
+   0.2459,
+   0.238
+  ],
+  "B03.HUMAN_REPRODUCTION|short": [
+   0.3853,
+   0.3463,
+   0.1085
+  ],
+  "B03.HUMAN_REPRODUCTION|case": [
+   0.23,
+   0.1809,
+   0.0954
+  ],
+  "B03.HUMAN_REPRODUCTION|long": [
+   0.4813,
+   0.1107,
+   0.0854
+  ],
+  "B04.REPRODUCTIVE_HEALTH|objective": [
+   0.4421,
+   0.3697,
+   0.1911
+  ],
+  "B04.REPRODUCTIVE_HEALTH|short": [
+   0.4575,
+   0.2686,
+   0.021
+  ],
+  "B04.REPRODUCTIVE_HEALTH|case": [
+   0.4101,
+   0.1881,
+   0.138
+  ],
+  "B04.REPRODUCTIVE_HEALTH|long": [
+   0.4862,
+   0.2147,
+   0.174
+  ],
+  "B05.MENDELIAN|objective": [
+   0.478,
+   0.4516,
+   0.2498
+  ],
+  "B05.MENDELIAN|short": [
+   0.4035,
+   0.1975,
+   0.1537
+  ],
+  "B05.MENDELIAN|case": [
+   0.4382,
+   0.1961,
+   0.0537
+  ],
+  "B05.MENDELIAN|long": [
+   0.4588,
+   0.1167,
+   0.0394
+  ],
+  "B05.CHROMOSOMAL_DISORDERS|objective": [
+   0.3939,
+   0.3109,
+   0.1188
+  ],
+  "B05.CHROMOSOMAL_DISORDERS|short": [
+   0.35,
+   0.2529,
+   0.0357
+  ],
+  "B05.CHROMOSOMAL_DISORDERS|case": [
+   0.3523,
+   0.2634,
+   0.0441
+  ],
+  "B05.CHROMOSOMAL_DISORDERS|long": [
+   0.3224,
+   0.2497,
+   0.1852
+  ],
+  "B06.DNA_STRUCTURE_REPLICATION|objective": [
+   0.317,
+   0.2841,
+   0.1677
+  ],
+  "B06.DNA_STRUCTURE_REPLICATION|short": [
+   0.3086,
+   0.1126,
+   0.0317
+  ],
+  "B06.DNA_STRUCTURE_REPLICATION|case": [
+   0.2405,
+   0.1916,
+   0.036
+  ],
+  "B06.DNA_STRUCTURE_REPLICATION|long": [
+   0.3338,
+   0.2437,
+   0.0562
+  ],
+  "B06.TRANSCRIPTION_TRANSLATION|objective": [
+   0.4674,
+   0.2987,
+   0.2502
+  ],
+  "B06.TRANSCRIPTION_TRANSLATION|short": [
+   0.2944,
+   0.0732,
+   0.0467
+  ],
+  "B06.TRANSCRIPTION_TRANSLATION|case": [
+   0.3776,
+   0.3469,
+   0.1613
+  ],
+  "B06.TRANSCRIPTION_TRANSLATION|long": [
+   0.3697,
+   0.2553,
+   0.1898
+  ],
+  "B06.GENOME_FINGERPRINTING|objective": [
+   0.146,
+   0.1424,
+   0.0915
+  ],
+  "B06.GENOME_FINGERPRINTING|short": [
+   0.4536,
+   0.4063,
+   0.2077
+  ],
+  "B06.GENOME_FINGERPRINTING|case": [
+   0.4108,
+   0.3156,
+   0.0041
+  ],
+  "B06.GENOME_FINGERPRINTING|long": [
+   0.4492,
+   0.2509,
+   0.1431
+  ],
+  "B07.EVOLUTION|objective": [
+   0.4243,
+   0.2753,
+   0.1819
+  ],
+  "B07.EVOLUTION|short": [
+   0.374,
+   0.2975,
+   0.1707
+  ],
+  "B07.EVOLUTION|case": [
+   0.3149,
+   0.2627,
+   0.2424
+  ],
+  "B07.EVOLUTION|long": [
+   0.4849,
+   0.4485,
+   0.0565
+  ],
+  "B08.DISEASES_IMMUNITY|objective": [
+   0.4166,
+   0.317,
+   0.1769
+  ],
+  "B08.DISEASES_IMMUNITY|short": [
+   0.3947,
+   0.3854,
+   0.0311
+  ],
+  "B08.DISEASES_IMMUNITY|case": [
+   0.4699,
+   0.1207,
+   0.0424
+  ],
+  "B08.DISEASES_IMMUNITY|long": [
+   0.4816,
+   0.2677,
+   0.116
+  ],
+  "B09.TISSUE_CULTURE|objective": [
+   0.4938,
+   0.4157,
+   0.3528
+  ],
+  "B09.TISSUE_CULTURE|short": [
+   0.4174,
+   0.3754,
+   0.1959
+  ],
+  "B09.TISSUE_CULTURE|case": [
+   0.4649,
+   0.3868,
+   0.1923
+  ],
+  "B09.TISSUE_CULTURE|long": [
+   0.3921,
+   0.1897,
+   0.0333
+  ],
+  "B10.MICROBES|objective": [
+   0.4625,
+   0.3466,
+   0.1636
+  ],
+  "B10.MICROBES|short": [
+   0.3921,
+   0.3235,
+   0.3142
+  ],
+  "B10.MICROBES|case": [
+   0.4433,
+   0.2077,
+   0.16
+  ],
+  "B10.MICROBES|long": [
+   0.2395,
+   0.1855,
+   0.1409
+  ],
+  "B11.BIOTECH_TOOLS|objective": [
+   0.4373,
+   0.3787,
+   0.3164
+  ],
+  "B11.BIOTECH_TOOLS|short": [
+   0.485,
+   0.3929,
+   0.3299
+  ],
+  "B11.BIOTECH_TOOLS|case": [
+   0.3128,
+   0.0423,
+   0.0099
+  ],
+  "B11.BIOTECH_TOOLS|long": [
+   0.4992,
+   0.3388,
+   0.2443
+  ],
+  "B12.BIOTECH_APPLICATIONS|objective": [
+   0.4826,
+   0.4665,
+   0.0098
+  ],
+  "B12.BIOTECH_APPLICATIONS|short": [
+   0.4198,
+   0.1491,
+   0.0842
+  ],
+  "B12.BIOTECH_APPLICATIONS|case": [
+   0.1966,
+   0.0663,
+   0.0187
+  ],
+  "B12.BIOTECH_APPLICATIONS|long": [
+   0.3761,
+   0.3731,
+   0.0618
+  ],
+  "B13.POPULATIONS|objective": [
+   0.4484,
+   0.3113,
+   0.1288
+  ],
+  "B13.POPULATIONS|short": [
+   0.4449,
+   0.2939,
+   0.0671
+  ],
+  "B13.POPULATIONS|case": [
+   0.4052,
+   0.3354,
+   0.2692
+  ],
+  "B13.POPULATIONS|long": [
+   0.4125,
+   0.3535,
+   0.1119
+  ],
+  "B14.ECOSYSTEM|objective": [
+   0.4578,
+   0.4551,
+   0.2519
+  ],
+  "B14.ECOSYSTEM|short": [
+   0.4755,
+   0.367,
+   0.3493
+  ],
+  "B14.ECOSYSTEM|case": [
+   0.4352,
+   0.1462,
+   0.0529
+  ],
+  "B14.ECOSYSTEM|long": [
+   0.4106,
+   0.2343,
+   0.112
+  ],
+  "B15.BIODIVERSITY|objective": [
+   0.4027,
+   0.1463,
+   0.0696
+  ],
+  "B15.BIODIVERSITY|short": [
+   0.3977,
+   0.2366,
+   0.1857
+  ],
+  "B15.BIODIVERSITY|case": [
+   0.4716,
+   0.4427,
+   0.2553
+  ],
+  "B15.BIODIVERSITY|long": [
+   0.4968,
+   0.3857,
+   0.3563
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "B11.BIOTECH_TOOLS|long",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4992,
+   "candidate_text": "(a) Development of recombinant DNA technology has opened gates to many breakthroughs in the fields of medicine and agriculture. This has enabled scientists to isolate, sequence and manipulate individual genes obtained from diverse living or dead cells. Given below is a diagram showing the basic steps involved in genetically modifying an organism. Study the given diagram and answer the questions that follow : Are two different types of restriction endonucleases used, one to cut the vector DNA and another to cut the desired DNA to be cloned ? Support your answer, giving reason. (ii) Which enzyme is used at step (X) to integrate the foreign DNA with the vector DNA ? (iii) What is the term used for step (Y) showing multiple copies of the foreign DNA being formed in transformed E. coli ? (iv) Draw a diagram of E. coli cloning vector pBR322 to show the following : Any one restriction endonuclease site in tetracycline resistance gene (II) Any one restriction endonuclease site in ampicillin resistance gene (III) What does rop code for in plasmid pBR322 ? 5 1=5 OR 57/2/3 ( 57/2/3 (b) RNA interference (RNAi) holds great potential as a therapeutic agent for the treatment of human diseases and as a bicontrol agent for controlling pests in the agricultural fields. An experiment was treatment of disorders of cholesterol metabolism. Some people possess genetic them to coronary artery diseases. lipoproteins and lower the blood cholesterol. Tracy Zimmerman and her colleagues used RNAi in 2006 to reduce -human primates Cynomolgus monkeys. (i) One group of monkeys were given RNAi treatment (Small group of monkeys were given RNAi treatment (doses 2·5 mg/kg SiRNAs), and (iii) Third group of monkeys were injected saline as control . The results of the experiments are illustrated in the graph given below : 57/2/3 (ii) (iii) 57/2/3 What do you interpret from the bars (X and Z) obtained after 264 hours of treatment of monkeys with saline and (ii) Name the category of organisms in the living world, where RNA interference (RNAi) takes place. Why ? (iii) What is the basic principle involved in RNA interference (RNAi) in silencing the preferred genes ?",
+   "candidate_source": "2022_main_57-2-3_Q13",
+   "evidence_ids": [
+    "2022_main_57-2-3_Q13",
+    "2022_main_57-2-1_Q13",
+    "2022_main_57-2-2_Q13",
+    "2020_main_57-5-3_Q13",
+    "2020_main_57-1-1_Q19"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "B15.BIODIVERSITY|long",
+   "topic_id": "B15.BIODIVERSITY",
+   "chapter_id": "B15",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4968,
+   "candidate_text": "(a) According to ecologists, tropical regions in the world account for greater biological diversity. Justify. (b) Why are habitat loss and alien species invasion considered as the causes of biodiversity loss ? Explain with the help of an example of each. OR (a) What is an ecological succession ? (b) Differentiate between primary and secondary succession. Why is secondary succession faster than primary succession ? Explain with suitable examples. (c) What are pioneer species ? Give examples of pioneer species in Xerarch and Hydrarch successions respectively.",
+   "candidate_source": "2020_main_57-3-1_Q25",
+   "evidence_ids": [
+    "2020_main_57-3-1_Q25",
+    "2020_main_57-3-2_Q26",
+    "2020_main_57-3-3_Q26",
+    "2020_comptt_57-C-2_Q26"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "B09.TISSUE_CULTURE|objective",
+   "topic_id": "B09.TISSUE_CULTURE",
+   "chapter_id": "B09",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4938,
+   "candidate_text": "Name the technique and the property of plant cells that can help to grow somaclones of certain desired variety of apple. Explain how somaclones of apple can be obtained in the lab so as to get the desired variety on a large scale.",
+   "candidate_source": "2019_main_57-4-2_Q17",
+   "evidence_ids": [
+    "2019_main_57-4-2_Q17",
+    "2019_main_57-4-1_Q16",
+    "2019_main_57-4-3_Q18",
+    "2020_main_57-2-1_Q18",
+    "2020_main_57-2-2_Q19"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "B02.POLLINATION|objective",
+   "topic_id": "B02.POLLINATION",
+   "chapter_id": "B02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4921,
+   "candidate_text": "Cleistogamous flowers are self-pollinated because (A) they are bisexual flowers which do not open at all. (B) they are bisexual and open flowers. (C) they are unisexual. (D) their stigma matures before the anthers dehisce. OR Asexual reproduction by zoospores is observed in (A) Penicillium (B) Hydra (C) Sponge (D) Chlamydomonas",
+   "candidate_source": "2020_main_57-2-2_Q04",
+   "evidence_ids": [
+    "2020_main_57-2-2_Q04",
+    "2020_main_57-2-1_Q01",
+    "2020_main_57-2-3_Q04",
+    "2020_main_57-1-3_Q04",
+    "2020_main_57-1-1_Q02"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "B02.FLOWER_GAMETOPHYTES|objective",
+   "topic_id": "B02.FLOWER_GAMETOPHYTES",
+   "chapter_id": "B02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4881,
+   "candidate_text": "Which one of the following part of the plant when put into the soil is likely to produce new offspring ? (a) Part of an internode (b) A stem cutting with a node (c) Part of a primary root (d) A flower",
+   "candidate_source": "2020_main_57-5-3_Q04",
+   "evidence_ids": [
+    "2020_main_57-5-3_Q04",
+    "2020_main_57-5-2_Q05",
+    "2020_main_57-5-1_Q01",
+    "2019_main_57-5-1_Q05",
+    "2019_main_57-5-3_Q03"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "B04.REPRODUCTIVE_HEALTH|long",
+   "topic_id": "B04.REPRODUCTIVE_HEALTH",
+   "chapter_id": "B04",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4862,
+   "candidate_text": "(a) - (A) ( ) (B) ( ) (C) (b) 3 + 2 = 5 (a) (b) 2 + 2 + 1 = 5 (a) Explain one application of each one of the following : (A) Amniocentesis (B) Lactational amenorrhea (C) ZIFT (b) Prepare a poster for the school programme depicting the objectives of : “Reproductive and Child Health Care Programme”. OR (a) Explain any two ways by which apomictic seed can develop. (b) List one advantage and one disadvantage of a apomictic crop. (c) Why do farmers find production of hybrid seeds costly ?",
+   "candidate_source": "2019_main_57-1_Q25",
+   "evidence_ids": [
+    "2019_main_57-1_Q25"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "B11.BIOTECH_TOOLS|short",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.485,
+   "candidate_text": "(a) Write the palindromic nucleotide sequence EcoRI recognises. (b) Draw the vector DNA and a foreign DNA showing the sites where EcoRI has acted to form the sticky ends. (c) Name the enzyme that helps in forming recombinant DNA.",
+   "candidate_source": "2020_main_57-5-3_Q13",
+   "evidence_ids": [
+    "2020_main_57-5-3_Q13",
+    "2020_main_57-1-1_Q19",
+    "2020_main_57-1-2_Q18",
+    "2022_main_57-3-2_Q07",
+    "2022_main_57-1-1_Q12"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "B07.EVOLUTION|long",
+   "topic_id": "B07.EVOLUTION",
+   "chapter_id": "B07",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4849,
+   "candidate_text": "State what is disturbance in Hardy-Weinberg equilibrium indicative of. Write any four factors that affect this equilibrium. Explain how. OR Explain with the help of one suitable example that ‘‘Evolution is a random process based on chance events in nature and chance mutation in the organisms’’. .57/B/2",
+   "candidate_source": "2020_comptt_57-C-2_Q25",
+   "evidence_ids": [
+    "2020_comptt_57-C-2_Q25",
+    "2020_main_57-1-2_Q26",
+    "2019_main_57-5-3_Q25"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "B02.POLLINATION|short",
+   "topic_id": "B02.POLLINATION",
+   "chapter_id": "B02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4845,
+   "candidate_text": "Mention the advantages of emasculation and bagging in artificial hybridization in plants bearing unsexual, and bisexual flowers.",
+   "candidate_source": "2020_main_57-4-1_Q06",
+   "evidence_ids": [
+    "2020_main_57-4-1_Q06",
+    "2019_main_57-4-1_Q13",
+    "2019_main_57-4-3_Q16",
+    "2019_main_57-4-2_Q23",
+    "2020_comptt_57-C-1_Q10"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "B12.BIOTECH_APPLICATIONS|objective",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4826,
+   "candidate_text": "‘Cry genes’ that code for insecticidal toxins are present in (A) Cotton bollworms (B) Nematodes (C) Corn borer (D) Bacillus thuringiensis .57/B/2 IÊS> I",
+   "candidate_source": "2020_comptt_57-C-2_Q05",
+   "evidence_ids": [
+    "2020_comptt_57-C-2_Q05",
+    "2020_comptt_57-C-1_Q05",
+    "2020_comptt_57-C-3_Q05",
+    "2019_main_57-5-2_Q05",
+    "2019_main_57-5-1_Q01"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "B08.DISEASES_IMMUNITY|long",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4816,
+   "candidate_text": "(a) (b) (c) AWdm (a) Write the specific name of the genus Plasmodium that causes one of the most serious types of diseases in humans. Name the disease. (b) Describe the events in the life cycle of Plasmodium which take place in the female Anopheles. (c) Explain what happens in the RBCs of the humans when Plasmodium gains entry into them. How does the human body get affected ? OR Explain the interrelationship between organic farming and biofertilizers, with the help of any three suitable examples.",
+   "candidate_source": "2019_main_57-3-2_Q26",
+   "evidence_ids": [
+    "2019_main_57-3-2_Q26",
+    "2019_main_57-3-1_Q27",
+    "2019_main_57-3-3_Q26",
+    "2020_sqp_Q26",
+    "2019_main_57-2-1_Q26"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "B03.HUMAN_REPRODUCTION|long",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4813,
+   "candidate_text": "(a) Describe the different stages of development a fertilised ovum in a human female undergoes up to the blastocyst stage. (b) Name the parts of a blastocyst and write the fate of these parts till the onset of pregnancy. OR (a) Name the specific part in the anther and the process responsible for the development of a male gametophyte in an angiosperm. (b) Draw a labelled diagram of a mature male gametophyte (3-celled) of an angiosperm. Write the functions of each labelled part.",
+   "candidate_source": "2020_comptt_57-C-1_Q26",
+   "evidence_ids": [
+    "2020_comptt_57-C-1_Q26",
+    "2020_main_57-3-2_Q27",
+    "2020_main_57-3-3_Q25",
+    "2019_main_57-5-3_Q27",
+    "2019_main_57-5-1_Q25"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "B02.FERTILISATION_SEED|short",
+   "topic_id": "B02.FERTILISATION_SEED",
+   "chapter_id": "B02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4793,
+   "candidate_text": "(a) (b) (a) You are given castor and bean seeds. Which one of the two would you select to observe the endosperm ? (b) The development of endosperm precedes that of embryo in plants. Justify.",
+   "candidate_source": "2019_main_57-2-2_Q08",
+   "evidence_ids": [
+    "2019_main_57-2-2_Q08",
+    "2019_main_57-2-3_Q08",
+    "2019_main_57-2-1_Q07",
+    "2020_main_57-2-3_Q13",
+    "2020_main_57-4-3_Q11"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "B05.MENDELIAN|objective",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.478,
+   "candidate_text": "(a) (b) Name the pattern of inheritance where F1 phenotype (a) resembles only one of the two parents. (b) does not resemble either of the two parents and is in between the two.",
+   "candidate_source": "2019_main_57-4-1_Q02",
+   "evidence_ids": [
+    "2019_main_57-4-1_Q02",
+    "2019_main_57-4-3_Q03",
+    "2019_main_57-4-2_Q01",
+    "2023_sqp_Q14",
+    "2020_main_57-5-3_Q02"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "B14.ECOSYSTEM|short",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4755,
+   "candidate_text": "(a) (b) AWdm (a) (b) (a) What is the primary productivity of an ecosystem and how is it expressed ? (b) Explain what does the equation given below show : OR (a) Name the type of detritus that decomposes faster. List any two factors that enhance the rate of decomposition. (b) Write the different steps taken in humification and mineralisation during the process of decomposition.",
+   "candidate_source": "2019_main_57-3-3_Q23",
+   "evidence_ids": [
+    "2019_main_57-3-3_Q23",
+    "2019_main_57-3-1_Q14",
+    "2019_main_57-3-2_Q23",
+    "2020_main_57-4-2_Q14",
+    "2020_main_57-4-3_Q13"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "B15.BIODIVERSITY|case",
+   "topic_id": "B15.BIODIVERSITY",
+   "chapter_id": "B15",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4716,
+   "candidate_text": "How have the following factors affected the biodiversity of an area ? Explain. (a) Habitat loss and fragmentation (b) Over-exploitation 57/6/3",
+   "candidate_source": "2022_comptt_57-6-3_Q08",
+   "evidence_ids": [
+    "2022_comptt_57-6-3_Q08",
+    "2022_comptt_57-6-2_Q10",
+    "2022_comptt_57-6-1_Q12",
+    "2022_main_57-4-1_Q08",
+    "2020_main_57-3-3_Q26"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "B02.FLOWER_GAMETOPHYTES|objective",
+   "topic_id": "B02.FLOWER_GAMETOPHYTES",
+   "chapter_id": "B02",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.4715,
+   "candidate_text": "AWdm The diploid number of chromosomes in an angiospermic plant is 16. What will be the number of chromosomes in its endosperm and antipodal cells ? OR State the reason why pollen grains lose their viability when the tapetum in the anther is malfunctioning. IÊS> B",
+   "candidate_source": "2019_main_57-5-1_Q05",
+   "evidence_ids": [
+    "2020_main_57-5-3_Q04",
+    "2020_main_57-5-2_Q05",
+    "2020_main_57-5-1_Q01",
+    "2019_main_57-5-1_Q05",
+    "2019_main_57-5-3_Q03"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "B02.POLLINATION|long",
+   "topic_id": "B02.POLLINATION",
+   "chapter_id": "B02",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4714,
+   "candidate_text": "(a) (b) AWdm (a) (b) (a) Explain the role of stigma in pollen-pistil interactions. (b) Describe the post-pollination events leading to double fertilization in angiosperms, starting with a two-celled pollen grain. OR (a) Mention the events that lead to the development of placenta during pregnancy in human females. (b) Explain the role of placenta during pregnancy including its action as an endocrine organ.",
+   "candidate_source": "2019_main_57-3-1_Q25",
+   "evidence_ids": [
+    "2019_main_57-3-1_Q25"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "B08.DISEASES_IMMUNITY|case",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4699,
+   "candidate_text": "The data below shows the concentration of nicotine smoked by a smoker taking 10 puffs/ minute. (a) With reference to the above graph explain the concentration of nicotine in blood at 10 minutes. (b) How will this affect the concentration of carbon monoxide and haembound oxygen at 10 minutes? (c) How does cigarette smoking result in high blood pressure and increase in heart rate? OR (c) How does cigarette smoking result in lung cancer and emphysema?",
+   "candidate_source": "2023_sqp_Q30",
+   "evidence_ids": [
+    "2023_sqp_Q30"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "B02.FERTILISATION_SEED|case",
+   "topic_id": "B02.FERTILISATION_SEED",
+   "chapter_id": "B02",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4696,
+   "candidate_text": "Assertion: Apomictic embryos are genetically identical to the parent plant. Reason: Apomixis is the production of seeds without fertilization.",
+   "candidate_source": "2023_sqp_Q13",
+   "evidence_ids": [
+    "2019_main_57-2-2_Q08",
+    "2019_main_57-2-3_Q08",
+    "2023_sqp_Q13",
+    "2019_main_57-2-1_Q07",
+    "2019_main_57-3_Q25"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "B06.TRANSCRIPTION_TRANSLATION|objective",
+   "topic_id": "B06.TRANSCRIPTION_TRANSLATION",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4674,
+   "candidate_text": "In a bacterium when RNA-polymerase binds to the promoter on a transcription unit during transcription, it (a) terminates the process (b) helps remove introns (c) initiates the process (d) inactivates the exons",
+   "candidate_source": "2020_main_57-5-1_Q02",
+   "evidence_ids": [
+    "2020_main_57-5-1_Q02",
+    "2020_main_57-5-2_Q01",
+    "2020_main_57-5-3_Q05",
+    "2019_main_57-5-2_Q04",
+    "2019_main_57-5-3_Q01"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "B12.BIOTECH_APPLICATIONS|objective",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.4665,
+   "candidate_text": "AWdm Biotechnological techniques can help to diagnose the pathogen much before the symptoms of the disease appear in the patient. Suggest any two such techniques. OR Mention the form in which inactive protein toxin is produced by Bacillus thuringiensis. How does it get activated in the pest body to kill it ? IÊS> B",
+   "candidate_source": "2019_main_57-5-2_Q05",
+   "evidence_ids": [
+    "2020_comptt_57-C-2_Q05",
+    "2020_comptt_57-C-1_Q05",
+    "2020_comptt_57-C-3_Q05",
+    "2019_main_57-5-2_Q05",
+    "2019_main_57-5-1_Q01"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "B09.TISSUE_CULTURE|case",
+   "topic_id": "B09.TISSUE_CULTURE",
+   "chapter_id": "B09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4649,
+   "candidate_text": "Mention any two advantages of micropropagation technique. Write how its process is carried out in the laboratory. Name any two important food plants grown commercially by this method. .57/2/1",
+   "candidate_source": "2020_main_57-2-1_Q18",
+   "evidence_ids": [
+    "2019_main_57-4-2_Q17",
+    "2019_main_57-4-1_Q16",
+    "2019_main_57-4-3_Q18",
+    "2020_main_57-2-1_Q18",
+    "2020_main_57-2-2_Q19"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "B02.FERTILISATION_SEED|long",
+   "topic_id": "B02.FERTILISATION_SEED",
+   "chapter_id": "B02",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4649,
+   "candidate_text": "(a) (ii) (iii) (b) (a) (c) (a) Differentiate between spermatogenesis and Oogenesis on the basis of Time of initiation of the process (ii) Site of completion of the process (iii) Nature of meiotic division undergone by gamete mother cells (b) Name the hormones and state their role involved in controlling spermatogenesis in humans. OR (a) Explain the process of double fertilization in angiosperms. (b) Why does the development of endosperm preceeds that of embryo ? (c) List the parts of a typical dicot embryo. 57/1/3",
+   "candidate_source": "2019_main_57-3_Q25",
+   "evidence_ids": [
+    "2019_main_57-3_Q25",
+    "2020_main_57-5-3_Q26",
+    "2020_main_57-5-2_Q27"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "B02.POLLINATION|short",
+   "topic_id": "B02.POLLINATION",
+   "chapter_id": "B02",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.4645,
+   "candidate_text": "AWdm Emasculation and bagging are the two important steps carried during artificial hybridisation to obtain superior varieties of desired plants. Explain giving reasons, in which types of flowers and at what stages are the two processes carried out. OR State what is apomixis. Write its significance. How can it be commercially used ?",
+   "candidate_source": "2019_main_57-4-1_Q13",
+   "evidence_ids": [
+    "2020_main_57-4-1_Q06",
+    "2019_main_57-4-1_Q13",
+    "2019_main_57-4-3_Q16",
+    "2019_main_57-4-2_Q23",
+    "2020_comptt_57-C-1_Q10"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "B10.MICROBES|objective",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4625,
+   "candidate_text": "Micropropagation can be achieved by (A) Self-pollination (B) Asexual reproduction (C) Tissue culture (D) Vegetative propagation OR The microbes commonly used in kitchens are (A) Lactobacillus and Yeast (B) Penicillium and Yeast (C) Microspora and E. coli (D) Rhizopus and Lactobacillus",
+   "candidate_source": "2020_main_57-1-2_Q04",
+   "evidence_ids": [
+    "2020_main_57-1-2_Q04",
+    "2020_main_57-1-3_Q02",
+    "2020_main_57-1-1_Q03",
+    "2020_main_57-2-1_Q04",
+    "2020_main_57-2-2_Q03"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "B05.MENDELIAN|long",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4588,
+   "candidate_text": "(a) 57/3/1 (b) 1 : 2 : 1 (ii) 3 : 1 AWdm (a) (b) (a) How would you find out whether a given tall garden pea plant is homozygous or heterozygous ? Substantiate your answer with the help of Punnett squares. (b) Given below are the F2-phenotypic ratios of two independently carried monohybrid crosses : 1 : 2 : 1 (ii) 3 : 1 Mention what does each ratio suggest. OR (a) Why did Hershey and Chase use radioactive 32P and 35S in their experiments ? Explain. (b) Following the experiments conducted by them, write what conclusion did they arrive at and how.",
+   "candidate_source": "2019_main_57-3-1_Q26",
+   "evidence_ids": [
+    "2019_main_57-3-1_Q26",
+    "2019_main_57-3-3_Q27",
+    "2019_main_57-3-2_Q27",
+    "2020_main_57-4-2_Q25",
+    "2019_main_57-5-2_Q26"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "B14.ECOSYSTEM|objective",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4578,
+   "candidate_text": "Which of the following food chains is the major conduit for energy flow in terrestrial and aquatic ecosystems respectively? Terrestrial Ecosystem Aquatic Ecosystem (a) Grazing Grazing (b) Detritus Detritus (c) Detritus Grazing (d) Grazing Detritus",
+   "candidate_source": "2023_sqp_Q11",
+   "evidence_ids": [
+    "2023_sqp_Q11",
+    "2020_comptt_57-C-1_Q04",
+    "2020_comptt_57-C-3_Q04",
+    "2020_comptt_57-C-3_Q01",
+    "2020_comptt_57-C-1_Q01"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "B04.REPRODUCTIVE_HEALTH|short",
+   "topic_id": "B04.REPRODUCTIVE_HEALTH",
+   "chapter_id": "B04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4575,
+   "candidate_text": "(a) (b) (a) Name and explain the mode of action of any two types of IUDs. (b) List the advantages of using ‘Saheli’ as a contraceptive.",
+   "candidate_source": "2019_main_57-3-1_Q22",
+   "evidence_ids": [
+    "2019_main_57-3-1_Q22",
+    "2019_main_57-3-2_Q16",
+    "2019_main_57-3-3_Q19",
+    "2020_main_57-5-2_Q18",
+    "2020_main_57-5-1_Q17"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "B14.ECOSYSTEM|objective",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.4551,
+   "candidate_text": "(A) (B) (C) (D) .57/B/1 At which trophic level or levels does the species VIII function ? (A) 2nd and 3rd consumer (B) 1st consumer (C) Producer (D) 3rd and 4th consumer",
+   "candidate_source": "2020_comptt_57-C-1_Q04",
+   "evidence_ids": [
+    "2023_sqp_Q11",
+    "2020_comptt_57-C-1_Q04",
+    "2020_comptt_57-C-3_Q04",
+    "2020_comptt_57-C-3_Q01",
+    "2020_comptt_57-C-1_Q01"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "B06.GENOME_FINGERPRINTING|short",
+   "topic_id": "B06.GENOME_FINGERPRINTING",
+   "chapter_id": "B06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4536,
+   "candidate_text": "Write any six salient features of the human genome as drawn from the human genome project.",
+   "candidate_source": "2019_main_57-3-1_Q20",
+   "evidence_ids": [
+    "2019_main_57-3-1_Q20",
+    "2019_main_57-3-2_Q20",
+    "2019_main_57-3-3_Q14",
+    "2020_main_57-5-3_Q17",
+    "2020_main_57-5-2_Q16"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "B05.MENDELIAN|objective",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.4516,
+   "candidate_text": "Assertion: When white eyed, yellow bodied Drosophila females were hybridized with red eyed, brown-bodied males; and F1 progeny was intercrossed, F2 ratio deviated from 9 : 3 : 3 : 1. Reason: When two genes in a dihybrid are on the same chromosome, the proportion of parental gene combinations is much higher than the non-parental type.",
+   "candidate_source": "2023_sqp_Q14",
+   "evidence_ids": [
+    "2019_main_57-4-1_Q02",
+    "2019_main_57-4-3_Q03",
+    "2019_main_57-4-2_Q01",
+    "2023_sqp_Q14",
+    "2020_main_57-5-3_Q02"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "B02.FLOWER_GAMETOPHYTES|long",
+   "topic_id": "B02.FLOWER_GAMETOPHYTES",
+   "chapter_id": "B02",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4511,
+   "candidate_text": "AWdm (a) (b) (c) (d) A B C D A§S>mUw 57/4/3 Describe the process of megasporogenesis upto fully developed embryo sac formation in an angiosperm. OR Given below is the diagram of a human ovum surrounded by a few sperms. Study the diagram and answer the following questions : (a) Which one of the sperms would reach that ovum earlier ? (b) Identify ‘D’ and ‘E’. Mention the role of ‘E’. (c) Mention what helps the entry of sperm into the ovum and write the changes occurring in the ovum during the process. (d) Name the specific region in the female reproductive system where the event represented in the diagram takes place.",
+   "candidate_source": "2019_main_57-4-3_Q26",
+   "evidence_ids": [
+    "2019_main_57-4-3_Q26",
+    "2019_main_57-4-1_Q25",
+    "2019_main_57-4-2_Q26",
+    "2023_sqp_Q31"
+   ]
+  }
+ ],
+ "record_sha256": "f7fc5490e0f69e1d21a344e3b0c748772a03c48d1b2cfd0667dc6bf36f89a052"
+}

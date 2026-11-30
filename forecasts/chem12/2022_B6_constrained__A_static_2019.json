@@ -1,0 +1,362 @@
+{
+ "target_exam": "CBSE chem12 2022 (main)",
+ "method": "B6_constrained__A_static_2019",
+ "forecast_timestamp": "2026-11-30T12:02:39",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "1233050c672b9a29",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 12,
+  "frozen_before": 2020,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": true,
+  "scoped": true
+ },
+ "n_history_questions": 564,
+ "family_probabilities": {
+  "H03.CELLS_NERNST|short": [
+   0.4199,
+   0.1105,
+   0.0316
+  ],
+  "H03.CELLS_NERNST|case": [
+   0.2043,
+   0.0715,
+   0.0204
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|short": [
+   0.803,
+   0.2745,
+   0.0673
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|case": [
+   0.4354,
+   0.1524,
+   0.0435
+  ],
+  "H04.RATE_LAW_ORDER|short": [
+   0.8841,
+   0.4064,
+   0.0714
+  ],
+  "H04.RATE_LAW_ORDER|case": [
+   0.2714,
+   0.095,
+   0.0271
+  ],
+  "H04.ARRHENIUS|short": [
+   0.0551,
+   0.0282,
+   0.0041
+  ],
+  "H04.ARRHENIUS|case": [
+   0.015,
+   0.0052,
+   0.0015
+  ],
+  "H05.SURFACE|short": [
+   0.9624,
+   0.2499,
+   0.0714
+  ],
+  "H05.SURFACE|case": [
+   0.4865,
+   0.1703,
+   0.0487
+  ],
+  "H08.D_BLOCK|short": [
+   0.9084,
+   0.3927,
+   0.1234
+  ],
+  "H08.D_BLOCK|case": [
+   0.3441,
+   0.1204,
+   0.0344
+  ],
+  "H08.F_BLOCK|short": [
+   0.3675,
+   0.0966,
+   0.0276
+  ],
+  "H08.F_BLOCK|case": [
+   0.1334,
+   0.0467,
+   0.0133
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|short": [
+   0.8562,
+   0.3412,
+   0.0973
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|case": [
+   0.2283,
+   0.0799,
+   0.0228
+  ],
+  "H09.COORD_BONDING|short": [
+   0.7874,
+   0.2071,
+   0.0592
+  ],
+  "H09.COORD_BONDING|case": [
+   0.1897,
+   0.0664,
+   0.019
+  ],
+  "H12.ALDEHYDES_KETONES|short": [
+   0.5249,
+   0.16,
+   0.042
+  ],
+  "H12.ALDEHYDES_KETONES|case": [
+   0.3106,
+   0.1087,
+   0.0311
+  ],
+  "H12.CARBOXYLIC_ACIDS|short": [
+   0.0809,
+   0.0235,
+   0.0067
+  ],
+  "H12.CARBOXYLIC_ACIDS|case": [
+   0.0497,
+   0.0174,
+   0.005
+  ],
+  "H13.AMINES|short": [
+   0.9475,
+   0.2883,
+   0.0712
+  ],
+  "H13.AMINES|case": [
+   0.3441,
+   0.1204,
+   0.0344
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "H05.SURFACE|short",
+   "topic_id": "H05.SURFACE",
+   "chapter_id": "H05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.9624,
+   "candidate_text": "(a) (b) (c) Oob AWdm 56/3/3 (a) (b) (c) Define the following with a suitable example, of each : (a) Coagulation (b) Multimolecular colloid (c) Gel OR (a) Out of starch and ferric hydroxide sol, which one can easily be coagulated and why ? (b) What is observed when an emulsion is centrifuged ? (c) What is the role of promoters and poisons in catalysis ?",
+   "candidate_source": "2019_main_56-3-3_Q14",
+   "evidence_ids": [
+    "2019_main_56-3-3_Q14",
+    "2019_main_56-3-1_Q14",
+    "2019_main_56-1-2_Q16",
+    "2019_main_56-3-2_Q13",
+    "2019_main_56-1-3_Q14"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "H13.AMINES|short",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.9475,
+   "candidate_text": "(a) (ii) (b) (a) Give one chemical test to distinguish between the compounds of the following pairs : (ii) Aniline and Ethanamine (b) Why aniline does not undergo Friedel-Crafts reaction ? 56/4/1",
+   "candidate_source": "2019_main_56-4-1_Q22",
+   "evidence_ids": [
+    "2019_main_56-4-1_Q22",
+    "2019_main_56-2-2_Q24",
+    "2019_main_56-2-1_Q22",
+    "2019_main_56-2-3_Q20",
+    "2019_comptt_56-1-1_Q19"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "H08.D_BLOCK|short",
+   "topic_id": "H08.D_BLOCK",
+   "chapter_id": "H08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.9084,
+   "candidate_text": "(a) (b) Give reasons : (a) Of the d4 species, Cr2+ is strongly reducing while Mn3+ is strongly oxidising. (b) The d1 configuration is very unstable in ions. 56/1/2",
+   "candidate_source": "2019_comptt_56-1-2_Q09",
+   "evidence_ids": [
+    "2019_comptt_56-1-2_Q09",
+    "2019_main_56-4-3_Q18",
+    "2019_main_56-4-1_Q18",
+    "2019_main_56-4-2_Q17",
+    "2019_comptt_56-1-3_Q15"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "H04.RATE_LAW_ORDER|short",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8841,
+   "candidate_text": "à`moJ /M min–1 (a) (b) (c) 56/2/3 The following data were obtained for the reaction : A + 2B C Experiment Initial rate of formation of C /M min–1 (a) Find the order of reaction with respect to A and B. (b) Write the rate law and overall order of reaction. (c) Calculate the rate constant (k).",
+   "candidate_source": "2019_main_56-2-3_Q13",
+   "evidence_ids": [
+    "2019_main_56-2-3_Q13",
+    "2019_main_56-2-1_Q13",
+    "2019_main_56-2-2_Q14",
+    "2019_main_56-5-2_Q16",
+    "2019_main_56-5-3_Q15"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|short",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8562,
+   "candidate_text": "(a) (b) (c) 56/3 (a) Write the formula of the following coordination compound : Iron(III) hexacyanoferrate(II) (b) What type of isomerism is exhibited by the complex (c) Write the hybridisation and number of unpaired electrons in the",
+   "candidate_source": "2018_main_56-3_Q19",
+   "evidence_ids": [
+    "2018_main_56-3_Q19",
+    "2019_main_56-2-3_Q10",
+    "2018_main_56-2_Q14",
+    "2018_main_56-1_Q22",
+    "2019_main_56-2-2_Q10"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|short",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.803,
+   "candidate_text": "(a) Zn (s) + Ag2O (s) + H2O (l) ) Zn / Zn ( ) Ag / Ag ( (b) (a) Following reaction takes place in the cell : Zn (s) + Ag2O (s) + H2O (l) Calculate rGo of the reaction. ) Zn / Zn ( ) Ag / Ag ( (b) How can you determine limiting molar conductivity, ( o m ) for strong electrolyte and weak electrolyte ?",
+   "candidate_source": "2019_main_56-3-1_Q13",
+   "evidence_ids": [
+    "2019_main_56-3-1_Q13",
+    "2019_main_56-3-3_Q13",
+    "2019_main_56-3-2_Q14",
+    "2019_comptt_56-1-2_Q07",
+    "2019_comptt_56-1-3_Q12"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "H09.COORD_BONDING|short",
+   "topic_id": "H09.COORD_BONDING",
+   "chapter_id": "H09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7874,
+   "candidate_text": "(ii) Write the hybridization and magnetic character of the following complexes : (ii) 56/4/1",
+   "candidate_source": "2019_main_56-4-1_Q19",
+   "evidence_ids": [
+    "2019_main_56-4-1_Q19",
+    "2019_main_56-4-2_Q20",
+    "2019_main_56-4-3_Q17",
+    "2019_main_56-1-3_Q11",
+    "2019_main_56-5-1_Q19"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "H12.ALDEHYDES_KETONES|short",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5249,
+   "candidate_text": "(a) (ii) (b) (a) Give reasons : Benzoic acid is a stronger acid than acetic acid. (ii) Methanal is more reactive towards nucleophilic addition reaction than ethanal. (b) Give a simple chemical test to distinguish between propanal and propanone. 56/2/3 IÊS> X",
+   "candidate_source": "2019_main_56-2-3_Q24",
+   "evidence_ids": [
+    "2019_main_56-2-3_Q24",
+    "2019_main_56-2-1_Q23",
+    "2019_main_56-2-2_Q23",
+    "2019_main_56-1-1_Q23",
+    "2019_main_56-1-3_Q13"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "H05.SURFACE|case",
+   "topic_id": "H05.SURFACE",
+   "chapter_id": "H05",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4865,
+   "candidate_text": "(a) (b) (c) Oob AWdm 56/3/1 (a) (b) (c) Define the following with a suitable example, of each : (a) Coagulation (b) Multimolecular colloid (c) Gel OR (a) Out of starch and ferric hydroxide sol, which one can easily be coagulated and why ? (b) What is observed when an emulsion is centrifuged ? (c) What is the role of promoters and poisons in catalysis ?",
+   "candidate_source": "2019_main_56-3-1_Q14",
+   "evidence_ids": [
+    "2019_main_56-3-1_Q14",
+    "2019_main_56-3-3_Q14",
+    "2019_main_56-2-3_Q14",
+    "2019_main_56-3-2_Q13",
+    "2019_comptt_56-1-2_Q16"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|case",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4354,
+   "candidate_text": "(a) (b) (c) AWdm (a) (b) (a) The conductivity of 0·001 mol L–1 acetic acid is 4·95 10–5 S cm–1. Calculate the dissociation constant if o m for acetic acid is (b) Write Nernst equation for the reaction at 25 C : (c) What are secondary batteries ? Give an example. OR (a) Represent the cell in which the following reaction takes place : Calculate its emf if cell (b) How does molar conductivity vary with increase in concentration for strong electrolyte and weak electrolyte ? How can you obtain limiting molar conductivity ( o m ) for weak electrolyte ? 56/2/1",
+   "candidate_source": "2019_main_56-2-1_Q25",
+   "evidence_ids": [
+    "2019_main_56-2-1_Q25",
+    "2019_main_56-2-3_Q26",
+    "2019_main_56-2-2_Q27",
+    "2019_main_56-3-1_Q13",
+    "2019_main_56-3-3_Q13"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "H03.CELLS_NERNST|short",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4199,
+   "candidate_text": "Zn / Zn2 = – 0·76 V; log 10 = 1) Zinc rod is dipped in 0·01 M solution of zinc sulphate when temperature is 298 K. Calculate the electrode potential of zinc. (Given : Zn / Zn2 = – 0·76 V; log 10 = 1)",
+   "candidate_source": "2019_comptt_56-1-2_Q14",
+   "evidence_ids": [
+    "2019_comptt_56-1-2_Q14",
+    "2019_comptt_56-1-3_Q16",
+    "2019_comptt_56-1-1_Q13",
+    "2019_main_56-5-3_Q16",
+    "2019_main_56-5-2_Q13"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "H04.RATE_LAW_ORDER|short",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.4064,
+   "candidate_text": "à`moJ /M min–1 (a) (b) (c) 56/2/1 The following data were obtained for the reaction : A + 2B C Experiment Initial rate of formation of C /M min–1 (a) Find the order of reaction with respect to A and B. (b) Write the rate law and overall order of reaction. (c) Calculate the rate constant (k).",
+   "candidate_source": "2019_main_56-2-1_Q13",
+   "evidence_ids": [
+    "2019_main_56-2-3_Q13",
+    "2019_main_56-2-1_Q13",
+    "2019_main_56-2-2_Q14",
+    "2019_main_56-5-2_Q16",
+    "2019_main_56-5-3_Q15"
+   ]
+  }
+ ],
+ "record_sha256": "7d69eb1abfdd947d57e0eaee1cfdbaa38dfce720f3dafe6c5372d2ca1cb25bc5"
+}

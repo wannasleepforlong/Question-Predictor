@@ -1,0 +1,362 @@
+{
+ "target_exam": "CBSE chem12 2022 (main)",
+ "method": "B0_random_seed5",
+ "forecast_timestamp": "2026-11-30T12:02:38",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "087a6603c05f5283",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 12,
+  "frozen_before": null,
+  "seed": 5,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1234,
+ "family_probabilities": {
+  "H03.CELLS_NERNST|short": [
+   0.404,
+   0.4025,
+   0.2577
+  ],
+  "H03.CELLS_NERNST|case": [
+   0.1917,
+   0.1429,
+   0.027
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|short": [
+   0.2042,
+   0.0244,
+   0.0226
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|case": [
+   0.4996,
+   0.3262,
+   0.1173
+  ],
+  "H04.RATE_LAW_ORDER|short": [
+   0.4871,
+   0.4488,
+   0.2175
+  ],
+  "H04.RATE_LAW_ORDER|case": [
+   0.4221,
+   0.2465,
+   0.1962
+  ],
+  "H04.ARRHENIUS|short": [
+   0.3383,
+   0.2778,
+   0.0304
+  ],
+  "H04.ARRHENIUS|case": [
+   0.4398,
+   0.1357,
+   0.0321
+  ],
+  "H05.SURFACE|short": [
+   0.435,
+   0.3396,
+   0.1137
+  ],
+  "H05.SURFACE|case": [
+   0.4477,
+   0.4361,
+   0.0093
+  ],
+  "H08.D_BLOCK|short": [
+   0.3537,
+   0.2517,
+   0.0006
+  ],
+  "H08.D_BLOCK|case": [
+   0.2183,
+   0.1625,
+   0.1016
+  ],
+  "H08.F_BLOCK|short": [
+   0.4031,
+   0.1582,
+   0.0745
+  ],
+  "H08.F_BLOCK|case": [
+   0.3995,
+   0.3493,
+   0.2243
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|short": [
+   0.3999,
+   0.1599,
+   0.1178
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|case": [
+   0.2535,
+   0.2532,
+   0.1181
+  ],
+  "H09.COORD_BONDING|short": [
+   0.4666,
+   0.0429,
+   0.0073
+  ],
+  "H09.COORD_BONDING|case": [
+   0.4755,
+   0.4225,
+   0.1839
+  ],
+  "H12.ALDEHYDES_KETONES|short": [
+   0.4682,
+   0.2781,
+   0.1997
+  ],
+  "H12.ALDEHYDES_KETONES|case": [
+   0.3707,
+   0.3372,
+   0.1201
+  ],
+  "H12.CARBOXYLIC_ACIDS|short": [
+   0.3421,
+   0.2319,
+   0.1109
+  ],
+  "H12.CARBOXYLIC_ACIDS|case": [
+   0.3461,
+   0.3205,
+   0.0535
+  ],
+  "H13.AMINES|short": [
+   0.3993,
+   0.3177,
+   0.1883
+  ],
+  "H13.AMINES|case": [
+   0.399,
+   0.1952,
+   0.097
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|case",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4996,
+   "candidate_text": "(a) The electrical resistance of a column of 0.05 M KOH solution of length 50 cm and area of cross-section 0.625 cm2 is 5 103 ohm. Calculate its resistivity, conductivity and molar conductivity. (b) Predict the products of electrolysis of an aqueous solution of CuCl2 with platinum electrodes. (Given : E o /Cu Cu2 = + 0.34 V, E /C C E o Pt / = 0.00 V, E 3 + 2 = 5 OR (a) Calculate e.m.f. of the following cell : Given : E o /Zn Zn /Ag Ag 3 + 2 = 5 (b) X and Y are two electrolytes. On dilution molar conductivity of ‘X’ increases 2.5 times while that Y increases 25 times. Which of the two is a weak electrolyte and why ?",
+   "candidate_source": "2020_main_56-4-2_Q36",
+   "evidence_ids": [
+    "2020_main_56-4-2_Q36",
+    "2020_main_56-4-1_Q35",
+    "2020_main_56-4-3_Q37",
+    "2019_main_56-2-3_Q26",
+    "2020_main_56-3-2_Q17"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "H04.RATE_LAW_ORDER|short",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4871,
+   "candidate_text": "A first order reaction is 40% complete in 80 minutes. Calculate the value of rate constant (k). In what time will the reaction be 90% completed ? .56/3/2",
+   "candidate_source": "2020_main_56-3-2_Q28",
+   "evidence_ids": [
+    "2020_main_56-3-2_Q28",
+    "2019_main_56-2-3_Q13",
+    "2019_main_56-2-1_Q13",
+    "2020_main_56-3-1_Q29",
+    "2020_main_56-3-3_Q31"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "H09.COORD_BONDING|case",
+   "topic_id": "H09.COORD_BONDING",
+   "chapter_id": "H09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4755,
+   "candidate_text": "Assertion (A) : Low spin tetrahedral complexes are rarely observed. Reason (R) : Crystal field splitting energy is less than pairing energy for tetrahedral complexes. .56/5/1.",
+   "candidate_source": "2020_main_56-5-1_Q18",
+   "evidence_ids": [
+    "2020_main_56-5-1_Q18",
+    "2020_main_56-5-2_Q20",
+    "2020_main_56-5-3_Q19",
+    "2020_main_56-2-1_Q17",
+    "2020_main_56-2-2_Q19"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "H12.ALDEHYDES_KETONES|short",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4682,
+   "candidate_text": "NaCN/HCl (ii) (C6H5CH2)2Cd + 2CH3COCl –– (iii) CH3 CH3 (ii) H2O : Ba(OH)2 (iii) Pd/BaSO4 56/1/1 Complete the following reactions : NaCN/HCl (ii) (C6H5CH2)2Cd + 2CH3COCl –– (iii) CH3 CH3 (ii) H2O OR Write chemical equations for the following reactions : Propanone is treated with dilute Ba(OH)2. (ii) Acetophenone is treated with Zn(Hg)/Conc. HCl (iii) Benzoyl chloride is hydrogenated in presence of Pd/BaSO4.",
+   "candidate_source": "2019_main_56-1-1_Q23",
+   "evidence_ids": [
+    "2019_main_56-1-1_Q23",
+    "2019_main_56-1-3_Q13",
+    "2019_main_56-2-3_Q24",
+    "2019_main_56-1-2_Q24",
+    "2020_main_56-1-1_Q26"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "H09.COORD_BONDING|short",
+   "topic_id": "H09.COORD_BONDING",
+   "chapter_id": "H09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4666,
+   "candidate_text": "(ii) Write the hybridization and magnetic character of the following complexes : (ii) 56/4/1",
+   "candidate_source": "2019_main_56-4-1_Q19",
+   "evidence_ids": [
+    "2019_main_56-4-1_Q19",
+    "2019_main_56-4-2_Q20",
+    "2019_main_56-4-3_Q17",
+    "2019_main_56-1-3_Q11",
+    "2019_main_56-5-1_Q19"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "H04.RATE_LAW_ORDER|short",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.4488,
+   "candidate_text": "à`moJ /M min–1 (a) (b) (c) 56/2/3 The following data were obtained for the reaction : A + 2B C Experiment Initial rate of formation of C /M min–1 (a) Find the order of reaction with respect to A and B. (b) Write the rate law and overall order of reaction. (c) Calculate the rate constant (k).",
+   "candidate_source": "2019_main_56-2-3_Q13",
+   "evidence_ids": [
+    "2020_main_56-3-2_Q28",
+    "2019_main_56-2-3_Q13",
+    "2019_main_56-2-1_Q13",
+    "2020_main_56-3-1_Q29",
+    "2020_main_56-3-3_Q31"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "H05.SURFACE|case",
+   "topic_id": "H05.SURFACE",
+   "chapter_id": "H05",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4477,
+   "candidate_text": "(a) (b) (c) (a) Write the dispersed phase and dispersion medium of butter. (b) Why does physisorption decrease with increase in temperature ? 56/2/3 (c) A colloidal sol is prepared by the method given in the figure. What is the charge on AgI colloidal particles formed in the test tube ? How is this sol represented ?",
+   "candidate_source": "2019_main_56-2-3_Q14",
+   "evidence_ids": [
+    "2019_main_56-2-3_Q14",
+    "2020_main_56-3-1_Q23",
+    "2020_main_56-3-2_Q24",
+    "2020_main_56-3-3_Q22",
+    "2020_main_56-5-1_Q34"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "H04.ARRHENIUS|case",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4398,
+   "candidate_text": "Write the major product(s) of the following reactions :",
+   "candidate_source": "2020_main_56-3-2_Q30",
+   "evidence_ids": [
+    "2020_main_56-3-2_Q30",
+    "2020_main_56-3-3_Q29",
+    "2020_main_56-3-1_Q31",
+    "2018_main_56-3_Q12",
+    "2018_main_56-2_Q20"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "H05.SURFACE|case",
+   "topic_id": "H05.SURFACE",
+   "chapter_id": "H05",
+   "band": "case",
+   "instance": 2,
+   "prob": 0.4361,
+   "candidate_text": "Write two differences between physisorption and chemisorption. OR Define the following terms with a suitable example of each : Associated colloids (ii) O/W emulsion",
+   "candidate_source": "2020_main_56-3-1_Q23",
+   "evidence_ids": [
+    "2019_main_56-2-3_Q14",
+    "2020_main_56-3-1_Q23",
+    "2020_main_56-3-2_Q24",
+    "2020_main_56-3-3_Q22",
+    "2020_main_56-5-1_Q34"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "H05.SURFACE|short",
+   "topic_id": "H05.SURFACE",
+   "chapter_id": "H05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.435,
+   "candidate_text": "(a) Compare physisorption and chemisorption on the basis of specificity, and (ii) enthalpy of adsorption. (b) Differentiate between adsorption and absorption.",
+   "candidate_source": "2020_main_56-1-2_Q33",
+   "evidence_ids": [
+    "2020_main_56-3-3_Q22",
+    "2020_main_56-3-2_Q24",
+    "2020_main_56-3-1_Q23",
+    "2020_main_56-1-2_Q33",
+    "2020_main_56-1-3_Q34"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "H09.COORD_BONDING|case",
+   "topic_id": "H09.COORD_BONDING",
+   "chapter_id": "H09",
+   "band": "case",
+   "instance": 2,
+   "prob": 0.4225,
+   "candidate_text": "(ii) (Fe = 26) Write the hybridization and magnetic character of following complexes : (ii) (Atomic no. of Fe = 26)",
+   "candidate_source": "2019_main_56-1-3_Q11",
+   "evidence_ids": [
+    "2020_main_56-5-1_Q18",
+    "2020_main_56-5-2_Q20",
+    "2020_main_56-5-3_Q19",
+    "2020_main_56-2-1_Q17",
+    "2020_main_56-2-2_Q19"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "H04.RATE_LAW_ORDER|case",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4221,
+   "candidate_text": "(a) A first order reaction is 25% complete in 40 minutes. Calculate the value of rate constant. In what time will the reaction be 80% completed ? (b) Define order of reaction. Write the condition under which a bimolecular reaction follows first order kinetics. 3 + 2 = 5 OR (a) A first order reaction is 50% complete in 30 minutes at 300 K and in 10 minutes at 320 K. Calculate activation energy (Ea) for the reaction. (b) Write the two conditions for collisions to be effective collisions. (c) How order of reaction and molecularity differ towards a complex reaction ? 3 + 1 + 1 = 5 .56/5/1.",
+   "candidate_source": "2020_main_56-5-1_Q37",
+   "evidence_ids": [
+    "2020_main_56-5-1_Q37",
+    "2020_main_56-5-2_Q35",
+    "2020_main_56-5-3_Q36",
+    "2020_main_56-2-3_Q37",
+    "2020_main_56-2-2_Q36"
+   ]
+  }
+ ],
+ "record_sha256": "663c0f9a3c268c73b3a0e451095ec9a49fcb9cf375acc8eb41c7c884e85935b5"
+}

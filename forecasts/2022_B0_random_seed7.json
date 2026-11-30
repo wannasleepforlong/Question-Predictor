@@ -1,0 +1,548 @@
+{
+ "target_exam": "CBSE Class X Science 2022 (main)",
+ "method": "B0_random_seed7",
+ "forecast_timestamp": "2026-11-30T00:23:40",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "d3de1e07a9d1a86e",
+ "code_version": "56dafc266d1c",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 15,
+  "frozen_before": null,
+  "seed": 7,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1137,
+ "family_probabilities": {
+  "C04.BONDING_ALLOTROPES|short": [
+   0.4486,
+   0.3878,
+   0.3125
+  ],
+  "C04.BONDING_ALLOTROPES|case": [
+   0.4368,
+   0.1501,
+   0.1126
+  ],
+  "C04.NOMENCLATURE_SERIES|short": [
+   0.4106,
+   0.3985,
+   0.0026
+  ],
+  "C04.NOMENCLATURE_SERIES|case": [
+   0.234,
+   0.1515,
+   0.1392
+  ],
+  "C04.CHEM_PROPERTIES|short": [
+   0.2523,
+   0.2225,
+   0.1274
+  ],
+  "C04.CHEM_PROPERTIES|case": [
+   0.4978,
+   0.3963,
+   0.2767
+  ],
+  "C04.ETHANOL_ETHANOIC|short": [
+   0.4945,
+   0.3111,
+   0.1077
+  ],
+  "C04.ETHANOL_ETHANOIC|case": [
+   0.3063,
+   0.0801,
+   0.022
+  ],
+  "C04.SOAPS|short": [
+   0.2574,
+   0.2331,
+   0.0178
+  ],
+  "C04.SOAPS|case": [
+   0.4586,
+   0.3146,
+   0.2571
+  ],
+  "C05.EARLY_CLASSIFICATION|short": [
+   0.2484,
+   0.1238,
+   0.0059
+  ],
+  "C05.EARLY_CLASSIFICATION|case": [
+   0.346,
+   0.1003,
+   0.0962
+  ],
+  "C05.MODERN_PERIODIC|short": [
+   0.415,
+   0.1848,
+   0.0019
+  ],
+  "C05.MODERN_PERIODIC|case": [
+   0.4402,
+   0.1338,
+   0.0772
+  ],
+  "C08.ASEXUAL|short": [
+   0.4236,
+   0.3199,
+   0.2549
+  ],
+  "C08.ASEXUAL|case": [
+   0.3709,
+   0.2706,
+   0.0457
+  ],
+  "C08.DNA_VARIATION|short": [
+   0.4357,
+   0.2539,
+   0.1806
+  ],
+  "C08.DNA_VARIATION|case": [
+   0.2991,
+   0.1938,
+   0.0296
+  ],
+  "C08.PLANT_SEXUAL|short": [
+   0.4082,
+   0.1615,
+   0.0751
+  ],
+  "C08.PLANT_SEXUAL|case": [
+   0.4894,
+   0.295,
+   0.1897
+  ],
+  "C08.HUMAN_REPRODUCTION|short": [
+   0.3382,
+   0.319,
+   0.3025
+  ],
+  "C08.HUMAN_REPRODUCTION|case": [
+   0.2202,
+   0.1198,
+   0.0754
+  ],
+  "C08.REPRODUCTIVE_HEALTH|short": [
+   0.4839,
+   0.2012,
+   0.0484
+  ],
+  "C08.REPRODUCTIVE_HEALTH|case": [
+   0.3359,
+   0.1502,
+   0.1075
+  ],
+  "C09.MENDEL_INHERITANCE|short": [
+   0.437,
+   0.3311,
+   0.0658
+  ],
+  "C09.MENDEL_INHERITANCE|case": [
+   0.4725,
+   0.452,
+   0.4225
+  ],
+  "C09.SEX_DETERMINATION|short": [
+   0.2849,
+   0.0962,
+   0.0727
+  ],
+  "C09.SEX_DETERMINATION|case": [
+   0.464,
+   0.2762,
+   0.0903
+  ],
+  "C09.EVOLUTION|short": [
+   0.442,
+   0.3208,
+   0.2848
+  ],
+  "C09.EVOLUTION|case": [
+   0.2055,
+   0.1881,
+   0.1197
+  ],
+  "C12.CURRENT_PD|short": [
+   0.4381,
+   0.2339,
+   0.019
+  ],
+  "C12.CURRENT_PD|case": [
+   0.3757,
+   0.2738,
+   0.1611
+  ],
+  "C12.OHMS_RESISTIVITY|short": [
+   0.1861,
+   0.0152,
+   0.0126
+  ],
+  "C12.OHMS_RESISTIVITY|case": [
+   0.4836,
+   0.3289,
+   0.0614
+  ],
+  "C12.SERIES_PARALLEL|short": [
+   0.4364,
+   0.2619,
+   0.2141
+  ],
+  "C12.SERIES_PARALLEL|case": [
+   0.3418,
+   0.2951,
+   0.1721
+  ],
+  "C12.HEATING_POWER|short": [
+   0.3826,
+   0.2595,
+   0.1777
+  ],
+  "C12.HEATING_POWER|case": [
+   0.4667,
+   0.4546,
+   0.0755
+  ],
+  "C13.FIELD_LINES|short": [
+   0.4053,
+   0.3765,
+   0.0026
+  ],
+  "C13.FIELD_LINES|case": [
+   0.4076,
+   0.2095,
+   0.0684
+  ],
+  "C13.CURRENT_FIELD|short": [
+   0.3965,
+   0.3142,
+   0.0071
+  ],
+  "C13.CURRENT_FIELD|case": [
+   0.3629,
+   0.2565,
+   0.1132
+  ],
+  "C13.FORCE_MOTOR|short": [
+   0.1816,
+   0.0993,
+   0.0897
+  ],
+  "C13.FORCE_MOTOR|case": [
+   0.4741,
+   0.2867,
+   0.173
+  ],
+  "C13.EMI_GENERATOR|short": [
+   0.476,
+   0.17,
+   0.1358
+  ],
+  "C13.EMI_GENERATOR|case": [
+   0.4902,
+   0.2578,
+   0.2222
+  ],
+  "C13.DOMESTIC_CIRCUITS|short": [
+   0.4483,
+   0.3714,
+   0.2606
+  ],
+  "C13.DOMESTIC_CIRCUITS|case": [
+   0.4391,
+   0.2903,
+   0.2133
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|short": [
+   0.4614,
+   0.2058,
+   0.0344
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|case": [
+   0.4755,
+   0.2598,
+   0.215
+  ],
+  "C15.OZONE_WASTE|short": [
+   0.403,
+   0.3382,
+   0.1255
+  ],
+  "C15.OZONE_WASTE|case": [
+   0.4858,
+   0.3585,
+   0.3148
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "C04.CHEM_PROPERTIES|case",
+   "topic_id": "C04.CHEM_PROPERTIES",
+   "chapter_id": "C04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4978,
+   "candidate_text": "(a) Define isomerism. Draw all possible isomers of butane. (b) ‘‘A compound ‘X’ on combustion gives a yellow flame with lots of smoke.’’ What inference would you draw from this statement ? (c) State the role of alkaline KMnO4 in the reaction involving conversion of an alcohol to corresponding carboxylic acid.",
+   "candidate_source": "2020_main_31-5-3_Q25",
+   "evidence_ids": [
+    "2020_main_31-5-3_Q25",
+    "2020_main_31-5-1_Q26",
+    "2020_main_31-1-2_Q21",
+    "2020_main_31-1-1_Q17",
+    "2020_main_31-3-2_Q26"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "C04.ETHANOL_ETHANOIC|short",
+   "topic_id": "C04.ETHANOL_ETHANOIC",
+   "chapter_id": "C04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4945,
+   "candidate_text": "‘X’ 443 K A compound ‘X’ on heating with excess conc. sulphuric acid at 443 K gives an unsaturated compound ‘Y’. ‘X’ also reacts with sodium metal to evolve a colourless gas ‘Z’. Identify ‘X’, ‘Y’ and ‘Z’. Write the equation of the chemical reaction of formation of ‘Y’ and also write the role of sulphuric acid in the reaction.",
+   "candidate_source": "2018_main_31-1_Q03",
+   "evidence_ids": [
+    "2018_main_31-1_Q03",
+    "2018_main_31-2_Q05",
+    "2018_main_31-3_Q04",
+    "2020_main_31-1-3_Q17",
+    "2019_main_31-4-3_Q05"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "C13.EMI_GENERATOR|case",
+   "topic_id": "C13.EMI_GENERATOR",
+   "chapter_id": "C13",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4902,
+   "candidate_text": "Two coils of insulated copper wire are wound over a non-conducting cylinder as shown. Coil 1 has comparative large number of turns. State your observations, when Key K is closed. (ii) Key K is opened. Give reason for each of your observations.",
+   "candidate_source": "2020_main_31-2-1_Q23",
+   "evidence_ids": [
+    "2020_main_31-2-1_Q23",
+    "2020_main_31-2-2_Q22",
+    "2020_main_31-2-3_Q24",
+    "2019_main_31-5-1_Q11",
+    "2020_main_31-4-1_Q09"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "C08.PLANT_SEXUAL|case",
+   "topic_id": "C08.PLANT_SEXUAL",
+   "chapter_id": "C08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4894,
+   "candidate_text": "(a) (b) AWdm (a) (ii) (b) (c) (a) Distinguish between cross-pollination and self-pollination. Mention the site and product of fertilization in a flower. (b) Draw labelled diagram of a pistil showing the following parts : Stigma, Style, Ovary, Female germ cell OR (a) Draw a diagram of human female reproductive system and label the parts : which produce an egg. (ii) where fertilization takes place. (b) List two bacterial diseases which are transmitted sexually. (c) What are contraceptive devices ? Give two reasons for adopting contraceptive devices in humans.",
+   "candidate_source": "2019_main_31-5-1_Q20",
+   "evidence_ids": [
+    "2019_main_31-5-1_Q20",
+    "2019_main_31-5-2_Q21",
+    "2019_main_31-5-3_Q16",
+    "2019_main_31-5-1_Q27",
+    "2019_main_31-5-3_Q24"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "C15.OZONE_WASTE|case",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4858,
+   "candidate_text": "Answer question numbers 4(a) 4(d) on the basis of your understanding of the following paragraph and the related studied concepts : India today is facing the problem of overuse of resources, contamination of water and soil and lack of methods of processing the waste. The time has come for the world to say goodbye to ‘‘single-use plastics’’. Steps must be undertaken to develop environment-friendly substitutes, effective plastic waste collection and methods of its disposal. Indore treated 15 lakh metric tonnes of waste in just 3 years, through biomining and bioremediation techniques. Bioremediation involves introducing microbes into a landfill to naturally ‘break’ it down and biomining involves using trommel machines to sift through the waste to separate the ‘soil’ and the waste component. The city managed to chip away 15 lakh metric tonnes of waste at a cost of around < 10 crore. A similar experiment was successfully carried out in Ahmedabad also. 4(a) State two methods of effective plastic waste collection in your school. 4(b) Name any two uses of ‘‘single-use plastic’’ in daily life. 4(c) If we discontinue the use of plastic, how can an environment-friendly substitute be provided ? 4(d) Do you think microbes will work similarly in landfill sites as they work in the laboratory ? Justify your answer.",
+   "candidate_source": "2020_main_31-4-1_Q04",
+   "evidence_ids": [
+    "2020_main_31-4-1_Q04",
+    "2020_main_31-4-2_Q04",
+    "2020_main_31-4-3_Q04"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "C08.REPRODUCTIVE_HEALTH|short",
+   "topic_id": "C08.REPRODUCTIVE_HEALTH",
+   "chapter_id": "C08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4839,
+   "candidate_text": "What are sexually transmitted diseases ? Name one sexually transmitted disease each, caused by a virus and a bacterium. List two benefits of using mechanical barriers during the sexual act. OR Name the type of asexual reproduction in which two individuals are formed from a single parent and the parental identity is lost. Draw the initial and final stages of this type of reproduction. Write the event with which this process starts and draw its labelled diagram.",
+   "candidate_source": "2020_comptt_31-C-2_Q21",
+   "evidence_ids": [
+    "2020_comptt_31-C-2_Q21"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "C12.OHMS_RESISTIVITY|case",
+   "topic_id": "C12.OHMS_RESISTIVITY",
+   "chapter_id": "C12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4836,
+   "candidate_text": "A cylindrical conductor of length ‘l’ and uniform area of cross-section ‘A’ has resistance ‘R’. Another conductor of length 2·5 l and resistance 0·5 R of the same material has area of cross-section (A) 5 A (B) (C) (D) 1 A",
+   "candidate_source": "2020_main_31-5-2_Q05",
+   "evidence_ids": [
+    "2020_main_31-5-2_Q05",
+    "2020_main_31-5-1_Q07",
+    "2020_main_31-5-3_Q08",
+    "2020_main_31-3-3_Q05",
+    "2020_main_31-3-2_Q11"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "C13.EMI_GENERATOR|short",
+   "topic_id": "C13.EMI_GENERATOR",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.476,
+   "candidate_text": "(a) (b) Two circular coils P and Q are kept close to each other, of which coil P carries a current. What will you observe in the galvanometer connected across the coil Q (a) if current in the coil P is changed ? (b) if both the coils are moved in the same direction with the same speed ? Give reason to justify your answer in each case.",
+   "candidate_source": "2019_main_31-5-1_Q11",
+   "evidence_ids": [
+    "2020_main_31-2-2_Q22",
+    "2020_main_31-2-1_Q23",
+    "2020_main_31-2-3_Q24",
+    "2019_main_31-5-1_Q11",
+    "2020_main_31-1-3_Q02"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|case",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4755,
+   "candidate_text": "Human body is made up of five important components, of which water is the main component. Food as well as potable water are essential for every human being. The food is obtained from plants through agriculture. Pesticides are being used extensively for a high yield in the fields. These pesticides are absorbed by the plants from the soil along with water and minerals and from the water bodies these pesticides are taken up by the aquatic animals and plants. As these chemicals are not biodegradable, they get accumulated progressively at each trophic level. The maximum concentration of these chemicals gets accumulated in our bodies and greatly affects the health of our mind and body. (a) Why is the maximum concentration of pesticides found in human beings ? 1 (b) Give one method which could be applied to reduce our intake of pesticides through food to some extent. 1 (c) Various steps in a food chain represent : (a) Food web (b) Trophic level (c) Ecosystem (d) Biomagnification 1 (d) With regard to various food chains operating in an ecosystem, man is a : (a) Consumer (b) Producer (c) Producer and consumer (d) Producer and decomposer 1",
+   "candidate_source": "2020_main_31-1-1_Q04",
+   "evidence_ids": [
+    "2020_main_31-1-1_Q04",
+    "2020_main_31-1-2_Q04",
+    "2020_main_31-1-3_Q04"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "C13.FORCE_MOTOR|case",
+   "topic_id": "C13.FORCE_MOTOR",
+   "chapter_id": "C13",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4741,
+   "candidate_text": "(a) (b) (c) (ii) (iii) (a) State Fleming’s left hand rule. (b) Write the principle of working of an electric motor. (c) Explain the function of the following parts of an electric motor. (i) Armature (ii) Brushes (iii) Split ring",
+   "candidate_source": "2018_main_31-1_Q21",
+   "evidence_ids": [
+    "2018_main_31-1_Q21",
+    "2018_main_31-2_Q16",
+    "2018_main_31-3_Q19",
+    "2019_main_31-3-1_Q21",
+    "2019_main_31-3-2_Q18"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "C09.MENDEL_INHERITANCE|case",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4725,
+   "candidate_text": "(a) Why did Mendel carry out an experiment to study inheritance of two traits in garden-pea ? (b) What were his findings with respect to inheritance of traits in F1 and F2 generation ? (c) State the ratio obtained in the F2 generation in the above mentioned experiment.",
+   "candidate_source": "2020_main_31-2-2_Q21",
+   "evidence_ids": [
+    "2020_main_31-2-2_Q21",
+    "2020_main_31-5-1_Q20",
+    "2020_main_31-5-3_Q21",
+    "2019_main_31-1-3_Q12",
+    "2019_main_31-1-1_Q12"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "C12.HEATING_POWER|case",
+   "topic_id": "C12.HEATING_POWER",
+   "chapter_id": "C12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4667,
+   "candidate_text": "If a person has five resistors each of value 1 , then the maximum resistance he can obtain by connecting them is (A) (B) (C) (D) OR The resistance of a resistor is reduced to half of its initial value. In doing so, if other parameters of the circuit remain unchanged, the heating effects in the resistor will become (A) two times. (B) half. (C) one-fourth. (D) four times.",
+   "candidate_source": "2020_main_31-4-1_Q08",
+   "evidence_ids": [
+    "2020_main_31-4-1_Q08",
+    "2020_main_31-4-2_Q09",
+    "2020_main_31-4-3_Q12",
+    "2020_main_31-3-2_Q29",
+    "2020_sqp_Q07"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "C09.SEX_DETERMINATION|case",
+   "topic_id": "C09.SEX_DETERMINATION",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.464,
+   "candidate_text": "What are chromosomes ? Explain how in sexually reproducing organisms the number of chromosomes in the progeny is maintained.",
+   "candidate_source": "2020_main_31-2-1_Q21",
+   "evidence_ids": [
+    "2020_main_31-2-1_Q21",
+    "2020_main_31-2-3_Q20",
+    "2020_main_31-4-3_Q13",
+    "2020_main_31-4-1_Q14",
+    "2020_comptt_31-C-2_Q01"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|short",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4614,
+   "candidate_text": "(a) Create a food chain of the following organisms : Insect, Hawk, Grass, Snake, Frog (b) Name the organism at the third trophic level of the created food chain. (c) Which organism of this food chain will have the highest concentration of non-biodegradable chemicals ? (d) Name the phenomenon associated with it. If 10,000 joules of energy is available to frogs, how much energy will be available to snakes in this food chain ? OR (a) What is an ecosystem ? (b) List any two natural ecosystems. (c) We do not clean ponds or lakes, but an aquarium needs to be cleaned regularly. Why ?",
+   "candidate_source": "2020_main_31-5-3_Q18",
+   "evidence_ids": [
+    "2020_main_31-5-3_Q18",
+    "2020_main_31-2-1_Q18",
+    "2020_main_31-2-2_Q19",
+    "2019_main_31-5-1_Q09",
+    "2019_main_31-5-3_Q06"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "C04.SOAPS|case",
+   "topic_id": "C04.SOAPS",
+   "chapter_id": "C04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4586,
+   "candidate_text": "(a) (b) AWdm (a) Distinguish between esterification and saponification reactions with the help of chemical equations for each. (b) With a labelled diagram describe in brief an activity to show the formation of an ester. OR What is the difference between soaps and detergents ? State in brief the cleansing action of soaps in removing an oily spot from a fabric. Why are soaps not very effective when a fabric is washed in hard water ? How is this problem resolved ?",
+   "candidate_source": "2019_main_31-4-1_Q16",
+   "evidence_ids": [
+    "2019_main_31-4-1_Q16",
+    "2019_main_31-4-2_Q19",
+    "2019_main_31-4-3_Q18",
+    "2020_main_31-3-1_Q26",
+    "2020_main_31-3-3_Q25"
+   ]
+  }
+ ],
+ "record_sha256": "8369b42290148c35c0c566557e26821a67a43eb72858fc9e3c678aa9df779fd7"
+}

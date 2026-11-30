@@ -1,0 +1,496 @@
+{
+ "target_exam": "CBSE bio12 2023 (main)",
+ "method": "B4_retrieval",
+ "forecast_timestamp": "2026-11-30T12:02:19",
+ "information_cutoff": "papers with exam year < 2023 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "6edfc1d0ee360aaf",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 33,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1239,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "B08.DISEASES_IMMUNITY|short",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Explain the role of ‘B’ and ‘T’ lymphocytes in providing immunity to humans. 2",
+   "candidate_source": "2022_main_57-3-3_Q06",
+   "evidence_ids": [
+    "2019_main_57-3-1_Q08",
+    "2019_main_57-3-2_Q11",
+    "2019_main_57-3-3_Q11",
+    "2022_main_57-3-3_Q06"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "B08.DISEASES_IMMUNITY|short",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "",
+   "candidate_source": "2022_main_57-4-3_Q03",
+   "evidence_ids": [
+    "2020_main_57-4-1_Q13",
+    "2022_main_57-4-3_Q03",
+    "2022_main_57-4-3_Q06"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "B13.POPULATIONS|short",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Many members of genus Glomus form a mycorrhizial association with plants. Elaborate how is this association beneficial to the plants.",
+   "candidate_source": "2022_main_57-5-3_Q01",
+   "evidence_ids": [
+    "2020_main_57-3-1_Q10",
+    "2022_main_57-5-3_Q01"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "B11.BIOTECH_TOOLS|short",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Given below is the diagram representing the observations made for separating DNA fragments by Gel electrophoresis technique. Observe the illustration and answer the questions that follow : .57/3/2 (a) (b) (c)",
+   "candidate_source": "2020_main_57-3-2_Q23",
+   "evidence_ids": [
+    "2019_comptt_57-1-1_Q07",
+    "2020_main_57-3-1_Q22",
+    "2020_main_57-3-2_Q23",
+    "2020_main_57-3-3_Q24"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "B06.TRANSCRIPTION_TRANSLATION|short",
+   "topic_id": "B06.TRANSCRIPTION_TRANSLATION",
+   "chapter_id": "B06",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Identify the polarity of x to x’ in the diagram below and mention how many more amino acids are expected to be added to this polypeptide chain. 7 (b) Mention the codon and anticodon for alanine. (c) Why are some untranslated sequences of bases seen in mRNA coding for a polypeptide? Where exactly are they present on mRNA?",
+   "candidate_source": "2023_sqp_Q24",
+   "evidence_ids": [
+    "2023_sqp_Q24"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "B11.BIOTECH_TOOLS|short",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Carefully observe the given picture. A mixture of DNA with fragments ranging from 200 base pairs to 2500 base pairs was electrophoresed on agarose gel with the following arrangement. (a) What result will be obtained on staining with ethidium bromide? Explain with reason. (b) The above set-up was modified and a band with 250 base pairs was obtained at X. 8 What change(s) were made to the previous design to obtain a band at X? Why did the band appear at the position X?",
+   "candidate_source": "2023_sqp_Q27",
+   "evidence_ids": [
+    "2023_sqp_Q27"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "B08.DISEASES_IMMUNITY|short",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Highlight the structural importance of an antibody molecule with a diagram. Name the four types of antibodies found to give a humoral immune response, mentioning the functions of two of them you have studied. OR (a) Explain the Life cycle of Plasmodium starting from its entry in the body of female Anopheles till the completion of its life cycle in humans. (b) Explain the cause of periodic recurrence of chill and high fever during malarial attack in humans.",
+   "candidate_source": "2023_sqp_Q26",
+   "evidence_ids": [
+    "2023_sqp_Q26"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "B08.DISEASES_IMMUNITY|case",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The data below shows the concentration of nicotine smoked by a smoker taking 10 puffs/ minute. (a) With reference to the above graph explain the concentration of nicotine in blood at 10 minutes. (b) How will this affect the concentration of carbon monoxide and haembound oxygen at 10 minutes? (c) How does cigarette smoking result in high blood pressure and increase in heart rate? OR (c) How does cigarette smoking result in lung cancer and emphysema?",
+   "candidate_source": "2023_sqp_Q30",
+   "evidence_ids": [
+    "2023_sqp_Q30"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "B07.EVOLUTION|short",
+   "topic_id": "B07.EVOLUTION",
+   "chapter_id": "B07",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) How is Hardy-Weinberg's expression “(p2 + 2pq+q 2) = 1”derived? (b) List any two factors that can disturb the genetic equilibrium.",
+   "candidate_source": "2023_sqp_Q25",
+   "evidence_ids": [
+    "2023_sqp_Q25"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "B14.ECOSYSTEM|short",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Given below is a pyramid of biomass in an ecosystem where each bar represents the standing crop available in the trophic level. With the help of an example explain the conditions where this kind of pyramid is possible in nature? (b) Will the pyramid of energy be also of the same shape in this situation? Give reason for your response. OR (a) Draw a pyramid of numbers where a large number of insects are feeding on the leaves of a tree. What is the shape of this pyramid? (b) Will the pyramid of energy be also of the same shape in this situation? Give reason for your response.",
+   "candidate_source": "2023_sqp_Q21",
+   "evidence_ids": [
+    "2023_sqp_Q21"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "B06.DNA_STRUCTURE_REPLICATION|short",
+   "topic_id": "B06.DNA_STRUCTURE_REPLICATION",
+   "chapter_id": "B06",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "CTTAAG GAATTC (a) What are such sequences called? Name the enzyme used that recognizes such nucleotide sequences. (b) What is their significance in biotechnology?",
+   "candidate_source": "2023_sqp_Q20",
+   "evidence_ids": [
+    "2023_sqp_Q20"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "B03.HUMAN_REPRODUCTION|short",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Explain the functions of the following structures in the human male reproductive system. (a) Scrotum (b) Leydig cells (c) Male accessory glands",
+   "candidate_source": "2023_sqp_Q22",
+   "evidence_ids": [
+    "2023_sqp_Q22"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "B06.TRANSCRIPTION_TRANSLATION|long",
+   "topic_id": "B06.TRANSCRIPTION_TRANSLATION",
+   "chapter_id": "B06",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Observe the segment of mRNA given below. 10 (a) Explain and illustrate the steps involved to make fully processed hnRNA? (b) Gene encoding RNA Polymerase I and III have been affected by mutation in a cell. Explain its impact on the synthesis of polypeptide, stating reasons. OR Study the schematic representation of the genes involved in the lac operon given below and answer the questions that follow: (a) The active site of enzyme permease present in the cell membrane of a bacterium has been blocked by an inhibitor, how will it affect the lac operon? (b) The protein produced by the i gene has become abnormal due to unknown reasons. Explain its impact on lactose metabolism stating the reason. (c) If the nutrient medium for the bacteria contains only galactose; will operon be expressed? Justify your answer.",
+   "candidate_source": "2023_sqp_Q32",
+   "evidence_ids": [
+    "2023_sqp_Q32"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "B02.POLLINATION|short",
+   "topic_id": "B02.POLLINATION",
+   "chapter_id": "B02",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "State the agent(s) which helps in pollinating in the following plants. Explain the adaptations in these plants to ensure pollination: (a) Corn (b) Water hyacinth (c) Vallisneria",
+   "candidate_source": "2023_sqp_Q23",
+   "evidence_ids": [
+    "2023_sqp_Q23"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "B05.CHROMOSOMAL_DISORDERS|case",
+   "topic_id": "B05.CHROMOSOMAL_DISORDERS",
+   "chapter_id": "B05",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Study the Pedigree chart given below and answer the questions that follow: (a) On the basis of the inheritance pattern exhibited in this pedigree chart, what conclusion can you draw about the pattern of inheritance? (b) If the female is homozygous for the affected trait in this pedigree chart, then what percentage of her sons will be affected ? 9 (c) Give the genotype of offsprings 1,2,3 and 4 in III generation. OR (c) In this type of inheritance pattern, out of male and female children which one has less probability of receiving the trait from the parents. Give a reason.",
+   "candidate_source": "2023_sqp_Q29",
+   "evidence_ids": [
+    "2023_sqp_Q29"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "B15.BIODIVERSITY|short",
+   "topic_id": "B15.BIODIVERSITY",
+   "chapter_id": "B15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) There was loss of biodiversity in an ecosystem due to a new construction project in that area. What would be its impact on the ecosystem? State any three. (b) List any three major causes of loss of biodiversity?",
+   "candidate_source": "2023_sqp_Q28",
+   "evidence_ids": [
+    "2023_sqp_Q28"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "B12.BIOTECH_APPLICATIONS|long",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Oil spill is a major environmental issue. It has been found that different strains of Pseudomonas bacteria have genes to break down the four major groups of hydrocarbons in oil. Trials are underway to use different biotechnological tools to incorporate these genes and create a genetically engineered strain of Pseudomonas - a ‘super-bug’, to break down the four major groups of hydrocarbons in oil. Such bacteria might be sprayed onto surfaces polluted with oil to clean thin films of oil. (a) List two advantages of using bacteria for such biotechnological studies? (b) For amplification of the gene of interest PCR was carried out. The PCR was run with the help of polymerase which was functional only at a very low temperature. How will this impact the efficiency of the PCR? Justify. (c) If such bacteria are sprayed on water bodies with oil spills, how will this have a positive or negative effect on the environment? Discuss. OR Insects in the Lepidopteran group lay eggs on maize crops. The larvae on hatching feed on maize leaf and tender cob. In order to arrest the spread of three such Lepidopteran pests, Bt maize crops were introduced in an experimental field. A study was carried out to see which of the three species of lepidopteran pests was 11 most susceptible to Bt genes and its product. The lepidopteran pests were allowed to feed on the same Bt-maize crops grown on 5 fields (A-E). The graph below shows the leaf area damaged by these three pests after feeding on maize leaves for five days. Insect gut pH was recorded as 10, 8 and 6 respectively for Species I, II and III respectively. (a) Evaluate the efficacy of the Bt crop on the feeding habits of the three species of stem borer and suggest which species is least susceptible to Bt toxin. (b) Which species is most susceptible to Bt-maize, explain why? (c) Using the given information, suggest why similar effect was not seen in the three insect species?",
+   "candidate_source": "2023_sqp_Q33",
+   "evidence_ids": [
+    "2023_sqp_Q33"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "B02.FERTILISATION_SEED|objective",
+   "topic_id": "B02.FERTILISATION_SEED",
+   "chapter_id": "B02",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion: Apomictic embryos are genetically identical to the parent plant. Reason: Apomixis is the production of seeds without fertilization.",
+   "candidate_source": "2023_sqp_Q13",
+   "evidence_ids": [
+    "2023_sqp_Q13"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "B05.MENDELIAN|objective",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion: When white eyed, yellow bodied Drosophila females were hybridized with red eyed, brown-bodied males; and F1 progeny was intercrossed, F2 ratio deviated from 9 : 3 : 3 : 1. Reason: When two genes in a dihybrid are on the same chromosome, the proportion of parental gene combinations is much higher than the non-parental type.",
+   "candidate_source": "2023_sqp_Q14",
+   "evidence_ids": [
+    "2023_sqp_Q14"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "B05.MENDELIAN|objective",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion: Functional ADA cDNA genes must be inserted in the lymphocytes at the early embryonic stage. Reason: Cells in the embryonic stage are mortal, differentiated and easy to manipulate.",
+   "candidate_source": "2023_sqp_Q15",
+   "evidence_ids": [
+    "2023_sqp_Q15"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "B03.HUMAN_REPRODUCTION|objective",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "An infertile couple was advised to undergo In vitro fertilization by the doctor. Out of the options given below, select the correct stage for transfer to the fallopian tube for successful results? (a) Zygote only (b) Zygote or early embryo upto 8 blastomeres (c) Embryos with more than 8 blastomeres (d) Blastocyst Stage",
+   "candidate_source": "2023_sqp_Q01",
+   "evidence_ids": [
+    "2023_sqp_Q01"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "B07.EVOLUTION|objective",
+   "topic_id": "B07.EVOLUTION",
+   "chapter_id": "B07",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Evolutionary convergence is development of a (a) common set of functions in groups of different ancestry. (b) dissimilar set of functions in closely related groups. (c) common set of structures in closely related groups. (d) dissimilar set of functions in unrelated groups.",
+   "candidate_source": "2023_sqp_Q04",
+   "evidence_ids": [
+    "2023_sqp_Q04"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "B06.DNA_STRUCTURE_REPLICATION|objective",
+   "topic_id": "B06.DNA_STRUCTURE_REPLICATION",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which of the following amino acid residues will constitute the histone core? (a) Lysine and Arginine (b) Asparagine and Arginine (c) Glutamine and Lysine (d) Asparagine and Glutamine",
+   "candidate_source": "2023_sqp_Q03",
+   "evidence_ids": [
+    "2023_sqp_Q03"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "B03.HUMAN_REPRODUCTION|objective",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Given below are four contraceptive methods and their modes of action. Select the correct match: S. No. Method S. No Mode of action a) Condom (i) Ovum not able to reach Fallopian tube b) Vasectomy (ii) Prevents ovulation c) Pill (iii) Prevents sperm reaching the cervix d) Tubectomy (iv) Semen contains no sperms (a) a)–(i) b)–(ii) c)– (iii) d)–(iv) (b) a)–(ii) b)–(iii) c)–(iii) d) – (i) (c) a)–(iii) b)–(iv) c)–(ii) d)–(i) (d) a)–(iv) b)–(i) c)– (iii) d)–(ii)",
+   "candidate_source": "2023_sqp_Q02",
+   "evidence_ids": [
+    "2023_sqp_Q02"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "B02.FLOWER_GAMETOPHYTES|long",
+   "topic_id": "B02.FLOWER_GAMETOPHYTES",
+   "chapter_id": "B02",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Trace the events from copulation to zygote formation in a human female. OR Trace the development of a megaspore mother cell to the formation of mature embryo sac in a flowering plant.",
+   "candidate_source": "2023_sqp_Q31",
+   "evidence_ids": [
+    "2023_sqp_Q31"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "B08.DISEASES_IMMUNITY|objective",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Apis mellifera are killer bees possessing toxic bee venom. Identify the treatment and the type of immunity developed from the given table to treat a person against the venom of this bee. Remedy Immunity (a) Inactivated proteins Active (b) Proteins of the venom Passive (c) Preformed antibodies Passive (d) Dead micro-organisms Active",
+   "candidate_source": "2023_sqp_Q05",
+   "evidence_ids": [
+    "2023_sqp_Q05"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "B08.DISEASES_IMMUNITY|objective",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Interferons are most effective in making non-infected cells resistant against the spread of which of the following diseases in humans? (a) ascariasis (b) ringworm (c) amoebiasis (d) AIDS",
+   "candidate_source": "2023_sqp_Q06",
+   "evidence_ids": [
+    "2023_sqp_Q06"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "B10.MICROBES|objective",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which of the following water samples in the table given below, will have a higher concentration of organic matter? Water Sample Level of pollution Value of BOD (a) High High (b) Low Low (c) Low High (d) High Low",
+   "candidate_source": "2023_sqp_Q07",
+   "evidence_ids": [
+    "2023_sqp_Q07"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "B11.BIOTECH_TOOLS|objective",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The figure below shows the structure of a plasmid. A foreign DNA was ligated at BamH1. The transformants were then grown in a medium containing antibiotics tetracycline and ampicillin. Choose the correct observation for the growth of bacterial colonies from the given table Medium with Tetracycline Medium with Ampicillin (a) Growth No growth (b) No growth Growth (c) No growth No Growth (d) Growth Growth",
+   "candidate_source": "2023_sqp_Q08",
+   "evidence_ids": [
+    "2023_sqp_Q08"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "B13.POPULATIONS|objective",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Swathi was growing a bacterial colony in a culture flask under ideal laboratory conditions where the resources are replenished. Which of the following equations will represent the growth in this case? (Where population size is N, birth rate is b, death rate is d, unit time period is t, and carrying capacity is K). (a) dN/dt = KN (b) dN/dt = r N (c) dN/dt = r N(K-N/K) (d) dN/dt = r N(K+N/K)",
+   "candidate_source": "2023_sqp_Q09",
+   "evidence_ids": [
+    "2023_sqp_Q09"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "B13.POPULATIONS|objective",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Sea Anemone gets attached to the surface of the hermit crab. The kind of population interaction exhibited in this case is (a) amensalism. (b) commensalism. (c) mutualism. (d) parasitism.",
+   "candidate_source": "2023_sqp_Q10",
+   "evidence_ids": [
+    "2023_sqp_Q10"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "B14.ECOSYSTEM|objective",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which of the following food chains is the major conduit for energy flow in terrestrial and aquatic ecosystems respectively? Terrestrial Ecosystem Aquatic Ecosystem (a) Grazing Grazing (b) Detritus Detritus (c) Detritus Grazing (d) Grazing Detritus",
+   "candidate_source": "2023_sqp_Q11",
+   "evidence_ids": [
+    "2023_sqp_Q11"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "B15.BIODIVERSITY|objective",
+   "topic_id": "B15.BIODIVERSITY",
+   "chapter_id": "B15",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which of the following is an example of ex situ conservation? (a) Sacred Groves (b) National Park (c) Biosphere Reserve (d) Seed Bank Question No. 13 to 16 consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below: A. Both A and R are true and R is the correct explanation of A. B. Both A and R are true and R is not the correct explanation of A. C. A is true but R is false. D. A is False but R is true.",
+   "candidate_source": "2023_sqp_Q12",
+   "evidence_ids": [
+    "2023_sqp_Q12"
+   ]
+  }
+ ],
+ "record_sha256": "fc78a0e3d79ea964eac3d75017483624b6c8ca1e1e8ce3fa1e158fabadddfe5f"
+}

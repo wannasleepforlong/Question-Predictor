@@ -1,0 +1,538 @@
+{
+ "target_exam": "CBSE Class X Science 2022 (main)",
+ "method": "B0_random_seed1",
+ "forecast_timestamp": "2026-11-30T00:15:12",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "921b5f62b957b8bc",
+ "code_version": "729d4b0ebcbd",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 15,
+  "frozen_hist_before": null,
+  "seed": 1
+ },
+ "n_history_questions": 1107,
+ "family_probabilities": {
+  "C04.BONDING_ALLOTROPES|short": [
+   0.4752,
+   0.2559,
+   0.0721
+  ],
+  "C04.BONDING_ALLOTROPES|case": [
+   0.4743,
+   0.2117,
+   0.1559
+  ],
+  "C04.NOMENCLATURE_SERIES|short": [
+   0.4139,
+   0.2748,
+   0.2046
+  ],
+  "C04.NOMENCLATURE_SERIES|case": [
+   0.3768,
+   0.2691,
+   0.0138
+  ],
+  "C04.CHEM_PROPERTIES|short": [
+   0.3942,
+   0.1649,
+   0.1516
+  ],
+  "C04.CHEM_PROPERTIES|case": [
+   0.2267,
+   0.2016,
+   0.067
+  ],
+  "C04.ETHANOL_ETHANOIC|short": [
+   0.3752,
+   0.1312,
+   0.1017
+  ],
+  "C04.ETHANOL_ETHANOIC|case": [
+   0.4904,
+   0.2426,
+   0.1402
+  ],
+  "C04.SOAPS|short": [
+   0.4808,
+   0.3624,
+   0.2706
+  ],
+  "C04.SOAPS|case": [
+   0.485,
+   0.1384,
+   0.0803
+  ],
+  "C05.EARLY_CLASSIFICATION|short": [
+   0.3117,
+   0.258,
+   0.0579
+  ],
+  "C05.EARLY_CLASSIFICATION|case": [
+   0.4586,
+   0.3883,
+   0.3065
+  ],
+  "C05.MODERN_PERIODIC|short": [
+   0.2643,
+   0.2297,
+   0.0198
+  ],
+  "C05.MODERN_PERIODIC|case": [
+   0.4263,
+   0.3207,
+   0.0312
+  ],
+  "C08.ASEXUAL|short": [
+   0.4199,
+   0.2965,
+   0.13
+  ],
+  "C08.ASEXUAL|case": [
+   0.3765,
+   0.2554,
+   0.2547
+  ],
+  "C08.DNA_VARIATION|short": [
+   0.4098,
+   0.3416,
+   0.074
+  ],
+  "C08.DNA_VARIATION|case": [
+   0.4012,
+   0.3935,
+   0.0958
+  ],
+  "C08.PLANT_SEXUAL|short": [
+   0.4276,
+   0.0957,
+   0.0408
+  ],
+  "C08.PLANT_SEXUAL|case": [
+   0.4383,
+   0.4306,
+   0.236
+  ],
+  "C08.HUMAN_REPRODUCTION|short": [
+   0.3229,
+   0.137,
+   0.0035
+  ],
+  "C08.HUMAN_REPRODUCTION|case": [
+   0.4178,
+   0.36,
+   0.1409
+  ],
+  "C08.REPRODUCTIVE_HEALTH|short": [
+   0.4025,
+   0.3197,
+   0.1076
+  ],
+  "C08.REPRODUCTIVE_HEALTH|case": [
+   0.4818,
+   0.2411,
+   0.0753
+  ],
+  "C09.MENDEL_INHERITANCE|short": [
+   0.4474,
+   0.2948,
+   0.2114
+  ],
+  "C09.MENDEL_INHERITANCE|case": [
+   0.4595,
+   0.3367,
+   0.0122
+  ],
+  "C09.SEX_DETERMINATION|short": [
+   0.4428,
+   0.4134,
+   0.3302
+  ],
+  "C09.SEX_DETERMINATION|case": [
+   0.3843,
+   0.1228,
+   0.1058
+  ],
+  "C09.EVOLUTION|short": [
+   0.4156,
+   0.4127,
+   0.0314
+  ],
+  "C09.EVOLUTION|case": [
+   0.1876,
+   0.1584,
+   0.0823
+  ],
+  "C12.CURRENT_PD|short": [
+   0.3457,
+   0.1981,
+   0.0893
+  ],
+  "C12.CURRENT_PD|case": [
+   0.2106,
+   0.1312,
+   0.0029
+  ],
+  "C12.OHMS_RESISTIVITY|short": [
+   0.3166,
+   0.1902,
+   0.053
+  ],
+  "C12.OHMS_RESISTIVITY|case": [
+   0.3626,
+   0.3269,
+   0.2156
+  ],
+  "C12.SERIES_PARALLEL|short": [
+   0.4337,
+   0.4051,
+   0.3161
+  ],
+  "C12.SERIES_PARALLEL|case": [
+   0.2718,
+   0.1709,
+   0.0981
+  ],
+  "C12.HEATING_POWER|short": [
+   0.4981,
+   0.1284,
+   0.1216
+  ],
+  "C12.HEATING_POWER|case": [
+   0.3816,
+   0.1289,
+   0.0366
+  ],
+  "C13.FIELD_LINES|short": [
+   0.3489,
+   0.1881,
+   0.0643
+  ],
+  "C13.FIELD_LINES|case": [
+   0.3325,
+   0.228,
+   0.2105
+  ],
+  "C13.CURRENT_FIELD|short": [
+   0.4198,
+   0.3632,
+   0.2933
+  ],
+  "C13.CURRENT_FIELD|case": [
+   0.2242,
+   0.1838,
+   0.1825
+  ],
+  "C13.FORCE_MOTOR|short": [
+   0.1419,
+   0.1016,
+   0.0549
+  ],
+  "C13.FORCE_MOTOR|case": [
+   0.2883,
+   0.1571,
+   0.1565
+  ],
+  "C13.EMI_GENERATOR|short": [
+   0.4858,
+   0.3956,
+   0.3873
+  ],
+  "C13.EMI_GENERATOR|case": [
+   0.4588,
+   0.3796,
+   0.2985
+  ],
+  "C13.DOMESTIC_CIRCUITS|short": [
+   0.3448,
+   0.2502,
+   0.0385
+  ],
+  "C13.DOMESTIC_CIRCUITS|case": [
+   0.2442,
+   0.1064,
+   0.0663
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|short": [
+   0.3925,
+   0.253,
+   0.1475
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|case": [
+   0.3844,
+   0.2628,
+   0.0745
+  ],
+  "C15.OZONE_WASTE|short": [
+   0.4825,
+   0.2008,
+   0.1476
+  ],
+  "C15.OZONE_WASTE|case": [
+   0.4235,
+   0.3668,
+   0.0622
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "C12.HEATING_POWER|short",
+   "topic_id": "C12.HEATING_POWER",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4981,
+   "candidate_text": "Answer question numbers 5(a) – 5(d) on the basis of your understanding of the following paragraph and the related studied concepts : Solar power in India is a fast developing industry. The country’s solar installed capacity reached 30·071 GW as of 31 July, 2019. India has the lowest capital cost per MW to install solar power plants. Solar electricity generation recorded nearly 3·4% of total utility electricity generation in January 2019. The following table shows Annual Solar Power Generation of the last six years. Year Solar Power Generation (TWh) Our country is lucky to receive solar energy for the greater part of the year. It is estimated that during a year India receives the energy equivalent to more than 5000 trillion kWh from the Sun.",
+   "candidate_source": "2020_main_31-5-3_Q05",
+   "evidence_ids": [
+    "2020_main_31-5-3_Q05"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "C04.ETHANOL_ETHANOIC|case",
+   "topic_id": "C04.ETHANOL_ETHANOIC",
+   "chapter_id": "C04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4904,
+   "candidate_text": "(a) (b) C2H6O (ii) C2H4O (c) AWdm (a) (ii) (b) (a) Draw electron dot structure of methane molecule. (b) Identify the functional groups present in the following compounds : C2H6O (ii) C2H4O (c) A mixture of oxygen and ethyne is burnt for welding. Why do you think a mixture of ethyne and air is not used for welding ? OR (a) Carry out the following conversions giving complete conditions for the reaction to take place in each case : Ethanoic acid from Ethanol (ii) Ethane from Ethene (iii) Ester from Ethanoic acid and ethanol Also state the names given to all the above conversions. (b) Detergents are preferred over soaps. Why ? (Give one reason)",
+   "candidate_source": "2019_comptt_31-1-1_Q17",
+   "evidence_ids": [
+    "2019_comptt_31-1-1_Q17",
+    "2019_comptt_31-1-2_Q18",
+    "2019_comptt_31-1-3_Q20"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "C13.EMI_GENERATOR|short",
+   "topic_id": "C13.EMI_GENERATOR",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4858,
+   "candidate_text": "Two coils of insulated copper wire are wound over a non-conducting cylinder as shown. Coil 1 has comparative large number of turns. State your observations, when Key K is closed. (ii) Key K is opened. Give reason for each of your observations.",
+   "candidate_source": "2020_main_31-2-2_Q22",
+   "evidence_ids": [
+    "2020_main_31-2-2_Q22",
+    "2020_main_31-2-1_Q23",
+    "2020_main_31-2-3_Q24",
+    "2019_main_31-5-1_Q11",
+    "2020_main_31-1-3_Q02"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "C04.SOAPS|case",
+   "topic_id": "C04.SOAPS",
+   "chapter_id": "C04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.485,
+   "candidate_text": "(a) (b) AWdm (a) Distinguish between esterification and saponification reactions with the help of chemical equations for each. (b) With a labelled diagram describe in brief an activity to show the formation of an ester. OR What is the difference between soaps and detergents ? State in brief the cleansing action of soaps in removing an oily spot from a fabric. Why are soaps not very effective when a fabric is washed in hard water ? How is this problem resolved ?",
+   "candidate_source": "2019_main_31-4-1_Q16",
+   "evidence_ids": [
+    "2019_main_31-4-1_Q16",
+    "2019_main_31-4-2_Q19",
+    "2019_main_31-4-3_Q18",
+    "2020_main_31-3-1_Q26",
+    "2020_main_31-3-3_Q25"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "C15.OZONE_WASTE|short",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4825,
+   "candidate_text": "(a) State one important function of ozone layer at the higher level in the atmosphere. (b) How is ozone formed ? (c) It has been observed that ozone layer is getting depleted. Name the compound responsible for ozone depletion. OR What are decomposers ? List two consequences of their absence in the ecosystem.",
+   "candidate_source": "2020_main_31-2-3_Q18",
+   "evidence_ids": [
+    "2020_main_31-2-3_Q18",
+    "2019_main_31-2-1_Q15",
+    "2019_main_31-2-2_Q11",
+    "2018_main_31-1_Q14",
+    "2018_main_31-2_Q14"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "C08.REPRODUCTIVE_HEALTH|case",
+   "topic_id": "C08.REPRODUCTIVE_HEALTH",
+   "chapter_id": "C08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4818,
+   "candidate_text": "(a) (b) hmoVr h¢ ? AWdm (a) (b) (a) What is reproduction ? List its two types. (b) How are the modes of reproduction different in unicellular and multicellular organisms ? OR (a) What are Sexually Transmitted Diseases (STD) ? List two viral and two bacterial STDs. (b) What is contraception ? List three reasons for adopting contraceptive methods.",
+   "candidate_source": "2019_main_31-3-1_Q18",
+   "evidence_ids": [
+    "2019_main_31-3-1_Q18",
+    "2019_main_31-3-2_Q19",
+    "2019_main_31-3-3_Q21",
+    "2020_main_31-2-1_Q28",
+    "2020_main_31-2-2_Q27"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "C04.SOAPS|short",
+   "topic_id": "C04.SOAPS",
+   "chapter_id": "C04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4808,
+   "candidate_text": "(a) How is a soap different from a detergent in composition ? (b) Design an activity to show that a detergent works well with all types of water while a soap does not.",
+   "candidate_source": "2020_main_31-4-3_Q17",
+   "evidence_ids": [
+    "2020_main_31-4-3_Q17",
+    "2019_comptt_31-1-2_Q06"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "C04.BONDING_ALLOTROPES|short",
+   "topic_id": "C04.BONDING_ALLOTROPES",
+   "chapter_id": "C04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4752,
+   "candidate_text": "(b) (a) Why are most carbon compounds poor conductors of electricity ? (b) Write the name and structure of a saturated compound in which the carbon atoms are arranged in a ring. Give the number of single bonds present in this compound.",
+   "candidate_source": "2018_main_31-1_Q08",
+   "evidence_ids": [
+    "2018_main_31-1_Q08",
+    "2018_main_31-2_Q11",
+    "2018_main_31-3_Q13",
+    "2020_main_31-4-1_Q17",
+    "2020_main_31-4-2_Q20"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "C04.BONDING_ALLOTROPES|case",
+   "topic_id": "C04.BONDING_ALLOTROPES",
+   "chapter_id": "C04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4743,
+   "candidate_text": "Covalent compounds are generally poor conductors of electricity. Why ?",
+   "candidate_source": "2020_main_31-5-2_Q02",
+   "evidence_ids": [
+    "2020_main_31-5-2_Q02",
+    "2020_main_31-5-3_Q03",
+    "2020_main_31-5-1_Q01",
+    "2018_main_31-1_Q08",
+    "2018_main_31-3_Q13"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "C09.MENDEL_INHERITANCE|case",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4595,
+   "candidate_text": "(a) Why did Mendel carry out an experiment to study inheritance of two traits in garden-pea ? (b) What were his findings with respect to inheritance of traits in F1 and F2 generation ? (c) State the ratio obtained in the F2 generation in the above mentioned experiment.",
+   "candidate_source": "2020_main_31-2-2_Q21",
+   "evidence_ids": [
+    "2020_main_31-2-2_Q21",
+    "2020_main_31-5-1_Q20",
+    "2020_main_31-5-3_Q21",
+    "2019_main_31-1-3_Q12",
+    "2019_main_31-1-1_Q12"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "C13.EMI_GENERATOR|case",
+   "topic_id": "C13.EMI_GENERATOR",
+   "chapter_id": "C13",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4588,
+   "candidate_text": "(a) (b) Two circular coils P and Q are kept close to each other, of which coil P carries a current. What will you observe in the galvanometer connected across the coil Q (a) if current in the coil P is changed ? (b) if both the coils are moved in the same direction with the same speed ? Give reason to justify your answer in each case.",
+   "candidate_source": "2019_main_31-5-1_Q11",
+   "evidence_ids": [
+    "2020_main_31-2-1_Q23",
+    "2020_main_31-2-2_Q22",
+    "2020_main_31-2-3_Q24",
+    "2019_main_31-5-1_Q11",
+    "2020_main_31-4-1_Q09"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "C05.EARLY_CLASSIFICATION|case",
+   "topic_id": "C05.EARLY_CLASSIFICATION",
+   "chapter_id": "C05",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4586,
+   "candidate_text": "Answer question numbers 3(a) 3(d) on the basis of your understanding of the following paragraph and the related studied concepts : Around the year 1800, only 30 elements were known. Dobereiner in 1817 and Newlands in 1866 tried to arrange the then known elements and framed laws which were rejected by the scientists. Even after the rejection of the proposed laws, many scientists continued to search for a pattern that correlated the properties of elements with their atomic masses. RH4, RO (ii) RH4, RO2 (iii) RH2, RO2 (iv) RH2, RO (ii) (iii) (iv) The main credit for classifying elements goes to Mendeleev for his most important contribution to the early development of a Periodic table of elements wherein he arranged the elements on the basis of their fundamental property, the atomic mass and also on the similarity of chemical properties. The formulae of their hydrides and oxides were treated as basic criteria for the classification of the elements. However, Mendeleev’s classification also had some limitations as it could not assign the position to isotopes. He also left some gaps in the periodic table. 3(a) State Mendeleev’s Periodic Law. 3(b) Why did Mendeleev leave some gaps in the Periodic table ? 3(c) If the letter ‘R’ was used to represent any of the elements in the group, then the hydride and oxide of carbon would respectively be represented as RH4, RO (ii) RH4, RO2 (iii) RH2, RO2 (iv) RH2, RO 3(d) Isotopes are Atoms of an element with similar chemical properties but different atomic masses. (ii) Atoms of different elements with similar chemical properties but different atomic masses. (iii) Atoms of an element with different chemical properties but same atomic masses. (iv) Atoms of different elements with different chemical properties but same atomic masses.",
+   "candidate_source": "2020_main_31-4-1_Q03",
+   "evidence_ids": [
+    "2020_main_31-4-1_Q03",
+    "2020_main_31-4-2_Q03",
+    "2020_main_31-4-3_Q03"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "C09.MENDEL_INHERITANCE|short",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4474,
+   "candidate_text": "(a) Why is the F1 progeny always of tall plants when a tall pea plant is crossed with a short pea plant ? (b) How is F2 progeny obtained by self-pollination of F1 progeny different from F1 progeny ? Give reason for this observation. (c) State a conclusion that can be drawn on the basis of this observation.",
+   "candidate_source": "2020_main_31-5-1_Q20",
+   "evidence_ids": [
+    "2020_main_31-5-1_Q20",
+    "2020_main_31-5-3_Q21",
+    "2019_main_31-3-2_Q09",
+    "2019_main_31-3-1_Q12",
+    "2019_main_31-3-3_Q13"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "C09.SEX_DETERMINATION|short",
+   "topic_id": "C09.SEX_DETERMINATION",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4428,
+   "candidate_text": "What are chromosomes ? Explain how in sexually reproducing organisms the number of chromosomes in the progeny is maintained.",
+   "candidate_source": "2020_main_31-2-1_Q21",
+   "evidence_ids": [
+    "2020_main_31-2-1_Q21",
+    "2020_main_31-2-3_Q20"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "C08.PLANT_SEXUAL|case",
+   "topic_id": "C08.PLANT_SEXUAL",
+   "chapter_id": "C08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4383,
+   "candidate_text": "(a) (b) AWdm (a) (ii) (b) (c) (a) Distinguish between cross-pollination and self-pollination. Mention the site and product of fertilization in a flower. (b) Draw labelled diagram of a pistil showing the following parts : Stigma, Style, Ovary, Female germ cell OR (a) Draw a diagram of human female reproductive system and label the parts : which produce an egg. (ii) where fertilization takes place. (b) List two bacterial diseases which are transmitted sexually. (c) What are contraceptive devices ? Give two reasons for adopting contraceptive devices in humans.",
+   "candidate_source": "2019_main_31-5-1_Q20",
+   "evidence_ids": [
+    "2019_main_31-5-1_Q20",
+    "2019_main_31-5-2_Q21",
+    "2019_main_31-5-3_Q16",
+    "2019_main_31-5-1_Q27",
+    "2019_main_31-5-3_Q24"
+   ]
+  }
+ ],
+ "record_sha256": "11d0344ffb178e681beba371bd30da533fc17d92ee77e8dad6c4583e46fc1ffd"
+}

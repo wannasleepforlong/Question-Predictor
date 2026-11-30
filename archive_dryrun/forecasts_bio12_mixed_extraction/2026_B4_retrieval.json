@@ -1,0 +1,575 @@
+{
+ "target_exam": "CBSE bio12 2026 (main)",
+ "method": "B4_retrieval",
+ "forecast_timestamp": "2026-11-30T01:37:25",
+ "information_cutoff": "papers with exam year < 2026 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "31b8423cd91c4a13",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 33,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 2922,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "B02.FLOWER_GAMETOPHYTES|objective",
+   "topic_id": "B02.FLOWER_GAMETOPHYTES",
+   "chapter_id": "B02",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "",
+   "candidate_source": "2025_main_57-2-2_Q04",
+   "evidence_ids": [
+    "2020_main_57-4-1_Q13",
+    "2022_main_57-4-3_Q03",
+    "2022_main_57-4-3_Q06",
+    "2024_main_57-2-1_Q20",
+    "2025_main_57-2-2_Q04"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "B03.HUMAN_REPRODUCTION|objective",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(A) : , - 57/5/2 11| P a g e For Questions number 13 to 16, two statements are given one labelled as Assertion (A) and the other labelled as Reason (R). Select the correct answer to these questions from the codes (A), (B), (C) and (D) as given below. (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A). (C) Assertion (A) is true, but Reason (R) is false. (D) Assertion (A) is false, but Reason (R) is true.",
+   "candidate_source": "2025_main_57-5-2_Q16",
+   "evidence_ids": [
+    "2023_main_57-3-1_Q16",
+    "2023_main_57-3-2_Q16",
+    "2023_main_57-5-1_Q16",
+    "2024_comptt_57-S-1_Q16",
+    "2024_comptt_57-S-2_Q16"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "B03.HUMAN_REPRODUCTION|objective",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Given below are four contraceptive methods and their modes of action. Select the correct match. Contraceptive methods Modes of Action a. Condoms Ovum not able to reach fallopian tube b. Vasectomy ii. Prevents ovulation c. Pill iii. Prevents sperm reaching the cervix d. Tubectomy iv. Semen contains no sperms (A) (B) (C) (D)",
+   "candidate_source": "2025_comptt_57-S-2_Q06",
+   "evidence_ids": [
+    "2024_main_57-4-1_Q03",
+    "2024_main_57-4-2_Q06",
+    "2024_main_57-4-3_Q07",
+    "2025_comptt_57-S-2_Q06",
+    "2023_sqp_Q02"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "B11.BIOTECH_TOOLS|short",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Given below is the diagram representing the observations made for separating DNA fragments by Gel electrophoresis technique. Observe the illustration and answer the questions that follow : .57/3/2 (a) (b) (c)",
+   "candidate_source": "2020_main_57-3-2_Q23",
+   "evidence_ids": [
+    "2019_comptt_57-1-1_Q07",
+    "2020_main_57-3-1_Q22",
+    "2020_main_57-3-2_Q23",
+    "2020_main_57-3-3_Q24",
+    "2025_comptt_57-S-2_Q19"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "B10.MICROBES|short",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The Biological Oxygen Demand (BOD) of a primary effluent during sewage treatment is reduced. Enlist the process of how this is achieved.",
+   "candidate_source": "2026_sqp_Q26",
+   "evidence_ids": [
+    "2024_main_57-5-3_Q20",
+    "2026_sqp_Q26"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "B05.MENDELIAN|objective",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "If a natural population with 50 individuals is in Hardy-Weinberg equilibrium for a gene with two alleles A and a, with the gene frequency of allele A of 0·6, the genotype frequency of Aa will be : (A) (B) (C) (D)",
+   "candidate_source": "2025_main_57-6-1_Q04",
+   "evidence_ids": [
+    "2024_main_57-2-1_Q05",
+    "2024_main_57-2-2_Q02",
+    "2024_main_57-2-3_Q08",
+    "2025_main_57-6-1_Q04",
+    "2025_main_57-6-2_Q06"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "B05.CHROMOSOMAL_DISORDERS|objective",
+   "topic_id": "B05.CHROMOSOMAL_DISORDERS",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which of the following features shows the mechanism of sex determination in honey-bee? (i) An offspring formed from the union of a sperm and egg develops as a female. (ii) Males have half the number of chromosomes than that of female. (iii) The males are haploid having 32 chromosomes. (iv) All workers and males are diploid having 16 chromosomes A. (i) and (ii) B. (ii) and (iii) C. (i) and (iv) D. (ii) and (iv)",
+   "candidate_source": "2025_sqp_Q07",
+   "evidence_ids": [
+    "2020_main_57-1-1_Q23",
+    "2020_main_57-1-2_Q24",
+    "2020_main_57-1-3_Q22",
+    "2025_main_57-2-3_Q06",
+    "2025_main_57-6-1_Q24"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "B12.BIOTECH_APPLICATIONS|objective",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which one of the following is not the product of transgenic experiments ? (A) Pest-resistant crop variety (B) High nutritional value in grains (C) Drought-resistant crops (D) Production of insulin by rDNA technique",
+   "candidate_source": "2025_main_57-7-3_Q03",
+   "evidence_ids": [
+    "2020_main_57-2-1_Q05",
+    "2020_main_57-2-2_Q01",
+    "2020_main_57-2-3_Q01",
+    "2025_main_57-7-1_Q09",
+    "2025_main_57-7-3_Q03"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "B06.TRANSCRIPTION_TRANSLATION|objective",
+   "topic_id": "B06.TRANSCRIPTION_TRANSLATION",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The sequence of nitrogenous bases in a segment of a coding strand of DNA is 5' – AATGCTAGGCAC – 3'. Choose the option that shows the correct sequence of nitrogenous bases in the mRNA transcribed by the DNA. (A) 5' – UUACGAACCGAG – 3' (B) 5' – AAUGCUAGGCAC – 3' (C) 5' – UUACGUACCGUG – 3' (D) 5' – AACGUAGGCAGC – 3'",
+   "candidate_source": "2025_main_57-1-3_Q11",
+   "evidence_ids": [
+    "2024_main_57-5-2_Q01",
+    "2024_main_57-5-3_Q10",
+    "2025_main_57-1-1_Q09",
+    "2025_main_57-1-2_Q06",
+    "2025_main_57-1-3_Q11"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "B08.DISEASES_IMMUNITY|short",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The graph given below indicates the administration of the first (L) and second dose (M) of a vaccine. The corresponding response of the body is indicated by X and Y. Interpret the graph and explain the reason for such a response shown by the body.",
+   "candidate_source": "2025_comptt_57-S-3_Q25",
+   "evidence_ids": [
+    "2025_comptt_57-S-1_Q23",
+    "2025_comptt_57-S-2_Q25",
+    "2025_comptt_57-S-3_Q25",
+    "2024_sqp_Q19"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "B05.MENDELIAN|objective",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : The number of white winged moths decreased after industrialisation in England. Reason (R) : Effects of industrialisation were more marked in rural areas of England.",
+   "candidate_source": "2025_main_57-2-3_Q14",
+   "evidence_ids": [
+    "2023_main_57-3-1_Q14",
+    "2025_main_57-2-1_Q14",
+    "2025_main_57-2-2_Q14",
+    "2025_main_57-2-3_Q14"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "B08.DISEASES_IMMUNITY|objective",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : Streptococcus pneumoniae and Haemophilus influenzae are responsible for causing infectious disease in human beings. Reason (R) : A healthy person acquires the infection by inhaling the aerosols released by an infected person.",
+   "candidate_source": "2025_main_57-2-3_Q15",
+   "evidence_ids": [
+    "2024_comptt_57-S-1_Q14",
+    "2024_comptt_57-S-3_Q13",
+    "2025_main_57-2-1_Q15",
+    "2025_main_57-2-3_Q15"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "B12.BIOTECH_APPLICATIONS|objective",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : Biotechnology produces transgenic microorganisms that function as microfactories for proteins. Reason (R) : Transgenic microorganisms can be developed to produce proteins of human use, like insulin.",
+   "candidate_source": "2025_main_57-7-3_Q14",
+   "evidence_ids": [
+    "2024_comptt_57-S-1_Q15",
+    "2024_comptt_57-S-2_Q13",
+    "2024_comptt_57-S-3_Q14",
+    "2025_main_57-7-3_Q14"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "B06.GENOME_FINGERPRINTING|objective",
+   "topic_id": "B06.GENOME_FINGERPRINTING",
+   "chapter_id": "B06",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "DNA profiles of the child and three individuals 1, 2 and 3 who claim to be the parents of the child are given below. Select the option that shows the correct profile of the actual parent/parents of a child. (A) Individuals 1 and 3 (B) Individuals 1 and 2 (C) Individuals 2 and 3 (D) Individual 1 is the only parent of the child amongst 1, 2 and 3",
+   "candidate_source": "2025_comptt_57-S-3_Q08",
+   "evidence_ids": [
+    "2023_main_57-3-1_Q12",
+    "2023_main_57-3-2_Q09",
+    "2023_main_57-3-3_Q06",
+    "2025_comptt_57-S-3_Q08"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "B09.TISSUE_CULTURE|short",
+   "topic_id": "B09.TISSUE_CULTURE",
+   "chapter_id": "B09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Mention any two advantages of micropropagation techniques. (b) Write in brief how the process is carried out in the laboratory. (c) Name any two important food plants grown commercially by this method.",
+   "candidate_source": "2025_main_57-7-2_Q26",
+   "evidence_ids": [
+    "2020_main_57-2-1_Q18",
+    "2020_main_57-2-2_Q19",
+    "2025_main_57-7-1_Q27",
+    "2025_main_57-7-2_Q26"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "B08.DISEASES_IMMUNITY|objective",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Transplantation of tissues/organs to some patients often fails due to rejection of such tissues/organs by the body of the patient. Which type of immune response is responsible for such rejections ? (A) Autoimmune response (B) Humoral immune response (C) Physiological immune response (D) Cell mediated immune response",
+   "candidate_source": "2025_main_57-1-3_Q08",
+   "evidence_ids": [
+    "2025_main_57-1-1_Q05",
+    "2025_main_57-1-2_Q10",
+    "2025_main_57-1-3_Q08",
+    "2020_sqp_Q02"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "B10.MICROBES|short",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Explain the biological treatment of primary effluent when passed into the large aeration tanks in a sewage treatment plant (STP).",
+   "candidate_source": "2025_main_57-4-2_Q22",
+   "evidence_ids": [
+    "2019_main_57-4-2_Q19",
+    "2025_main_57-4-1_Q25",
+    "2025_main_57-4-2_Q22",
+    "2025_main_57-4-3_Q27"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "B11.BIOTECH_TOOLS|short",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Given below is the diagram representing the observation made for separating DNA fragments by gel electrophoresis. Observe the illustration and answer the questions that follow : (a) DNA fragments move in the direction A→B. Explain. (b) Name the matrix used and its role in gel electrophoresis. (c) Mention how the separated fragments can be visualized for further technical use.",
+   "candidate_source": "2025_comptt_57-S-1_Q20",
+   "evidence_ids": [
+    "2020_main_57-3-1_Q22",
+    "2020_main_57-3-3_Q24",
+    "2025_comptt_57-S-1_Q20",
+    "2025_comptt_57-S-2_Q19"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "B08.DISEASES_IMMUNITY|objective",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The decrease in the T-Lymphocytes count in human blood will finally result in (A) decrease in antigens (B) decrease in antibodies (C) increase in antibodies (D) increase in antigens",
+   "candidate_source": "2025_main_57-2-3_Q09",
+   "evidence_ids": [
+    "2023_main_57-5-1_Q03",
+    "2025_main_57-2-1_Q12",
+    "2025_main_57-2-3_Q09"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "B05.CHROMOSOMAL_DISORDERS|objective",
+   "topic_id": "B05.CHROMOSOMAL_DISORDERS",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which of the following conditions correctly describes the manner of determining the sex in the given options ? (A) Homozygous sex chromosomes (ZZ) determine female sex in birds. (B) XO type of chromosomes determine male sex in grasshoppers. (C) XO condition in humans determines female sex. (D) Homozygous sex chromosomes (XX) produce male in Drosophila.",
+   "candidate_source": "2025_main_57-7-3_Q02",
+   "evidence_ids": [
+    "2023_main_57-3-1_Q01",
+    "2025_main_57-7-1_Q05",
+    "2025_main_57-7-3_Q02"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "B12.BIOTECH_APPLICATIONS|short",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) The insulin synthesised in our body is different from that synthesised by Eli Lilly company using recombinant DNA technology. Differentiate between them. (b) Why the insulin extracted from an animal source is not in use these days ?",
+   "candidate_source": "2025_main_57-2-2_Q27",
+   "evidence_ids": [
+    "2024_main_57-4-1_Q19",
+    "2025_main_57-2-1_Q27",
+    "2025_main_57-2-2_Q27"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "B11.BIOTECH_TOOLS|short",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Explain the basis on which gel electrophoresis technique works. Write any two ways the products obtained through this technique can be utilised.",
+   "candidate_source": "2025_main_57-1-1_Q27",
+   "evidence_ids": [
+    "2019_main_57-2-2_Q10",
+    "2019_main_57-4-2_Q21",
+    "2025_main_57-1-1_Q27"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "B06.DNA_STRUCTURE_REPLICATION|short",
+   "topic_id": "B06.DNA_STRUCTURE_REPLICATION",
+   "chapter_id": "B06",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Write the scientific name of the source organism of the thermostable DNA polymerase used in PCR. (b) State the advantage of using thermostable DNA polymerase.",
+   "candidate_source": "2025_main_57-2-3_Q20",
+   "evidence_ids": [
+    "2023_main_57-5-1_Q21",
+    "2025_main_57-2-3_Q20"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "B12.BIOTECH_APPLICATIONS|short",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "An application of biotechnology in agriculture involves the production of pest resistant plants, using “cry” gene from a bacterium, Bacillus thuringiensis . (a) Proteins coded by which specific Bt. toxin gene control corn borer ? (b) How does Bt. toxin produced by the bacterium kill the insect ? Explain.",
+   "candidate_source": "2025_main_57-2-3_Q27",
+   "evidence_ids": [
+    "2022_main_57-2-3_Q12",
+    "2025_main_57-2-3_Q27"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "B05.CHROMOSOMAL_DISORDERS|objective",
+   "topic_id": "B05.CHROMOSOMAL_DISORDERS",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "In the pedigree chart given below, what should be the genotype of the indicated member ? (A) AA (B) Aa (C) XY (D) aa",
+   "candidate_source": "2025_main_57-5-2_Q04",
+   "evidence_ids": [
+    "2025_main_57-5-2_Q04",
+    "2024_sqp_Q08"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "B14.ECOSYSTEM|short",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Student to attempt either option (A) or (B). (A) Construct a pyramid of biomass starting with phytoplankton, label its three trophic levels. Is the pyramid upright or inverted ? Justify your answer. OR (B) Draw a pyramid of number where a large population of insects feed upon a very big tree. The insects in turn, are eaten by small birds which in turn are fed upon by big birds.",
+   "candidate_source": "2025_main_57-2-2_Q21",
+   "evidence_ids": [
+    "2025_main_57-2-2_Q21",
+    "2020_sqp_Q12"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "B12.BIOTECH_APPLICATIONS|short",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Gene therapy can be used to treat an ADA deficient patient. Explain. Is it a permanent cure ? How can ADA be cured permanently ?",
+   "candidate_source": "2025_main_57-7-3_Q22",
+   "evidence_ids": [
+    "2024_main_57-2-3_Q24",
+    "2025_main_57-7-3_Q22"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "B15.BIODIVERSITY|short",
+   "topic_id": "B15.BIODIVERSITY",
+   "chapter_id": "B15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Study the pie chart given below, representing the global biodiversity and proportionate number of species of major taxa. pie_chart: Invertebrates pie chart Answer the following questions : (a) Identify ‘X’ and ‘Y’ in the given pie chart. (b) Which one of the two ‘X’ or ‘Y’, is the most species-rich taxonomic group and by what percentage ? (c) Name the level of Biodiversity represented by the following : (i) Estuaries and alpine meadows in India (ii) The medicinal plant <u> Rauwolfia vomitoria </u>. 29 30 -",
+   "candidate_source": "2025_main_57-2-3_Q28",
+   "evidence_ids": [
+    "2022_comptt_57-6-1_Q10",
+    "2025_main_57-2-3_Q28"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "B13.POPULATIONS|short",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Observe the population growth curve and answer the questions given below : (a) State the conditions under which growth curve ‘A’ and growth curve ‘B’ plotted in the graph are possible. (b) Mention what does ‘K’ in the graph represent. 57/5/2/22",
+   "candidate_source": "2024_main_57-5-2_Q20",
+   "evidence_ids": [
+    "2020_main_57-1-2_Q21",
+    "2024_main_57-5-1_Q19",
+    "2024_main_57-5-2_Q20",
+    "2024_main_57-5-3_Q18"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "B03.HUMAN_REPRODUCTION|short",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Draw a T.S. of a mature anther of an angiosperm. Label its any three wall layers and mention their functions.",
+   "candidate_source": "2024_main_57-3-3_Q22",
+   "evidence_ids": [
+    "2019_main_57-3-1_Q24",
+    "2019_main_57-3-2_Q13",
+    "2019_main_57-3-3_Q21",
+    "2024_main_57-3-3_Q22"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "B04.REPRODUCTIVE_HEALTH|short",
+   "topic_id": "B04.REPRODUCTIVE_HEALTH",
+   "chapter_id": "B04",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Amniocentesis is a very useful and important technique, but due to some reason there is a statutory ban on amniocentesis. Justify this statement.",
+   "candidate_source": "2024_main_57-3-3_Q17",
+   "evidence_ids": [
+    "2019_main_57-2-1_Q01",
+    "2019_main_57-2-2_Q04",
+    "2019_main_57-2-3_Q02",
+    "2024_main_57-3-3_Q17"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "B05.CHROMOSOMAL_DISORDERS|objective",
+   "topic_id": "B05.CHROMOSOMAL_DISORDERS",
+   "chapter_id": "B05",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which of the chromosome in a human possesses the least number of genes ? (C) X-chromosome (D) Y-chromosome 57/4/2/21",
+   "candidate_source": "2024_main_57-4-2_Q11",
+   "evidence_ids": [
+    "2020_main_57-4-1_Q03",
+    "2020_main_57-4-2_Q02",
+    "2020_main_57-4-3_Q05",
+    "2024_main_57-4-2_Q11"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "B03.HUMAN_REPRODUCTION|objective",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which one of the following hormones is secreted by the human placenta that helps in the maintenance of pregnancy ? (A) Relaxin (B) Human Chorionic Gonadotropin (C) Oxytocin (D) Human Placental Lactogen 57/1/3-11",
+   "candidate_source": "2024_main_57-1-3_Q06",
+   "evidence_ids": [
+    "2023_main_57-1-2_Q11",
+    "2024_main_57-1-1_Q02",
+    "2024_main_57-1-3_Q06"
+   ]
+  }
+ ],
+ "record_sha256": "cbc8f9d27daeb10c0a262f728047db8c1c03c5d6192a826dad8e8af2e704c78c"
+}

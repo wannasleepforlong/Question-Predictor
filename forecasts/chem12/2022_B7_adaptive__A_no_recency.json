@@ -1,0 +1,362 @@
+{
+ "target_exam": "CBSE chem12 2022 (main)",
+ "method": "B7_adaptive__A_no_recency",
+ "forecast_timestamp": "2026-11-30T12:02:39",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "087a6603c05f5283",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 1.0,
+  "m": 1.0,
+  "K": 12,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": true,
+  "scoped": true
+ },
+ "n_history_questions": 1234,
+ "family_probabilities": {
+  "H03.CELLS_NERNST|short": [
+   0.3563,
+   0.0338,
+   0.0097
+  ],
+  "H03.CELLS_NERNST|case": [
+   0.0942,
+   0.033,
+   0.0094
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|short": [
+   0.5113,
+   0.1799,
+   0.0381
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|case": [
+   0.1912,
+   0.0669,
+   0.0191
+  ],
+  "H04.RATE_LAW_ORDER|short": [
+   0.7904,
+   0.4812,
+   0.0447
+  ],
+  "H04.RATE_LAW_ORDER|case": [
+   0.0866,
+   0.0303,
+   0.0087
+  ],
+  "H04.ARRHENIUS|short": [
+   0.1358,
+   0.0461,
+   0.0052
+  ],
+  "H04.ARRHENIUS|case": [
+   0.0173,
+   0.0061,
+   0.0017
+  ],
+  "H05.SURFACE|short": [
+   0.8456,
+   0.1897,
+   0.0224
+  ],
+  "H05.SURFACE|case": [
+   0.2078,
+   0.0727,
+   0.0208
+  ],
+  "H08.D_BLOCK|short": [
+   0.743,
+   0.3848,
+   0.155
+  ],
+  "H08.D_BLOCK|case": [
+   0.1264,
+   0.0442,
+   0.0126
+  ],
+  "H08.F_BLOCK|short": [
+   0.2332,
+   0.0362,
+   0.0103
+  ],
+  "H08.F_BLOCK|case": [
+   0.0519,
+   0.0182,
+   0.0052
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|short": [
+   0.7634,
+   0.314,
+   0.0606
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|case": [
+   0.0742,
+   0.026,
+   0.0074
+  ],
+  "H09.COORD_BONDING|short": [
+   0.4347,
+   0.0548,
+   0.0156
+  ],
+  "H09.COORD_BONDING|case": [
+   0.0495,
+   0.0173,
+   0.0049
+  ],
+  "H12.ALDEHYDES_KETONES|short": [
+   0.428,
+   0.0677,
+   0.014
+  ],
+  "H12.ALDEHYDES_KETONES|case": [
+   0.1067,
+   0.0373,
+   0.0107
+  ],
+  "H12.CARBOXYLIC_ACIDS|short": [
+   0.1218,
+   0.0134,
+   0.0038
+  ],
+  "H12.CARBOXYLIC_ACIDS|case": [
+   0.0291,
+   0.0102,
+   0.0029
+  ],
+  "H13.AMINES|short": [
+   0.8553,
+   0.1505,
+   0.0271
+  ],
+  "H13.AMINES|case": [
+   0.1264,
+   0.0442,
+   0.0126
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "H13.AMINES|short",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8553,
+   "candidate_text": "Account for the following : 1 3=3 (a) Aniline is a weaker base compared to ethanamine. (b) Aniline does not undergo Friedel-Crafts reaction. (c) Only aliphatic primary amines can be prepared by Gabriel Phthalimide synthesis.",
+   "candidate_source": "2020_main_56-2-3_Q32",
+   "evidence_ids": [
+    "2020_main_56-2-3_Q32",
+    "2020_main_56-2-1_Q29",
+    "2020_main_56-2-2_Q31",
+    "2019_main_56-4-1_Q22",
+    "2020_main_56-5-2_Q34"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "H05.SURFACE|short",
+   "topic_id": "H05.SURFACE",
+   "chapter_id": "H05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8456,
+   "candidate_text": "Write two differences between physisorption and chemisorption. OR Define the following terms with a suitable example of each : Associated colloids (ii) O/W emulsion .56/3/3",
+   "candidate_source": "2020_main_56-3-3_Q22",
+   "evidence_ids": [
+    "2020_main_56-3-3_Q22",
+    "2020_main_56-3-2_Q24",
+    "2020_main_56-3-1_Q23",
+    "2020_main_56-1-2_Q33",
+    "2020_main_56-1-3_Q34"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "H04.RATE_LAW_ORDER|short",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7904,
+   "candidate_text": "A first order reaction is 40% complete in 80 minutes. Calculate the value of rate constant (k). In what time will the reaction be 90% completed ? .56/3/2",
+   "candidate_source": "2020_main_56-3-2_Q28",
+   "evidence_ids": [
+    "2020_main_56-3-2_Q28",
+    "2019_main_56-2-3_Q13",
+    "2019_main_56-2-1_Q13",
+    "2020_main_56-3-1_Q29",
+    "2020_main_56-3-3_Q31"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|short",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7634,
+   "candidate_text": "(a) (b) (c) 56/3 (a) Write the formula of the following coordination compound : Iron(III) hexacyanoferrate(II) (b) What type of isomerism is exhibited by the complex (c) Write the hybridisation and number of unpaired electrons in the",
+   "candidate_source": "2018_main_56-3_Q19",
+   "evidence_ids": [
+    "2018_main_56-3_Q19",
+    "2018_main_56-2_Q14",
+    "2018_main_56-1_Q22",
+    "2019_main_56-2-3_Q10",
+    "2019_main_56-2-2_Q10"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "H08.D_BLOCK|short",
+   "topic_id": "H08.D_BLOCK",
+   "chapter_id": "H08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.743,
+   "candidate_text": "Write the balanced chemical equations involved in the preparation of KMnO4 from pyrolusite ore (MnO2). OR Write the balanced ionic equations showing the oxidising action of acidified dichromate (Cr2O",
+   "candidate_source": "2020_main_56-4-3_Q24",
+   "evidence_ids": [
+    "2020_main_56-4-3_Q24",
+    "2020_main_56-4-1_Q23",
+    "2020_main_56-4-2_Q21",
+    "2019_main_56-4-3_Q18",
+    "2019_main_56-4-1_Q18"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|short",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5113,
+   "candidate_text": "(a) Zn (s) + Ag2O (s) + H2O (l) ) Zn / Zn ( ) Ag / Ag ( (b) (a) Following reaction takes place in the cell : Zn (s) + Ag2O (s) + H2O (l) Calculate rGo of the reaction. ) Zn / Zn ( ) Ag / Ag ( (b) How can you determine limiting molar conductivity, ( o m ) for strong electrolyte and weak electrolyte ?",
+   "candidate_source": "2019_main_56-3-1_Q13",
+   "evidence_ids": [
+    "2019_main_56-3-1_Q13",
+    "2019_main_56-3-3_Q13",
+    "2019_main_56-3-2_Q14",
+    "2020_comptt_56-C-1_Q28",
+    "2020_comptt_56-C-3_Q30"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "H04.RATE_LAW_ORDER|short",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.4812,
+   "candidate_text": "à`moJ /M min–1 (a) (b) (c) 56/2/3 The following data were obtained for the reaction : A + 2B C Experiment Initial rate of formation of C /M min–1 (a) Find the order of reaction with respect to A and B. (b) Write the rate law and overall order of reaction. (c) Calculate the rate constant (k).",
+   "candidate_source": "2019_main_56-2-3_Q13",
+   "evidence_ids": [
+    "2020_main_56-3-2_Q28",
+    "2019_main_56-2-3_Q13",
+    "2019_main_56-2-1_Q13",
+    "2020_main_56-3-1_Q29",
+    "2020_main_56-3-3_Q31"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "H09.COORD_BONDING|short",
+   "topic_id": "H09.COORD_BONDING",
+   "chapter_id": "H09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4347,
+   "candidate_text": "(ii) Write the hybridization and magnetic character of the following complexes : (ii) 56/4/1",
+   "candidate_source": "2019_main_56-4-1_Q19",
+   "evidence_ids": [
+    "2019_main_56-4-1_Q19",
+    "2019_main_56-4-2_Q20",
+    "2019_main_56-4-3_Q17",
+    "2019_main_56-1-3_Q11",
+    "2019_main_56-5-1_Q19"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "H12.ALDEHYDES_KETONES|short",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.428,
+   "candidate_text": "NaCN/HCl (ii) (C6H5CH2)2Cd + 2CH3COCl –– (iii) CH3 CH3 (ii) H2O : Ba(OH)2 (iii) Pd/BaSO4 56/1/1 Complete the following reactions : NaCN/HCl (ii) (C6H5CH2)2Cd + 2CH3COCl –– (iii) CH3 CH3 (ii) H2O OR Write chemical equations for the following reactions : Propanone is treated with dilute Ba(OH)2. (ii) Acetophenone is treated with Zn(Hg)/Conc. HCl (iii) Benzoyl chloride is hydrogenated in presence of Pd/BaSO4.",
+   "candidate_source": "2019_main_56-1-1_Q23",
+   "evidence_ids": [
+    "2019_main_56-1-1_Q23",
+    "2019_main_56-1-3_Q13",
+    "2019_main_56-2-3_Q24",
+    "2019_main_56-1-2_Q24",
+    "2020_main_56-1-1_Q26"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "H08.D_BLOCK|short",
+   "topic_id": "H08.D_BLOCK",
+   "chapter_id": "H08",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.3848,
+   "candidate_text": "1 3=3 AWdm 56/4/3 1 3=3 (a) (b) MnO (c) Cr + Sn2+ + H+ Explain the method of preparation of sodium dichromate from chromite ore. Give the equation representing oxidation of ferrous salts by dichromate ion. OR Complete the following reactions : (a) (b) MnO (c) Cr + Sn2+ + H+",
+   "candidate_source": "2019_main_56-4-3_Q18",
+   "evidence_ids": [
+    "2020_main_56-4-3_Q24",
+    "2020_main_56-4-1_Q23",
+    "2020_main_56-4-2_Q21",
+    "2019_main_56-4-3_Q18",
+    "2019_main_56-4-1_Q18"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "H03.CELLS_NERNST|short",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3563,
+   "candidate_text": "For an electrochemical cell Cu2+ (aq) + Ni (s) Ni2+ (aq) + Cu (s), give the cell representation. Also write the Nernst equation for the above cell at 25 C.",
+   "candidate_source": "2020_main_56-2-2_Q26",
+   "evidence_ids": [
+    "2020_main_56-2-2_Q26",
+    "2020_main_56-2-3_Q22",
+    "2020_main_56-2-1_Q26",
+    "2020_main_56-5-1_Q29",
+    "2020_main_56-5-3_Q32"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|short",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.314,
+   "candidate_text": "(a) (b) (c) 56/2 (a) Write the formula of the following coordination compound : Iron(III) hexacyanoferrate(II) (b) What type of isomerism is exhibited by the complex (c) Write the hybridisation and number of unpaired electrons in the",
+   "candidate_source": "2018_main_56-2_Q14",
+   "evidence_ids": [
+    "2018_main_56-3_Q19",
+    "2018_main_56-2_Q14",
+    "2018_main_56-1_Q22",
+    "2019_main_56-2-3_Q10",
+    "2019_main_56-2-2_Q10"
+   ]
+  }
+ ],
+ "record_sha256": "7ffa7dc895f2bf2bf85836bd668f08d112898913233a305ab92d3539118b29b2"
+}

@@ -1,0 +1,687 @@
+{
+ "target_exam": "CBSE Class X Science 2026 (main)",
+ "method": "B4_retrieval",
+ "forecast_timestamp": "2026-11-30T00:15:18",
+ "information_cutoff": "papers with exam year < 2026 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "f844e71ab8ce1f86",
+ "code_version": "729d4b0ebcbd",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 39,
+  "frozen_hist_before": null,
+  "seed": 0
+ },
+ "n_history_questions": 3554,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "C01.BALANCING|objective",
+   "topic_id": "C01.BALANCING",
+   "chapter_id": "C01",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(A) : Q. Nos. 17 to 20, two statements are given – one labelled as Assertion (A) and the other labelled as Reason (R). Select the correct answer to these questions from the codes (A), (B), (C) and (D) as given below : (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). (B) Both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation of the Assertion (A). (C) Assertion (A) is true, but Reason (R) is false. (D) Assertion (A) is false, but Reason (R) is true.",
+   "candidate_source": "2025_main_31-6-3_Q20",
+   "evidence_ids": [
+    "2020_comptt_31-C-2_Q15",
+    "2020_comptt_31-C-3_Q15",
+    "2020_main_31-1-2_Q18",
+    "2020_main_31-2-3_Q05",
+    "2020_main_31-3-1_Q15"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "C09.MENDEL_INHERITANCE|case",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Mendel worked out the rules of heredity by working on garden pea using a number of visible contrasting characters. He conducted several experiments by making a cross with one or two pairs of contrasting characters of pea plant. On the basis of his observations he gave some interpretations which helped to study the mechanism of inheritance. (i) When Mendel crossed pea plants with pure tall and pure short characteristics to produce F1 progeny, which two observations were made by him in F1 plants ? 1 (ii) Write one difference between dominant and recessive trait. 1 (iii) (A) In a cross with two pairs of contrasting characters RRYY × rryy (Round Yellow) (Wrinkled Green) Mendel observed 4 types of combinations in F2 generation. By which method did he obtain F2 generation ? Write the ratio of the parental combinations obtained and what conclusions were drawn from this experiment. 2 (iii) (B) :",
+   "candidate_source": "2024_main_31-1-2_Q38",
+   "evidence_ids": [
+    "2020_main_31-2-2_Q21",
+    "2022_main_31-2-1_Q14",
+    "2022_main_31-3-1_Q06",
+    "2023_main_31-1-1_Q38",
+    "2023_main_31-1-2_Q38"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "C09.MENDEL_INHERITANCE|short",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Mendel crossed pure tall pea plants (TT) with pure short pea plants (tt) and obtained F1 progeny. When the plants of F1 progeny were self-pollinated, plants of F2 progeny were obtained. (a) What did the plants of F1 progeny look like ? Give their gene combination. (b) Why could the gene for shortness not be expressed in plants of F1 progeny ? (c) Write the ratio of the plants obtained in F2 progeny and state the conclusion that can be drawn from this experiment. 15-31/5/3",
+   "candidate_source": "2024_main_31-5-3_Q31",
+   "evidence_ids": [
+    "2020_main_31-5-1_Q20",
+    "2020_main_31-5-3_Q21",
+    "2023_main_31-2-1_Q23",
+    "2023_main_31-2-2_Q24",
+    "2023_main_31-2-3_Q24"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "C13.FIELD_LINES|objective",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : Magnetic field lines never intersect each other. Reason (R) : If they intersect, then at the point of intersection, the compass needle would point towards two directions, which is not possible.",
+   "candidate_source": "2024_main_31-4-1_Q19",
+   "evidence_ids": [
+    "2023_main_31-2-1_Q20",
+    "2023_main_31-2-2_Q18",
+    "2023_main_31-2-3_Q17",
+    "2024_main_31-4-1_Q19",
+    "2024_main_31-4-3_Q18"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "C01.BALANCING|objective",
+   "topic_id": "C01.BALANCING",
+   "chapter_id": "C01",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Consider the following Chemical equation : In order to balance this chemical equation, the values of a, b, c and d must be (A) 1, 6, 2 and 3 (B) 1, 6, 3 and 2 (C) 2, 6, 2 and 3 (D) 2, 6, 3 and 2",
+   "candidate_source": "2024_main_31-3-1_Q05",
+   "evidence_ids": [
+    "2023_main_31-1-1_Q03",
+    "2023_main_31-1-2_Q05",
+    "2023_main_31-1-3_Q04",
+    "2024_main_31-3-1_Q05",
+    "2025_main_31-5-1_Q05"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "C13.FIELD_LINES|short",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Draw a diagram to show the pattern of magnetic field lines on a horizontal sheet of paper due to a straight conductor passing through its centre and carrying current vertically upwards. Mark on it (i) the direction of current in the conductor and (ii) the corresponding magnetic field lines. State right hand thumb rule and check whether the directions marked by you are in accordance with this rule or not. 3",
+   "candidate_source": "2024_main_31-2-1_Q32",
+   "evidence_ids": [
+    "2019_main_31-5-2_Q07",
+    "2024_main_31-2-1_Q32",
+    "2025_main_31-3-2_Q32"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|short",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "What are decomposers ? List two consequences of their absence in an ecosystem. 2 27 33 3",
+   "candidate_source": "2024_main_31-3-1_Q26",
+   "evidence_ids": [
+    "2023_main_31-1-2_Q21",
+    "2024_main_31-3-1_Q26",
+    "2025_main_31-4-3_Q31"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "C13.CURRENT_FIELD|short",
+   "topic_id": "C13.CURRENT_FIELD",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "What is a Solenoid ? Draw the pattern of the magnetic field lines around a current carrying solenoid. Mark on the pattern the region where the magnetic field is uniform.",
+   "candidate_source": "2022_main_31-3-1_Q11",
+   "evidence_ids": [
+    "2020_comptt_31-C-3_Q24",
+    "2022_main_31-3-1_Q11",
+    "2023_main_31-2-2_Q32",
+    "2023_main_31-6-1_Q32",
+    "2023_main_31-6-2_Q27"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "C09.SEX_DETERMINATION|short",
+   "topic_id": "C09.SEX_DETERMINATION",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "What are Chromosomes ? Explain how stability of the DNA of the species is ensured in sexually reproducing organisms. 3",
+   "candidate_source": "2022_main_31-2-3_Q11",
+   "evidence_ids": [
+    "2020_main_31-2-1_Q21",
+    "2020_main_31-2-3_Q20",
+    "2022_main_31-2-3_Q11",
+    "2025_main_31-1-1_Q30"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "C09.SEX_DETERMINATION|objective",
+   "topic_id": "C09.SEX_DETERMINATION",
+   "chapter_id": "C09",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : The sex of a child in human beings will be determined by the type of chromosome he/she inherits from the father. Reason (R) : A child who inherits ‘X’ chromosome from his father would be a girl (XX), while a child who inherits a ‘Y’ chromosome from the father would be a boy (XY).",
+   "candidate_source": "2020_main_31-4-1_Q14",
+   "evidence_ids": [
+    "2020_main_31-4-1_Q14",
+    "2020_main_31-4-3_Q13",
+    "2024_main_31-5-1_Q18",
+    "2024_main_31-5-2_Q19",
+    "2024_main_31-5-3_Q19"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "C10.LENS_IMAGES|long",
+   "topic_id": "C10.LENS_IMAGES",
+   "chapter_id": "C10",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "30 cm 60 cm (ii) ( , , , / ) (iii) (ii) An object is placed at a distance of 60 cm from a concave lens of focal length 30 cm. (i) Use lens formula to find the distance of the image from the lens. (ii) List four characteristics of the image (nature, position, size, erect/inverted) formed by the lens in this case. (iii) Draw ray diagram to justify your answer of part (ii).",
+   "candidate_source": "2019_main_31-1-3_Q18",
+   "evidence_ids": [
+    "2019_main_31-1-1_Q19",
+    "2019_main_31-1-2_Q18",
+    "2019_main_31-1-3_Q18",
+    "2019_main_31-5-2_Q16",
+    "2023_main_31-1-2_Q30"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|objective",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Generally, we do not clean natural ponds or lakes but an aquarium needs periodic cleaning. Why ?",
+   "candidate_source": "2019_main_31-3-3_Q02",
+   "evidence_ids": [
+    "2019_main_31-3-3_Q02",
+    "2023_main_31-2-1_Q26",
+    "2025_main_31-6-1_Q26"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "C10.MIRROR_FORMULA|short",
+   "topic_id": "C10.MIRROR_FORMULA",
+   "chapter_id": "C10",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "An object is placed at a distance of 10 cm in front of a concave mirror of focal length 15 cm. Use mirror formula to determine the position of the image formed by this mirror.",
+   "candidate_source": "2025_main_31-1-3_Q21",
+   "evidence_ids": [
+    "2024_main_31-1-1_Q24",
+    "2024_main_31-1-3_Q26",
+    "2025_comptt_31-S-1_Q25",
+    "2025_comptt_31-S-2_Q25",
+    "2025_comptt_31-S-3_Q25"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "C13.CURRENT_FIELD|objective",
+   "topic_id": "C13.CURRENT_FIELD",
+   "chapter_id": "C13",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The strength of magnetic field produced inside a long straight current carrying solenoid does not depend upon : (A) number of turns in the solenoid (B) direction of current flowing through the solenoid (C) material of the core filled inside the solenoid (D) radius of the coil of the solenoid",
+   "candidate_source": "2025_main_31-3-3_Q14",
+   "evidence_ids": [
+    "2024_main_31-2-2_Q13",
+    "2025_comptt_31-S-1_Q14",
+    "2025_comptt_31-S-2_Q13",
+    "2025_comptt_31-S-3_Q12",
+    "2025_main_31-3-1_Q15"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "C06.TRANSPORT_HUMAN|objective",
+   "topic_id": "C06.TRANSPORT_HUMAN",
+   "chapter_id": "C06",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Select the correct option from the following statements about the functioning of the human heart. (A) Right atrium receives deoxygenated blood from different parts of the body and sends it to pulmonary veins. (B) Left atrium sends oxygenated blood to right ventricle which pumps it to different parts of the body. (C) Right atrium receives deoxygenated blood from the body and sends it to the right ventricle. (D) Left atrium receives oxygenated blood from the pulmonary arteries and sends it to the left ventricle.",
+   "candidate_source": "2025_main_31-2-3_Q06",
+   "evidence_ids": [
+    "2024_main_31-2-1_Q08",
+    "2024_main_31-2-2_Q10",
+    "2024_main_31-2-3_Q11",
+    "2024_main_31-3-1_Q11",
+    "2024_main_31-3-2_Q12"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "C13.DOMESTIC_CIRCUITS|case",
+   "topic_id": "C13.DOMESTIC_CIRCUITS",
+   "chapter_id": "C13",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "In a domestic circuit, six LED bulbs and a ceiling fan are arranged as per the circuit shown in the figure. The source voltage is 220 volts and the power rating of each device is marked in the circuit diagram. Two fuses F1 and F2 are also provided in the circuit. Based on the circuit diagram, answer the following questions : (a) State what happens when only key K1 is closed, (ii) and key K2 is also closed. (b) Find the current drawn by the bulb L. (c) Calculate the resistance of the bulb A. Find the total resistance offered by the circuit to the flow of current when only key K2 is closed. OR (c) (ii) What would happen to the glow of the bulbs in the circuit when K1 and K2 both are closed and the fuse F1 melts suddenly ? Give reason to justify your answer. ECNEICS",
+   "candidate_source": "2025_comptt_31-S-3_Q38",
+   "evidence_ids": [
+    "2024_main_31-3-1_Q39",
+    "2024_main_31-3-2_Q39",
+    "2024_main_31-3-3_Q39",
+    "2025_comptt_31-S-1_Q39",
+    "2025_comptt_31-S-2_Q37"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "C10.LENS_IMAGES|short",
+   "topic_id": "C10.LENS_IMAGES",
+   "chapter_id": "C10",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "An object of size 5 cm is placed at a distance of 30 cm from the optical centre of a converging lens of focal length 20 cm. Use lens formula to determine the position and size of the image formed. 3",
+   "candidate_source": "2025_main_31-6-2_Q29",
+   "evidence_ids": [
+    "2018_main_31-1_Q26",
+    "2018_main_31-2_Q23",
+    "2018_main_31-3_Q23",
+    "2025_main_31-1-1_Q24",
+    "2025_main_31-2-2_Q31"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "C10.REFRACTION_LAWS|objective",
+   "topic_id": "C10.REFRACTION_LAWS",
+   "chapter_id": "C10",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Absolute refractive index of water and glass is 4 3 and 3 respectively. If the speed of light in glass is 2 108 m/s, the speed of light in water is : (A) 4 m/s (B) 3 m/s (C) 9 m/s (D) 8 m/s",
+   "candidate_source": "2025_main_31-3-1_Q11",
+   "evidence_ids": [
+    "2024_main_31-4-1_Q11",
+    "2024_main_31-4-2_Q13",
+    "2024_main_31-4-3_Q14",
+    "2025_main_31-3-1_Q11",
+    "2025_main_31-3-2_Q13"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "C11.SCATTERING|objective",
+   "topic_id": "C11.SCATTERING",
+   "chapter_id": "C11",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "When a beam of white light passes through a region of very fine dust particles, the colour of light that scatters the most in that region is : (A) red (B) orange (C) blue (D) yellow",
+   "candidate_source": "2025_main_31-3-2_Q14",
+   "evidence_ids": [
+    "2024_main_31-4-1_Q12",
+    "2024_main_31-4-2_Q14",
+    "2024_main_31-4-3_Q15",
+    "2025_main_31-3-1_Q12",
+    "2025_main_31-3-2_Q14"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "C03.METALLURGY|objective",
+   "topic_id": "C03.METALLURGY",
+   "chapter_id": "C03",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "From the following, select a process in which combination reaction occurs : (A) Black and white photography (B) Burning of carbon (coal) (C) Burning of methane (D) Refining of copper",
+   "candidate_source": "2025_comptt_31-S-2_Q08",
+   "evidence_ids": [
+    "2024_main_31-2-1_Q03",
+    "2024_main_31-2-2_Q03",
+    "2025_comptt_31-S-1_Q01",
+    "2025_comptt_31-S-2_Q08",
+    "2025_comptt_31-S-3_Q04"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "C03.PROPERTIES|objective",
+   "topic_id": "C03.PROPERTIES",
+   "chapter_id": "C03",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : Hydrogen gas is not evolved when a metal reacts with nitric acid. Reason (R) : Nitric acid is a strong reducing agent and reduces the hydrogen produced in the reaction to water.",
+   "candidate_source": "2025_main_31-3-1_Q17",
+   "evidence_ids": [
+    "2024_main_31-1-1_Q17",
+    "2024_main_31-1-2_Q20",
+    "2024_main_31-1-3_Q18",
+    "2025_main_31-3-1_Q17",
+    "2025_main_31-3-2_Q19"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|short",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Some harmful chemicals get accumulated in human bodies through the food chain. Name this phenomenon. Explain the reason of maximum concentration of these chemicals found in our bodies. ECNEICS 34 36 -",
+   "candidate_source": "2025_main_31-2-3_Q33",
+   "evidence_ids": [
+    "2023_main_31-2-1_Q33",
+    "2023_main_31-2-2_Q28",
+    "2023_main_31-2-3_Q31",
+    "2023_main_31-5-2_Q27",
+    "2025_main_31-2-3_Q33"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "C04.BONDING_ALLOTROPES|objective",
+   "topic_id": "C04.BONDING_ALLOTROPES",
+   "chapter_id": "C04",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The number of single and double bonds present in a molecule of benzene (C6H6) respectively, are : (A) 3 and 3 (B) 3 and 6 (C) 6 and 9 (D) 3 and 9",
+   "candidate_source": "2025_comptt_31-S-2_Q04",
+   "evidence_ids": [
+    "2024_main_31-4-1_Q05",
+    "2024_main_31-4-2_Q09",
+    "2024_main_31-4-3_Q10",
+    "2025_comptt_31-S-2_Q04"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "C02.INDICATORS_PROPERTIES|objective",
+   "topic_id": "C02.INDICATORS_PROPERTIES",
+   "chapter_id": "C02",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Juice of tamarind turns blue litmus to red. It is because of the presence of a chemical compound called 1 (A) Acetic acid (B) Methanoic acid (C) Oxalic acid (D) Tartaric acid",
+   "candidate_source": "2025_main_31-6-1_Q06",
+   "evidence_ids": [
+    "2024_main_31-2-1_Q02",
+    "2024_main_31-2-3_Q05",
+    "2025_main_31-6-1_Q06",
+    "2025_main_31-6-3_Q07"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "C03.PROPERTIES|objective",
+   "topic_id": "C03.PROPERTIES",
+   "chapter_id": "C03",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Oxides of aluminium and zinc are : (A) Acidic (B) Amphoteric (C) Basic (D) Neutral",
+   "candidate_source": "2025_comptt_31-S-3_Q05",
+   "evidence_ids": [
+    "2024_main_31-1-1_Q06",
+    "2024_main_31-1-2_Q02",
+    "2024_main_31-1-3_Q09",
+    "2025_comptt_31-S-3_Q05"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "C11.PRISM_DISPERSION|short",
+   "topic_id": "C11.PRISM_DISPERSION",
+   "chapter_id": "C11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "What is a rainbow ? Draw a labelled diagram to show its formation.",
+   "candidate_source": "2025_main_31-3-1_Q31",
+   "evidence_ids": [
+    "2019_main_31-1-1_Q13",
+    "2019_main_31-1-2_Q15",
+    "2019_main_31-1-3_Q08",
+    "2025_main_31-3-1_Q31"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "C11.SCATTERING|objective",
+   "topic_id": "C11.SCATTERING",
+   "chapter_id": "C11",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : Due to scattering of sunlight, the clear sky predominantly appears blue. Reason (R) : The wavelength of blue light is nearly 1·8 times the wavelength of red light.",
+   "candidate_source": "2025_comptt_31-S-2_Q17",
+   "evidence_ids": [
+    "2024_main_31-2-3_Q19",
+    "2025_comptt_31-S-1_Q20",
+    "2025_comptt_31-S-2_Q17",
+    "2025_comptt_31-S-3_Q19"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "C07.PLANT_COORDINATION|objective",
+   "topic_id": "C07.PLANT_COORDINATION",
+   "chapter_id": "C07",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The plant hormone present in greater concentration in the areas of rapidly dividing cells is : (A) Auxin (B) Cytokinins (C) Gibberellins (D) Abscisic acid",
+   "candidate_source": "2025_main_31-3-1_Q08",
+   "evidence_ids": [
+    "2024_main_31-3-1_Q08",
+    "2025_main_31-3-1_Q08",
+    "2025_main_31-3-2_Q09",
+    "2025_main_31-3-3_Q09"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "C15.OZONE_WASTE|short",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Write the essential function performed by ozone at the higher levels of the atmosphere. How is it formed in the upper atmosphere ? Write the name of the group of chemicals mainly responsible for the depletion of ozone layer. ECNEICS 34 36 -",
+   "candidate_source": "2025_main_31-2-1_Q33",
+   "evidence_ids": [
+    "2019_main_31-2-1_Q15",
+    "2019_main_31-2-2_Q11",
+    "2025_main_31-2-1_Q33",
+    "2025_main_31-2-2_Q33"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "C02.SALTS|short",
+   "topic_id": "C02.SALTS",
+   "chapter_id": "C02",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Write chemical formula of washing soda. How is it obtained from baking soda ? List two uses of washing soda.",
+   "candidate_source": "2025_main_31-5-1_Q27",
+   "evidence_ids": [
+    "2019_main_31-3-3_Q09",
+    "2025_main_31-5-1_Q27",
+    "2025_main_31-5-2_Q31"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "C12.CURRENT_PD|short",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Write mathematical expression for Joule’s law of heating. (b) Calculate the amount of heat generated while transferring 72000 coulomb of charge in two hours through a potential difference of 220 V. 1+2",
+   "candidate_source": "2025_comptt_31-S-3_Q31",
+   "evidence_ids": [
+    "2020_main_31-1-1_Q24",
+    "2020_main_31-1-2_Q24",
+    "2025_comptt_31-S-3_Q31"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "C15.OZONE_WASTE|objective",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The incorrect statement about ozone is 1 (A) It is a deadly poisonous gas. (B) It shields the surface of the earth from UV radiation from sun. (C) It is used as a refrigerant and in fire-extinguishers. (D) It is formed by combining oxygen molecule with free oxygen atom.",
+   "candidate_source": "2025_main_31-6-2_Q15",
+   "evidence_ids": [
+    "2020_main_31-4-3_Q05",
+    "2025_main_31-6-1_Q16",
+    "2025_main_31-6-2_Q15"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "C11.EYE_DEFECTS|short",
+   "topic_id": "C11.EYE_DEFECTS",
+   "chapter_id": "C11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A person uses lenses of +2.0 D power in his spectacles for the correction of his vision. (a) Name the defect of vision the person is suffering from. (b) List two causes of this defect. (c) Determine the focal length of the lenses used in the spectacles. 3",
+   "candidate_source": "2025_main_31-6-1_Q32",
+   "evidence_ids": [
+    "2020_comptt_31-C-2_Q28",
+    "2020_comptt_31-C-3_Q30",
+    "2025_main_31-6-1_Q32"
+   ]
+  },
+  {
+   "rank": 34,
+   "family_id": "C10.MIRROR_IMAGES|objective",
+   "topic_id": "C10.MIRROR_IMAGES",
+   "chapter_id": "C10",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A candle flame is placed in front of the reflecting surface of a convex mirror of focal length f. If the distance of the flame from the pole of the mirror is ‘f ’, its image is formed : (A) at infinite distance from the mirror (B) behind the mirror at the principal focus (C) behind the mirror at a distance 2f (D) behind the mirror at a distance f ECNEICS",
+   "candidate_source": "2025_main_31-3-3_Q11",
+   "evidence_ids": [
+    "2024_main_31-3-2_Q34",
+    "2024_main_31-3-3_Q34",
+    "2025_main_31-3-3_Q11"
+   ]
+  },
+  {
+   "rank": 35,
+   "family_id": "C11.EYE_DEFECTS|short",
+   "topic_id": "C11.EYE_DEFECTS",
+   "chapter_id": "C11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A person is suffering from an eye defect in which the far point of the eye is much nearer than infinity. Name the defect of vision the person is suffering from. List two main causes of this defect. Write the type of the corrective lens and draw a ray diagram to show the function of the corrective lens.",
+   "candidate_source": "2025_main_31-3-3_Q31",
+   "evidence_ids": [
+    "2023_main_31-1-2_Q29",
+    "2025_main_31-3-3_Q31"
+   ]
+  },
+  {
+   "rank": 36,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|objective",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which of the following groups do not constitute a food chain ? Wolf, rabbit, grass, lion (ii) Plankton, man, grasshopper, fish (iii) Hawk, grass, snake, grasshopper, frog (iv) Grass, snake, wolf, tiger (A) (i) and (iv) (B) (i) and (iii) (C) (ii) and (iii) (D) (ii) and (iv) For Questions number 17 to 20, two statements are given — one labelled as Assertion (A) and the other labelled as Reason (R). Select the correct answer to these questions from the codes (A), (B), (C) and (D) as given below. (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A). (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A). (C) Assertion (A) is true, but Reason (R) is false. (D) Assertion (A) is false, but Reason (R) is true.",
+   "candidate_source": "2025_main_31-1-2_Q16",
+   "evidence_ids": [
+    "2024_main_31-1-3_Q16",
+    "2025_main_31-1-2_Q16"
+   ]
+  },
+  {
+   "rank": 37,
+   "family_id": "C12.OHMS_RESISTIVITY|short",
+   "topic_id": "C12.OHMS_RESISTIVITY",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Write the relationship between resistivity and resistance of a cylindrical conductor of length l and area of cross-section A. Hence derive the SI unit of resistivity. (b) Why are alloys used in electrical heating devices ? Questions no. 34 to 36 are Long Answer Type questions.",
+   "candidate_source": "2025_main_31-1-1_Q33",
+   "evidence_ids": [
+    "2022_main_31-4-3_Q08",
+    "2025_main_31-1-1_Q33"
+   ]
+  },
+  {
+   "rank": 38,
+   "family_id": "C13.FIELD_LINES|short",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Draw the pattern of magnetic field lines due to a current carrying straight conductor. Mark on it the direction of current in the conductor and the direction of the magnetic field developed. Name the rule that helps us to determine the direction of magnetic field lines in this case. 2 27 33 - 3",
+   "candidate_source": "2025_main_31-4-3_Q26",
+   "evidence_ids": [
+    "2019_main_31-5-2_Q07",
+    "2025_main_31-4-3_Q26"
+   ]
+  },
+  {
+   "rank": 39,
+   "family_id": "C11.PRISM_DISPERSION|objective",
+   "topic_id": "C11.PRISM_DISPERSION",
+   "chapter_id": "C11",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The phenomena of light involved in the formation of rainbow are : (A) Refraction, reflection and dispersion (B) Refraction, dispersion and internal reflection (C) Reflection, dispersion and internal reflection (D) Refraction, dispersion, scattering and total internal reflection",
+   "candidate_source": "2024_main_31-5-1_Q12",
+   "evidence_ids": [
+    "2023_main_31-6-2_Q13",
+    "2024_main_31-3-1_Q13",
+    "2024_main_31-3-2_Q14",
+    "2024_main_31-5-1_Q12",
+    "2024_main_31-5-2_Q15"
+   ]
+  }
+ ],
+ "record_sha256": "8f6209c4992206d704b5317962d03b78bb0b3ca803367dfc1d96a30e5de5834b"
+}

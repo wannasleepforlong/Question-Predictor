@@ -1,0 +1,990 @@
+{
+ "target_exam": "CBSE chem12 2025 (main)",
+ "method": "B0_random_seed8",
+ "forecast_timestamp": "2026-11-30T12:02:47",
+ "information_cutoff": "papers with exam year < 2025 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "75f89788f9e81792",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 33,
+  "frozen_before": null,
+  "seed": 8,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 2810,
+ "family_probabilities": {
+  "H02.CONCENTRATION_RAOULT|objective": [
+   0.4936,
+   0.1635,
+   0.1594
+  ],
+  "H02.CONCENTRATION_RAOULT|short": [
+   0.4349,
+   0.3943,
+   0.1955
+  ],
+  "H02.CONCENTRATION_RAOULT|case": [
+   0.2189,
+   0.1864,
+   0.0535
+  ],
+  "H02.CONCENTRATION_RAOULT|long": [
+   0.2395,
+   0.1286,
+   0.1207
+  ],
+  "H02.COLLIGATIVE|objective": [
+   0.4069,
+   0.0969,
+   0.0924
+  ],
+  "H02.COLLIGATIVE|short": [
+   0.2955,
+   0.2115,
+   0.128
+  ],
+  "H02.COLLIGATIVE|case": [
+   0.4557,
+   0.3234,
+   0.3021
+  ],
+  "H02.COLLIGATIVE|long": [
+   0.1857,
+   0.1423,
+   0.0751
+  ],
+  "H03.CELLS_NERNST|objective": [
+   0.1973,
+   0.0908,
+   0.0084
+  ],
+  "H03.CELLS_NERNST|short": [
+   0.3084,
+   0.2261,
+   0.1967
+  ],
+  "H03.CELLS_NERNST|case": [
+   0.3037,
+   0.1115,
+   0.067
+  ],
+  "H03.CELLS_NERNST|long": [
+   0.1829,
+   0.1646,
+   0.0481
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|objective": [
+   0.4335,
+   0.3595,
+   0.2301
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|short": [
+   0.478,
+   0.3601,
+   0.0259
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|case": [
+   0.4944,
+   0.1875,
+   0.0594
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|long": [
+   0.3736,
+   0.2511,
+   0.1555
+  ],
+  "H04.RATE_LAW_ORDER|objective": [
+   0.225,
+   0.2246,
+   0.1381
+  ],
+  "H04.RATE_LAW_ORDER|short": [
+   0.3521,
+   0.2825,
+   0.255
+  ],
+  "H04.RATE_LAW_ORDER|case": [
+   0.3152,
+   0.1209,
+   0.0451
+  ],
+  "H04.RATE_LAW_ORDER|long": [
+   0.3055,
+   0.2295,
+   0.0674
+  ],
+  "H04.ARRHENIUS|objective": [
+   0.1862,
+   0.1283,
+   0.0324
+  ],
+  "H04.ARRHENIUS|short": [
+   0.2444,
+   0.2019,
+   0.0349
+  ],
+  "H04.ARRHENIUS|case": [
+   0.3578,
+   0.1595,
+   0.1409
+  ],
+  "H04.ARRHENIUS|long": [
+   0.4457,
+   0.3293,
+   0.3006
+  ],
+  "H08.D_BLOCK|objective": [
+   0.2657,
+   0.1081,
+   0.0754
+  ],
+  "H08.D_BLOCK|short": [
+   0.1703,
+   0.0921,
+   0.085
+  ],
+  "H08.D_BLOCK|case": [
+   0.4837,
+   0.3698,
+   0.2389
+  ],
+  "H08.D_BLOCK|long": [
+   0.3911,
+   0.1555,
+   0.1532
+  ],
+  "H08.F_BLOCK|objective": [
+   0.4872,
+   0.3072,
+   0.1283
+  ],
+  "H08.F_BLOCK|short": [
+   0.2247,
+   0.2171,
+   0.0788
+  ],
+  "H08.F_BLOCK|case": [
+   0.4452,
+   0.2209,
+   0.1013
+  ],
+  "H08.F_BLOCK|long": [
+   0.4741,
+   0.3161,
+   0.3147
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|objective": [
+   0.3267,
+   0.2215,
+   0.1473
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|short": [
+   0.4162,
+   0.2333,
+   0.0495
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|case": [
+   0.4634,
+   0.0939,
+   0.0065
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|long": [
+   0.4948,
+   0.3566,
+   0.2574
+  ],
+  "H09.COORD_BONDING|objective": [
+   0.3189,
+   0.2793,
+   0.046
+  ],
+  "H09.COORD_BONDING|short": [
+   0.4096,
+   0.1931,
+   0.0924
+  ],
+  "H09.COORD_BONDING|case": [
+   0.4043,
+   0.3572,
+   0.3051
+  ],
+  "H09.COORD_BONDING|long": [
+   0.3488,
+   0.3433,
+   0.1269
+  ],
+  "H10.HALOALKANES|objective": [
+   0.4363,
+   0.2799,
+   0.1849
+  ],
+  "H10.HALOALKANES|short": [
+   0.0833,
+   0.0395,
+   0.011
+  ],
+  "H10.HALOALKANES|case": [
+   0.3393,
+   0.2178,
+   0.0099
+  ],
+  "H10.HALOALKANES|long": [
+   0.4674,
+   0.3714,
+   0.362
+  ],
+  "H10.HALOARENES|objective": [
+   0.3883,
+   0.3794,
+   0.2134
+  ],
+  "H10.HALOARENES|short": [
+   0.097,
+   0.0328,
+   0.0134
+  ],
+  "H10.HALOARENES|case": [
+   0.4744,
+   0.4089,
+   0.1904
+  ],
+  "H10.HALOARENES|long": [
+   0.3249,
+   0.1866,
+   0.1823
+  ],
+  "H11.ALCOHOLS|objective": [
+   0.4724,
+   0.4105,
+   0.2577
+  ],
+  "H11.ALCOHOLS|short": [
+   0.4901,
+   0.4061,
+   0.1658
+  ],
+  "H11.ALCOHOLS|case": [
+   0.3523,
+   0.3235,
+   0.1385
+  ],
+  "H11.ALCOHOLS|long": [
+   0.213,
+   0.1245,
+   0.0758
+  ],
+  "H11.PHENOLS_ETHERS|objective": [
+   0.4994,
+   0.1661,
+   0.1532
+  ],
+  "H11.PHENOLS_ETHERS|short": [
+   0.2571,
+   0.0753,
+   0.0582
+  ],
+  "H11.PHENOLS_ETHERS|case": [
+   0.3966,
+   0.246,
+   0.1094
+  ],
+  "H11.PHENOLS_ETHERS|long": [
+   0.4531,
+   0.3429,
+   0.1336
+  ],
+  "H12.ALDEHYDES_KETONES|objective": [
+   0.3479,
+   0.0474,
+   0.0387
+  ],
+  "H12.ALDEHYDES_KETONES|short": [
+   0.3864,
+   0.0978,
+   0.068
+  ],
+  "H12.ALDEHYDES_KETONES|case": [
+   0.4472,
+   0.4361,
+   0.2754
+  ],
+  "H12.ALDEHYDES_KETONES|long": [
+   0.4434,
+   0.3649,
+   0.0432
+  ],
+  "H12.CARBOXYLIC_ACIDS|objective": [
+   0.2599,
+   0.1278,
+   0.0846
+  ],
+  "H12.CARBOXYLIC_ACIDS|short": [
+   0.4723,
+   0.4019,
+   0.2167
+  ],
+  "H12.CARBOXYLIC_ACIDS|case": [
+   0.4395,
+   0.2551,
+   0.254
+  ],
+  "H12.CARBOXYLIC_ACIDS|long": [
+   0.4159,
+   0.2906,
+   0.2486
+  ],
+  "H13.AMINES|objective": [
+   0.4853,
+   0.3531,
+   0.2272
+  ],
+  "H13.AMINES|short": [
+   0.4572,
+   0.081,
+   0.0298
+  ],
+  "H13.AMINES|case": [
+   0.4192,
+   0.0287,
+   0.0086
+  ],
+  "H13.AMINES|long": [
+   0.3599,
+   0.0296,
+   0.0291
+  ],
+  "H14.CARBOHYDRATES|objective": [
+   0.3462,
+   0.1767,
+   0.0833
+  ],
+  "H14.CARBOHYDRATES|short": [
+   0.4805,
+   0.4052,
+   0.3258
+  ],
+  "H14.CARBOHYDRATES|case": [
+   0.4355,
+   0.2365,
+   0.1367
+  ],
+  "H14.CARBOHYDRATES|long": [
+   0.3601,
+   0.1318,
+   0.0193
+  ],
+  "H14.PROTEINS_NUCLEIC|objective": [
+   0.374,
+   0.3219,
+   0.2186
+  ],
+  "H14.PROTEINS_NUCLEIC|short": [
+   0.3739,
+   0.3679,
+   0.2332
+  ],
+  "H14.PROTEINS_NUCLEIC|case": [
+   0.4511,
+   0.3682,
+   0.0401
+  ],
+  "H14.PROTEINS_NUCLEIC|long": [
+   0.4471,
+   0.3706,
+   0.1463
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "H11.PHENOLS_ETHERS|objective",
+   "topic_id": "H11.PHENOLS_ETHERS",
+   "chapter_id": "H11",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4994,
+   "candidate_text": "Choose the compound which is more acidic than phenol : (a) o-nitrophenol (b) ethanol (c) o-methylphenol (d) o-methoxyphenol",
+   "candidate_source": "2023_comptt_56-C-2_Q10",
+   "evidence_ids": [
+    "2023_comptt_56-C-2_Q10",
+    "2023_comptt_56-C-3_Q06",
+    "2024_main_56-2-2_Q05",
+    "2024_main_56-4-1_Q13",
+    "2024_main_56-5-1_Q10"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|long",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4948,
+   "candidate_text": "Attempt any five of the following : 5 1=5 (a) Write the IUPAC name of the complex : (b) Why is geometrical isomerism not possible in tetrahedral complexes having two different types of unidentate ligands coordinated with the central metal ion ? 56/3/1-13 hþE (ii) a h¡ ? 56/3/1-13 (c) Arrange the following complex ions in increasing order of their crystal field splitting energy ( o) : (d) Write the hybridization and magnetic character of the complex [Ni(CO)4] on the basis of valence bond theory. more stable ? (ii) the high spin complex ? What is the difference between an ambidentate ligand and bidentate ligand ? Write the electronic configuration of d5 in terms of t2g and eg in an octahedral field when : o > P, and (ii) o < P",
+   "candidate_source": "2024_main_56-3-1_Q33",
+   "evidence_ids": [
+    "2024_main_56-3-1_Q33",
+    "2024_main_56-3-2_Q31",
+    "2024_main_56-3-3_Q32",
+    "2023_main_56-3-3_Q33",
+    "2023_main_56-3-1_Q33"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|case",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4944,
+   "candidate_text": "Read the passage given below and answer the questions that follow : 1+1+1+2=5 Oxidation-reduction reactions are commonly known as redox reactions. They involve transfer of electrons from one species to another. In a spontaneous reaction, energy is released which can be used to do useful work. The reaction is split into two half reactions. Two different containers are used and a wire is used to drive the electrons from one side to the other and a Voltaic/Galvanic cell is created. It is an electrochemical cell that uses spontaneous redox reactions to generate electricity. A salt bridge also connects to the half cells. The reading of the voltmeter gives the cell voltage or cell potential or electromotive force. If $E_{cell}^0$ is positive the reaction is spontaneous and if it is negative the reaction is non-spontaneous and is referred to as electrolytic cell. Electrolysis refers to the decomposition of a substance by an electric current. One mole of electric charge when passed through a cell will discharge half a mole of a divalent metal ion such as Cu^2+. This was first formulated by Faraday in the form of laws of electrolysis. The conductance of material is the property of materials due to which a material allows the flow of ions through itself and thus conducts electricity. Conductivity is represented by k and it depends upon nature and concentration of electrolyte, temperature etc. A more common term molar conductivity of a solution at a given concentration is conductance of the volume of solution containing one mole of electrolyte kept between two electrodes with the unit area of cross-section and distance of unit length. Limiting molar conductivity of weak electrolytes cannot be obtained graphically. drawing: A diagram of a galvanic cell showing two beakers, one with a Zinc Plate and the other with a Silver Plate, connected by a salt bridge and an external wire with a voltmeter. (ii) ? (a) Is silver plate the anode or cathode? 1 (b) What will happen if the salt bridge is removed? 1 (c) When does electrochemical cell behaves like an electrolytic cell? 1 (ii) Why does conductivity of a solution decreases with dilution? OR 56/5/1",
+   "candidate_source": "2022_main_56-5-1_Q12",
+   "evidence_ids": [
+    "2022_main_56-5-1_Q12",
+    "2022_main_56-5-2_Q12",
+    "2022_main_56-5-3_Q12",
+    "2024_main_56-1-2_Q30",
+    "2024_main_56-1-1_Q29"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "H02.CONCENTRATION_RAOULT|objective",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4936,
+   "candidate_text": "The relative lowering of vapour pressure of an aqueous solution containing non-volatile solute is 0·0225. The mole fraction of the non-volatile solute is : (A) (B) (C) (D) For Questions number 13 to 16, two statements are given one labelled as Assertion (A) and the other labelled as Reason (R). Select the correct answer to these questions from the codes (A), (B), (C) and (D) as given below. (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A). (C) Assertion (A) is true, but Reason (R) is false. (D) Assertion (A) is false, but Reason (R) is true. 56/2/3-12",
+   "candidate_source": "2024_main_56-2-3_Q12",
+   "evidence_ids": [
+    "2024_main_56-2-3_Q12",
+    "2024_main_56-2-2_Q08",
+    "2024_main_56-2-1_Q08",
+    "2023_main_56-3-1_Q09",
+    "2023_main_56-3-3_Q03"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "H11.ALCOHOLS|short",
+   "topic_id": "H11.ALCOHOLS",
+   "chapter_id": "H11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4901,
+   "candidate_text": "(a) PCl AgCN OH (b) CH3CH2CH2Cl + KOH ethanol HBr 1+1=2",
+   "candidate_source": "2023_main_56-1-2_Q24",
+   "evidence_ids": [
+    "2023_main_56-1-2_Q24",
+    "2023_main_56-1-1_Q22",
+    "2020_comptt_56-C-2_Q28",
+    "2020_comptt_56-C-3_Q31",
+    "2020_comptt_56-C-1_Q33"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "H08.F_BLOCK|objective",
+   "topic_id": "H08.F_BLOCK",
+   "chapter_id": "H08",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4872,
+   "candidate_text": "The most common and stable oxidation state of a Lanthanoid is : (a) + 2 (b) + 3 (c) + 4 (d) + 6",
+   "candidate_source": "2023_main_56-1-2_Q13",
+   "evidence_ids": [
+    "2023_main_56-1-2_Q13",
+    "2023_main_56-1-3_Q10",
+    "2023_main_56-1-1_Q07",
+    "2020_comptt_56-C-1_Q13",
+    "2020_comptt_56-C-3_Q14"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "H13.AMINES|objective",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4853,
+   "candidate_text": "Assertion (A) : Aniline is a weaker base than cyclohexylamine . Reason (R) : Aniline is resonance stabilized.",
+   "candidate_source": "2024_main_56-2-3_Q13",
+   "evidence_ids": [
+    "2024_main_56-2-3_Q13",
+    "2025_sqp_Q01",
+    "2024_comptt_56-S-3_Q16",
+    "2024_comptt_56-S-2_Q16",
+    "2024_comptt_56-S-1_Q14"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "H08.D_BLOCK|case",
+   "topic_id": "H08.D_BLOCK",
+   "chapter_id": "H08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4837,
+   "candidate_text": "Transition metals have incomplete d-subshell either in neutral atom or in their ions. The presence of partly filled d-orbitals in their atoms makes transition elements different from that of the non-transition elements. With partly filled d-orbitals, these elements exhibit certain characteristic properties such as display of a variety of oxidation states, formation of coloured ions and entering into complex formation with a variety of ligands. The transition metals and their compounds also exhibit catalytic properties and paramagnetic behaviour. The transition metals are very hard and have low volatility. An examination of the values shows the varying trends : 56/2/1-12 1 18 Cr 0 91 Mn 1 18 Fe 0 44 Co 0 28 Ni 0 25 Cu + 0 34 Zn 0 76 (ii) 2 1=2 AWdm hr d4 (ii) 2 1=2 MnO + H2O + I 56/2/1-12 1 18 Cr 0 91 Mn 1 18 Fe 0 44 Co 0 28 Ni 0 25 Cu + 0 34 Zn 0 76 Answer the following questions : (a) On what basis can we say that Cu is a transition element but Zn is not ? (Atomic number : Cu = 29, Zn = 30) (b) Why do transition elements show variety of oxidation states ? (c) Why do values show irregular trend from Vanadium to Zinc ? (ii) How is the variability in oxidation states of transition metals different from that of the non-transition elements ? 2 1=2 OR (c) Of the d4 species, Cr2+ is strongly reducing while Mn3+ is strongly oxidizing. Why ? (Atomic number : Cr = 24, Mn = 25) (ii) Complete the following ionic equation : 2 1=2 MnO + H2O + I 56/2/1-12 IÊS> L>",
+   "candidate_source": "2024_main_56-2-1_Q30",
+   "evidence_ids": [
+    "2024_main_56-2-1_Q30",
+    "2024_main_56-2-3_Q30",
+    "2024_main_56-2-2_Q29"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "H14.CARBOHYDRATES|short",
+   "topic_id": "H14.CARBOHYDRATES",
+   "chapter_id": "H14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4805,
+   "candidate_text": "Write the structure of product when D-Glucose reacts with the following : (any three) 3 1=3 (a) HI (b) Conc. HNO3 (c) Br2 water (d) HCN 56/3/2",
+   "candidate_source": "2023_main_56-3-2_Q27",
+   "evidence_ids": [
+    "2023_main_56-3-2_Q27",
+    "2023_main_56-3-3_Q27",
+    "2023_main_56-3-1_Q30",
+    "2024_main_56-3-3_Q17",
+    "2024_main_56-4-2_Q21"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|short",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.478,
+   "candidate_text": "a. Write down the reaction occurring on two inert electrodes when electrolysis of copper chloride is done. What will happen if a concentrated solution of copper sulphate is replaced with copper chloride? 6 b. Write an expression for the molar conductivity of aluminium sulphate at infinite dilution according to Kohlrausch law.",
+   "candidate_source": "2025_sqp_Q22",
+   "evidence_ids": [
+    "2025_sqp_Q22",
+    "2024_main_56-1-1_Q22",
+    "2024_main_56-1-3_Q23",
+    "2024_main_56-1-2_Q28",
+    "2024_comptt_56-S-3_Q25"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "H10.HALOARENES|case",
+   "topic_id": "H10.HALOARENES",
+   "chapter_id": "H10",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4744,
+   "candidate_text": "(a) Which of the following is an allylic halide ? (ii) Br (b) Out of chlorobenzene and 2,4,6-trinitrochlorobenzene, which is more reactive towards nucleophilic substitution and why ? (c) Which isomer of C4H9Cl has the lowest boiling point ? 3 1=3 56/1/3-11",
+   "candidate_source": "2024_main_56-1-3_Q24",
+   "evidence_ids": [
+    "2024_main_56-1-3_Q24",
+    "2024_main_56-1-2_Q26",
+    "2023_main_56-2-3_Q18",
+    "2024_sqp_Q19",
+    "2023_main_56-2-2_Q16"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "H08.F_BLOCK|long",
+   "topic_id": "H08.F_BLOCK",
+   "chapter_id": "H08",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4741,
+   "candidate_text": "Answer the following questions : 1+1+1+1+1 (a) The chemistry of the actinoids is more complex as compared to lanthanoids. Why ? (b) Why is E for Mn3+/Mn2+ redox couple more positive ? (c) Why do transition metals form large numbers of complex compounds ? (d) How does acidified potassium permanganate solution react with Fe2+ ions ? Write ionic equation. Calculate the metal M in aqueous solution. The atomic number of the metal M is 25. 56/C/2",
+   "candidate_source": "2023_comptt_56-C-2_Q34",
+   "evidence_ids": [
+    "2023_comptt_56-C-2_Q34",
+    "2023_comptt_56-C-1_Q35",
+    "2023_comptt_56-C-3_Q33",
+    "2020_main_56-5-1_Q35",
+    "2020_main_56-5-3_Q37"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "H11.ALCOHOLS|objective",
+   "topic_id": "H11.ALCOHOLS",
+   "chapter_id": "H11",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4724,
+   "candidate_text": "CH3CONH2 on reaction with NaOH and Br2 in alcoholic medium gives : (a) CH3COONa (b) CH3NH2 (c) CH3CH2Br (d) CH3CH2NH2",
+   "candidate_source": "2023_main_56-1-1_Q11",
+   "evidence_ids": [
+    "2023_main_56-1-1_Q11",
+    "2023_main_56-1-2_Q06",
+    "2023_main_56-1-3_Q03",
+    "2024_main_56-4-1_Q02",
+    "2024_main_56-4-3_Q05"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "H12.CARBOXYLIC_ACIDS|short",
+   "topic_id": "H12.CARBOXYLIC_ACIDS",
+   "chapter_id": "H12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4723,
+   "candidate_text": "(a) Explain why : 3 1=3 Carboxyl group in benzoic acid is meta directing. (ii) Sodium bisulphite is used for the purification of aldehydes and ketones. (iii) Carboxylic acids do not give characteristic reactions of carbonyl group. OR (b) 3H8O on I2 / NaOH. Deduce the structures of A, B and C. 56/1/2 IÊS> K",
+   "candidate_source": "2023_main_56-1-2_Q30",
+   "evidence_ids": [
+    "2023_main_56-1-2_Q30",
+    "2023_main_56-1-1_Q29",
+    "2018_main_56-1_Q09",
+    "2018_main_56-2_Q07",
+    "2022_main_56-2-3_Q04"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "H10.HALOALKANES|long",
+   "topic_id": "H10.HALOALKANES",
+   "chapter_id": "H10",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4674,
+   "candidate_text": "/ / 3+2=5 56/3/2 Answer the following questions : What happens when bromobenzene is treated with Mg in the presence of dry ether ? (ii) Which compound in each of the following pairs will react faster in SN1 reaction with OH ? (1) (2) (CH3)3C Cl or CH3Cl (iii) Write the equations for the preparation of 1-iodobutane from (1) 1-chlorobutane (2) but-1-ene. 1=2 OR (iii) Write the structure of the major products in each of the following reactions : 1=2 (1) CH3 Br CH CH3 + KOH heat Ethanol (2) + CH3COCl lCl A Anhyd.",
+   "candidate_source": "2023_main_56-3-2_Q33",
+   "evidence_ids": [
+    "2023_main_56-3-2_Q33"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|case",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4634,
+   "candidate_text": "In coordination compounds, metals show two types of linkages, primary and secondary. Primary valencies are ionisable and are satisfied by negatively charged ions. Secondary valencies are non-ionisable and are satisfied by neutral or negative ions having lone pair of electrons. Primary valencies are non-directional while secondary valencies decide the shape of the complexes. If PtCl2 . 2NH3 does not react with AgNO3, what will be its formula ? (ii) (iii) (1) Write the formula of Iron(III)hexacyanidoferrate(II). 2 1=2 OR (iii) Write the hybridization and magnetic behaviour of [Ni(CN)4]2 .",
+   "candidate_source": "2023_main_56-1-2_Q31",
+   "evidence_ids": [
+    "2023_main_56-1-2_Q31",
+    "2023_main_56-1-1_Q32",
+    "2023_main_56-1-3_Q32",
+    "2024_main_56-5-2_Q30",
+    "2024_main_56-5-1_Q29"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "H13.AMINES|short",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4572,
+   "candidate_text": "(a) Write equations involved in the following reactions : 3 1=3 Ethanamine reacts with acetyl chloride. (ii) Aniline reacts with bromine water at room temperature. (iii) Aniline reacts with chloroform and ethanolic potassium hydroxide. OR (b) Write the IUPAC name for the following organic compound : (CH3CH2)2NCH3 (ii) Write the equations for the following : Gabriel phthalimide synthesis (II) Hoffmann bromamide degradation 1+2=3",
+   "candidate_source": "2022_main_56-4-2_Q06",
+   "evidence_ids": [
+    "2022_main_56-4-2_Q06",
+    "2022_main_56-4-3_Q06",
+    "2024_main_56-5-3_Q17",
+    "2024_main_56-5-1_Q19",
+    "2024_main_56-5-2_Q20"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "H02.COLLIGATIVE|case",
+   "topic_id": "H02.COLLIGATIVE",
+   "chapter_id": "H02",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4557,
+   "candidate_text": "(a) (i) Define reverse osmosis. (ii) Why are aquatic species more comfortable in cold water in comparison to warm water ? (iii) A solution containing 2 g of glucose (M = 180 g mol^-1) in 100 g of water is prepared at 303 K. If the vapour pressure of pure water at 303 K is 32.8 mm Hg, what would be the vapour pressure of the solution ? 1 + 1 + 3 OR (b) (i) Predict whether Van’t Hoff factor will be less or greater than one, when Ethanoic acid is dissolved in benzene. (ii) Define ideal solution. (iii) Calculate the mass of CaCl2 (molar mass = 111 g mol^-1) to be dissolved in 500 g of water to lower its freezing point by 2K, assuming that CaCl2 undergoes complete dissociation. 1 + 1 + 3 (Kf for water = 1.86 K kg mol^-1) <hr/>",
+   "candidate_source": "2024_main_56-4-3_Q33",
+   "evidence_ids": [
+    "2024_main_56-4-3_Q33",
+    "2024_main_56-4-1_Q32",
+    "2024_main_56-4-2_Q31",
+    "2023_main_56-5-1_Q33",
+    "2023_main_56-5-2_Q34"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "H11.PHENOLS_ETHERS|long",
+   "topic_id": "H11.PHENOLS_ETHERS",
+   "chapter_id": "H11",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4531,
+   "candidate_text": "(ii) -2- (b) : C2H5OH H2SO4 56/1/3 (a) : p- o- - (ii) t- , t- 2- (b) : - (ii) (c) (a) How do you convert the following : Phenol to Anisole (ii) Ethanol to Propan-2-ol (b) Write mechanism of the following reaction : C2H5OH H2SO4 (c) Why phenol undergoes electrophilic substitution more easily than benzene ? OR (a) Account for the following : o-nitrophenol is more steam volatile than p-nitrophenol. (ii) t-butyl chloride on heating with sodium methoxide gives 2-methylpropene instead of t-butylmethylether. (b) Write the reaction involved in the following : Reimer-Tiemann reaction (ii) Friedal-Crafts Alkylation of Phenol (c) Give simple chemical test to distinguish between Ethanol and Phenol. 56/1/3",
+   "candidate_source": "2019_main_56-1-3_Q25",
+   "evidence_ids": [
+    "2019_main_56-1-3_Q25",
+    "2019_main_56-1-2_Q27",
+    "2019_main_56-1-1_Q26",
+    "2020_main_56-1-2_Q35",
+    "2020_main_56-1-1_Q37"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "H14.PROTEINS_NUCLEIC|case",
+   "topic_id": "H14.PROTEINS_NUCLEIC",
+   "chapter_id": "H14",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4511,
+   "candidate_text": "Living systems are made up of various complex biomolecules like carbohydrates, proteins, nucleic acids, lipids, etc. Carbohydrates are optically active polyhydroxy aldehydes or ketones or molecules which provide such units on hydrolysis. They are broadly classified into three groups monosaccharides, oligosaccharides and polysaccharides. Monosaccharides are held together by glycosidic linkages to form disaccharides like sucrose, maltose or polysaccharides like starch and cellulose. Another biomolecule : proteins are polymers of -amino acids which are linked by peptide bonds. Ten amino acids are called essential amino acids. Structure and shape of proteins can be studied at four different levels i.e. primary, secondary, tertiary and quaternary, each level being more complex than the previous one. Answer the following questions : What is the difference between a glycosidic linkage and peptide linkage ? (ii) Which amino acids are called essential amino acids ? (iii) What are the common types of secondary structures of proteins ? Write any two forces which stabilise the secondary and tertiary structures of protein. OR (iii) Define denaturation of protein with an example. During denaturation which structures of protein lose their biological activity ? 56/4/3",
+   "candidate_source": "2023_main_56-4-3_Q31",
+   "evidence_ids": [
+    "2023_main_56-4-3_Q31",
+    "2023_main_56-4-2_Q32",
+    "2023_main_56-4-1_Q31",
+    "2024_main_56-3-1_Q30",
+    "2024_main_56-3-2_Q29"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "H12.ALDEHYDES_KETONES|case",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4472,
+   "candidate_text": "The carbon – oxygen double bond is polarised in aldehydes and ketones due to higher electronegativity of oxygen relative to carbon. Therefore they undergo nucleophilic addition reactions with a number of nucleophiles such as HCN, NaHSO3, alcohols, ammonia derivatives and Grignard reagents. Aldehydes are easily oxidised by mild oxidising agents as compared to ketones. The carbonyl group of carboxylic acid does not give reactions of aldehydes and ketones. Carboxylic acids are considerably more acidic than alcohols and most of simple phenols. Answer the following : (a) Write the name of the product when an aldehyde reacts with excess alcohol in presence of dry HCl. (b) Why carboxylic acid is a stronger acid than phenol ? (c) Arrange the following compounds in increasing order of their reactivity towards CH3MgBr : – CH3 (ii) Write a chemical test to distinguish between propanal and propanone. 2 1 OR (c) Write the main product in the following : (ii) H2NCONHNH2 2 1 56/2/3",
+   "candidate_source": "2023_main_56-2-3_Q31",
+   "evidence_ids": [
+    "2023_main_56-2-3_Q31",
+    "2023_main_56-2-2_Q32",
+    "2022_main_56-1-1_Q12",
+    "2022_main_56-1-2_Q12",
+    "2022_main_56-1-3_Q12"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "H14.PROTEINS_NUCLEIC|long",
+   "topic_id": "H14.PROTEINS_NUCLEIC",
+   "chapter_id": "H14",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4471,
+   "candidate_text": "Strengthening the Foundation: Chargaff Formulates His \"Rules\" Many people believe that James Watson and Francis Crick discovered DNA in the 1950s. In reality, this is not the case. Rather, DNA was first identified in the late 1860s by Swiss chemist Friedrich Miescher. Then, in the decades following Miescher's discovery, other scientists--notably, Phoebus Levene and Erwin Chargaff--carried out a series of research efforts that revealed additional details about the DNA molecule, including its primary chemical components and the ways in which they joined with one another. Without the scientific foundation provided by these pioneers, Watson and Crick may never have reached their groundbreaking conclusion of 1953: that the DNA molecule exists in the form of a three-dimensional double helix. Chargaff, an Austrian biochemist, as his first step in this DNA research, set out to see whether there were any differences in DNA among different species. After developing a new paper chromatography method for separating and identifying small amounts of organic material, Chargaff reached two major conclusions: (i) the nucleotide composition of DNA varies among species. (ii) Almost all DNA, no matter what organism or tissue type it comes from maintains certain properties, even as its composition varies. In particular, the amount of adenine (A) is similar to the amount of thymine (T), and the amount of guanine (G) approximates the amount of cytosine (C). In other words, the total amount of purines (A + G) and the total amount of pyrimidines (C + T) are usually nearly equal. This conclusion is now known as \"Chargaff's rule.\" Chargaff’s rule is not obeyed in some viruses. These either have single- stranded DNA or RNA as their genetic material. Answer the following questions: a. A segment of DNA has 100 adenine and 150 cytosine bases. What is the total number of nucleotides present in this segment of DNA? b. A sample of hair and blood was found at two sites. Scientists claim that the samples belong to same species. How did the scientists arrive at this conclusion? c. The sample of a virus was tested and it was found to contain 20% adenine, 20% thymine, 20 % guanine and the rest cytosine. Is the genetic material of this virus (a) DNA- double helix (b) DNA-single helix (c) RNA? What do you infer from this data? 9 OR How can Chargaff’s rule be used to infer that the genetic material of an organism is double- helix or single- helix?",
+   "candidate_source": "2023_sqp_Q31",
+   "evidence_ids": [
+    "2023_sqp_Q31"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "H04.ARRHENIUS|long",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4457,
+   "candidate_text": "The rate constant of a reaction quadruples when the temperature changes from 300 K to 320 K. Calculate the activation energy for this reaction.",
+   "candidate_source": "2024_main_56-5-2_Q24",
+   "evidence_ids": [
+    "2024_main_56-5-2_Q24",
+    "2024_main_56-5-1_Q27",
+    "2024_main_56-2-2_Q22",
+    "2024_main_56-2-3_Q25",
+    "2023_main_56-5-1_Q20"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "H08.F_BLOCK|case",
+   "topic_id": "H08.F_BLOCK",
+   "chapter_id": "H08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4452,
+   "candidate_text": "(a) What is lanthanoid contraction ? Actinoid contraction is greater from element to element than lanthanoid contraction. Why ? 1+1=2 OR (b) Why do transition metals have high enthalpy of atomization ? Which element of 3d-series has lowest enthalpy of atomization ? 1+1=2",
+   "candidate_source": "2024_main_56-2-2_Q20",
+   "evidence_ids": [
+    "2024_main_56-2-2_Q20",
+    "2024_main_56-2-1_Q19",
+    "2024_main_56-2-3_Q18",
+    "2022_main_56-5-2_Q06",
+    "2025_sqp_Q03"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "H12.ALDEHYDES_KETONES|long",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4434,
+   "candidate_text": "(a) Account for the following : (1) Oxidation of aldehydes is easier as compared to ketones. (2) The alpha ( ) hydrogen atoms of aldehydes are acidic in nature. 56/2/1-12 (ii) 2+2+1=5 AWdm (I) (i) (ii) 5 1=5 56/2/1-12 (ii) Write the products in the following reactions : (iii) Give a simple chemical test to distinguish between ethanoic acid and ethanal. 2+2+1=5 OR (b) Draw structure of the 2,4-dinitrophenylhydrazone of benzaldehyde. (ii) Arrange the following in increasing order of their reactivity towards HCN : (iii) How can you convert phenyl magnesium bromide to benzoic acid ? (iv) Give a simple chemical test to distinguish between benzaldehyde and ethanal. Write the main product in the following reaction : 5 1=5 56/2/1-12",
+   "candidate_source": "2024_main_56-2-1_Q32",
+   "evidence_ids": [
+    "2024_main_56-2-1_Q32",
+    "2024_main_56-2-2_Q33",
+    "2023_main_56-3-2_Q35",
+    "2024_main_56-2-3_Q31",
+    "2024_main_56-5-1_Q33"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "H12.CARBOXYLIC_ACIDS|case",
+   "topic_id": "H12.CARBOXYLIC_ACIDS",
+   "chapter_id": "H12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4395,
+   "candidate_text": "(a) Explain with the help of chemical reaction when : Acetone is treated with semicarbazide. (II) Two molecules of benzaldehyde are treated with conc. NaOH. (III) Butan-2-one is treated with Zn/Hg and conc. HCl. (ii) Arrange the following in the increasing order of their acidic strength : CH3CH2CH2COOH, BrCH2CH2CH2COOH, CH3CHBrCH2COOH, CH3CH2CHBrCOOH (II) Benzoic acid, 4-Methoxybenzoic acid, 4-Nitrobenzoic acid, 3,4-Dinitrobenzoic acid OR CH3CHO PCl (CH3)2Cd D Zn – Hg (ii) \u0002\u0003\u0002 \u0007  (II) . . (III) \u0012",
+   "candidate_source": "2024_comptt_56-S-2_Q31",
+   "evidence_ids": [
+    "2024_comptt_56-S-2_Q31",
+    "2024_comptt_56-S-1_Q33",
+    "2024_comptt_56-S-3_Q32",
+    "2025_sqp_Q06",
+    "2024_main_56-1-3_Q02"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "H10.HALOALKANES|objective",
+   "topic_id": "H10.HALOALKANES",
+   "chapter_id": "H10",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4363,
+   "candidate_text": "Which of the following alkyl halides will undergo SN1 reaction most readily ? (A) (CH3)3 I (B) (CH3)3 Cl (C) (CH3)3 Br",
+   "candidate_source": "2024_main_56-1-2_Q04",
+   "evidence_ids": [
+    "2024_main_56-1-2_Q04",
+    "2024_main_56-4-1_Q05",
+    "2024_main_56-4-2_Q03",
+    "2023_sqp_Q02",
+    "2024_main_56-4-3_Q06"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "H12.ALDEHYDES_KETONES|case",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "case",
+   "instance": 2,
+   "prob": 0.4361,
+   "candidate_text": "Read the passage given below and answer the questions that follow : Aldehydes, ketones and carboxylic acids are some of the important classes of organic compounds containing carbonyl group. These are highly polar molecules due to higher electro-negativity of oxygen relative to carbon in the carbonyl group. Aldehydes are prepared by dehydrogenation or controlled oxidation of primary alcohols and controlled reduction of acyl halides. Ketones are prepared by oxidation of secondary alcohols and hydration of alkynes. Aldehydes and ketones undergo nucleophilic addition reactions onto the carbonyl group but carboxylic acid does not undergo nucleophilic addition reaction. The alpha ($\\alpha$) – hydrogens of aldehydes and ketones are acidic. Therefore aldehydes and ketones having at least one $\\alpha$-hydrogen undergo Aldol condensation. , , - (a) : (b) (ii) : : 1+1+1+2=5 Aldehydes are easily oxidised by mild oxidising agents such as Tollens’ reagent and Fehling’s reagent. Carboxylic acids are prepared by the oxidation of primary alcohols, aldehydes and by hydrolysis of nitriles. Aromatic carboxylic acids are prepared by side-chain oxidation of alkyl benzenes. Carboxylic acids are considerably more acidic than alcohols and most of simple phenols. (a) Arrange the following in the increasing order of their reactivity towards nucleophilic addition reaction. : (b) Give a simple chemical test to distinguish between Ethanal and Propanone. (c) Why carboxylic acid does not give nucleophilic addition reactions like aldehydes and ketones ? (d) (i) Why $\\alpha$-hydrogen of aldehydes and ketones are acidic in nature ? (ii) Write the products in the following : OR Write the major products of the following reactions :",
+   "candidate_source": "2022_main_56-1-1_Q12",
+   "evidence_ids": [
+    "2023_main_56-2-3_Q31",
+    "2023_main_56-2-2_Q32",
+    "2022_main_56-1-1_Q12",
+    "2022_main_56-1-2_Q12",
+    "2022_main_56-1-3_Q12"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "H14.CARBOHYDRATES|case",
+   "topic_id": "H14.CARBOHYDRATES",
+   "chapter_id": "H14",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4355,
+   "candidate_text": "Carbohydrates are essential for life in both plants and animals. Carbohydrates are used as storage molecules as starch in plants and glycogen in animals. Chemically they are polyhydroxy aldehydes or ketones. On the basis of their behaviour on hydrolysis, carbohydrates are classified as monosaccharides, oligosaccharides and polysaccharides. All monosaccharides are A monosaccharide like glucose is aldohexose and its molecular formula was found to be C6H12O6. After reacting with different reagents like HI, H2N OH, Bromine water, (CH3CO)2O, etc. its structure was found to contain one aldehyde group, one primary alcoholic group, ( CH2OH) and four secondary alcoholic groups ( CHOH). Despite having the aldehyde group, glucose does not give some of the reactions of aldehyde group like Schiff addition. This explains the existence of glucose in two cyclic hemiacetal forms which differ only in the configuration of the hydroxyl group at C 1. 56/2/3-12 ñQ>mM© AWdm (ii) 2 1=2",
+   "candidate_source": "2024_main_56-2-3_Q29",
+   "evidence_ids": [
+    "2024_main_56-2-3_Q29",
+    "2024_main_56-2-2_Q30",
+    "2024_main_56-2-1_Q29",
+    "2023_comptt_56-C-1_Q31",
+    "2023_comptt_56-C-3_Q31"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "H02.CONCENTRATION_RAOULT|short",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4349,
+   "candidate_text": "A solution is prepared by dissolving 5 g of a non-volatile solute in 200 g of water. It has a vapour pressure of 31·84 mm Hg at 300 K. Calculate the molar mass of the solute. (Vapour pressure of pure water at 300 K = 32 mm Hg) 56/3/2-13 IÊS> K -",
+   "candidate_source": "2024_main_56-3-2_Q28",
+   "evidence_ids": [
+    "2024_main_56-3-2_Q28",
+    "2024_main_56-3-1_Q22",
+    "2024_main_56-3-3_Q27",
+    "2023_main_56-1-2_Q19",
+    "2024_main_56-2-3_Q24"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|objective",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4335,
+   "candidate_text": "Assertion (A): For strong electrolytes, there is a slow increase in molar conductivity with dilution and can be represented by the equation Reason (R): The value of the constant ‘A’ for NaCl, CaCl2, and MgSO4 in a given solvent and at a given temperature is different. Select the most appropriate answer from the options given below: a. Both A and R are true and R is the correct explanation of A b. Both A and R are true but R is not the correct explanation of A. c. A is true but R is false. d. A is false but R is true.",
+   "candidate_source": "2025_sqp_Q14",
+   "evidence_ids": [
+    "2025_sqp_Q14",
+    "2023_main_56-2-1_Q16",
+    "2023_main_56-2-2_Q17",
+    "2023_comptt_56-C-3_Q11",
+    "2023_comptt_56-C-1_Q05"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "H13.AMINES|case",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4192,
+   "candidate_text": "Amines are usually formed from nitro compounds, halides, amides, imides, etc. They exhibit hydrogen bonding which influences their physical properties. In alkyl amines, a combination of electron releasing, steric and hydrogen bonding factors influence the stability of the substituted ammonium cations in protic polar solvents and thus affect the basic nature of amines. In aromatic amines, electron releasing and withdrawing groups, respectively increase and decrease their basic character. Influence of the number of hydrogen atoms at nitrogen atom on the type of reactions and nature of products is responsible for identification and distinction between primary, secondary and tertiary amines. Presence of amino group in aromatic ring enhances reactivity of the aromatic amines. Aryl diazonium salts provide advantageous methods for producing aryl halides, cyanides, phenols and arenes by reductive removal of the diazo group. Answer the following questions : Arrange the following in the increasing order of their pKb values in aqueous solution : (ii) Aniline on nitration gives a substantial amount of m-nitroaniline, though amino group is o/p directing. Why ? (iii) 7H6O2 on 2 and aqueous KOH gives a c 6H7N. Write the structures of OR (iii) Complete the following reactions giving main products : 1=2 (1) (2) 56/4/3 IÊS> L>",
+   "candidate_source": "2023_main_56-4-3_Q32",
+   "evidence_ids": [
+    "2023_main_56-4-3_Q32",
+    "2023_main_56-4-2_Q31",
+    "2023_main_56-4-1_Q32",
+    "2022_main_56-2-1_Q12",
+    "2022_main_56-2-3_Q12"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|short",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4162,
+   "candidate_text": "Write the IUPAC names of the following coordination compounds (any three ) : 1 × 3",
+   "candidate_source": "2024_main_56-5-1_Q22",
+   "evidence_ids": [
+    "2024_main_56-5-1_Q22",
+    "2024_main_56-5-3_Q24",
+    "2024_main_56-5-2_Q25",
+    "2024_main_56-1-3_Q25",
+    "2024_main_56-1-1_Q24"
+   ]
+  }
+ ],
+ "record_sha256": "db650a600c2e96a77510470e42536239cefc9383ca6bc4f1b14e7c4fd1753dbb"
+}

@@ -1,0 +1,403 @@
+{
+ "target_exam": "CBSE phy12 2022 (main)",
+ "method": "B0_random_seed9",
+ "forecast_timestamp": "2026-11-30T12:02:47",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "d83ed1557aa41d39",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 12,
+  "frozen_before": null,
+  "seed": 9,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1267,
+ "family_probabilities": {
+  "P08.EM_WAVES|short": [
+   0.4351,
+   0.3016,
+   0.1434
+  ],
+  "P08.EM_WAVES|case": [
+   0.4577,
+   0.3888,
+   0.358
+  ],
+  "P08.EM_WAVES|long": [
+   0.4591,
+   0.4302,
+   0.0133
+  ],
+  "P09.REFLECTION_REFRACTION|short": [
+   0.2425,
+   0.2186,
+   0.0326
+  ],
+  "P09.REFLECTION_REFRACTION|case": [
+   0.4917,
+   0.4153,
+   0.0028
+  ],
+  "P09.REFLECTION_REFRACTION|long": [
+   0.3923,
+   0.3527,
+   0.1578
+  ],
+  "P09.PRISM|short": [
+   0.3704,
+   0.1496,
+   0.1399
+  ],
+  "P09.PRISM|case": [
+   0.4939,
+   0.4931,
+   0.3913
+  ],
+  "P09.PRISM|long": [
+   0.4564,
+   0.4414,
+   0.3541
+  ],
+  "P09.INSTRUMENTS|short": [
+   0.4616,
+   0.2772,
+   0.0449
+  ],
+  "P09.INSTRUMENTS|case": [
+   0.303,
+   0.2389,
+   0.1851
+  ],
+  "P09.INSTRUMENTS|long": [
+   0.3964,
+   0.0975,
+   0.0311
+  ],
+  "P10.HUYGENS_INTERFERENCE|short": [
+   0.4814,
+   0.0664,
+   0.0633
+  ],
+  "P10.HUYGENS_INTERFERENCE|case": [
+   0.3117,
+   0.1885,
+   0.113
+  ],
+  "P10.HUYGENS_INTERFERENCE|long": [
+   0.4656,
+   0.391,
+   0.0393
+  ],
+  "P10.DIFFRACTION_POLARISATION|short": [
+   0.3814,
+   0.1605,
+   0.0947
+  ],
+  "P10.DIFFRACTION_POLARISATION|case": [
+   0.298,
+   0.2973,
+   0.1337
+  ],
+  "P10.DIFFRACTION_POLARISATION|long": [
+   0.3832,
+   0.3363,
+   0.0847
+  ],
+  "P11.PHOTOELECTRIC|short": [
+   0.4001,
+   0.3616,
+   0.1098
+  ],
+  "P11.PHOTOELECTRIC|case": [
+   0.0897,
+   0.0373,
+   0.0037
+  ],
+  "P11.PHOTOELECTRIC|long": [
+   0.391,
+   0.3084,
+   0.27
+  ],
+  "P11.DE_BROGLIE|short": [
+   0.3179,
+   0.2963,
+   0.1615
+  ],
+  "P11.DE_BROGLIE|case": [
+   0.3603,
+   0.1886,
+   0.0073
+  ],
+  "P11.DE_BROGLIE|long": [
+   0.4523,
+   0.0629,
+   0.0273
+  ],
+  "P12.ATOM_MODELS|short": [
+   0.3955,
+   0.3029,
+   0.3013
+  ],
+  "P12.ATOM_MODELS|case": [
+   0.3975,
+   0.3116,
+   0.2859
+  ],
+  "P12.ATOM_MODELS|long": [
+   0.2845,
+   0.2783,
+   0.2552
+  ],
+  "P13.NUCLEI|short": [
+   0.3339,
+   0.2034,
+   0.171
+  ],
+  "P13.NUCLEI|case": [
+   0.3742,
+   0.3273,
+   0.2424
+  ],
+  "P13.NUCLEI|long": [
+   0.3911,
+   0.3465,
+   0.0197
+  ],
+  "P14.SEMICONDUCTORS_DIODES|short": [
+   0.4483,
+   0.3665,
+   0.1655
+  ],
+  "P14.SEMICONDUCTORS_DIODES|case": [
+   0.4226,
+   0.2494,
+   0.0645
+  ],
+  "P14.SEMICONDUCTORS_DIODES|long": [
+   0.4193,
+   0.3657,
+   0.1558
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "P09.PRISM|case",
+   "topic_id": "P09.PRISM",
+   "chapter_id": "P09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4939,
+   "candidate_text": "A ray of light on passing through an equilateral glass prism, suffers a minimum deviation equal to the angle of the prism. The value of refractive index of the material of the prism is ___________ .",
+   "candidate_source": "2020_main_55-1-3_Q13",
+   "evidence_ids": [
+    "2020_main_55-1-3_Q13",
+    "2020_main_55-1-2_Q11",
+    "2020_main_55-1-1_Q15",
+    "2020_sqp_Q15",
+    "2020_main_55-1-2_Q05"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "P09.PRISM|case",
+   "topic_id": "P09.PRISM",
+   "chapter_id": "P09",
+   "band": "case",
+   "instance": 2,
+   "prob": 0.4931,
+   "candidate_text": "An equilateral prism is made up of material of refractive index . The angle of minimum deviation of light passing through the prism is_________. Directions (Q16 –Q20) Answer the following",
+   "candidate_source": "2020_sqp_Q15",
+   "evidence_ids": [
+    "2020_main_55-1-3_Q13",
+    "2020_main_55-1-2_Q11",
+    "2020_main_55-1-1_Q15",
+    "2020_sqp_Q15",
+    "2020_main_55-1-2_Q05"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "P09.REFLECTION_REFRACTION|case",
+   "topic_id": "P09.REFLECTION_REFRACTION",
+   "chapter_id": "P09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4917,
+   "candidate_text": "(a) Derive lens maker’s formula for a biconvex lens. (b) A point object is placed at a distance of 12 cm on the principal axis of a convex lens of focal length 10 cm. A convex mirror is placed coaxially on the other side of the lens at a distance of 10 cm. If the final image coincides with the object, sketch the ray diagram and find the focal length of the convex mirror. OR (a) What is a wavefront ? How does it propagate ? Using Huygens’ principle, explain reflection of a plane wavefront from a surface and verify the laws of reflection. (b) A parallel beam of light of wavelength 500 nm falls on a narrow slit and the resulting diffraction pattern is obtained on a screen 1 m away. If the first minimum is formed at a distance of 2·5 mm from the centre of the screen, find the (i) width of the slit, and (ii) distance of first secondary maximum from the centre of the screen.",
+   "candidate_source": "2020_main_55-2-3_Q35",
+   "evidence_ids": [
+    "2020_main_55-2-3_Q35",
+    "2020_main_55-2-1_Q37",
+    "2020_main_55-2-2_Q36",
+    "2020_comptt_55-C-3_Q36",
+    "2020_comptt_55-C-1_Q37"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "P10.HUYGENS_INTERFERENCE|short",
+   "topic_id": "P10.HUYGENS_INTERFERENCE",
+   "chapter_id": "P10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4814,
+   "candidate_text": "(a) (b) 55/4/1 The figure shows a modified Young’s double slit experimental set-up. (a) Write the condition for constructive interference. (b) Obtain an expression for the fringe width.",
+   "candidate_source": "2019_main_55-4-1_Q11",
+   "evidence_ids": [
+    "2019_main_55-4-1_Q11",
+    "2019_main_55-4-2_Q12",
+    "2019_main_55-4-3_Q12",
+    "2020_main_55-4-3_Q28",
+    "2020_main_55-4-1_Q33"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "P10.HUYGENS_INTERFERENCE|long",
+   "topic_id": "P10.HUYGENS_INTERFERENCE",
+   "chapter_id": "P10",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4656,
+   "candidate_text": "(a) (b) 55/1/2 (c) AWdm (a) (b) (c) (a) Can two independent monochromatic light sources be used to obtain a steady interference pattern ? Justify your answer. (b) In a Young’s double-slit experiment, explain the formation of interference fringes and obtain an expression for the fringe width. (c) In an interference experiment using monochromatic light of wavelength , the intensity of light of a point, where the path difference is , on the screen is K units. Find out the intensity of light at a point when path difference is . OR (a) Sketch the refracted wavefront for the incident plane wavefront of light from a distant object passing through a convex lens. (b) Using Huygens’ principle, verify the laws of refraction when light from a denser medium is incident on a rarer medium. (c) For yellow light of wavelength 590 nm incident on a glass slab, the refractive index of glass is 1·5. Estimate the speed and wavelength of yellow light inside the glass slab. 55/1/2",
+   "candidate_source": "2019_comptt_55-1-2_Q26",
+   "evidence_ids": [
+    "2019_comptt_55-1-2_Q26",
+    "2019_comptt_55-1-1_Q27",
+    "2019_comptt_55-1-3_Q25",
+    "2019_main_55-3-1_Q26",
+    "2019_main_55-3-2_Q25"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "P09.INSTRUMENTS|short",
+   "topic_id": "P09.INSTRUMENTS",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4616,
+   "candidate_text": "An optical instrument uses a lens of power 100 D for objective lens and 50 D for its eyepiece. When the tube length is kept at 25 cm. the final image is formed at infinity. (a) Identify the optical instrument (b) Calculate the magnification produced by the instrument.",
+   "candidate_source": "2020_main_55-5-1_Q32",
+   "evidence_ids": [
+    "2020_main_55-5-1_Q32",
+    "2020_main_55-5-3_Q33",
+    "2020_main_55-5-2_Q34",
+    "2020_comptt_55-C-1_Q32",
+    "2020_comptt_55-C-2_Q34"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "P08.EM_WAVES|long",
+   "topic_id": "P08.EM_WAVES",
+   "chapter_id": "P08",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4591,
+   "candidate_text": "Electromagnetic waves used as a diagnostic tool in medicine are (A) X-rays. (B) ultraviolet rays. (C) infrared radiation. (D) ultrasonic waves.",
+   "candidate_source": "2020_main_55-2-2_Q08",
+   "evidence_ids": [
+    "2020_main_55-2-2_Q08",
+    "2020_main_55-2-3_Q03",
+    "2020_main_55-2-1_Q06",
+    "2020_main_55-1-1_Q32",
+    "2020_main_55-1-3_Q28"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "P08.EM_WAVES|case",
+   "topic_id": "P08.EM_WAVES",
+   "chapter_id": "P08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4577,
+   "candidate_text": "(a) Write the expression for the speed of light in a material medium of relative permittivity r and relative magnetic permeability r. (b) Write the wavelength range and name of the electromagnetic waves which are used in (i) radar systems for aircraft navigation, and (ii) Earth satellites to observe the growth of the crops.",
+   "candidate_source": "2020_main_55-1-1_Q32",
+   "evidence_ids": [
+    "2020_main_55-2-2_Q08",
+    "2020_main_55-2-3_Q03",
+    "2020_main_55-2-1_Q06",
+    "2020_main_55-1-1_Q32",
+    "2020_main_55-1-3_Q28"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "P09.PRISM|long",
+   "topic_id": "P09.PRISM",
+   "chapter_id": "P09",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4564,
+   "candidate_text": "(a) Draw the ray diagram showing refraction of ray of light through a glass prism. Derive the expression for the refractive index of the material of prism in terms of the angle of prism A and angle of minimum deviation m. (b) A ray of light PQ enters an isosceles right angled prism ABC of refractive index 1.5 as shown in figure. Trace the path of the ray through the prism. (ii) What will be the effect on the path of the ray if the refractive index of the prism is 1.4 ? OR (a) Two thin lenses are placed coaxially in contact. Obtain the expression for the focal length of this combination in terms of the focal lengths of the two lenses. (b) A converging lens of refractive index 1.5 has a power of 10 D. When it is completely immersed in a liquid, it behaves as a diverging lens of focal length 50 cm. Find the refractive index of the liquid. .55/4/2.",
+   "candidate_source": "2020_main_55-4-2_Q37",
+   "evidence_ids": [
+    "2020_main_55-4-2_Q37",
+    "2020_main_55-4-1_Q36",
+    "2020_main_55-4-3_Q35"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "P11.DE_BROGLIE|long",
+   "topic_id": "P11.DE_BROGLIE",
+   "chapter_id": "P11",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4523,
+   "candidate_text": "The kinetic energy of a proton and that of an -particle are 4 eV and 1 eV, respectively. The ratio of the de-Broglie wavelengths associated with them, will be (a) 2:1 (b) 1:1 (c) 1:2 (d) 4:1",
+   "candidate_source": "2020_main_55-4-1_Q05",
+   "evidence_ids": [
+    "2020_main_55-4-1_Q05",
+    "2020_main_55-4-3_Q09",
+    "2020_main_55-4-2_Q07",
+    "2019_main_55-5-1_Q03",
+    "2020_main_55-3-2_Q26"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4483,
+   "candidate_text": "Explain the formation of potential barrier and depletion region in a p-n junction diode. What is effect of applying forward bias on the width of depletion region ? OR What is photo diode ? Briefly explain its working and draw its V-I characteristics.",
+   "candidate_source": "2020_main_55-5-3_Q29",
+   "evidence_ids": [
+    "2020_main_55-5-3_Q29",
+    "2020_comptt_55-C-2_Q21",
+    "2020_comptt_55-C-1_Q27",
+    "2020_comptt_55-C-3_Q25",
+    "2019_main_55-5-1_Q23"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "P09.PRISM|long",
+   "topic_id": "P09.PRISM",
+   "chapter_id": "P09",
+   "band": "long",
+   "instance": 2,
+   "prob": 0.4414,
+   "candidate_text": null,
+   "candidate_source": null,
+   "evidence_ids": [
+    "2020_main_55-4-2_Q37",
+    "2020_main_55-4-1_Q36",
+    "2020_main_55-4-3_Q35"
+   ]
+  }
+ ],
+ "record_sha256": "39bcae7bdca1092c10518f01485f2a7642580d3a31a8954d8e6c8b8ecfa2adad"
+}

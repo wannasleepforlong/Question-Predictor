@@ -1,0 +1,407 @@
+{
+ "target_exam": "CBSE phy12 2022 (main)",
+ "method": "B6_constrained__A_static_2019",
+ "forecast_timestamp": "2026-11-30T12:02:48",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "ca9a2a969a8e61db",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 12,
+  "frozen_before": 2020,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": true,
+  "scoped": true
+ },
+ "n_history_questions": 564,
+ "family_probabilities": {
+  "P08.EM_WAVES|short": [
+   0.7459,
+   0.2367,
+   0.0602
+  ],
+  "P08.EM_WAVES|case": [
+   0.2608,
+   0.0913,
+   0.0261
+  ],
+  "P08.EM_WAVES|long": [
+   0.0436,
+   0.0153,
+   0.0044
+  ],
+  "P09.REFLECTION_REFRACTION|short": [
+   0.9084,
+   0.3275,
+   0.0712
+  ],
+  "P09.REFLECTION_REFRACTION|case": [
+   0.2585,
+   0.0905,
+   0.0259
+  ],
+  "P09.REFLECTION_REFRACTION|long": [
+   0.2078,
+   0.059,
+   0.0169
+  ],
+  "P09.PRISM|short": [
+   0.5383,
+   0.1649,
+   0.0564
+  ],
+  "P09.PRISM|case": [
+   0.1575,
+   0.0551,
+   0.0158
+  ],
+  "P09.PRISM|long": [
+   0.1028,
+   0.036,
+   0.0103
+  ],
+  "P09.INSTRUMENTS|short": [
+   0.6847,
+   0.194,
+   0.0554
+  ],
+  "P09.INSTRUMENTS|case": [
+   0.2012,
+   0.0704,
+   0.0201
+  ],
+  "P09.INSTRUMENTS|long": [
+   0.1841,
+   0.0459,
+   0.0131
+  ],
+  "P10.HUYGENS_INTERFERENCE|short": [
+   0.6747,
+   0.1948,
+   0.0557
+  ],
+  "P10.HUYGENS_INTERFERENCE|case": [
+   0.2302,
+   0.0806,
+   0.023
+  ],
+  "P10.HUYGENS_INTERFERENCE|long": [
+   0.3095,
+   0.0809,
+   0.0231
+  ],
+  "P10.DIFFRACTION_POLARISATION|short": [
+   0.8357,
+   0.2988,
+   0.0705
+  ],
+  "P10.DIFFRACTION_POLARISATION|case": [
+   0.2913,
+   0.102,
+   0.0291
+  ],
+  "P10.DIFFRACTION_POLARISATION|long": [
+   0.3318,
+   0.1024,
+   0.0293
+  ],
+  "P11.PHOTOELECTRIC|short": [
+   0.8791,
+   0.239,
+   0.0683
+  ],
+  "P11.PHOTOELECTRIC|case": [
+   0.2761,
+   0.0966,
+   0.0276
+  ],
+  "P11.PHOTOELECTRIC|long": [
+   0.0289,
+   0.0101,
+   0.0029
+  ],
+  "P11.DE_BROGLIE|short": [
+   0.5205,
+   0.1456,
+   0.0416
+  ],
+  "P11.DE_BROGLIE|case": [
+   0.1682,
+   0.0589,
+   0.0168
+  ],
+  "P11.DE_BROGLIE|long": [
+   0.0176,
+   0.0062,
+   0.0018
+  ],
+  "P12.ATOM_MODELS|short": [
+   0.9624,
+   0.3412,
+   0.0844
+  ],
+  "P12.ATOM_MODELS|case": [
+   0.3658,
+   0.128,
+   0.0366
+  ],
+  "P12.ATOM_MODELS|long": [
+   0.0407,
+   0.0143,
+   0.0041
+  ],
+  "P13.NUCLEI|short": [
+   0.9084,
+   0.2883,
+   0.0712
+  ],
+  "P13.NUCLEI|case": [
+   0.2761,
+   0.0966,
+   0.0276
+  ],
+  "P13.NUCLEI|long": [
+   0.0444,
+   0.0156,
+   0.0044
+  ],
+  "P14.SEMICONDUCTORS_DIODES|short": [
+   0.7874,
+   0.2462,
+   0.0592
+  ],
+  "P14.SEMICONDUCTORS_DIODES|case": [
+   0.2294,
+   0.0803,
+   0.0229
+  ],
+  "P14.SEMICONDUCTORS_DIODES|long": [
+   0.1107,
+   0.0251,
+   0.0072
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "P12.ATOM_MODELS|short",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.9624,
+   "candidate_text": "Estimate the ratio of the wavelengths associated with the electron orbiting around the nucleus in the first and second excited states of hydrogen atom.",
+   "candidate_source": "2019_comptt_55-1-2_Q08",
+   "evidence_ids": [
+    "2019_comptt_55-1-2_Q08",
+    "2019_comptt_55-1-3_Q07",
+    "2019_comptt_55-1-1_Q09",
+    "2019_main_55-4-1_Q20",
+    "2019_main_55-1-3_Q11"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "P09.REFLECTION_REFRACTION|short",
+   "topic_id": "P09.REFLECTION_REFRACTION",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.9084,
+   "candidate_text": "AWdm A beam of light converges at a point P. Now a convex lens is placed in the path of the convergent beam at 15 cm from P. At what point does a beam converge if the convex lens has a focal length 10 cm ? OR 55/4/2 An object is kept in front of a concave mirror of focal length 15 cm. The image formed is real and three times the size of the object. Calculate the distance of the object from the mirror.",
+   "candidate_source": "2019_main_55-4-2_Q06",
+   "evidence_ids": [
+    "2019_main_55-4-2_Q06",
+    "2019_main_55-4-1_Q09",
+    "2019_main_55-4-3_Q10",
+    "2019_comptt_55-1-1_Q18",
+    "2019_comptt_55-1-3_Q19"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "P13.NUCLEI|short",
+   "topic_id": "P13.NUCLEI",
+   "chapter_id": "P13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.9084,
+   "candidate_text": "(a) (b) (a) Explain the processes of nuclear fission and nuclear fusion by using the plot of binding energy per nucleon (BE/A) versus the mass number A. (b) A radioactive isotope has a half-life of 10 years. How long will it take for the activity to reduce to 3·125% ?",
+   "candidate_source": "2018_main_55-1_Q19",
+   "evidence_ids": [
+    "2018_main_55-1_Q19",
+    "2018_main_55-2_Q21",
+    "2018_main_55-3_Q13",
+    "2019_main_55-4-3_Q15",
+    "2019_main_55-3-2_Q10"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "P11.PHOTOELECTRIC|short",
+   "topic_id": "P11.PHOTOELECTRIC",
+   "chapter_id": "P11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8791,
+   "candidate_text": "(a) (b) AWdm (a) (b) (c) (a) Plot a graph to show the variation of stopping potential with frequency of incident radiation in relation to photoelectric effect. (b) Use Einstein’s photoelectric equation to show how from this graph, (i) Threshold frequency, and (ii) Planck’s constant can be determined. OR (a) How does one explain the emission of electrons from a photosensitive surface with the help of Einstein’s photoelectric equation ? 55/3/1 (b) Work function of aluminium is 4·2 eV. If two photons each of energy 2·5 eV are incident on its surface, will the emission of electrons take place ? Justify your answer. (c) The stopping potential in an experiment on photoelectric effect is 1·5 V. What is the maximum kinetic energy of the photoelectrons emitted ? Calculate in Joules.",
+   "candidate_source": "2019_main_55-3-1_Q22",
+   "evidence_ids": [
+    "2019_main_55-3-1_Q22",
+    "2019_main_55-3-2_Q19",
+    "2019_main_55-3-3_Q15",
+    "2019_main_55-1-3_Q06",
+    "2019_comptt_55-1-2_Q20"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "P10.DIFFRACTION_POLARISATION|short",
+   "topic_id": "P10.DIFFRACTION_POLARISATION",
+   "chapter_id": "P10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8357,
+   "candidate_text": "(a) (b) (a) Show using a proper diagram how unpolarised light can be linearly polarised by reflection from a transparent glass surface. (b) The figure shows a ray of light falling normally on the face AB of an equilateral glass prism having refractive index 2 3 , placed in water of refractive index",
+   "candidate_source": "2018_main_55-1_Q15",
+   "evidence_ids": [
+    "2018_main_55-1_Q15",
+    "2018_main_55-2_Q16",
+    "2018_main_55-3_Q17",
+    "2019_main_55-3-1_Q21",
+    "2019_main_55-3-3_Q16"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7874,
+   "candidate_text": "(a) (b) (c) The figure shows the V-I characteristic of a semiconductor diode designed to operate under reverse bias. (a) Identify the semiconductor diode used. (b) Draw the circuit diagram to obtain the given characteristics of this device. (c) Briefly explain one use of this device. 55/5/3 IÊS> X",
+   "candidate_source": "2019_main_55-5-3_Q24",
+   "evidence_ids": [
+    "2019_main_55-5-3_Q24",
+    "2019_main_55-5-2_Q24",
+    "2019_main_55-5-1_Q23",
+    "2019_main_55-1-3_Q24",
+    "2019_main_55-1-2_Q24"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "P08.EM_WAVES|short",
+   "topic_id": "P08.EM_WAVES",
+   "chapter_id": "P08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7459,
+   "candidate_text": "(a) (b) (a) Identify the part of the electromagnetic spectrum used in (i) radar and (ii) eye surgery. Write their frequency range. (b) Prove that the average energy density of the oscillating electric field is equal to that of the oscillating magnetic field.",
+   "candidate_source": "2019_main_55-1-2_Q23",
+   "evidence_ids": [
+    "2019_main_55-1-2_Q23",
+    "2019_main_55-1-3_Q20",
+    "2019_main_55-1-1_Q15",
+    "2018_main_55-1_Q08",
+    "2018_main_55-2_Q06"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "P09.INSTRUMENTS|short",
+   "topic_id": "P09.INSTRUMENTS",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6847,
+   "candidate_text": "AWdm Draw the ray diagram of an astronomical telescope showing image formation in the normal adjustment position. Write the expression for its magnifying power. OR Draw a labelled ray diagram to show image formation by a compound microscope and write the expression for its resolving power. 55/2/1",
+   "candidate_source": "2019_main_55-2-1_Q09",
+   "evidence_ids": [
+    "2019_main_55-2-1_Q09",
+    "2019_main_55-2-2_Q10",
+    "2019_main_55-2-3_Q10",
+    "2019_main_55-4-1_Q10",
+    "2019_main_55-1-1_Q19"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "P10.HUYGENS_INTERFERENCE|short",
+   "topic_id": "P10.HUYGENS_INTERFERENCE",
+   "chapter_id": "P10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6747,
+   "candidate_text": "(a) (b) 55/4/1 The figure shows a modified Young’s double slit experimental set-up. (a) Write the condition for constructive interference. (b) Obtain an expression for the fringe width.",
+   "candidate_source": "2019_main_55-4-1_Q11",
+   "evidence_ids": [
+    "2019_main_55-4-1_Q11",
+    "2019_main_55-4-2_Q12",
+    "2019_main_55-4-3_Q12",
+    "2018_main_55-1_Q16",
+    "2018_main_55-3_Q15"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "P09.PRISM|short",
+   "topic_id": "P09.PRISM",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5383,
+   "candidate_text": "AWdm (a) (b) 55/4/3 Draw a ray diagram to show the image formation of a distant object by a refracting telescope. Write the expression for its angular magnification in terms of the focal lengths of the lenses used. State the important considerations required to achieve large resolution and their consequent limitations. OR (a) Plot a graph for angle of deviation as a function of angle of incidence for a triangular prism. (b) Derive the relation for the refractive index of the prism in terms of the angle of minimum deviation and angle of prism.",
+   "candidate_source": "2019_main_55-4-3_Q20",
+   "evidence_ids": [
+    "2019_main_55-4-3_Q20",
+    "2019_main_55-4-2_Q14",
+    "2019_main_55-4-1_Q18",
+    "2019_main_55-2-1_Q22",
+    "2019_main_55-1-2_Q09"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "P11.DE_BROGLIE|short",
+   "topic_id": "P11.DE_BROGLIE",
+   "chapter_id": "P11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5205,
+   "candidate_text": "(a) (b) AWdm (a) (ii) (b) 55/4/1 (a) State briefly, with what purpose was Davisson and Germer experiment performed and what inference was drawn from this. (b) Obtain an expression for the ratio of the accelerating potentials required to accelerate a proton and an -particle to have the same de-Broglie wavelength associated with them. OR (a) An electron and a proton are accelerated through the same potential. Which one of the two has greater value of de-Broglie wavelength associated with it, and (ii) lesser momentum ? Justify your answer in each case. (b) How is the momentum of a particle related with its de-Broglie wavelength ? Show the variation on a graph.",
+   "candidate_source": "2019_main_55-4-1_Q19",
+   "evidence_ids": [
+    "2019_main_55-4-1_Q19",
+    "2019_main_55-4-3_Q22",
+    "2019_main_55-4-2_Q22",
+    "2019_main_55-2-1_Q07",
+    "2019_main_55-2-2_Q06"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "P12.ATOM_MODELS|case",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.3658,
+   "candidate_text": "(a) (b) (a) Using Bohr’s postulates, derive the expression for the orbital period of the electron moving in the nth orbit of hydrogen atom. (b) Write Rydberg’s formula for wavelengths of the spectral lines of hydrogen atom spectrum. Mention to which series in the emission spectrum of hydrogen, H line belongs.",
+   "candidate_source": "2019_main_55-4-1_Q20",
+   "evidence_ids": [
+    "2019_comptt_55-1-2_Q08",
+    "2019_comptt_55-1-3_Q07",
+    "2019_comptt_55-1-1_Q09",
+    "2019_main_55-4-1_Q20",
+    "2019_main_55-1-3_Q11"
+   ]
+  }
+ ],
+ "record_sha256": "576807e58310d5988ae5ea1d0b86beaf98d6e253f496c4743caac2abbe83c0bd"
+}

@@ -1,0 +1,606 @@
+{
+ "target_exam": "CBSE chem12 2026 (main)",
+ "method": "B4_retrieval",
+ "forecast_timestamp": "2026-11-30T12:02:51",
+ "information_cutoff": "papers with exam year < 2026 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "8f6572080efb7629",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 33,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 3536,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "H02.CONCENTRATION_RAOULT|short",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "",
+   "candidate_source": "2025_main_56-2-1_Q23",
+   "evidence_ids": [
+    "2020_main_56-2-1_Q08",
+    "2020_main_56-2-2_Q09",
+    "2020_main_56-2-3_Q07",
+    "2020_main_56-3-3_Q07",
+    "2020_main_56-5-1_Q31"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "H02.CONCENTRATION_RAOULT|short",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "56/6/2 For Questions number 13 to 16, two statements are given — one labelled as Assertion (A) and the other labelled as Reason (R). Select the correct answer to these questions from the codes (A), (B), (C) and (D) as given below. (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A). (C) Assertion (A) is true, but Reason (R) is false. (D) Assertion (A) is false, but Reason (R) is true.",
+   "candidate_source": "2025_main_56-6-2_Q17",
+   "evidence_ids": [
+    "2020_comptt_56-C-1_Q20",
+    "2020_comptt_56-C-2_Q20",
+    "2020_comptt_56-C-3_Q20",
+    "2020_main_56-1-1_Q21",
+    "2020_main_56-1-2_Q20"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "H04.RATE_LAW_ORDER|objective",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The unit of the rate of reaction is the same as that of the rate constant for a : (a) first order reaction (b) second order reaction (c) zero order reaction (d) it cannot be same",
+   "candidate_source": "2023_main_56-3-1_Q07",
+   "evidence_ids": [
+    "2020_main_56-3-2_Q12",
+    "2023_main_56-3-1_Q07",
+    "2024_main_56-5-1_Q14",
+    "2024_main_56-5-3_Q13",
+    "2025_main_56-6-1_Q11"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "H04.RATE_LAW_ORDER|objective",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : The molecularity of the reaction + Br 2HBr appears to be 2. Reason (R) : Two molecules of the reactants are involved in the given elementary reaction.",
+   "candidate_source": "2025_comptt_56-S-2_Q13",
+   "evidence_ids": [
+    "2020_main_56-1-1_Q20",
+    "2020_main_56-1-2_Q16",
+    "2020_main_56-1-3_Q16",
+    "2023_main_56-1-1_Q17",
+    "2023_main_56-1-2_Q16"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "H02.COLLIGATIVE|short",
+   "topic_id": "H02.COLLIGATIVE",
+   "chapter_id": "H02",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "0 3 g of acetic acid (Molar mass = 60 g mol–1) dissolved in 30 g of benzene shows a depression in freezing point equal to 0 45 C. Calculate the percentage association of acid if it forms a dimer in the solution. (Given : Kf for benzene = 5 12 K kg mol–1) 56/7/2 -",
+   "candidate_source": "2025_main_56-7-2_Q28",
+   "evidence_ids": [
+    "2020_main_56-4-2_Q30",
+    "2020_main_56-4-3_Q29",
+    "2023_main_56-3-1_Q28",
+    "2023_main_56-3-2_Q29",
+    "2023_main_56-3-3_Q29"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "H04.ARRHENIUS|short",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A certain reaction is 50% complete in 20 minutes at 300 K and the same reaction is 50% complete in 5 minutes at 350 K. Calculate the activation energy if it is a first order reaction. 3",
+   "candidate_source": "2025_main_56-1-1_Q24",
+   "evidence_ids": [
+    "2018_main_56-1_Q13",
+    "2018_main_56-2_Q20",
+    "2018_main_56-3_Q12",
+    "2023_main_56-2-1_Q28",
+    "2023_main_56-2-2_Q29"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "H04.ARRHENIUS|short",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The rate of a reaction quadruples when the temperature changes from 293 K to 313 K. Calculate the energy of activation of the reaction assuming that it does not change with temperature. 3 <hr/>",
+   "candidate_source": "2025_main_56-1-3_Q24",
+   "evidence_ids": [
+    "2023_comptt_56-C-1_Q19",
+    "2023_comptt_56-C-2_Q20",
+    "2023_comptt_56-C-3_Q21",
+    "2024_main_56-5-1_Q27",
+    "2024_main_56-5-2_Q24"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|objective",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Kohlrausch gave the following relation for strong electrolytes : m – A C Which of the following equality holds true ? (A) m as C (B) m as C (C) m as C (D) m as C A",
+   "candidate_source": "2025_main_56-7-2_Q03",
+   "evidence_ids": [
+    "2020_main_56-5-2_Q11",
+    "2023_main_56-3-1_Q08",
+    "2023_main_56-3-2_Q09",
+    "2023_main_56-3-3_Q01",
+    "2025_main_56-7-2_Q03"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "H02.COLLIGATIVE|objective",
+   "topic_id": "H02.COLLIGATIVE",
+   "chapter_id": "H02",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Arrange the following compounds in increasing order of their boiling points : The correct order is (A) (ii) < (i) < (iii) (B) (i) < (ii) < (iii) (C) (iii) < (i) < (ii) (D) (iii) < (ii) < (i)",
+   "candidate_source": "2025_main_56-1-2_Q11",
+   "evidence_ids": [
+    "2019_main_56-1-1_Q02",
+    "2022_comptt_56-6-3_Q01",
+    "2025_main_56-1-1_Q06",
+    "2025_main_56-1-2_Q11"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "H14.PROTEINS_NUCLEIC|objective",
+   "topic_id": "H14.PROTEINS_NUCLEIC",
+   "chapter_id": "H14",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : Vitamin C cannot be stored in our body. Reason (R) : Vitamin C is water soluble and excreted in urine.",
+   "candidate_source": "2025_main_56-7-3_Q16",
+   "evidence_ids": [
+    "2023_main_56-5-2_Q15",
+    "2024_main_56-2-3_Q14",
+    "2025_main_56-7-3_Q16"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "H04.ARRHENIUS|short",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Write the structures of the main products of the following reactions : (a) (b) 56/4/2",
+   "candidate_source": "2025_main_56-4-2_Q21",
+   "evidence_ids": [
+    "2018_main_56-1_Q19",
+    "2019_main_56-3-3_Q11",
+    "2025_main_56-4-2_Q21"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|short",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which of the following solutions will have the highest conductivity at 298 K? (a) 0.01 M HCl solution (b) 0.1 M HCl solution (c) 0.01 M CH 3COOH solution (d) 0.1 M CH 3COOH solution",
+   "candidate_source": "2024_sqp_Q01",
+   "evidence_ids": [
+    "2020_main_56-3-2_Q11",
+    "2023_main_56-2-1_Q08",
+    "2023_main_56-2-2_Q08",
+    "2024_sqp_Q01"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|objective",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : Conductivity decreases with decrease in concentration of electrolyte. Reason (R) : Number of ions per unit volume that carry the current in a solution decreases on dilution.",
+   "candidate_source": "2023_main_56-2-1_Q16",
+   "evidence_ids": [
+    "2020_main_56-3-1_Q16",
+    "2020_main_56-3-2_Q17",
+    "2020_main_56-3-3_Q18",
+    "2020_main_56-5-1_Q16",
+    "2020_main_56-5-2_Q17"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "H13.AMINES|long",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Give reasons : 3 + 2 Aniline on nitration gives good amount of m-nitroaniline, though – NH2 group is o/p directing in electrophilic substitution reactions. (ii) (CH3)2 NH is more basic than (CH3)3N in an aqueous solution. (iii) Ammonolysis of alkyl halides is not a good method to prepare pure primary amines. 56/2/3 (II) : (ii) (b) A, B C : 3 + 1 + 1 2Cl– CuCN A H2O/H+ B NH3 C (ii) Fe/HCl A NaNO2+HCl B C2H5OH C (II) - ? (III) :",
+   "candidate_source": "2023_main_56-2-3_Q33",
+   "evidence_ids": [
+    "2020_main_56-3-1_Q36",
+    "2020_main_56-3-2_Q37",
+    "2020_main_56-3-3_Q35",
+    "2022_main_56-3-1_Q10",
+    "2022_main_56-3-3_Q06"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "H14.CARBOHYDRATES|objective",
+   "topic_id": "H14.CARBOHYDRATES",
+   "chapter_id": "H14",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which of the following is a non-reducing sugar ? (a) Sucrose (b) Maltose (c) Glucose (d) Lactose For Questions number 15 to 18, two statements are given one labelled as Assertion (A) and the other labelled as Reason (R). Select the correct answer to these questions from the codes (a), (b), (c) and (d) as given below. (a) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). (b) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A). (c) Assertion (A) is true, but Reason (R) is false. (d) Assertion (A) is false, but Reason (R) is true. 56/1/3",
+   "candidate_source": "2023_main_56-1-3_Q14",
+   "evidence_ids": [
+    "2020_main_56-3-3_Q15",
+    "2023_main_56-1-3_Q14",
+    "2025_main_56-1-3_Q12"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "H13.AMINES|short",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Arrange the following compounds as directed : (any Two ) (i) In decreasing order of basic strength in aqueous solution : (ii) In increasing order of solubility in water : (iii) In decreasing order of their pKb values :",
+   "candidate_source": "2022_main_56-1-1_Q02",
+   "evidence_ids": [
+    "2020_main_56-4-1_Q33",
+    "2020_main_56-4-2_Q32",
+    "2020_main_56-4-3_Q34",
+    "2022_main_56-1-1_Q02",
+    "2022_main_56-1-2_Q03"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "H13.AMINES|short",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Give reasons : (i) Ammonolysis of alkyl halides is not a good method to prepare pure primary amines. (ii) Aniline does not give Friedel-Crafts reaction. (iii) Although $-NH_2$ group is o/p directing in electrophilic substitution reactions, yet aniline on nitration gives good yield of m-nitroaniline.",
+   "candidate_source": "2022_main_56-3-2_Q09",
+   "evidence_ids": [
+    "2020_main_56-3-3_Q35",
+    "2022_main_56-3-1_Q10",
+    "2022_main_56-3-2_Q09",
+    "2022_main_56-3-3_Q06",
+    "2023_main_56-2-2_Q35"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "H04.ARRHENIUS|short",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(b) Write the main product in the following reactions :",
+   "candidate_source": "2022_main_56-3-3_Q10",
+   "evidence_ids": [
+    "2018_main_56-2_Q13",
+    "2018_main_56-3_Q21",
+    "2020_main_56-3-2_Q30",
+    "2020_main_56-3-3_Q29",
+    "2022_main_56-3-3_Q10"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "H04.RATE_LAW_ORDER|objective",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The half-life period for a zero order reaction is equal to (a) 0.693 (b) (c) 2.303 (d) (where [R]0 is initial concentration of reactant and k is rate constant.)",
+   "candidate_source": "2020_main_56-4-2_Q13",
+   "evidence_ids": [
+    "2020_main_56-4-2_Q13",
+    "2023_main_56-4-1_Q02",
+    "2024_main_56-2-2_Q10"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "H13.AMINES|objective",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : Acetanilide is less basic than aniline. Reason (R) : Acetylation of aniline results in decrease of electron density on nitrogen.",
+   "candidate_source": "2025_main_56-4-3_Q13",
+   "evidence_ids": [
+    "2024_comptt_56-S-1_Q14",
+    "2024_comptt_56-S-2_Q16",
+    "2024_comptt_56-S-3_Q16",
+    "2024_main_56-2-2_Q16",
+    "2025_main_56-4-1_Q16"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "H10.HALOALKANES|short",
+   "topic_id": "H10.HALOALKANES",
+   "chapter_id": "H10",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Define the following : (i) Enantiomers (ii) Racemic mixture (b) Why is chlorobenzene resistant to nucleophilic substitution reaction ?",
+   "candidate_source": "2025_main_56-2-2_Q27",
+   "evidence_ids": [
+    "2019_main_56-5-1_Q20",
+    "2019_main_56-5-2_Q20",
+    "2019_main_56-5-3_Q20",
+    "2025_main_56-2-1_Q26",
+    "2025_main_56-2-2_Q27"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "H10.HALOALKANES|objective",
+   "topic_id": "H10.HALOALKANES",
+   "chapter_id": "H10",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : The boiling points of alkyl halides decrease in the order Reason (R) : The van der Waals forces of attraction decrease in the",
+   "candidate_source": "2025_main_56-5-2_Q13",
+   "evidence_ids": [
+    "2020_main_56-2-1_Q16",
+    "2020_main_56-2-2_Q18",
+    "2020_main_56-2-3_Q20",
+    "2025_main_56-5-1_Q16",
+    "2025_main_56-5-2_Q13"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "H03.CELLS_NERNST|short",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Calculate emf of the following cell at 298 K : Given : Eo",
+   "candidate_source": "2025_comptt_56-S-3_Q23",
+   "evidence_ids": [
+    "2024_main_56-2-1_Q27",
+    "2024_main_56-2-2_Q23",
+    "2024_main_56-2-3_Q26",
+    "2025_comptt_56-S-1_Q24",
+    "2025_comptt_56-S-2_Q23"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|short",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Draw the structures of the major monohalo products in each of the following reactions : 1+1=2 (a) (b)",
+   "candidate_source": "2025_main_56-6-2_Q21",
+   "evidence_ids": [
+    "2024_comptt_56-S-1_Q18",
+    "2024_comptt_56-S-2_Q21",
+    "2024_main_56-1-3_Q18",
+    "2025_main_56-6-1_Q20",
+    "2025_main_56-6-2_Q21"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|short",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "When FeCr2O4 is fused with Na2CO3 in the presence of air it gives a yellow solution of compound (A). Compound (A) on acidification gives compound (B). Compound (B) on reaction with KCl forms an orange coloured (C). An acidified solution of compound (C) oxidises Na2SO3 to (D). Identify (A), (B), (C) and (D).",
+   "candidate_source": "2025_main_56-2-2_Q19",
+   "evidence_ids": [
+    "2019_main_56-2-1_Q09",
+    "2019_main_56-2-2_Q06",
+    "2019_main_56-2-3_Q08",
+    "2025_main_56-1-2_Q18",
+    "2025_main_56-2-2_Q19"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "H03.CELLS_NERNST|objective",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Standard electrode potential for Sn^4+/Sn^2+ couple is +0.15 V and that for the Cr^3+/Cr couple is –0.74 V. The two couples in their standard states are connected to make a cell. The cell potential will be",
+   "candidate_source": "2025_main_56-1-3_Q01",
+   "evidence_ids": [
+    "2024_comptt_56-S-1_Q01",
+    "2024_comptt_56-S-2_Q04",
+    "2025_main_56-1-1_Q02",
+    "2025_main_56-1-2_Q15",
+    "2025_main_56-1-3_Q01"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "H14.CARBOHYDRATES|objective",
+   "topic_id": "H14.CARBOHYDRATES",
+   "chapter_id": "H14",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which of the following aqueous solutions will have the highest freezing point ? (A) 1·0 M KCl (B) 1·0 M Na2SO4 (C) 1·0 M Glucose (D) 1·0 M AlCl3 56/5/1",
+   "candidate_source": "2025_main_56-5-1_Q07",
+   "evidence_ids": [
+    "2023_main_56-5-3_Q07",
+    "2025_main_56-5-1_Q07",
+    "2025_main_56-5-2_Q08",
+    "2025_main_56-5-3_Q09",
+    "2025_main_56-7-2_Q02"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|objective",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : Electrolysis of aqueous NaCl gives H2 at cathode and Cl2 at anode. Reason (R) : Chlorine has higher oxidation potential than H2O.",
+   "candidate_source": "2025_main_56-4-2_Q15",
+   "evidence_ids": [
+    "2023_main_56-3-1_Q16",
+    "2023_main_56-3-2_Q17",
+    "2025_main_56-4-1_Q13",
+    "2025_main_56-4-2_Q15",
+    "2025_main_56-4-3_Q16"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "H13.AMINES|objective",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Hoffmann Bromamide degradation reaction is given by : (A) CH3NO2 (B) CH3NH2 (C) CH3CONH2 (D) CH3CH2NH2",
+   "candidate_source": "2025_main_56-4-2_Q11",
+   "evidence_ids": [
+    "2023_comptt_56-C-1_Q11",
+    "2023_comptt_56-C-3_Q09",
+    "2025_main_56-4-1_Q03",
+    "2025_main_56-4-2_Q11",
+    "2025_main_56-4-3_Q03"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "H08.F_BLOCK|objective",
+   "topic_id": "H08.F_BLOCK",
+   "chapter_id": "H08",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(A) (B) (C) (D) 56/6/2",
+   "candidate_source": "2025_main_56-6-2_Q03",
+   "evidence_ids": [
+    "2024_main_56-2-2_Q02",
+    "2024_main_56-2-2_Q06",
+    "2024_main_56-2-3_Q06",
+    "2024_main_56-3-2_Q06",
+    "2025_main_56-6-2_Q03"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "H04.RATE_LAW_ORDER|objective",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The number of molecules that react with each other in an elementary reaction is a measure of the : (A) activation energy of the reaction (B) stoichiometry of the reaction (C) molecularity of the reaction (D) order of the reaction",
+   "candidate_source": "2025_main_56-2-3_Q04",
+   "evidence_ids": [
+    "2023_main_56-4-3_Q10",
+    "2025_main_56-2-1_Q03",
+    "2025_main_56-2-2_Q14",
+    "2025_main_56-2-3_Q04"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "H11.ALCOHOLS|objective",
+   "topic_id": "H11.ALCOHOLS",
+   "chapter_id": "H11",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "ZnCl RCl + H2O, what is the correct order of reactivity of alcohols ? (A) (B) (C) (D)",
+   "candidate_source": "2025_main_56-7-2_Q08",
+   "evidence_ids": [
+    "2023_main_56-1-1_Q10",
+    "2023_main_56-1-2_Q07",
+    "2023_main_56-1-3_Q04",
+    "2025_main_56-7-2_Q08"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "H11.PHENOLS_ETHERS|objective",
+   "topic_id": "H11.PHENOLS_ETHERS",
+   "chapter_id": "H11",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : p-methoxyphenol is a stronger acid than p-nitrophenol. Reason (R) : Methoxy group shows – I effect whereas nitro group shows + I effect.",
+   "candidate_source": "2025_comptt_56-S-2_Q14",
+   "evidence_ids": [
+    "2024_main_56-5-1_Q16",
+    "2024_main_56-5-2_Q13",
+    "2025_comptt_56-S-2_Q14",
+    "2025_comptt_56-S-3_Q13"
+   ]
+  }
+ ],
+ "record_sha256": "1cbf13f8d36b0e8322a3e70d8373c5d5b7295e0f2b5c5773b5ef27dfe57d91b1"
+}

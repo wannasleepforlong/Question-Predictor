@@ -1,0 +1,543 @@
+{
+ "target_exam": "CBSE Class X Science 2022 (main)",
+ "method": "B0_random_seed2",
+ "forecast_timestamp": "2026-11-30T00:15:12",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "921b5f62b957b8bc",
+ "code_version": "729d4b0ebcbd",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 15,
+  "frozen_hist_before": null,
+  "seed": 2
+ },
+ "n_history_questions": 1107,
+ "family_probabilities": {
+  "C04.BONDING_ALLOTROPES|short": [
+   0.4071,
+   0.1492,
+   0.1308
+  ],
+  "C04.BONDING_ALLOTROPES|case": [
+   0.3643,
+   0.3001,
+   0.046
+  ],
+  "C04.NOMENCLATURE_SERIES|short": [
+   0.1375,
+   0.094,
+   0.0276
+  ],
+  "C04.NOMENCLATURE_SERIES|case": [
+   0.3287,
+   0.2811,
+   0.075
+  ],
+  "C04.CHEM_PROPERTIES|short": [
+   0.3346,
+   0.2163,
+   0.2114
+  ],
+  "C04.CHEM_PROPERTIES|case": [
+   0.4837,
+   0.3415,
+   0.3166
+  ],
+  "C04.ETHANOL_ETHANOIC|short": [
+   0.1958,
+   0.173,
+   0.0936
+  ],
+  "C04.ETHANOL_ETHANOIC|case": [
+   0.4456,
+   0.3878,
+   0.2555
+  ],
+  "C04.SOAPS|short": [
+   0.4621,
+   0.2355,
+   0.1591
+  ],
+  "C04.SOAPS|case": [
+   0.3469,
+   0.0536,
+   0.0523
+  ],
+  "C05.EARLY_CLASSIFICATION|short": [
+   0.4422,
+   0.3399,
+   0.101
+  ],
+  "C05.EARLY_CLASSIFICATION|case": [
+   0.4246,
+   0.3222,
+   0.2033
+  ],
+  "C05.MODERN_PERIODIC|short": [
+   0.4311,
+   0.2967,
+   0.2583
+  ],
+  "C05.MODERN_PERIODIC|case": [
+   0.4461,
+   0.3069,
+   0.2191
+  ],
+  "C08.ASEXUAL|short": [
+   0.4147,
+   0.3463,
+   0.249
+  ],
+  "C08.ASEXUAL|case": [
+   0.2614,
+   0.1695,
+   0.1081
+  ],
+  "C08.DNA_VARIATION|short": [
+   0.351,
+   0.0504,
+   0.0193
+  ],
+  "C08.DNA_VARIATION|case": [
+   0.4489,
+   0.4176,
+   0.2282
+  ],
+  "C08.PLANT_SEXUAL|short": [
+   0.4868,
+   0.296,
+   0.1925
+  ],
+  "C08.PLANT_SEXUAL|case": [
+   0.3829,
+   0.2036,
+   0.0981
+  ],
+  "C08.HUMAN_REPRODUCTION|short": [
+   0.3019,
+   0.0906,
+   0.0859
+  ],
+  "C08.HUMAN_REPRODUCTION|case": [
+   0.4165,
+   0.0563,
+   0.01
+  ],
+  "C08.REPRODUCTIVE_HEALTH|short": [
+   0.2442,
+   0.2253,
+   0.0497
+  ],
+  "C08.REPRODUCTIVE_HEALTH|case": [
+   0.4687,
+   0.3101,
+   0.252
+  ],
+  "C09.MENDEL_INHERITANCE|short": [
+   0.3752,
+   0.3086,
+   0.2872
+  ],
+  "C09.MENDEL_INHERITANCE|case": [
+   0.4824,
+   0.2533,
+   0.1133
+  ],
+  "C09.SEX_DETERMINATION|short": [
+   0.3445,
+   0.2775,
+   0.021
+  ],
+  "C09.SEX_DETERMINATION|case": [
+   0.4636,
+   0.3923,
+   0.1481
+  ],
+  "C09.EVOLUTION|short": [
+   0.1483,
+   0.0064,
+   0.0049
+  ],
+  "C09.EVOLUTION|case": [
+   0.4137,
+   0.0552,
+   0.0287
+  ],
+  "C12.CURRENT_PD|short": [
+   0.4909,
+   0.2229,
+   0.1592
+  ],
+  "C12.CURRENT_PD|case": [
+   0.1948,
+   0.183,
+   0.0245
+  ],
+  "C12.OHMS_RESISTIVITY|short": [
+   0.2617,
+   0.074,
+   0.0034
+  ],
+  "C12.OHMS_RESISTIVITY|case": [
+   0.2203,
+   0.1512,
+   0.1049
+  ],
+  "C12.SERIES_PARALLEL|short": [
+   0.4548,
+   0.3067,
+   0.1427
+  ],
+  "C12.SERIES_PARALLEL|case": [
+   0.4809,
+   0.1045,
+   0.0297
+  ],
+  "C12.HEATING_POWER|short": [
+   0.3853,
+   0.2815,
+   0.032
+  ],
+  "C12.HEATING_POWER|case": [
+   0.3343,
+   0.2284,
+   0.0924
+  ],
+  "C13.FIELD_LINES|short": [
+   0.4517,
+   0.4335,
+   0.3969
+  ],
+  "C13.FIELD_LINES|case": [
+   0.4883,
+   0.3073,
+   0.0264
+  ],
+  "C13.CURRENT_FIELD|short": [
+   0.3104,
+   0.1275,
+   0.0431
+  ],
+  "C13.CURRENT_FIELD|case": [
+   0.4023,
+   0.2233,
+   0.1928
+  ],
+  "C13.FORCE_MOTOR|short": [
+   0.412,
+   0.3962,
+   0.2734
+  ],
+  "C13.FORCE_MOTOR|case": [
+   0.4872,
+   0.3026,
+   0.203
+  ],
+  "C13.EMI_GENERATOR|short": [
+   0.4838,
+   0.4413,
+   0.022
+  ],
+  "C13.EMI_GENERATOR|case": [
+   0.3568,
+   0.2797,
+   0.0963
+  ],
+  "C13.DOMESTIC_CIRCUITS|short": [
+   0.2743,
+   0.1446,
+   0.0527
+  ],
+  "C13.DOMESTIC_CIRCUITS|case": [
+   0.4534,
+   0.3355,
+   0.0016
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|short": [
+   0.2328,
+   0.1289,
+   0.1025
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|case": [
+   0.4839,
+   0.4091,
+   0.0588
+  ],
+  "C15.OZONE_WASTE|short": [
+   0.472,
+   0.3204,
+   0.1223
+  ],
+  "C15.OZONE_WASTE|case": [
+   0.3487,
+   0.18,
+   0.0435
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "C12.CURRENT_PD|short",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4909,
+   "candidate_text": "(a) (b) The current flowing through a resistor connected in a circuit and the potential difference developed across its ends are as shown in the diagram by milliammeter and voltmeter readings respectively : (a) What are the least counts of these meters ? (b) What is the resistance of the resistor ?",
+   "candidate_source": "2019_main_31-2-1_Q27",
+   "evidence_ids": [
+    "2019_main_31-2-1_Q27",
+    "2019_main_31-2-3_Q22",
+    "2019_main_31-2-2_Q24",
+    "2019_main_31-3-1_Q27",
+    "2019_main_31-3-3_Q24"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "C13.FIELD_LINES|case",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4883,
+   "candidate_text": "(a) Draw the pattern of magnetic field lines due to a magnetic field through and around a current carrying circular loop. (b) Name and state the rule to find out the direction of magnetic field inside and around the loop. IÊS> J",
+   "candidate_source": "2020_main_31-5-3_Q24",
+   "evidence_ids": [
+    "2020_main_31-5-3_Q24",
+    "2019_comptt_31-1-2_Q17",
+    "2019_main_31-1-3_Q17",
+    "2020_main_31-5-1_Q23",
+    "2020_main_31-5-2_Q24"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "C13.FORCE_MOTOR|case",
+   "topic_id": "C13.FORCE_MOTOR",
+   "chapter_id": "C13",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4872,
+   "candidate_text": "(a) (b) (c) (ii) (iii) (a) State Fleming’s left hand rule. (b) Write the principle of working of an electric motor. (c) Explain the function of the following parts of an electric motor. (i) Armature (ii) Brushes (iii) Split ring",
+   "candidate_source": "2018_main_31-1_Q21",
+   "evidence_ids": [
+    "2018_main_31-1_Q21",
+    "2018_main_31-2_Q16",
+    "2018_main_31-3_Q19",
+    "2019_main_31-3-1_Q21",
+    "2019_main_31-3-2_Q18"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "C08.PLANT_SEXUAL|short",
+   "topic_id": "C08.PLANT_SEXUAL",
+   "chapter_id": "C08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4868,
+   "candidate_text": "AWdm Draw labelled diagram to show the following parts in an embryo of a pea seed : Cotyledon, Plumule, Radical OR A student observed a permanent slide showing asexual reproduction in Hydra. Draw labelled diagram in proper sequence of the observations that must have been made by the student. Name the process of reproduction also.",
+   "candidate_source": "2019_main_31-5-2_Q22",
+   "evidence_ids": [
+    "2019_main_31-5-2_Q22",
+    "2019_main_31-5-3_Q24",
+    "2019_main_31-5-1_Q27",
+    "2019_comptt_31-1-1_Q24",
+    "2019_comptt_31-1-3_Q23"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|case",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4839,
+   "candidate_text": "Human body is made up of five important components, of which water is the main component. Food as well as potable water are essential for every human being. The food is obtained from plants through agriculture. Pesticides are being used extensively for a high yield in the fields. These pesticides are absorbed by the plants from the soil along with water and minerals and from the water bodies these pesticides are taken up by the aquatic animals and plants. As these chemicals are not biodegradable, they get accumulated progressively at each trophic level. The maximum concentration of these chemicals gets accumulated in our bodies and greatly affects the health of our mind and body. (a) Why is the maximum concentration of pesticides found in human beings ? 1 (b) Give one method which could be applied to reduce our intake of pesticides through food to some extent. 1 (c) Various steps in a food chain represent : (a) Food web (b) Trophic level (c) Ecosystem (d) Biomagnification 1 (d) With regard to various food chains operating in an ecosystem, man is a : (a) Consumer (b) Producer (c) Producer and consumer (d) Producer and decomposer 1",
+   "candidate_source": "2020_main_31-1-1_Q04",
+   "evidence_ids": [
+    "2020_main_31-1-1_Q04",
+    "2020_main_31-1-2_Q04",
+    "2020_main_31-1-3_Q04"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "C13.EMI_GENERATOR|short",
+   "topic_id": "C13.EMI_GENERATOR",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4838,
+   "candidate_text": "Two coils of insulated copper wire are wound over a non-conducting cylinder as shown. Coil 1 has comparative large number of turns. State your observations, when Key K is closed. (ii) Key K is opened. Give reason for each of your observations.",
+   "candidate_source": "2020_main_31-2-2_Q22",
+   "evidence_ids": [
+    "2020_main_31-2-2_Q22",
+    "2020_main_31-2-1_Q23",
+    "2020_main_31-2-3_Q24",
+    "2019_main_31-5-1_Q11",
+    "2020_main_31-1-3_Q02"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "C04.CHEM_PROPERTIES|case",
+   "topic_id": "C04.CHEM_PROPERTIES",
+   "chapter_id": "C04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4837,
+   "candidate_text": "(a) Define isomerism. Draw all possible isomers of butane. (b) ‘‘A compound ‘X’ on combustion gives a yellow flame with lots of smoke.’’ What inference would you draw from this statement ? (c) State the role of alkaline KMnO4 in the reaction involving conversion of an alcohol to corresponding carboxylic acid.",
+   "candidate_source": "2020_main_31-5-3_Q25",
+   "evidence_ids": [
+    "2020_main_31-5-3_Q25",
+    "2020_main_31-5-1_Q26",
+    "2020_main_31-1-2_Q21",
+    "2020_main_31-1-1_Q17",
+    "2020_main_31-3-2_Q26"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "C09.MENDEL_INHERITANCE|case",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4824,
+   "candidate_text": "(a) Why did Mendel carry out an experiment to study inheritance of two traits in garden-pea ? (b) What were his findings with respect to inheritance of traits in F1 and F2 generation ? (c) State the ratio obtained in the F2 generation in the above mentioned experiment.",
+   "candidate_source": "2020_main_31-2-2_Q21",
+   "evidence_ids": [
+    "2020_main_31-2-2_Q21",
+    "2020_main_31-5-1_Q20",
+    "2020_main_31-5-3_Q21",
+    "2019_main_31-1-3_Q12",
+    "2019_main_31-1-1_Q12"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "C12.SERIES_PARALLEL|case",
+   "topic_id": "C12.SERIES_PARALLEL",
+   "chapter_id": "C12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4809,
+   "candidate_text": "(a) (b) AWdm (a) (b) (a) Three resistors of resistances R1, R2 and R3 are connected (i) in series, and (ii) in parallel. Write expressions for the equivalent resistance of the combination in each case. (b) Two identical resistors of 12 each are connected to a battery of 3 V. Calculate the ratio of the power consumed by the resulting combinations with minimum resistance and maximum resistance. OR (a) Write the relation between resistance and electrical resistivity of the material of a conductor in the shape of a cylinder of length ‘l’ and area of cross-section ‘A’. Hence derive the S.I. unit of electrical resistivity. (b) Resistance of a metal wire of length 5 m is 100 . If the area of cross-section of the wire is 3 10–7 m2, calculate the resistivity of the metal.",
+   "candidate_source": "2019_main_31-3-1_Q20",
+   "evidence_ids": [
+    "2019_main_31-3-1_Q20",
+    "2019_main_31-3-2_Q17",
+    "2019_main_31-3-3_Q19",
+    "2019_main_31-4-1_Q19",
+    "2019_main_31-4-2_Q20"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "C15.OZONE_WASTE|short",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.472,
+   "candidate_text": "(a) State one important function of ozone layer at the higher level in the atmosphere. (b) How is ozone formed ? (c) It has been observed that ozone layer is getting depleted. Name the compound responsible for ozone depletion. OR What are decomposers ? List two consequences of their absence in the ecosystem.",
+   "candidate_source": "2020_main_31-2-3_Q18",
+   "evidence_ids": [
+    "2020_main_31-2-3_Q18",
+    "2019_main_31-2-1_Q15",
+    "2019_main_31-2-2_Q11",
+    "2018_main_31-1_Q14",
+    "2018_main_31-2_Q14"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "C08.REPRODUCTIVE_HEALTH|case",
+   "topic_id": "C08.REPRODUCTIVE_HEALTH",
+   "chapter_id": "C08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4687,
+   "candidate_text": "(a) (b) hmoVr h¢ ? AWdm (a) (b) (a) What is reproduction ? List its two types. (b) How are the modes of reproduction different in unicellular and multicellular organisms ? OR (a) What are Sexually Transmitted Diseases (STD) ? List two viral and two bacterial STDs. (b) What is contraception ? List three reasons for adopting contraceptive methods.",
+   "candidate_source": "2019_main_31-3-1_Q18",
+   "evidence_ids": [
+    "2019_main_31-3-1_Q18",
+    "2019_main_31-3-2_Q19",
+    "2019_main_31-3-3_Q21",
+    "2020_main_31-2-1_Q28",
+    "2020_main_31-2-2_Q27"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "C09.SEX_DETERMINATION|case",
+   "topic_id": "C09.SEX_DETERMINATION",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4636,
+   "candidate_text": "What are chromosomes ? Explain how in sexually reproducing organisms the number of chromosomes in the progeny is maintained.",
+   "candidate_source": "2020_main_31-2-1_Q21",
+   "evidence_ids": [
+    "2020_main_31-2-1_Q21",
+    "2020_main_31-2-3_Q20",
+    "2020_main_31-4-3_Q13",
+    "2020_main_31-4-1_Q14",
+    "2020_comptt_31-C-2_Q01"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "C04.SOAPS|short",
+   "topic_id": "C04.SOAPS",
+   "chapter_id": "C04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4621,
+   "candidate_text": "(a) How is a soap different from a detergent in composition ? (b) Design an activity to show that a detergent works well with all types of water while a soap does not.",
+   "candidate_source": "2020_main_31-4-3_Q17",
+   "evidence_ids": [
+    "2020_main_31-4-3_Q17",
+    "2019_comptt_31-1-2_Q06"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "C12.SERIES_PARALLEL|short",
+   "topic_id": "C12.SERIES_PARALLEL",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4548,
+   "candidate_text": ", 9 , (i) 13.5 , (ii) 6 ? (a) Show how would you join three resistors, each of resistance 9 so that the equivalent resistance of the combination is (i) 13.5 (ii) 6 ? OR (a) Write Joule’s law of heating. (b) Two lamps, one rated 100 W; 220 V, and the other 60 W; 220 V, are connected in parallel to electric mains supply. Find the current drawn by two bulbs from the line, if the supply voltage is 220 V.",
+   "candidate_source": "2018_main_31-1_Q12",
+   "evidence_ids": [
+    "2018_main_31-1_Q12",
+    "2018_main_31-2_Q08",
+    "2018_main_31-3_Q06",
+    "2019_comptt_31-1-3_Q07",
+    "2019_comptt_31-1-2_Q14"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "C13.DOMESTIC_CIRCUITS|case",
+   "topic_id": "C13.DOMESTIC_CIRCUITS",
+   "chapter_id": "C13",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4534,
+   "candidate_text": "(a) State with reasons the mode of connecting all electrical appliances in common domestic electric circuits. (b) Which two separate circuits are often used in domestic electric circuits and why ? (c) When does an electric short circuit occur ? How can it be prevented ?",
+   "candidate_source": "2020_main_31-4-2_Q30",
+   "evidence_ids": [
+    "2020_main_31-4-2_Q30"
+   ]
+  }
+ ],
+ "record_sha256": "83ceeb6f7c82bda1bc7a816aa419c04307d4e0241b227be82d85b39fda26fd95"
+}

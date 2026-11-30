@@ -1,0 +1,935 @@
+{
+ "target_exam": "CBSE chem12 2023 (main)",
+ "method": "B0_random_seed4",
+ "forecast_timestamp": "2026-11-30T12:02:40",
+ "information_cutoff": "papers with exam year < 2023 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "dd8b68c42a07737d",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 35,
+  "frozen_before": null,
+  "seed": 4,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1485,
+ "family_probabilities": {
+  "H02.CONCENTRATION_RAOULT|objective": [
+   0.4881,
+   0.4715,
+   0.2557
+  ],
+  "H02.CONCENTRATION_RAOULT|short": [
+   0.3037,
+   0.1882,
+   0.0404
+  ],
+  "H02.CONCENTRATION_RAOULT|long": [
+   0.4358,
+   0.401,
+   0.0873
+  ],
+  "H02.COLLIGATIVE|objective": [
+   0.4511,
+   0.272,
+   0.2386
+  ],
+  "H02.COLLIGATIVE|short": [
+   0.4921,
+   0.3945,
+   0.2152
+  ],
+  "H02.COLLIGATIVE|long": [
+   0.4845,
+   0.4645,
+   0.1849
+  ],
+  "H03.CELLS_NERNST|objective": [
+   0.3524,
+   0.3044,
+   0.0888
+  ],
+  "H03.CELLS_NERNST|short": [
+   0.4714,
+   0.3328,
+   0.0667
+  ],
+  "H03.CELLS_NERNST|long": [
+   0.2501,
+   0.2489,
+   0.2468
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|objective": [
+   0.4793,
+   0.175,
+   0.1119
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|short": [
+   0.4696,
+   0.3206,
+   0.261
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|long": [
+   0.4649,
+   0.291,
+   0.1339
+  ],
+  "H04.RATE_LAW_ORDER|objective": [
+   0.3379,
+   0.2459,
+   0.238
+  ],
+  "H04.RATE_LAW_ORDER|short": [
+   0.3853,
+   0.3463,
+   0.1085
+  ],
+  "H04.RATE_LAW_ORDER|long": [
+   0.23,
+   0.1809,
+   0.0954
+  ],
+  "H04.ARRHENIUS|objective": [
+   0.4813,
+   0.1107,
+   0.0854
+  ],
+  "H04.ARRHENIUS|short": [
+   0.4421,
+   0.3697,
+   0.1911
+  ],
+  "H04.ARRHENIUS|long": [
+   0.4575,
+   0.2686,
+   0.021
+  ],
+  "H08.D_BLOCK|objective": [
+   0.4101,
+   0.1881,
+   0.138
+  ],
+  "H08.D_BLOCK|short": [
+   0.4862,
+   0.2147,
+   0.174
+  ],
+  "H08.D_BLOCK|long": [
+   0.478,
+   0.4516,
+   0.2498
+  ],
+  "H08.F_BLOCK|objective": [
+   0.4035,
+   0.1975,
+   0.1537
+  ],
+  "H08.F_BLOCK|short": [
+   0.4382,
+   0.1961,
+   0.0537
+  ],
+  "H08.F_BLOCK|long": [
+   0.4588,
+   0.1167,
+   0.0394
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|objective": [
+   0.3939,
+   0.3109,
+   0.1188
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|short": [
+   0.35,
+   0.2529,
+   0.0357
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|long": [
+   0.3523,
+   0.2634,
+   0.0441
+  ],
+  "H09.COORD_BONDING|objective": [
+   0.3224,
+   0.2497,
+   0.1852
+  ],
+  "H09.COORD_BONDING|short": [
+   0.317,
+   0.2841,
+   0.1677
+  ],
+  "H09.COORD_BONDING|long": [
+   0.3086,
+   0.1126,
+   0.0317
+  ],
+  "H10.HALOALKANES|objective": [
+   0.2405,
+   0.1916,
+   0.036
+  ],
+  "H10.HALOALKANES|short": [
+   0.3338,
+   0.2437,
+   0.0562
+  ],
+  "H10.HALOALKANES|long": [
+   0.4674,
+   0.2987,
+   0.2502
+  ],
+  "H10.HALOARENES|objective": [
+   0.2944,
+   0.0732,
+   0.0467
+  ],
+  "H10.HALOARENES|short": [
+   0.3776,
+   0.3469,
+   0.1613
+  ],
+  "H10.HALOARENES|long": [
+   0.3697,
+   0.2553,
+   0.1898
+  ],
+  "H11.ALCOHOLS|objective": [
+   0.146,
+   0.1424,
+   0.0915
+  ],
+  "H11.ALCOHOLS|short": [
+   0.4536,
+   0.4063,
+   0.2077
+  ],
+  "H11.ALCOHOLS|long": [
+   0.4108,
+   0.3156,
+   0.0041
+  ],
+  "H11.PHENOLS_ETHERS|objective": [
+   0.4492,
+   0.2509,
+   0.1431
+  ],
+  "H11.PHENOLS_ETHERS|short": [
+   0.4243,
+   0.2753,
+   0.1819
+  ],
+  "H11.PHENOLS_ETHERS|long": [
+   0.374,
+   0.2975,
+   0.1707
+  ],
+  "H12.ALDEHYDES_KETONES|objective": [
+   0.3149,
+   0.2627,
+   0.2424
+  ],
+  "H12.ALDEHYDES_KETONES|short": [
+   0.4849,
+   0.4485,
+   0.0565
+  ],
+  "H12.ALDEHYDES_KETONES|long": [
+   0.4166,
+   0.317,
+   0.1769
+  ],
+  "H12.CARBOXYLIC_ACIDS|objective": [
+   0.3947,
+   0.3854,
+   0.0311
+  ],
+  "H12.CARBOXYLIC_ACIDS|short": [
+   0.4699,
+   0.1207,
+   0.0424
+  ],
+  "H12.CARBOXYLIC_ACIDS|long": [
+   0.4816,
+   0.2677,
+   0.116
+  ],
+  "H13.AMINES|objective": [
+   0.4938,
+   0.4157,
+   0.3528
+  ],
+  "H13.AMINES|short": [
+   0.4174,
+   0.3754,
+   0.1959
+  ],
+  "H13.AMINES|long": [
+   0.4649,
+   0.3868,
+   0.1923
+  ],
+  "H14.CARBOHYDRATES|objective": [
+   0.3921,
+   0.1897,
+   0.0333
+  ],
+  "H14.CARBOHYDRATES|short": [
+   0.4625,
+   0.3466,
+   0.1636
+  ],
+  "H14.CARBOHYDRATES|long": [
+   0.3921,
+   0.3235,
+   0.3142
+  ],
+  "H14.PROTEINS_NUCLEIC|objective": [
+   0.4433,
+   0.2077,
+   0.16
+  ],
+  "H14.PROTEINS_NUCLEIC|short": [
+   0.2395,
+   0.1855,
+   0.1409
+  ],
+  "H14.PROTEINS_NUCLEIC|long": [
+   0.4373,
+   0.3787,
+   0.3164
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "H13.AMINES|objective",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4938,
+   "candidate_text": "Arrange the following in the increasing order of their boiling points: A : Butanamine, B: N,N-Dimethylethanamine, C: N- Etthylethanaminamine a. C<B<A b. A<B<C c. A<C<B d. B<C<A",
+   "candidate_source": "2023_sqp_Q07",
+   "evidence_ids": [
+    "2023_sqp_Q07",
+    "2020_main_56-1-2_Q14",
+    "2020_main_56-1-3_Q13",
+    "2020_main_56-1-1_Q11",
+    "2019_main_56-4-3_Q05"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "H02.COLLIGATIVE|short",
+   "topic_id": "H02.COLLIGATIVE",
+   "chapter_id": "H02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4921,
+   "candidate_text": "For a 5% solution of urea (Molar mass = 60 g/mol), calculate the osmotic OR Visha took two aqueous solutions — one containing 7·5 g of urea (Molar mass = 60 g/mol) and the other containing 42·75 g of substance Z in 100 g of water, respectively. It was observed that both the solutions froze at the same temperature. Calculate the molar mass of Z.",
+   "candidate_source": "2020_main_56-1-1_Q22",
+   "evidence_ids": [
+    "2020_main_56-1-1_Q22",
+    "2020_main_56-1-2_Q25",
+    "2020_main_56-1-3_Q23",
+    "2020_main_56-2-1_Q34",
+    "2019_main_56-4-2_Q14"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "H02.CONCENTRATION_RAOULT|objective",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4881,
+   "candidate_text": "Identify which liquid will have a higher vapour pressure at 90 C if the boiling points of two liquids A and B are 140 C and 180 C, respectively.",
+   "candidate_source": "2020_main_56-1-2_Q08",
+   "evidence_ids": [
+    "2020_main_56-1-2_Q08",
+    "2020_main_56-1-1_Q06",
+    "2020_main_56-1-3_Q06",
+    "2020_comptt_56-C-3_Q16",
+    "2020_comptt_56-C-2_Q16"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "H08.D_BLOCK|short",
+   "topic_id": "H08.D_BLOCK",
+   "chapter_id": "H08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4862,
+   "candidate_text": "The elements of 3d transition series are given below : Sc Ti V Cr Mn Fe Co Ni Cu Zn Answer the following questions : 3 1=3 (a) Which element is a strong reducing agent in +2 oxidation state and why ? (b) Which element has the highest melting point and why ? (c) Which element of the first transition series has the highest third ionisation enthalpy ? OR Define transition elements. Write two characteristics of transition elements.",
+   "candidate_source": "2022_comptt_56-6-3_Q10",
+   "evidence_ids": [
+    "2022_comptt_56-6-3_Q10",
+    "2022_main_56-5-3_Q08",
+    "2022_comptt_56-6-2_Q06",
+    "2022_comptt_56-6-1_Q05",
+    "2019_main_56-2-2_Q16"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "H12.ALDEHYDES_KETONES|short",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4849,
+   "candidate_text": "(a) (i) Which acid of the following pair would you expect to be stronger ? (ii) Arrange the following compounds in increasing order of their boiling points : (iii) Give simple chemical test to distinguish between Benzaldehyde and Acetophenone. 1 × 3 = 3 OR (b) (i) Which will undergo faster nucleophilic addition reaction ? Acetaldehyde or Propanone (ii) What is the composition of Fehling’s reagent ? (iii) Draw structure of the semicarbazone of Ethanal. 1 × 3 = 3",
+   "candidate_source": "2022_main_56-3-2_Q08",
+   "evidence_ids": [
+    "2022_main_56-3-2_Q08",
+    "2022_main_56-3-1_Q11",
+    "2022_main_56-3-3_Q05",
+    "2022_main_56-5-3_Q11",
+    "2022_main_56-5-2_Q01"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "H02.COLLIGATIVE|long",
+   "topic_id": "H02.COLLIGATIVE",
+   "chapter_id": "H02",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4845,
+   "candidate_text": "(a) A solution contains 5·85 g NaCl (Molar mass = 58·5 g mol–1) per litre of solution. It has an osmotic pressure of 4·75 atm at 27 C. Calculate the degree of dissociation of NaCl in this solution. (b) State Henry’s law. Why is air diluted with helium in the tanks used by scuba divers ? 1+1 OR (a) dissolved in of water, the depression in freezing point is observed to be 1 C. Calculate the degree of dissociation of (b) Give reasons : 0·1 M KCl has higher boiling point than 0·1 M Glucose. (ii) Meat is preserved for a longer time by salting. .56/3/3",
+   "candidate_source": "2020_main_56-3-3_Q36",
+   "evidence_ids": [
+    "2020_main_56-3-3_Q36",
+    "2019_main_56-5-1_Q25",
+    "2019_main_56-5-3_Q27",
+    "2020_main_56-3-1_Q37",
+    "2020_main_56-3-2_Q35"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "H12.CARBOXYLIC_ACIDS|long",
+   "topic_id": "H12.CARBOXYLIC_ACIDS",
+   "chapter_id": "H12",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4816,
+   "candidate_text": "(a) Predict the products in the following reactions : 3 1=3 CH3MgBr + CO2 (ii) (a) DIBAL-H H O CH C (b) (iii) OR (b) Arrange the following compounds in increasing order of their property as indicated : 3 1=3 (ii) CH3COOH, Cl CH2 COOH, (CH3)2CH COOH (Acidic strength) COOH COOH COOH (iii) , , (Acidic strength) NO2 OCH3",
+   "candidate_source": "2022_main_56-2-3_Q04",
+   "evidence_ids": [
+    "2022_main_56-2-3_Q04",
+    "2018_main_56-2_Q07",
+    "2018_main_56-1_Q09",
+    "2023_sqp_Q09",
+    "2022_main_56-3-2_Q01"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "H04.ARRHENIUS|objective",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4813,
+   "candidate_text": "Will the rate constant of the reaction depend upon T if the Eact (activation energy) of the reaction is zero ?",
+   "candidate_source": "2020_main_56-1-1_Q08",
+   "evidence_ids": [
+    "2020_main_56-1-1_Q08",
+    "2020_main_56-1-2_Q09",
+    "2020_main_56-1-3_Q10",
+    "2023_sqp_Q12",
+    "2020_main_56-3-2_Q13"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|objective",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4793,
+   "candidate_text": "Assertion (A) : Conductivity of an electrolyte decreases with decrease in concentration. Reason (R) : Number of ions per unit volume increases on dilution.",
+   "candidate_source": "2020_main_56-3-1_Q16",
+   "evidence_ids": [
+    "2020_main_56-3-1_Q16",
+    "2020_main_56-3-2_Q17",
+    "2020_main_56-3-3_Q18",
+    "2020_main_56-5-1_Q16",
+    "2020_main_56-5-2_Q17"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "H08.D_BLOCK|long",
+   "topic_id": "H08.D_BLOCK",
+   "chapter_id": "H08",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.478,
+   "candidate_text": "(a) (ii) (b) AWdm (a) (b) (c) (d) 56/3/3 (a) Account for the following : Manganese shows maximum number of oxidation states in 3d series. (ii) Eo value for Mn3+/Mn2+ couple is much more positive than that for Cr3+/Cr2+. (iii) Ti4+ is colourless whereas V4+ is coloured in an aqueous solution. (b) Write the chemical equations for the preparation of KMnO4 from MnO2. Why does purple colour of acidified permanganate solution decolourise when it oxidises Fe2+ to Fe3+ ? OR (a) Write one difference between transition elements and p-block elements with reference to variability of oxidation states. (b) Why do transition metals exhibit higher enthalpies of atomization ? (c) Name an element of lanthanoid series which is well known to shown +4 oxidation state. Is it a strong oxidising agent or reducing agent ? (d) What is lanthanoid contraction ? Write its one consequence. Write the ionic equation showing the oxidation of Fe(II) salt by acidified dichromate solution.",
+   "candidate_source": "2019_main_56-3-3_Q26",
+   "evidence_ids": [
+    "2019_main_56-3-3_Q26",
+    "2019_main_56-3-1_Q27",
+    "2019_main_56-3-2_Q25",
+    "2020_main_56-5-2_Q36"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "H02.CONCENTRATION_RAOULT|objective",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.4715,
+   "candidate_text": "Identify which liquid will have lower vapour pressure at 90 C if the boiling points of two liquids A and B are 140 C and 180 C respectively.",
+   "candidate_source": "2020_main_56-1-3_Q06",
+   "evidence_ids": [
+    "2020_main_56-1-2_Q08",
+    "2020_main_56-1-1_Q06",
+    "2020_main_56-1-3_Q06",
+    "2020_comptt_56-C-3_Q16",
+    "2020_comptt_56-C-2_Q16"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "H03.CELLS_NERNST|short",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4714,
+   "candidate_text": "Write the Nernst equation and calculate the emf of the following cell at Given : Zn Zn /",
+   "candidate_source": "2022_main_56-4-2_Q10",
+   "evidence_ids": [
+    "2022_main_56-4-2_Q10",
+    "2022_main_56-2-3_Q06",
+    "2022_main_56-2-2_Q10",
+    "2022_main_56-4-3_Q10",
+    "2022_main_56-2-1_Q05"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "H12.CARBOXYLIC_ACIDS|short",
+   "topic_id": "H12.CARBOXYLIC_ACIDS",
+   "chapter_id": "H12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4699,
+   "candidate_text": "(a) (b) AWdm 56/2 (a) (b) How do you convert the following ? (a) Ethanal to Propanone (b) Toluene to Benzoic acid OR Account for the following : (a) Aromatic carboxylic acids do not undergo Friedel-Crafts reaction. (b) pKa value of 4-nitrobenzoic acid is lower than that of benzoic acid.",
+   "candidate_source": "2018_main_56-2_Q07",
+   "evidence_ids": [
+    "2018_main_56-2_Q07",
+    "2018_main_56-1_Q09",
+    "2018_main_56-3_Q08",
+    "2020_main_56-1-2_Q28",
+    "2020_main_56-1-3_Q29"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|short",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4696,
+   "candidate_text": "Define molar conductivity for the solution of an electrolyte. How does it vary with concentration ?",
+   "candidate_source": "2022_main_56-2-2_Q02",
+   "evidence_ids": [
+    "2022_main_56-2-2_Q02",
+    "2022_main_56-3-2_Q03",
+    "2022_comptt_56-6-2_Q02",
+    "2022_main_56-4-1_Q02",
+    "2022_main_56-4-2_Q01"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "H10.HALOALKANES|long",
+   "topic_id": "H10.HALOALKANES",
+   "chapter_id": "H10",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4674,
+   "candidate_text": "Which one of the following compounds is more reactive towards SN1 reaction? a. CH2=CHCH2Br b. C6H5CH2Br c. C6H5CH (C6H5)Br d. C6H5CH(CH3) Br",
+   "candidate_source": "2023_sqp_Q02",
+   "evidence_ids": [
+    "2023_sqp_Q02",
+    "2023_sqp_Q30",
+    "2019_main_56-4-1_Q20",
+    "2019_main_56-4-2_Q19",
+    "2019_main_56-4-3_Q24"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "H13.AMINES|long",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4649,
+   "candidate_text": "(a) Give reasons : Although – NH2 group is o/p directing in electrophilic substitution reactions, yet aniline, on nitration gives good yield of m-nitroaniline. (ii) (CH3)2 NH is more basic than (CH3)3 N in an aqueous solution. (iii) Ammonolysis of alkyl halides is not a good method to prepare pure primary amines. .56/3/2 (b) (ii) AWdm (a) C6H5 N Cl– A CuCN B / (ii) CH3COOH A NH3 B NaOBr (b) 1+1 (c) .56/3/2 (b) Distinguish between the following : (ii) Aniline and CH3NH2 OR (a) Write the structures of A and B in the following reactions : C6H5 N Cl– A CuCN B / (ii) CH3COOH A NH3 B NaOBr (b) Write the chemical reaction of methyl amine with benzoyl chloride and write the IUPAC name of the product obtained. 1+1 (c) Arrange the following in the increasing order of their pKb values :",
+   "candidate_source": "2020_main_56-3-2_Q37",
+   "evidence_ids": [
+    "2020_main_56-3-2_Q37",
+    "2020_main_56-3-1_Q36",
+    "2018_main_56-3_Q24",
+    "2018_main_56-2_Q25",
+    "2018_main_56-1_Q26"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|long",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4649,
+   "candidate_text": "(a) The electrical resistance of a column of 0.05 M KOH solution of length 50 cm and area of cross-section 0.625 cm2 is 5 103 ohm. Calculate its resistivity, conductivity and molar conductivity. (b) Predict the products of electrolysis of an aqueous solution of CuCl2 with platinum electrodes. (Given : E o /Cu Cu2 = + 0.34 V, E /C C E o Pt / = 0.00 V, E 3 + 2 = 5 OR (a) Calculate e.m.f. of the following cell : Given : E o /Zn Zn /Ag Ag (b) X and Y are two electrolytes. On dilution molar conductivity of ‘X’ increases 2.5 times while that Y increases 25 times. Which of the two is a weak electrolyte and why ? 3 + 2 = 5",
+   "candidate_source": "2020_main_56-4-1_Q35",
+   "evidence_ids": [
+    "2020_main_56-4-1_Q35",
+    "2020_main_56-4-3_Q37",
+    "2020_main_56-4-2_Q36",
+    "2020_main_56-1-2_Q36",
+    "2020_main_56-1-1_Q35"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "H02.COLLIGATIVE|long",
+   "topic_id": "H02.COLLIGATIVE",
+   "chapter_id": "H02",
+   "band": "long",
+   "instance": 2,
+   "prob": 0.4645,
+   "candidate_text": "(a) (b) 2+3=5 AWdm (a) (b) 2+3=5 (a) Draw the graph between vapour pressure and temperature and explain the elevation in boiling point of a solvent in solution. (b) Determine the osmotic pressure of a solution prepared by dissolving 25 mg of K2SO4 in 2 litres of water at 25 C assuming it to be completely dissociated. (Atomic masses K = 39 u, S = 32 u, O = 16 u) OR (a) Write two characteristics of non-ideal solution. (b) 2 g of benzoic (C6H5COOH) dissolved in 25 g of benzene shows a depression in freezing point equal to 1·62 K. Molal depression constant for benzene is 4·9 K kg mol–1. What is the percentage association of acid if it forms dimer in solution ?",
+   "candidate_source": "2019_main_56-5-1_Q25",
+   "evidence_ids": [
+    "2020_main_56-3-3_Q36",
+    "2019_main_56-5-1_Q25",
+    "2019_main_56-5-3_Q27",
+    "2020_main_56-3-1_Q37",
+    "2020_main_56-3-2_Q35"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "H14.CARBOHYDRATES|short",
+   "topic_id": "H14.CARBOHYDRATES",
+   "chapter_id": "H14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4625,
+   "candidate_text": "Account for the following: a. There are 5 OH groups in glucose b. Glucose is a reducing sugar OR What happens when D – glucose is treated with the following reagents a. Bromine water b. HNO3",
+   "candidate_source": "2023_sqp_Q20",
+   "evidence_ids": [
+    "2023_sqp_Q20",
+    "2019_main_56-5-1_Q11",
+    "2019_main_56-5-2_Q10",
+    "2019_main_56-5-3_Q07",
+    "2019_comptt_56-1-1_Q22"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "H08.F_BLOCK|long",
+   "topic_id": "H08.F_BLOCK",
+   "chapter_id": "H08",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4588,
+   "candidate_text": "(a) Account for the following : 1 3=3 Copper (I) compounds are white whereas Copper (II) compounds are coloured. (ii) Chromates change their colour when kept in an acidic solution. (iii) Zn, Cd, Hg are considered as d-block elements but not as transition elements. (b) Calculate the spin-only moment of Co2+ (Z = 27) by writing the electronic configuration of Co and Co2+. OR (a) Give three points of difference between lanthanoids and actinoids. (b) Give reason and select one atom/ion which will exhibit asked property : 1 2=2 Sc3+ or Cr3+ (Exhibit diamagnetic behaviour) (ii) Cr or Cu (High melting and boiling point)",
+   "candidate_source": "2020_main_56-1-2_Q37",
+   "evidence_ids": [
+    "2020_main_56-1-2_Q37",
+    "2020_main_56-1-3_Q35",
+    "2020_main_56-1-1_Q36",
+    "2020_main_56-5-1_Q35",
+    "2020_main_56-5-3_Q37"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "H04.ARRHENIUS|long",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4575,
+   "candidate_text": "(b) Write the main product in the following reactions :",
+   "candidate_source": "2022_main_56-3-3_Q10",
+   "evidence_ids": [
+    "2022_main_56-3-3_Q10",
+    "2020_main_56-3-2_Q30",
+    "2020_main_56-3-3_Q29",
+    "2020_main_56-3-1_Q31",
+    "2018_main_56-1_Q13"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "H11.ALCOHOLS|short",
+   "topic_id": "H11.ALCOHOLS",
+   "chapter_id": "H11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4536,
+   "candidate_text": "Write the structure of the main products formed in the following reactions : 1 3=3 OR (a) Carry out the following conversions : 1 2=2 Propene to propan-2-ol (ii) Benzyl chloride to benzyl alcohol (b) Arrange the following compounds in increasing order of their acidic strength :",
+   "candidate_source": "2020_comptt_56-C-2_Q28",
+   "evidence_ids": [
+    "2020_comptt_56-C-2_Q28",
+    "2020_comptt_56-C-3_Q31",
+    "2020_comptt_56-C-1_Q33",
+    "2020_main_56-5-3_Q28",
+    "2020_main_56-5-2_Q33"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "H08.D_BLOCK|long",
+   "topic_id": "H08.D_BLOCK",
+   "chapter_id": "H08",
+   "band": "long",
+   "instance": 2,
+   "prob": 0.4516,
+   "candidate_text": "(a) (ii) (b) AWdm (a) (b) (c) (d) 56/3/1 (a) Account for the following : Manganese shows maximum number of oxidation states in 3d series. (ii) Eo value for Mn3+/Mn2+ couple is much more positive than that for Cr3+/Cr2+. (iii) Ti4+ is colourless whereas V4+ is coloured in an aqueous solution. (b) Write the chemical equations for the preparation of KMnO4 from MnO2. Why does purple colour of acidified permanganate solution decolourise when it oxidises Fe2+ to Fe3+ ? OR (a) Write one difference between transition elements and p-block elements with reference to variability of oxidation states. (b) Why do transition metals exhibit higher enthalpies of atomization ? (c) Name an element of lanthanoid series which is well known to shown +4 oxidation state. Is it a strong oxidising agent or reducing agent ? (d) What is lanthanoid contraction ? Write its one consequence. Write the ionic equation showing the oxidation of Fe(II) salt by acidified dichromate solution.",
+   "candidate_source": "2019_main_56-3-1_Q27",
+   "evidence_ids": [
+    "2019_main_56-3-3_Q26",
+    "2019_main_56-3-1_Q27",
+    "2019_main_56-3-2_Q25",
+    "2020_main_56-5-2_Q36"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "H02.COLLIGATIVE|objective",
+   "topic_id": "H02.COLLIGATIVE",
+   "chapter_id": "H02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4511,
+   "candidate_text": "Arrange the following in decreasing order of solubility in water :",
+   "candidate_source": "2019_main_56-1-3_Q01",
+   "evidence_ids": [
+    "2019_main_56-1-3_Q01",
+    "2019_main_56-2-3_Q02",
+    "2020_main_56-5-1_Q19",
+    "2019_main_56-1-1_Q02",
+    "2019_main_56-3-2_Q05"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "H11.PHENOLS_ETHERS|objective",
+   "topic_id": "H11.PHENOLS_ETHERS",
+   "chapter_id": "H11",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4492,
+   "candidate_text": "Assertion (A) : o-nitrophenol is a weaker acid than p-nitrophenol. Reason (R) : Intramolecular hydrogen bonding makes ortho isomer weaker than para isomer.",
+   "candidate_source": "2020_main_56-2-2_Q16",
+   "evidence_ids": [
+    "2020_main_56-2-2_Q16",
+    "2020_main_56-2-3_Q16",
+    "2020_main_56-2-1_Q20",
+    "2020_main_56-3-2_Q19",
+    "2019_main_56-3-3_Q05"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "H12.ALDEHYDES_KETONES|short",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.4485,
+   "candidate_text": "(a) Complete the following : 1×3=3 (ii) Write IUPAC name of the following compound: drawing: chemical structure of 4-bromo-2-oxo-1,3-benzene (iii) Write chemical test to distinguish between the following compounds : Phenol and Benzoic acid OR (b) Convert the following : 1×3=3 (i) Benzoic acid to Benzaldehyde (ii) Propan-1-ol to 2-Bromopropanoic acid (iii) Acetaldehyde to But-2-enal",
+   "candidate_source": "2022_main_56-5-3_Q11",
+   "evidence_ids": [
+    "2022_main_56-3-2_Q08",
+    "2022_main_56-3-1_Q11",
+    "2022_main_56-3-3_Q05",
+    "2022_main_56-5-3_Q11",
+    "2022_main_56-5-2_Q01"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "H14.PROTEINS_NUCLEIC|objective",
+   "topic_id": "H14.PROTEINS_NUCLEIC",
+   "chapter_id": "H14",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4433,
+   "candidate_text": "What are amino acids ?",
+   "candidate_source": "2020_main_56-2-1_Q01",
+   "evidence_ids": [
+    "2020_main_56-2-1_Q01",
+    "2020_main_56-2-3_Q03",
+    "2020_main_56-2-2_Q02",
+    "2020_main_56-2-1_Q04",
+    "2020_main_56-2-3_Q02"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "H04.ARRHENIUS|short",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4421,
+   "candidate_text": "Write the major product(s) of the following reactions :",
+   "candidate_source": "2020_main_56-3-2_Q30",
+   "evidence_ids": [
+    "2022_main_56-3-3_Q10",
+    "2020_main_56-3-2_Q30",
+    "2020_main_56-3-3_Q29",
+    "2020_main_56-3-1_Q31",
+    "2018_main_56-3_Q09"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "H08.F_BLOCK|short",
+   "topic_id": "H08.F_BLOCK",
+   "chapter_id": "H08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4382,
+   "candidate_text": "(a) Write any two consequences of Lanthanoid Contraction. (b) Name the element of 3d series which exhibits the largest number of oxidation states. Give reason.",
+   "candidate_source": "2022_main_56-5-2_Q06",
+   "evidence_ids": [
+    "2022_main_56-5-2_Q06",
+    "2019_main_56-5-3_Q17",
+    "2019_main_56-5-2_Q17",
+    "2019_main_56-5-1_Q18",
+    "2022_main_56-1-2_Q11"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "H14.PROTEINS_NUCLEIC|long",
+   "topic_id": "H14.PROTEINS_NUCLEIC",
+   "chapter_id": "H14",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4373,
+   "candidate_text": "Strengthening the Foundation: Chargaff Formulates His \"Rules\" Many people believe that James Watson and Francis Crick discovered DNA in the 1950s. In reality, this is not the case. Rather, DNA was first identified in the late 1860s by Swiss chemist Friedrich Miescher. Then, in the decades following Miescher's discovery, other scientists--notably, Phoebus Levene and Erwin Chargaff--carried out a series of research efforts that revealed additional details about the DNA molecule, including its primary chemical components and the ways in which they joined with one another. Without the scientific foundation provided by these pioneers, Watson and Crick may never have reached their groundbreaking conclusion of 1953: that the DNA molecule exists in the form of a three-dimensional double helix. Chargaff, an Austrian biochemist, as his first step in this DNA research, set out to see whether there were any differences in DNA among different species. After developing a new paper chromatography method for separating and identifying small amounts of organic material, Chargaff reached two major conclusions: (i) the nucleotide composition of DNA varies among species. (ii) Almost all DNA, no matter what organism or tissue type it comes from maintains certain properties, even as its composition varies. In particular, the amount of adenine (A) is similar to the amount of thymine (T), and the amount of guanine (G) approximates the amount of cytosine (C). In other words, the total amount of purines (A + G) and the total amount of pyrimidines (C + T) are usually nearly equal. This conclusion is now known as \"Chargaff's rule.\" Chargaff’s rule is not obeyed in some viruses. These either have single- stranded DNA or RNA as their genetic material. Answer the following questions: a. A segment of DNA has 100 adenine and 150 cytosine bases. What is the total number of nucleotides present in this segment of DNA? b. A sample of hair and blood was found at two sites. Scientists claim that the samples belong to same species. How did the scientists arrive at this conclusion? c. The sample of a virus was tested and it was found to contain 20% adenine, 20% thymine, 20 % guanine and the rest cytosine. Is the genetic material of this virus (a) DNA- double helix (b) DNA-single helix (c) RNA? What do you infer from this data? 9 OR How can Chargaff’s rule be used to infer that the genetic material of an organism is double- helix or single- helix?",
+   "candidate_source": "2023_sqp_Q31",
+   "evidence_ids": [
+    "2023_sqp_Q31"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "H02.CONCENTRATION_RAOULT|long",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4358,
+   "candidate_text": "(a) State Henry’s law and mention its two applications. (b) 5% aqueous solution of a non-volatile solute was made and its vapour pressure at 373 K was found to be 745 mm. Vapour pressure of pure water at this temperature was 760 mm. Calculate the molar mass of solute. OR (a) Give two differences between ideal and non-ideal solutions. (b) Calculate the amount of NaCl (M = 58·5 g mol–1) that must be added to 100 g of water so that freezing point is depressed by 2 K. Kf for water is 1·86 K/m.",
+   "candidate_source": "2020_comptt_56-C-3_Q35",
+   "evidence_ids": [
+    "2020_comptt_56-C-3_Q35",
+    "2020_comptt_56-C-2_Q36",
+    "2020_comptt_56-C-1_Q37",
+    "2019_comptt_56-1-1_Q25",
+    "2019_comptt_56-1-2_Q26"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "H11.PHENOLS_ETHERS|short",
+   "topic_id": "H11.PHENOLS_ETHERS",
+   "chapter_id": "H11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4243,
+   "candidate_text": "1 3=3 (a) (b) (c) AWdm 56/5/2 1 3=3 (ii) (iii) Give one chemical test to distinguish between the following : (a) Phenol and 1-propanol (b) Ethanol and dimethyl ether (c) OR Write the products of the following reactions : (ii) (iii)",
+   "candidate_source": "2019_main_56-5-2_Q22",
+   "evidence_ids": [
+    "2019_main_56-5-2_Q22",
+    "2020_main_56-3-1_Q32",
+    "2020_main_56-3-3_Q28",
+    "2020_main_56-3-2_Q33",
+    "2019_main_56-5-1_Q21"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "H13.AMINES|short",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4174,
+   "candidate_text": "(a) Write equations involved in the following reactions : 3 1=3 Ethanamine reacts with acetyl chloride. (ii) Aniline reacts with bromine water at room temperature. (iii) Aniline reacts with chloroform and ethanolic potassium hydroxide. OR (b) Write the IUPAC name for the following organic compound : (CH3CH2)2NCH3 (ii) Write the equations for the following : Gabriel phthalimide synthesis (II) Hoffmann bromamide degradation 1+2=3",
+   "candidate_source": "2022_main_56-4-2_Q06",
+   "evidence_ids": [
+    "2022_main_56-4-2_Q06",
+    "2022_main_56-4-3_Q06",
+    "2022_comptt_56-6-3_Q09",
+    "2022_comptt_56-6-1_Q11",
+    "2020_main_56-2-3_Q32"
+   ]
+  },
+  {
+   "rank": 34,
+   "family_id": "H12.ALDEHYDES_KETONES|long",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4166,
+   "candidate_text": "(a) An organic compound ‘A’ having molecular formula C5H10O gives negative Tollens’ test, forms n-pentane on Clemmensen reduction but doesn’t give iodoform test. Identify ‘A’ and give all the reactions involved. 1+1=2 (b) Carry out the following conversions : 1 2=2 Propanoic acid to 2-Bromopropanoic acid (ii) Benzoyl chloride to benzaldehyde .56/2/1 (c) AWdm (a) 1 4=2 (ii) (b) .56/2/1 (c) How will you distinguish between benzaldehyde and acetaldehyde ? OR (a) Complete the following sequence of reactions : Identify (A) to (D). 1 4=2 (ii) Give the IUPAC name of (A). (b) How can you distinguish between : Ethanol and Propanone, and (ii) Benzoic acid and Phenol ?",
+   "candidate_source": "2020_main_56-2-1_Q37",
+   "evidence_ids": [
+    "2020_main_56-2-1_Q37",
+    "2020_main_56-4-2_Q37",
+    "2020_main_56-4-3_Q35",
+    "2020_main_56-4-1_Q36",
+    "2020_main_56-2-2_Q35"
+   ]
+  },
+  {
+   "rank": 35,
+   "family_id": "H13.AMINES|objective",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.4157,
+   "candidate_text": "Out of the following, the strongest base in aqueous solution is (A) Methylamine (B) Dimethylamine (C) Trimethylamine (D) Aniline",
+   "candidate_source": "2020_main_56-1-2_Q14",
+   "evidence_ids": [
+    "2023_sqp_Q07",
+    "2020_main_56-1-2_Q14",
+    "2020_main_56-1-3_Q13",
+    "2020_main_56-1-1_Q11",
+    "2019_main_56-4-3_Q05"
+   ]
+  }
+ ],
+ "record_sha256": "e25f12bb8ebd0346c9e09be24dba8a35ad6055b6402b68fa685dc7eabc516cea"
+}

@@ -1,0 +1,340 @@
+{
+ "target_exam": "CBSE bio12 2022 (main)",
+ "method": "B7_adaptive__A_no_comptt",
+ "forecast_timestamp": "2026-11-30T01:37:15",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "fc1b1ae5cb134d20",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.4,
+  "m": 1.0,
+  "K": 13,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": false,
+  "constrained": true,
+  "scoped": true
+ },
+ "n_history_questions": 810,
+ "family_probabilities": {
+  "B08.DISEASES_IMMUNITY|short": [
+   0.9447,
+   0.4358,
+   0.2038
+  ],
+  "B08.DISEASES_IMMUNITY|case": [
+   0.0283,
+   0.0099,
+   0.0028
+  ],
+  "B10.MICROBES|short": [
+   0.7305,
+   0.2696,
+   0.1003
+  ],
+  "B10.MICROBES|case": [
+   0.0889,
+   0.0249,
+   0.0071
+  ],
+  "B11.BIOTECH_TOOLS|short": [
+   0.9679,
+   0.489,
+   0.0908
+  ],
+  "B11.BIOTECH_TOOLS|case": [
+   0.0371,
+   0.013,
+   0.0037
+  ],
+  "B12.BIOTECH_APPLICATIONS|short": [
+   0.9114,
+   0.263,
+   0.0609
+  ],
+  "B12.BIOTECH_APPLICATIONS|case": [
+   0.0519,
+   0.0182,
+   0.0052
+  ],
+  "B13.POPULATIONS|short": [
+   0.8056,
+   0.4034,
+   0.0849
+  ],
+  "B13.POPULATIONS|case": [
+   0.0404,
+   0.0141,
+   0.004
+  ],
+  "B14.ECOSYSTEM|short": [
+   0.8357,
+   0.3025,
+   0.057
+  ],
+  "B14.ECOSYSTEM|case": [
+   0.0564,
+   0.0198,
+   0.0056
+  ],
+  "B15.BIODIVERSITY|short": [
+   0.5583,
+   0.1525,
+   0.0445
+  ],
+  "B15.BIODIVERSITY|case": [
+   0.0484,
+   0.0169,
+   0.0048
+  ],
+  "B16.ENVIRONMENTAL_ISSUES|short": [
+   0.4785,
+   0.1719,
+   0.0349
+  ],
+  "B16.ENVIRONMENTAL_ISSUES|case": [
+   0.1131,
+   0.0333,
+   0.0095
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "B11.BIOTECH_TOOLS|short",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.9679,
+   "candidate_text": "(a) Write the palindromic nucleotide sequence EcoRI recognises. (b) Draw the vector DNA and a foreign DNA showing the sites where EcoRI has acted to form the sticky ends. (c) Name the enzyme that helps in forming recombinant DNA.",
+   "candidate_source": "2020_main_57-5-3_Q13",
+   "evidence_ids": [
+    "2020_main_57-5-3_Q13",
+    "2020_main_57-1-1_Q19",
+    "2020_main_57-1-2_Q18",
+    "2019_main_57-1_Q21",
+    "2019_main_57-3_Q22"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "B08.DISEASES_IMMUNITY|short",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.9447,
+   "candidate_text": "Name the types of acquired immune responses, and the special types of lymphocytes involved in providing them. OR Name two organisms belonging to two different kingdoms, that are commonly used as biofertilizers, and how ?",
+   "candidate_source": "2020_main_57-4-3_Q10",
+   "evidence_ids": [
+    "2020_main_57-4-3_Q10",
+    "2020_main_57-4-1_Q08",
+    "2020_main_57-4-2_Q11",
+    "2019_main_57-5-1_Q14",
+    "2019_main_57-5-3_Q17"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "B12.BIOTECH_APPLICATIONS|short",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.9114,
+   "candidate_text": "(a) Write the difference between the pro insulin and mature insulin. (b) How did American company Eli Lilly produce human insulin using rDNA technique ?",
+   "candidate_source": "2020_main_57-4-1_Q18",
+   "evidence_ids": [
+    "2020_main_57-4-1_Q18",
+    "2020_main_57-4-2_Q16",
+    "2020_main_57-3-1_Q13",
+    "2019_main_57-2-2_Q11",
+    "2020_main_57-3-2_Q21"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "B14.ECOSYSTEM|short",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8357,
+   "candidate_text": "How would you differentiate between gross primary productivity from net primary productivity, and secondary productivity of an ecosystem. OR (a) Explain the concept of endemism. (b) Name four regions in and around our country that are considered hot-spots.",
+   "candidate_source": "2020_main_57-4-2_Q14",
+   "evidence_ids": [
+    "2020_main_57-4-2_Q14",
+    "2020_main_57-4-3_Q13",
+    "2020_main_57-4-1_Q20",
+    "2019_main_57-3-1_Q14",
+    "2019_main_57-3-3_Q23"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "B13.POPULATIONS|short",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8056,
+   "candidate_text": "(a) (b) AWdm (a) How will you measure population density of fish in a lake ? (b) In a pond there are 100 frogs. 20 more were born in a year. Calculate the birth rate of this population. OR Draw a ‘‘stable’’ human age pyramid. Comment on the population growth rate that is depicted by it. 57/5/3",
+   "candidate_source": "2019_main_57-5-3_Q10",
+   "evidence_ids": [
+    "2019_main_57-5-3_Q10",
+    "2019_main_57-5-1_Q09",
+    "2019_main_57-5-2_Q07",
+    "2020_main_57-2-1_Q22",
+    "2020_main_57-2-3_Q24"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "B10.MICROBES|short",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7305,
+   "candidate_text": "(a) Write the scientific name of methanogen bacteria. Where are these bacteria generally found ? Explain their role in biogas production. (b) Name the components of biogas. .57/3/3",
+   "candidate_source": "2020_main_57-3-3_Q13",
+   "evidence_ids": [
+    "2020_main_57-3-3_Q13",
+    "2020_main_57-3-2_Q13",
+    "2020_main_57-1-1_Q12",
+    "2020_main_57-3-1_Q21",
+    "2020_main_57-1-2_Q06"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "B15.BIODIVERSITY|short",
+   "topic_id": "B15.BIODIVERSITY",
+   "chapter_id": "B15",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5583,
+   "candidate_text": "Differentiate between “Pioneer-species”; “Climax-community” and “Seres”. OR Explain any three ways other than zoological parks, botanical gardens and wildlife safaries, by which threatened species of plants and animals are being conserved ‘ex situ’.",
+   "candidate_source": "2020_main_57-5-1_Q20",
+   "evidence_ids": [
+    "2020_main_57-5-1_Q20",
+    "2020_main_57-5-2_Q21",
+    "2020_main_57-5-3_Q14",
+    "2019_main_57-1_Q23",
+    "2019_main_57-3_Q17"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "B11.BIOTECH_TOOLS|short",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.489,
+   "candidate_text": "Explain the three steps carried out in the formation of recombinant DNA using the enzyme EcoRI.",
+   "candidate_source": "2020_main_57-1-1_Q19",
+   "evidence_ids": [
+    "2020_main_57-5-3_Q13",
+    "2020_main_57-1-1_Q19",
+    "2020_main_57-1-2_Q18",
+    "2019_main_57-1_Q21",
+    "2019_main_57-3_Q22"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "B16.ENVIRONMENTAL_ISSUES|short",
+   "topic_id": "B16.ENVIRONMENTAL_ISSUES",
+   "chapter_id": "B16",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4785,
+   "candidate_text": "AWdm Explain any three remedial measures to overcome the acute air pollution in our cities. OR Write any three ways by which noise pollution affects the human body adversely. List any three steps that should be followed in order to reduce noise pollution. 57/3/3 IÊS X",
+   "candidate_source": "2019_main_57-3-3_Q24",
+   "evidence_ids": [
+    "2019_main_57-3-3_Q24",
+    "2019_main_57-3-1_Q13",
+    "2019_main_57-3-2_Q22",
+    "2019_main_57-4-1_Q12",
+    "2019_main_57-4-3_Q07"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "B08.DISEASES_IMMUNITY|short",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.4358,
+   "candidate_text": "(a) (b) (c) AWdm (a) bjU (ii) (iii) amBZmodm¶ag (iv) (b) Give reasons for the following : (a) Antibody mediated immunity is called humoral immunity. (b) How is a child protected from a disease for which he/she is vaccinated ? (c) Name the type of cells the AIDS virus enters after getting into the human body. OR 57/5/1 (a) Identify the nos. (i) to (iv) in the following table : Name of Disease Causative Organism Symptoms Pneumonia Streptococcus Typhoid (ii) High fever, weakness, headache, stomach pain (iii) Rhinoviruses Nasal congestion and discharge, sore throat, cough, headache Ascariasis Ascaris (iv) (b) Which ones of the above mentioned diseases are transmitted through mechanical carriers ?",
+   "candidate_source": "2019_main_57-5-1_Q14",
+   "evidence_ids": [
+    "2020_main_57-4-3_Q10",
+    "2020_main_57-4-1_Q08",
+    "2020_main_57-4-2_Q11",
+    "2019_main_57-5-1_Q14",
+    "2019_main_57-5-3_Q17"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "B13.POPULATIONS|short",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.4034,
+   "candidate_text": "Study the schematic representation given above and answer the following questions : (a) Identify A in it. (b) Identify D in it. (c) When the population density at time t is N as shown above, write the population density at time t + 1 in the form of an equation using appropriate symbols.",
+   "candidate_source": "2020_main_57-2-1_Q22",
+   "evidence_ids": [
+    "2019_main_57-5-3_Q10",
+    "2019_main_57-5-1_Q09",
+    "2019_main_57-5-2_Q07",
+    "2020_main_57-2-1_Q22",
+    "2020_main_57-2-3_Q24"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "B14.ECOSYSTEM|short",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.3025,
+   "candidate_text": "(a) (b) AWdm (a) (b) (a) What is the primary productivity of an ecosystem and how is it expressed ? (b) Explain what does the equation given below show : OR (a) Name the type of detritus that decomposes faster. List any two factors that enhance the rate of decomposition. (b) Write the different steps taken in humification and mineralisation during the process of decomposition.",
+   "candidate_source": "2019_main_57-3-1_Q14",
+   "evidence_ids": [
+    "2020_main_57-4-2_Q14",
+    "2020_main_57-4-3_Q13",
+    "2020_main_57-4-1_Q20",
+    "2019_main_57-3-1_Q14",
+    "2019_main_57-3-3_Q23"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "B10.MICROBES|short",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.2696,
+   "candidate_text": "Name the genus of baculovirus that acts as a biological control agent in spite of being a pathogen. Justify by giving three reasons that make it an excellent candidate for the job. OR ‘‘Micro-organisms play an important role for the biological treatment of sewage.’’ Justify. .57/1/1 IÊS> J",
+   "candidate_source": "2020_main_57-1-1_Q12",
+   "evidence_ids": [
+    "2020_main_57-3-3_Q13",
+    "2020_main_57-3-2_Q13",
+    "2020_main_57-1-1_Q12",
+    "2020_main_57-3-1_Q21",
+    "2020_main_57-1-2_Q06"
+   ]
+  }
+ ],
+ "record_sha256": "75a6bbbf50c7c172514134dc62f0e9860d577add868f6d444406d2e0e5016897"
+}

@@ -1,0 +1,234 @@
+{
+ "target_exam": "CBSE bio12 2022 (main)",
+ "method": "B4_retrieval",
+ "forecast_timestamp": "2026-11-30T12:02:16",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "9b9a3d3f879785e1",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 13,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 972,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "B11.BIOTECH_TOOLS|short",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Given below is the diagram representing the observations made for separating DNA fragments by Gel electrophoresis technique. Observe the illustration and answer the questions that follow : .57/3/2 (a) (b) (c)",
+   "candidate_source": "2020_main_57-3-2_Q23",
+   "evidence_ids": [
+    "2019_comptt_57-1-1_Q07",
+    "2020_main_57-3-1_Q22",
+    "2020_main_57-3-2_Q23",
+    "2020_main_57-3-3_Q24"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "B15.BIODIVERSITY|short",
+   "topic_id": "B15.BIODIVERSITY",
+   "chapter_id": "B15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Differentiate between “Pioneer-species”; “Climax-community” and “Seres”. OR Explain any three ways other than zoological parks, botanical gardens and wildlife safaries, by which threatened species of plants and animals are being conserved ‘ex situ’.",
+   "candidate_source": "2020_main_57-5-3_Q14",
+   "evidence_ids": [
+    "2020_main_57-5-1_Q20",
+    "2020_main_57-5-2_Q21",
+    "2020_main_57-5-3_Q14"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "B12.BIOTECH_APPLICATIONS|short",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "What are transgenic animals ? How are they being used for vaccine safety and chemical safety testing ? Explain.",
+   "candidate_source": "2020_comptt_57-C-1_Q19",
+   "evidence_ids": [
+    "2020_comptt_57-C-1_Q19",
+    "2020_comptt_57-C-2_Q19",
+    "2020_comptt_57-C-3_Q19"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "B08.DISEASES_IMMUNITY|short",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Describe the technique that is very effectively used to get a large amount of desired DNA for research and detailed investigation.",
+   "candidate_source": "2020_comptt_57-C-1_Q18",
+   "evidence_ids": [
+    "2020_comptt_57-C-1_Q18",
+    "2020_comptt_57-C-2_Q18",
+    "2020_comptt_57-C-3_Q18"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "B08.DISEASES_IMMUNITY|short",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Causative organisms of some diseases gain entry into human body through mosquito bites and make humans suffer from the disease. Name one such : protozoan disease along with the scientific name of the causative organism. (ii) helminthes disease along with the scientific name of the causative organism.",
+   "candidate_source": "2020_comptt_57-C-2_Q09",
+   "evidence_ids": [
+    "2020_comptt_57-C-1_Q09",
+    "2020_comptt_57-C-2_Q09",
+    "2020_comptt_57-C-3_Q09"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "B08.DISEASES_IMMUNITY|short",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Tigers inhabit forests. Over the past many decades the tiger population was on the decline in our country. A project ‘Save Tiger’ was launched in 1973 to conserve this precious species. It is heartening to see in the last couple of decades that there has been a gradual increase in the tiger population in our country. Answer the questions : (a) Mention one major cause responsible for the decline in tiger population. (b) Write one main effort of the biodiversity conservationists that must have helped in the increase in tiger population. (c) State how it is possible to count the number of tigers in a forest area. 1+1+1=3",
+   "candidate_source": "2020_comptt_57-C-2_Q22",
+   "evidence_ids": [
+    "2020_comptt_57-C-1_Q22",
+    "2020_comptt_57-C-2_Q22",
+    "2020_comptt_57-C-3_Q22"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "B10.MICROBES|short",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Mention the difference in the level of BOD before and after the secondary treatment of sewage water. (b) Write the importance of ‘flocs’ during the secondary treatment of sewage.",
+   "candidate_source": "2020_comptt_57-C-2_Q11",
+   "evidence_ids": [
+    "2020_comptt_57-C-1_Q11",
+    "2020_comptt_57-C-2_Q11",
+    "2020_comptt_57-C-3_Q11"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "B13.POPULATIONS|short",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Study the graph given below showing the different types of growth curves of different species. Answer the questions : (a) Name the type of growth curve ‘a’ shown in the graph. (b) State one reason why the growth curve ‘b’ is said to be logistic. (c) What is ‘K’ representing in the equation dt dN = rN given along the logistic curve.",
+   "candidate_source": "2020_comptt_57-C-1_Q24",
+   "evidence_ids": [
+    "2020_comptt_57-C-1_Q24",
+    "2020_comptt_57-C-2_Q24",
+    "2020_comptt_57-C-3_Q24"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "B16.ENVIRONMENTAL_ISSUES|short",
+   "topic_id": "B16.ENVIRONMENTAL_ISSUES",
+   "chapter_id": "B16",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Explain the solutions found by Ahmed Khan, a Bengaluru based plastic sack manufacturer, after realising the problems created by plastic wastes.",
+   "candidate_source": "2020_main_57-3-2_Q19",
+   "evidence_ids": [
+    "2020_main_57-3-1_Q15",
+    "2020_main_57-3-2_Q19",
+    "2020_main_57-3-3_Q20"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "B08.DISEASES_IMMUNITY|short",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "It is often observed that the chances of a person suffering from measles in his or her lifetime are low if he or she has suffered from the disease in their early childhood. Justify the statement.",
+   "candidate_source": "2020_main_57-1-1_Q08",
+   "evidence_ids": [
+    "2020_main_57-1-1_Q08",
+    "2020_main_57-1-2_Q07",
+    "2020_main_57-1-3_Q07"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "B12.BIOTECH_APPLICATIONS|short",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "When Bacillus thuringiensis enters a certain insect’s body, the insect gets killed, but itself remains unaffected. Explain how it is possible.",
+   "candidate_source": "2020_main_57-2-1_Q19",
+   "evidence_ids": [
+    "2020_main_57-2-1_Q19",
+    "2020_main_57-2-2_Q18",
+    "2020_main_57-2-3_Q21"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "B15.BIODIVERSITY|short",
+   "topic_id": "B15.BIODIVERSITY",
+   "chapter_id": "B15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Alien species invasion has been a threat to biodiversity. Justify with the help of a suitable example. List any other three causes responsible for such a loss.",
+   "candidate_source": "2020_main_57-1-2_Q16",
+   "evidence_ids": [
+    "2020_main_57-1-1_Q17",
+    "2020_main_57-1-2_Q16",
+    "2020_main_57-1-3_Q16"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "B11.BIOTECH_TOOLS|short",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Write the basis of naming the restriction endonuclease EcoR-I.",
+   "candidate_source": "2020_main_57-4-1_Q09",
+   "evidence_ids": [
+    "2020_main_57-4-1_Q09",
+    "2020_main_57-4-2_Q12",
+    "2020_main_57-4-3_Q08"
+   ]
+  }
+ ],
+ "record_sha256": "3df12fa8fba66fa6c34c466957ae92b4abed159526630c3c8184d8f3e73f87c2"
+}

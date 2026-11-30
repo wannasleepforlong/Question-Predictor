@@ -1,0 +1,611 @@
+{
+ "target_exam": "CBSE chem12 2020 (main)",
+ "method": "B4_retrieval",
+ "forecast_timestamp": "2026-11-30T12:02:37",
+ "information_cutoff": "papers with exam year < 2020 (main + compartment)",
+ "syllabus_version": "full-2018",
+ "data_snapshot_hash": "1326d5cad8cc4747",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 37,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 568,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "H12.ALDEHYDES_KETONES|objective",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(b) (c) 6 (d) (15) The incorrect statement about LDP is: (a) It is obtained through the free radical addition of ethene. (b) It consists of linear molecules. (c) It is obtained by the H-atom abstraction. (d) Peroxide is used as an initiator. Questions 16 to 20 : (A) Both assertion and reason are correct statements, and reason is the correct explanation of the assertion. (B) Both assertion and reason are correct statements, but reason is not the correct explanation of the assertion. (C) Assertion is correct, but reason is wrong statement. (D) Assertion is wrong, but reason is correct statement. 16. Assertion: The two strands in double strand helix structure of DNA are complementary to each other Reason: Disulphide bonds are formed between specific pairs of bases 17. Assertion: Glucose reacts with hydroxylamine to form an oxime and alsoadds a molecule of hydrogen cyanide to give cyanohydrin. Reason: The carbonyl group is present in the open chain structure of glucose. 18. Assertion: The acidic strength of halogen acids varies in the order HF>HCl>HBr>HI Reason: The bond dissociation enthalpy of halogen acids decreases in the order HF>HCl>HBr>HI 19. Assertion: C2H5OH is a weaker base than phenol but is a stronger nucleophile than phenol. (1) Reason: In phenol the lone pair of electrons on oxygen is withdrawn towards the ring due to resonance. 20. Assertion: Aryl halides undergo nucleophilic substitution reactions with ease. Reason:The carbon halogen bond in aryl halides has partial double bonds character. SECTION : B 21. Calculate the number of lone pairs on central atom in the following molecule and predict the geometry. XeF4 22. The rate of a reaction depends upon the temperature and is quantitatively expressed as RT Ea e A k   i) If a graph is plotted between log k and 1/T, write the expression for the slope of the reaction? ii) If at under different conditions Ea1 and Ea2 are the activation energy of two reactions If Ea1 = 40 J / mol and Ea2 = 80 J / mol. Which of the two has a larger value of the rate constant? 23. The experimentally determined molar mass for what type ofsubstances is always lower than the true value when water is used as solvent. Explain. Give one example of such a substance and one example of a substance which does not show a large variation from the true value. 24. Write structure of the products formed: (a) (b) 25. Draw one of the geometrical isomers of the complex  ] ) ( [ Cl en Pt which is optically inactive. Also write the name of this entity according to the IUPAC nomenclature. OR Discuss the bonding in the coordination entity  6 ] ) ( [ NH CO on the basis of valence bond theory. Also, comment on the geometry and spin of the given entity. (Atomic no. of Co= 27) 26. What is meant by Vapour phase refining? Write any one example of the process which illustrates this technique, giving the chemical equations involved. OR Write and explain the reactions involved in the extraction of gold. 27. Which one of the following compounds will undergo hydrolysis at a faster rate by SN1 mechanism? Justify. CH2Cl or CH3CH2CH2Cl SECTION: C 28. Calculate the freezing point of a solution containing 0.5 g KCl (Molar mass = 74.5 g/mol) dissolved in 100 g water, assuming KCl to be 92% ionized. Kfof water = 1.86 K kg / mol. 29. For the reaction A + B →products, the following initial rates were obtained at various given initial concentrations S.No. [A] mol / L [B] mol / L Initial rate M/s 1. 0.1 0.1 0.05 2. 0.2 0.1 0.10 3. 0.1 0.2 0.05 Determine the half-life period. OR A first order reaction is 50 % complete in 50 minutes at 300 K and the same reaction is again 50 % complete in 25 minutes at 350 K. Calculate activation energy of the reaction. 30. Answer the following questions: (a) Which of the following electrolytes is most effective for the coagulation of AgI/Ag + sol? a. MgCl2, K2SO4, K4[Fe(CN)6] (b) What happens when a freshly precipitated Fe(OH)3 is shaken with a little amount of dilute solution of FeCl3. (c) Out of sulphur sol and proteins, which one forms macromolecular colloids? 31. Account for the following: a) Moist SO2 decolourises KMnO4 solution. b) In general interhalogen compounds are more reactive than halogens (except fluorine). c) Ozone acts as a powerful oxidizing agent 32. Identify the product formed when propan-1-ol is treated with Conc. H2SO4 at 413 K . Write the mechanism involved for the above reaction. 33. (a) Give chemical tests to distinguish between the following pairs of compounds: (i) Ethanal and Propanone. (ii) Pentan-2-one and Pentan-3-one. (b) Arrange the following compounds in increasing order of their acid strength: Benzoic acid, 4- Nitrobenzoic acid, 3,4-Dinitrobenzoic acid, 4- Methoxybenzoic acid. OR Compare the reactivity of benzaldehyde and ethanal towards nucleophilic addition reactions. Write the cross aldol condensation product between benzaldehyde and ethanal. 34. Define and write an example for the following : (a) Broad spectrum antibiotics. (b) Analgesics SECTION: D 35. (a) The e.m.f. of the following cell at 298 K is 0.1745 V Fe (s) / Fe 2+ (0.1 M) // H+ (x M)/ H2 (g) (1 bar)/ Pt (s) Given : V E Fe Fe 44 .0 0 /    Calculate the H+ ions concentration of the solution at the electrode where hydrogen is being produced. (b) Aqueous solution of copper sulphate and silver nitrate are electrolysed by 1 ampere current for 10 minutes in separate electrolytic cells. Will the mass of copper and silver deposited on the cathode be same or different? Explain your answer. OR (a) Calculate the degree of dissociation of 0.0024 M acetic acid if conductivity of this solution is 8.0 × 10-5 S cm-1. Given 6. 349    mol cm S o H  ; 9. 40    mol cm S o COO CH  (b) Solutions of two electrolytes ‘A’ and ‘B’ are diluted. The limiting molar conductivity of ‘B’ increases to a smaller extent while that of ‘A’ increases to a much larger extent comparatively. Which of the two is a strong electrolyte? Justify your answer. 36. An organic compound A’ with molecular formula C7H7NO reacts with Br2/aqKOH to give compound B’, which upon reaction with NaNO2& HCl at O°C gives C’. Compound C’ on heating with CH3CH2OH gives a hydrocarbon D’. Compound B’ on further reaction with Br2 water gives white precipitate of compound E’. Identify the compound A, B, C, D&E; also justify your answer by giving relevant chemical equations. OR (a) How will you convert: (i) Aniline into Fluorobenzene. (ii) Benzamide into Benzylamine. (iii) Ethanamine to N,N-Diethylethanamine. (b) Write the structures of A and B in the following: i) CH3CH2CN OH- Partial hydrolysis NaOH + Br2 B A ii) CH3CH2Br i) KCN ii) LiAlH4 A HNO2 O0C B 37. (a) When a chromite ore (A) is fused with an aqueous solution of sodium carbonate in free excess of air, a yellow solution of compound (B) is obtained. This solution is filtered and acidified with sulphuric acid to form compound (C). Compound (C) on treatment with solution of KCl gives orange crystals of compound (D). Write the chemical formulae of compounds A to D. (b) Describe the cause of the following variations with respect to lanthanoids and actinoids: (i) Greater range of oxidation states of actinoids as compared to lanthanoids. (ii) Greater actinoid contraction as compared to lanthanoid contraction. (iii) Lower ionisation enthalpy of early actinoids as compared to the early lanthanoids. OR (a) What happens when (i) Manganate ions (  MnO ) undergoes disproportionation reaction in acidic medium? (ii) Lanthanum is heated with Sulphur? (b) Explain the following trends in the properties of the members of the First series of transition elements: (i) ) / ( M M Eo  value for copper is positive(+0.34 V) in contrast to the other members of the series. (ii) Cr2+ is reducing while Mn3+ is oxidising, though both have d4 configuration. (iii) The oxidising power in the series increases in the order      7 MnO O Cr VO .",
+   "candidate_source": "2020_sqp_Q04",
+   "evidence_ids": [
+    "2020_sqp_Q04"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "H09.COORD_BONDING|objective",
+   "topic_id": "H09.COORD_BONDING",
+   "chapter_id": "H09",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "[Co(H2O)6]3+ 490 The crystal field splitting is maximum for : (a) [Co(H2O)6]3+ (b) [Co(CN)6]3- (c) [Co(NH3)6]3+ (d) All the complex ions have the same splitting, o , (14) Predict the number of ions produced per formula unit in an aqueous solution of [Co(en)3]Cl3 (a)",
+   "candidate_source": "2020_sqp_Q03",
+   "evidence_ids": [
+    "2020_sqp_Q03"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|objective",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "[Co(CN)6]3- 310",
+   "candidate_source": "2020_sqp_Q02",
+   "evidence_ids": [
+    "2020_sqp_Q02"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|objective",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "-bromo-3-chlorocyclohexene (12) When one mole of CoCl3.5NH3 was treated with excess of silver nitrate solution, 2 mol of AgCl was precipitated. The formula of the compound is: (a) [Co(NH3)5Cl2]Cl (b) [Co(NH3)5Cl]Cl2 (c) [Co(NH3)4Cl2] (NH3)Cl (d) [Co(NH3)3Cl3] (NH3)2 (13) The absorption maxima of several octahedral complex ions are as follows: S.No Compound max  nm [Co(NH3)6]3+ 475",
+   "candidate_source": "2020_sqp_Q01",
+   "evidence_ids": [
+    "2020_sqp_Q01"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|objective",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Write the IUPAC name of the following compound :",
+   "candidate_source": "2019_main_56-3-1_Q01",
+   "evidence_ids": [
+    "2019_main_56-1-2_Q05",
+    "2019_main_56-3-1_Q01",
+    "2019_main_56-3-2_Q03",
+    "2019_main_56-3-3_Q01",
+    "2019_main_56-5-2_Q04"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "H01.SOLID_STATE|short",
+   "topic_id": "H01.SOLID_STATE",
+   "chapter_id": "H01",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "An element X with an atomic mass of 81 u has density 10·2 g cm–3. If the volume of unit cell is 2·7 10–23 cm3, identify the type of cubic unit cell.",
+   "candidate_source": "2019_main_56-2-3_Q16",
+   "evidence_ids": [
+    "2019_main_56-2-1_Q15",
+    "2019_main_56-2-2_Q17",
+    "2019_main_56-2-3_Q16"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "H01.SOLID_STATE|short",
+   "topic_id": "H01.SOLID_STATE",
+   "chapter_id": "H01",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "AWdm (a) (b) What happens when AgCl is doped with CdCl2 ? What is the name of this defect ? OR What type of defect is shown by NaCl in (a) stoichiometric defects, and (b) non-stoichiometric defects ?",
+   "candidate_source": "2019_main_56-3-1_Q06",
+   "evidence_ids": [
+    "2019_main_56-3-1_Q06",
+    "2019_main_56-3-2_Q06",
+    "2019_main_56-3-3_Q07"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "H14.PROTEINS_NUCLEIC|objective",
+   "topic_id": "H14.PROTEINS_NUCLEIC",
+   "chapter_id": "H14",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "AWdm What is the difference between a glycosidic linkage and a peptide linkage ? OR What is the difference between Nucleotide and Nucleoside ?",
+   "candidate_source": "2019_main_56-3-1_Q04",
+   "evidence_ids": [
+    "2019_main_56-3-1_Q04",
+    "2019_main_56-3-2_Q04",
+    "2019_main_56-3-3_Q04"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "H02.COLLIGATIVE|short",
+   "topic_id": "H02.COLLIGATIVE",
+   "chapter_id": "H02",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A solution containing 1·9 g per 100 mL of KCl (M = 74·5 g mol–1) is isotonic with a solution containing of urea (M = 60 g mol–1). Calculate the degree of dissociation of KCl solution. Assume that both the solutions have same temperature.",
+   "candidate_source": "2019_main_56-2-3_Q15",
+   "evidence_ids": [
+    "2019_main_56-2-1_Q16",
+    "2019_main_56-2-2_Q18",
+    "2019_main_56-2-3_Q15"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "H01.SOLID_STATE|short",
+   "topic_id": "H01.SOLID_STATE",
+   "chapter_id": "H01",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) (b) (ii) (a) An element crystallises in bcc lattice with a cell edge of 3 10–8 cm. The density of the element is 6·89 g cm–3. Calculate the molar mass of the element. (NA = 6·022 1023 mol–1) (b) What type of semiconductor is obtained when Ge is doped with In ? (ii) Si is doped with P ?",
+   "candidate_source": "2019_main_56-3-3_Q15",
+   "evidence_ids": [
+    "2019_main_56-3-1_Q15",
+    "2019_main_56-3-2_Q17",
+    "2019_main_56-3-3_Q15"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|objective",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "AWdm When a coordination compound CrCl3 . 6H2O is mixed with AgNO3, two moles of AgCl are precipitated per mole of the compound. What is the structural formula of the coordination compound ? OR What is the difference between a complex and a double salt ?",
+   "candidate_source": "2019_main_56-4-2_Q03",
+   "evidence_ids": [
+    "2019_main_56-4-1_Q02",
+    "2019_main_56-4-2_Q03",
+    "2019_main_56-4-3_Q03"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "H12.ALDEHYDES_KETONES|objective",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "AWdm Draw the structure of semicarbazone of cyclopentanone. OR Draw the structure of product formed when propanal is treated with zinc amalgam and concentrated hydrochloric acid.",
+   "candidate_source": "2019_comptt_56-1-2_Q04",
+   "evidence_ids": [
+    "2019_comptt_56-1-1_Q03",
+    "2019_comptt_56-1-2_Q04",
+    "2019_comptt_56-1-3_Q03"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "H08.D_BLOCK|short",
+   "topic_id": "H08.D_BLOCK",
+   "chapter_id": "H08",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "1 2=2 Cr Mn Fe Co / / (a) (b) Use the data to answer the following and also justify giving reason : Cr Mn Fe Co / / (a) Which is a stronger reducing agent in aqueous medium, Cr2+ or Fe2+ and why ? (b) Which is the most stable ion in +2 oxidation and why ?",
+   "candidate_source": "2019_main_56-4-2_Q10",
+   "evidence_ids": [
+    "2019_main_56-4-1_Q09",
+    "2019_main_56-4-2_Q10",
+    "2019_main_56-4-3_Q11"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "H01.SOLID_STATE|short",
+   "topic_id": "H01.SOLID_STATE",
+   "chapter_id": "H01",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Chromium crystallises in bcc structure. If its edge length is 300 pm, find",
+   "candidate_source": "2019_main_56-4-2_Q15",
+   "evidence_ids": [
+    "2019_main_56-4-1_Q13",
+    "2019_main_56-4-2_Q15",
+    "2019_main_56-4-3_Q14"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "H10.HALOALKANES|short",
+   "topic_id": "H10.HALOALKANES",
+   "chapter_id": "H10",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(ii) (iii) -2- Out of (CH3)3C–Br and (CH3)3C–I, which one is more reactive towards SN1 and why ? (ii) Write the product formed when p-nitrochlorobenzene is heated with aqueous NaOH at 443 K followed by acidification. (iii) Why dextro and laevo – rotatory isomers of Butan-2-ol are difficult to separate by fractional distillation ?",
+   "candidate_source": "2019_main_56-1-3_Q21",
+   "evidence_ids": [
+    "2019_main_56-1-1_Q21",
+    "2019_main_56-1-2_Q22",
+    "2019_main_56-1-3_Q21"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "H01.SOLID_STATE|short",
+   "topic_id": "H01.SOLID_STATE",
+   "chapter_id": "H01",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(fcc) An element crystallizes in fcc lattice with a cell edge of 300 pm. The density of the element is 10.8 g cm–3. Calculate the number of atoms in 108 g of the element.",
+   "candidate_source": "2019_main_56-1-3_Q16",
+   "evidence_ids": [
+    "2019_main_56-1-1_Q15",
+    "2019_main_56-1-2_Q13",
+    "2019_main_56-1-3_Q16"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "H09.COORD_BONDING|short",
+   "topic_id": "H09.COORD_BONDING",
+   "chapter_id": "H09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) (b) (c) (a) Give one chemical test as an evidence to show that (b) both are tetrahedral. Why ? (Atomic no. of Ni = 28) (c) Write the electronic configuration of Fe(III) on the basis of crystal field theory when it forms an octahedral complex in the presence of (i) strong field ligand, and (ii) weak field ligand. (Atomic no. of Fe = 26)",
+   "candidate_source": "2019_main_56-3-2_Q23",
+   "evidence_ids": [
+    "2019_main_56-3-1_Q23",
+    "2019_main_56-3-2_Q23",
+    "2019_main_56-3-3_Q23"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "H12.ALDEHYDES_KETONES|long",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) (ii) (b) 2+3=5 AWdm (a) (ii) (b) 2+3=5 56/4/2 (a) Carry out the following conversions : P-nitrotoluene to 2-bromobenzoic acid (ii) Propanoic acid to acetic acid (b) An alkene with molecular formula C5H10 on ozonolysis gives a mixture of two compounds, B and C. Compound B gives positive Fehling test and also reacts with iodine and NaOH solution. Compound C does not give Fehling solution test but forms iodoform. Identify the compounds A, B and C. OR (a) Carry out the following conversions : Benzoic acid to aniline (ii) Bromomethane to ethanol (b) Write the structure of major product(s) in the following :",
+   "candidate_source": "2019_main_56-4-2_Q25",
+   "evidence_ids": [
+    "2019_main_56-4-1_Q27",
+    "2019_main_56-4-2_Q25",
+    "2019_main_56-4-3_Q26"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "H14.CARBOHYDRATES|short",
+   "topic_id": "H14.CARBOHYDRATES",
+   "chapter_id": "H14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A 4% solution(w/w) of sucrose (M = 342 g mol–1) in water has a freezing point of 271.15 K. Calculate the freezing point of 5% glucose (M = 180 g mol–1) in water. (Given : Freezing point of pure water = 273.15 K) 56/1/2",
+   "candidate_source": "2019_main_56-1-2_Q14",
+   "evidence_ids": [
+    "2019_main_56-1-1_Q16",
+    "2019_main_56-1-2_Q14",
+    "2019_main_56-1-3_Q15"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "H14.CARBOHYDRATES|short",
+   "topic_id": "H14.CARBOHYDRATES",
+   "chapter_id": "H14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) (b) (ii) (a) Out of 0·1 molal aqueous solution of glucose and 0·1 molal aqueous solution of KCl, which one will have higher boiling point and why ? (b) Predict whether van’t Hoff factor, (i) is less than one or greater than one in the following : CH3COOH dissolved in water (ii) CH3COOH dissolved in benzene",
+   "candidate_source": "2019_main_56-3-3_Q06",
+   "evidence_ids": [
+    "2019_main_56-3-1_Q07",
+    "2019_main_56-3-2_Q11",
+    "2019_main_56-3-3_Q06"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "H11.PHENOLS_ETHERS|long",
+   "topic_id": "H11.PHENOLS_ETHERS",
+   "chapter_id": "H11",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(ii) -2- (b) : C2H5OH H2SO4 56/1/2 (a) : p- o- - (ii) t- , t- 2- (b) : - (ii) (c) (a) How do you convert the following : Phenol to Anisole (ii) Ethanol to Propan-2-ol (b) Write mechanism of the following reaction : C2H5OH H2SO4 (c) Why phenol undergoes electrophilic substitution more easily than benzene ? OR (a) Account for the following : o-nitrophenol is more steam volatile than p-nitrophenol. (ii) t-butyl chloride on heating with sodium methoxide gives 2-methylpropene instead of t-butylmethylether. (b) Write the reaction involved in the following : Reimer-Tiemann reaction (ii) Friedal-Crafts Alkylation of Phenol (c) Give simple chemical test to distinguish between Ethanol and Phenol. 56/1/2",
+   "candidate_source": "2019_main_56-1-2_Q27",
+   "evidence_ids": [
+    "2019_main_56-1-1_Q26",
+    "2019_main_56-1-2_Q27",
+    "2019_main_56-1-3_Q25"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "H03.CELLS_NERNST|short",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Zn / Zn2 = – 0·76 V; log 10 = 1) Zinc rod is dipped in 0·01 M solution of zinc sulphate when temperature is 298 K. Calculate the electrode potential of zinc. (Given : Zn / Zn2 = – 0·76 V; log 10 = 1) 56/1/1",
+   "candidate_source": "2019_comptt_56-1-1_Q13",
+   "evidence_ids": [
+    "2019_comptt_56-1-1_Q13",
+    "2019_comptt_56-1-2_Q14",
+    "2019_comptt_56-1-3_Q16"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "H08.F_BLOCK|short",
+   "topic_id": "H08.F_BLOCK",
+   "chapter_id": "H08",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "1 3=3 (a) (b) (c) AWdm 1 3=3 (a) (b) (c) Give reasons for the following : (a) The only oxidation state shown by Scandium is +3. (b) (c) MnO is basic while Mn2O7 is acidic. OR 56/5/3 Answer the following : (a) What is the general electronic configuration of lanthanoids ? (b) What are the common oxidation states of Cerium (At. no. 58) ? (c) Why do actinoids show a wide range of oxidation states ?",
+   "candidate_source": "2019_main_56-5-3_Q17",
+   "evidence_ids": [
+    "2019_main_56-5-1_Q18",
+    "2019_main_56-5-2_Q17",
+    "2019_main_56-5-3_Q17"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "H01.SOLID_STATE|short",
+   "topic_id": "H01.SOLID_STATE",
+   "chapter_id": "H01",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "AWdm NA = 6·02 1023 mol–1 Aluminium crystallises in a fcc structure. Atomic radius of the metal is 125 pm. What is the length of the side of unit cell of the metal ? OR The compound CuCl has fcc structure like ZnS. Its density is 3·04 g cm–3. What is the volume of unit cell ? Given : Atomic mass of Cu = 63·5 u; Cl = 35·5 u NA = 6·02 1023 mol–1",
+   "candidate_source": "2019_comptt_56-1-3_Q07",
+   "evidence_ids": [
+    "2019_comptt_56-1-1_Q11",
+    "2019_comptt_56-1-2_Q10",
+    "2019_comptt_56-1-3_Q07"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "H04.RATE_LAW_ORDER|short",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "à`moJ Mol/L/min II III IV The reaction between A and B is first order with respect to A and zero order with respect to B. For this reaction, fill in the blanks in the following table. Experiment Initial Rate Mol/L/min II III IV 56/5/2",
+   "candidate_source": "2019_main_56-5-2_Q16",
+   "evidence_ids": [
+    "2019_main_56-5-1_Q15",
+    "2019_main_56-5-2_Q16",
+    "2019_main_56-5-3_Q15"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "H07.GROUP15_16|short",
+   "topic_id": "H07.GROUP15_16",
+   "chapter_id": "H07",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "AWdm When dilute ferrous sulphate solution is added to an aqueous solution containing nitrate ion followed by careful addition of concentrated sulphuric acid along the sides of test tube, a brown ring is formed at the interface between the solution and sulphuric acid layers. Which anion is confirmed by the appearance of brown ring ? What is the composition of the brown ring ? OR How can you prepare Cl2 from HCl and HCl from Cl2 ? Write reactions only.",
+   "candidate_source": "2019_main_56-4-2_Q06",
+   "evidence_ids": [
+    "2019_main_56-4-1_Q08",
+    "2019_main_56-4-2_Q06",
+    "2019_main_56-4-3_Q06"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "H07.GROUP17_18|long",
+   "topic_id": "H07.GROUP17_18",
+   "chapter_id": "H07",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) HClO3 (ii) H2S2O8 (b) (ii) AWdm (a) PbS(s) + O3 (ii) XeF6 + NaF (b) (ii) (iii) 2+3=5 (a) Draw the structure of the following : HClO3 (ii) H2S2O8 (b) Give reasons for the following : Above 1000 K sulphur shows paramagnetism. (ii) Although electron gain enthalpy of fluorine is less negative than that of chlorine, yet flourine is a better oxidising agent than chlorine. (iii) In solid state PCl5 exists as an ionic compound. OR (a) Complete the following reactions : PbS(s) + O3 (ii) XeF6 + NaF 56/4/1 (b) Arrange the following in increasing order of property indicated, giving reason : Hydrides of group 15 – boiling points (ii) Hydrides of group 17 – acidic strength (iii) Hydrides of group 16 – reducing character",
+   "candidate_source": "2019_main_56-4-1_Q26",
+   "evidence_ids": [
+    "2019_main_56-4-1_Q26",
+    "2019_main_56-4-2_Q27",
+    "2019_main_56-4-3_Q25"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "H08.D_BLOCK|short",
+   "topic_id": "H08.D_BLOCK",
+   "chapter_id": "H08",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(A) (A) (D) When MnO2 is fused with KOH in the presence of KNO3 as an oxidizing agent, it gives a dark green compound (A). Compound (A) disproportionates in acidic solution to give purple compound (B). An alkaline solution of compound (B) oxidises KI to compound (C) whereas an acidified solution of compound (B) oxidises KI to (D).",
+   "candidate_source": "2019_main_56-1-2_Q09",
+   "evidence_ids": [
+    "2019_main_56-1-1_Q09",
+    "2019_main_56-1-2_Q09",
+    "2019_main_56-1-3_Q06"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|short",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "E = – 2·71 V H+(aq) + e– 1 H2(g) E = 0·00 V EoZmoS> : Cl–(aq) 1 Cl2(g) + e– E = +1·36 V E = +1·23 V Following reactions may occur at cathode and anode during electrolysis of aqueous sodium chloride. What products will be held at anode and cathode ? Use given E values to justify your answer. Cathode : E = – 2·71 V H+(aq) + e– 2 1 H2(g) E = 0·00 V Anode : Cl– (aq) 1 Cl2(g) + e– E = + 1·36 V E = + 1·23 V",
+   "candidate_source": "2019_main_56-5-1_Q06",
+   "evidence_ids": [
+    "2019_main_56-5-1_Q06",
+    "2019_main_56-5-2_Q08",
+    "2019_main_56-5-3_Q12"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "H12.ALDEHYDES_KETONES|long",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) (b) (c) (ii) 1+1+3=5 AWdm 56/5/1 (a) (b) (c) (ii) 1+1+3=5 (a) (b) How can you distinguish between ethanol and ethanal ? (c) How will you convert the following : Toluene to benzoic acid (ii) Ethanol to propan-2-ol (iii) Propanal to 2-hydroxypropanoic acid OR (a) Give IUPAC name of Salicylic acid. (b) Chloroacetic acid is more acidic than acetic acid. Why ? (c) Write the products formed when (CH3)3C–CHO reacts with the following : Zinc amalgam and dilute hydrochloric acid (ii) Concentrated sodium hydroxide solution (iii) Semicarbazide and a weak acid",
+   "candidate_source": "2019_main_56-5-1_Q27",
+   "evidence_ids": [
+    "2019_main_56-5-1_Q27",
+    "2019_main_56-5-2_Q25",
+    "2019_main_56-5-3_Q26"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "H06.METALLURGY|short",
+   "topic_id": "H06.METALLURGY",
+   "chapter_id": "H06",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) (b) OmVm h¡ ? (c) AWdm (a) (b) (a) What is the difference between calamine and malachite ? (b) Why is zinc used instead of Cu for recovery of Ag from [Ag(CN)2]– ? (c) What is the role of cryolite in metallurgy of Al ? OR (a) Give two points of differences between pig iron and cast iron. (b) Outline the principle of zone refining.",
+   "candidate_source": "2019_comptt_56-1-2_Q15",
+   "evidence_ids": [
+    "2019_comptt_56-1-1_Q16",
+    "2019_comptt_56-1-2_Q15",
+    "2019_comptt_56-1-3_Q13"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "H02.CONCENTRATION_RAOULT|short",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) (b) AWdm Give reasons for the following : (a) Aquatic species are more comfortable in cold water than warm water. (b) At higher altitudes people suffer from anoxia resulting in inability to think. OR What type of azeotropic mixture will be formed by a solution of acetone and chloroform ? Justify on the basis of strength of intermolecular interactions that develop in the solution.",
+   "candidate_source": "2019_main_56-4-3_Q08",
+   "evidence_ids": [
+    "2019_main_56-4-1_Q06",
+    "2019_main_56-4-2_Q08",
+    "2019_main_56-4-3_Q08"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|long",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "E 2.71 V Mg(s) + Cu2+ (0.01 M) ––– Mg2+ (0.001 M) + Cu(s) (ii) (a) X ? Y Zn B : : - A B 56/1/2 E cell for the given redox reaction is 2.71 V Mg(s) + Cu2+ (0.01 M) ––– Mg2+ (0.001 M) + Cu(s) Calculate Ecell for the reaction. Write the direction of flow of current when an external opposite potential applied is less than 2.71 V and (ii) greater than 2.71 V OR (a) A steady current of 2 amperes was passed through two electrolytic cells X and Y connected in series containing electrolytes FeSO4 and ZnSO4 until 2.8 g of Fe deposited at the cathode of cell X. How long did the current flow ? Calculate the mass of Zn deposited at the cathode of cell Y. (b) In the plot of molar conductivity (^m) vs square root of concentration (c1/2), following curves are obtained for two electrolytes A and B : Answer the following : Predict the nature of electrolytes A and B. (ii) What happens on extrapolation of ^m to concentration approaching zero for electrolytes A and B ?",
+   "candidate_source": "2019_main_56-1-2_Q26",
+   "evidence_ids": [
+    "2019_main_56-1-1_Q25",
+    "2019_main_56-1-2_Q26",
+    "2019_main_56-1-3_Q27"
+   ]
+  },
+  {
+   "rank": 34,
+   "family_id": "H12.ALDEHYDES_KETONES|long",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) (b) (ii) AWdm (a) CH3CH2OH SO Cr A SOCl B NH C NaOBr D (b) (a) An organic compound with the molecular formula C7H6O forms 2,4-DNP derivative, reduces Tollen’s reagent and undergoes Cannizzaro reaction. On oxidation, it gives benzoic acid. Identify the compound and state the reactions involved. (b) Give chemical tests to distinguish between the following pair of compounds : Phenol and propanol (ii) Benzoic acid and benzene OR 56/1/2 (a) Predict the products of the following : CH3CH2OH SO Cr A SOCl B NH C NaOBr D (b) Arrange the following in increasing order of acidic character :",
+   "candidate_source": "2019_comptt_56-1-2_Q25",
+   "evidence_ids": [
+    "2019_comptt_56-1-1_Q27",
+    "2019_comptt_56-1-2_Q25",
+    "2019_comptt_56-1-3_Q26"
+   ]
+  },
+  {
+   "rank": 35,
+   "family_id": "H13.AMINES|objective",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "AWdm Write the reaction involved in the Hoffmann bromamide degradation reaction. OR Propanamine and N,N-dimethylmethanamine contain the same number of carbon atoms, even though Propanamine has higher boiling point than N,N-dimethylmethanamine. Why ? 56/4/2",
+   "candidate_source": "2019_main_56-4-2_Q05",
+   "evidence_ids": [
+    "2019_main_56-4-1_Q05",
+    "2019_main_56-4-2_Q05",
+    "2019_main_56-4-3_Q05"
+   ]
+  },
+  {
+   "rank": 36,
+   "family_id": "H07.GROUP15_16|long",
+   "topic_id": "H07.GROUP15_16",
+   "chapter_id": "H07",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) (ii) (iii) (b) AWdm (a) (b) (c) (d) 56/2/2 (a) Account for the following : Tendency to show 3 oxidation state decreases from N to Bi in group 15. (ii) Acidic character increases from H2O to H2Te. (iii) F2 is more reactive than ClF3, whereas ClF3 is more reactive than Cl2. (b) Draw the structure of (i) XeF2, (ii) H4P2O7. OR (a) Give one example to show the anomalous reaction of fluorine. (b) What is the structural difference between white phosphorus and red phosphorus ? (c) What happens when XeF6 reacts with NaF ? (d) Why is H2S a better reducing agent than H2O ? Arrange the following acids in the increasing order of their acidic character :",
+   "candidate_source": "2019_main_56-2-2_Q26",
+   "evidence_ids": [
+    "2019_main_56-2-1_Q27",
+    "2019_main_56-2-2_Q26",
+    "2019_main_56-2-3_Q25"
+   ]
+  },
+  {
+   "rank": 37,
+   "family_id": "H13.AMINES|short",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Zht Xr OmVr & (b) Account for the following : (a) Gabriel phthalimide synthesis is not preferred for preparing aromatic primary amines. (b) On reaction with benzene sulphonyl chloride, primary amine yields product soluble in alkali whereas secondary amine yields product insoluble in alkali.",
+   "candidate_source": "2019_main_56-3-1_Q11",
+   "evidence_ids": [
+    "2019_main_56-3-1_Q11",
+    "2019_main_56-3-2_Q07",
+    "2019_main_56-3-3_Q12"
+   ]
+  }
+ ],
+ "record_sha256": "2d1d0e7781d39c42e1b9d2f4556795660555c8ced97559e9b9b4663b9ac8521b"
+}

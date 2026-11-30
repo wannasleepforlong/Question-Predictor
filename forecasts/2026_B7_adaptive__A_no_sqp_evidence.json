@@ -1,0 +1,1768 @@
+{
+ "target_exam": "CBSE Class X Science 2026 (main)",
+ "method": "B7_adaptive__A_no_sqp_evidence",
+ "forecast_timestamp": "2026-11-30T00:23:48",
+ "information_cutoff": "papers with exam year < 2026 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "f844e71ab8ce1f86",
+ "code_version": "56dafc266d1c",
+ "configuration": {
+  "lam": 0.7,
+  "m": 0.5,
+  "K": 39,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": false,
+  "use_comptt": true,
+  "constrained": true,
+  "scoped": true
+ },
+ "n_history_questions": 3554,
+ "family_probabilities": {
+  "C01.BALANCING|objective": [
+   0.5873,
+   0.0461,
+   0.0123
+  ],
+  "C01.BALANCING|short": [
+   0.5618,
+   0.0635,
+   0.0095
+  ],
+  "C01.BALANCING|long": [
+   0.0715,
+   0.0025,
+   0.0007
+  ],
+  "C01.BALANCING|case": [
+   0.0019,
+   0.0007,
+   0.0002
+  ],
+  "C01.REACTION_TYPES|objective": [
+   0.6658,
+   0.2644,
+   0.0388
+  ],
+  "C01.REACTION_TYPES|short": [
+   0.5793,
+   0.145,
+   0.0142
+  ],
+  "C01.REACTION_TYPES|long": [
+   0.0259,
+   0.0026,
+   0.0008
+  ],
+  "C01.REACTION_TYPES|case": [
+   0.0155,
+   0.0007,
+   0.0002
+  ],
+  "C01.REDOX|objective": [
+   0.2926,
+   0.0818,
+   0.0137
+  ],
+  "C01.REDOX|short": [
+   0.1175,
+   0.014,
+   0.004
+  ],
+  "C01.REDOX|long": [
+   0.003,
+   0.001,
+   0.0003
+  ],
+  "C01.REDOX|case": [
+   0.0008,
+   0.0003,
+   0.0001
+  ],
+  "C01.CORROSION_RANCIDITY|objective": [
+   0.0404,
+   0.005,
+   0.0014
+  ],
+  "C01.CORROSION_RANCIDITY|short": [
+   0.0686,
+   0.0039,
+   0.0011
+  ],
+  "C01.CORROSION_RANCIDITY|long": [
+   0.0008,
+   0.0003,
+   0.0001
+  ],
+  "C01.CORROSION_RANCIDITY|case": [
+   0.0002,
+   0.0001,
+   0.0
+  ],
+  "C02.INDICATORS_PROPERTIES|objective": [
+   0.5397,
+   0.1878,
+   0.0611
+  ],
+  "C02.INDICATORS_PROPERTIES|short": [
+   0.1715,
+   0.0228,
+   0.0042
+  ],
+  "C02.INDICATORS_PROPERTIES|long": [
+   0.0191,
+   0.0029,
+   0.0008
+  ],
+  "C02.INDICATORS_PROPERTIES|case": [
+   0.019,
+   0.0067,
+   0.0019
+  ],
+  "C02.PH|objective": [
+   0.3214,
+   0.0399,
+   0.0079
+  ],
+  "C02.PH|short": [
+   0.2053,
+   0.0294,
+   0.0034
+  ],
+  "C02.PH|long": [
+   0.0067,
+   0.0023,
+   0.0007
+  ],
+  "C02.PH|case": [
+   0.1014,
+   0.0055,
+   0.0016
+  ],
+  "C02.SALTS|objective": [
+   0.6941,
+   0.1853,
+   0.0139
+  ],
+  "C02.SALTS|short": [
+   0.3732,
+   0.0655,
+   0.006
+  ],
+  "C02.SALTS|long": [
+   0.1285,
+   0.0041,
+   0.0012
+  ],
+  "C02.SALTS|case": [
+   0.2213,
+   0.0096,
+   0.0027
+  ],
+  "C03.PROPERTIES|objective": [
+   0.4535,
+   0.1192,
+   0.0626
+  ],
+  "C03.PROPERTIES|short": [
+   0.2142,
+   0.0758,
+   0.0045
+  ],
+  "C03.PROPERTIES|long": [
+   0.0525,
+   0.0034,
+   0.001
+  ],
+  "C03.PROPERTIES|case": [
+   0.0922,
+   0.0083,
+   0.0024
+  ],
+  "C03.REACTIVITY_SERIES|objective": [
+   0.2293,
+   0.0155,
+   0.0044
+  ],
+  "C03.REACTIVITY_SERIES|short": [
+   0.1321,
+   0.008,
+   0.0023
+  ],
+  "C03.REACTIVITY_SERIES|long": [
+   0.0049,
+   0.0017,
+   0.0005
+  ],
+  "C03.REACTIVITY_SERIES|case": [
+   0.0121,
+   0.0043,
+   0.0012
+  ],
+  "C03.IONIC_COMPOUNDS|objective": [
+   0.2127,
+   0.0899,
+   0.0057
+  ],
+  "C03.IONIC_COMPOUNDS|short": [
+   0.1023,
+   0.0103,
+   0.0029
+  ],
+  "C03.IONIC_COMPOUNDS|long": [
+   0.0518,
+   0.0022,
+   0.0006
+  ],
+  "C03.IONIC_COMPOUNDS|case": [
+   0.1014,
+   0.0054,
+   0.0016
+  ],
+  "C03.METALLURGY|objective": [
+   0.4288,
+   0.0544,
+   0.0105
+  ],
+  "C03.METALLURGY|short": [
+   0.2722,
+   0.0211,
+   0.0054
+  ],
+  "C03.METALLURGY|long": [
+   0.0581,
+   0.0041,
+   0.0012
+  ],
+  "C03.METALLURGY|case": [
+   0.1444,
+   0.0101,
+   0.0029
+  ],
+  "C03.CORROSION_ALLOYS|objective": [
+   0.1515,
+   0.0146,
+   0.0042
+  ],
+  "C03.CORROSION_ALLOYS|short": [
+   0.0935,
+   0.0075,
+   0.0022
+  ],
+  "C03.CORROSION_ALLOYS|long": [
+   0.0134,
+   0.0016,
+   0.0005
+  ],
+  "C03.CORROSION_ALLOYS|case": [
+   0.0784,
+   0.004,
+   0.0011
+  ],
+  "C04.BONDING_ALLOTROPES|objective": [
+   0.3438,
+   0.0294,
+   0.0059
+  ],
+  "C04.BONDING_ALLOTROPES|short": [
+   0.1053,
+   0.0132,
+   0.0022
+  ],
+  "C04.BONDING_ALLOTROPES|long": [
+   0.0484,
+   0.0076,
+   0.0022
+  ],
+  "C04.BONDING_ALLOTROPES|case": [
+   0.1167,
+   0.0077,
+   0.0022
+  ],
+  "C04.NOMENCLATURE_SERIES|objective": [
+   0.4595,
+   0.0507,
+   0.0102
+  ],
+  "C04.NOMENCLATURE_SERIES|short": [
+   0.2103,
+   0.0463,
+   0.0038
+  ],
+  "C04.NOMENCLATURE_SERIES|long": [
+   0.2374,
+   0.0132,
+   0.0038
+  ],
+  "C04.NOMENCLATURE_SERIES|case": [
+   0.1396,
+   0.0132,
+   0.0038
+  ],
+  "C04.CHEM_PROPERTIES|objective": [
+   0.2207,
+   0.0145,
+   0.0042
+  ],
+  "C04.CHEM_PROPERTIES|short": [
+   0.0227,
+   0.0054,
+   0.0015
+  ],
+  "C04.CHEM_PROPERTIES|long": [
+   0.1041,
+   0.0054,
+   0.0015
+  ],
+  "C04.CHEM_PROPERTIES|case": [
+   0.0363,
+   0.0054,
+   0.0015
+  ],
+  "C04.ETHANOL_ETHANOIC|objective": [
+   0.0769,
+   0.0213,
+   0.0028
+  ],
+  "C04.ETHANOL_ETHANOIC|short": [
+   0.0718,
+   0.0149,
+   0.001
+  ],
+  "C04.ETHANOL_ETHANOIC|long": [
+   0.0239,
+   0.0036,
+   0.001
+  ],
+  "C04.ETHANOL_ETHANOIC|case": [
+   0.082,
+   0.0036,
+   0.001
+  ],
+  "C04.SOAPS|objective": [
+   0.1142,
+   0.0107,
+   0.0031
+  ],
+  "C04.SOAPS|short": [
+   0.0434,
+   0.004,
+   0.0011
+  ],
+  "C04.SOAPS|long": [
+   0.0443,
+   0.004,
+   0.0011
+  ],
+  "C04.SOAPS|case": [
+   0.0813,
+   0.004,
+   0.0011
+  ],
+  "C06.NUTRITION_PLANTS|objective": [
+   0.3227,
+   0.0243,
+   0.0069
+  ],
+  "C06.NUTRITION_PLANTS|short": [
+   0.219,
+   0.038,
+   0.006
+  ],
+  "C06.NUTRITION_PLANTS|long": [
+   0.0444,
+   0.0017,
+   0.0005
+  ],
+  "C06.NUTRITION_PLANTS|case": [
+   0.0684,
+   0.0038,
+   0.0011
+  ],
+  "C06.NUTRITION_HUMAN|objective": [
+   0.443,
+   0.0533,
+   0.0093
+  ],
+  "C06.NUTRITION_HUMAN|short": [
+   0.333,
+   0.045,
+   0.008
+  ],
+  "C06.NUTRITION_HUMAN|long": [
+   0.0356,
+   0.0022,
+   0.0006
+  ],
+  "C06.NUTRITION_HUMAN|case": [
+   0.12,
+   0.0051,
+   0.0014
+  ],
+  "C06.RESPIRATION|objective": [
+   0.4101,
+   0.0247,
+   0.0071
+  ],
+  "C06.RESPIRATION|short": [
+   0.3073,
+   0.0665,
+   0.0081
+  ],
+  "C06.RESPIRATION|long": [
+   0.0107,
+   0.0017,
+   0.0005
+  ],
+  "C06.RESPIRATION|case": [
+   0.0244,
+   0.0038,
+   0.0011
+  ],
+  "C06.TRANSPORT_HUMAN|objective": [
+   0.4013,
+   0.0467,
+   0.0083
+  ],
+  "C06.TRANSPORT_HUMAN|short": [
+   0.3291,
+   0.0426,
+   0.0072
+  ],
+  "C06.TRANSPORT_HUMAN|long": [
+   0.0226,
+   0.002,
+   0.0006
+  ],
+  "C06.TRANSPORT_HUMAN|case": [
+   0.013,
+   0.0046,
+   0.0013
+  ],
+  "C06.TRANSPORT_PLANTS|objective": [
+   0.2597,
+   0.0166,
+   0.0047
+  ],
+  "C06.TRANSPORT_PLANTS|short": [
+   0.2039,
+   0.0142,
+   0.0041
+  ],
+  "C06.TRANSPORT_PLANTS|long": [
+   0.0032,
+   0.0011,
+   0.0003
+  ],
+  "C06.TRANSPORT_PLANTS|case": [
+   0.0074,
+   0.0026,
+   0.0007
+  ],
+  "C06.EXCRETION|objective": [
+   0.0986,
+   0.0326,
+   0.0043
+  ],
+  "C06.EXCRETION|short": [
+   0.2156,
+   0.013,
+   0.0037
+  ],
+  "C06.EXCRETION|long": [
+   0.0118,
+   0.001,
+   0.0003
+  ],
+  "C06.EXCRETION|case": [
+   0.047,
+   0.0024,
+   0.0007
+  ],
+  "C07.NERVOUS|objective": [
+   0.4504,
+   0.1118,
+   0.009
+  ],
+  "C07.NERVOUS|short": [
+   0.4339,
+   0.0854,
+   0.0075
+  ],
+  "C07.NERVOUS|long": [
+   0.0788,
+   0.0047,
+   0.0013
+  ],
+  "C07.NERVOUS|case": [
+   0.1446,
+   0.0071,
+   0.002
+  ],
+  "C07.PLANT_COORDINATION|objective": [
+   0.4497,
+   0.0441,
+   0.0076
+  ],
+  "C07.PLANT_COORDINATION|short": [
+   0.2344,
+   0.0221,
+   0.0063
+  ],
+  "C07.PLANT_COORDINATION|long": [
+   0.048,
+   0.004,
+   0.0011
+  ],
+  "C07.PLANT_COORDINATION|case": [
+   0.0748,
+   0.006,
+   0.0017
+  ],
+  "C07.HORMONES_ANIMALS|objective": [
+   0.1218,
+   0.0144,
+   0.0041
+  ],
+  "C07.HORMONES_ANIMALS|short": [
+   0.2027,
+   0.012,
+   0.0034
+  ],
+  "C07.HORMONES_ANIMALS|long": [
+   0.0324,
+   0.0021,
+   0.0006
+  ],
+  "C07.HORMONES_ANIMALS|case": [
+   0.0094,
+   0.0033,
+   0.0009
+  ],
+  "C08.ASEXUAL|objective": [
+   0.5216,
+   0.0496,
+   0.0117
+  ],
+  "C08.ASEXUAL|short": [
+   0.218,
+   0.0194,
+   0.005
+  ],
+  "C08.ASEXUAL|long": [
+   0.2133,
+   0.0126,
+   0.0036
+  ],
+  "C08.ASEXUAL|case": [
+   0.1813,
+   0.0071,
+   0.002
+  ],
+  "C08.DNA_VARIATION|objective": [
+   0.1297,
+   0.0108,
+   0.0031
+  ],
+  "C08.DNA_VARIATION|short": [
+   0.1198,
+   0.0046,
+   0.0013
+  ],
+  "C08.DNA_VARIATION|long": [
+   0.0116,
+   0.0033,
+   0.001
+  ],
+  "C08.DNA_VARIATION|case": [
+   0.0054,
+   0.0019,
+   0.0005
+  ],
+  "C08.PLANT_SEXUAL|objective": [
+   0.4027,
+   0.0794,
+   0.0092
+  ],
+  "C08.PLANT_SEXUAL|short": [
+   0.2313,
+   0.0174,
+   0.0039
+  ],
+  "C08.PLANT_SEXUAL|long": [
+   0.1019,
+   0.0099,
+   0.0028
+  ],
+  "C08.PLANT_SEXUAL|case": [
+   0.0528,
+   0.0056,
+   0.0016
+  ],
+  "C08.HUMAN_REPRODUCTION|objective": [
+   0.4856,
+   0.0469,
+   0.0091
+  ],
+  "C08.HUMAN_REPRODUCTION|short": [
+   0.1828,
+   0.0351,
+   0.0039
+  ],
+  "C08.HUMAN_REPRODUCTION|long": [
+   0.1933,
+   0.0097,
+   0.0028
+  ],
+  "C08.HUMAN_REPRODUCTION|case": [
+   0.0684,
+   0.0055,
+   0.0016
+  ],
+  "C08.REPRODUCTIVE_HEALTH|objective": [
+   0.2186,
+   0.0135,
+   0.0039
+  ],
+  "C08.REPRODUCTIVE_HEALTH|short": [
+   0.0581,
+   0.0113,
+   0.0016
+  ],
+  "C08.REPRODUCTIVE_HEALTH|long": [
+   0.0355,
+   0.0042,
+   0.0012
+  ],
+  "C08.REPRODUCTIVE_HEALTH|case": [
+   0.0067,
+   0.0023,
+   0.0007
+  ],
+  "C09.MENDEL_INHERITANCE|objective": [
+   0.592,
+   0.0848,
+   0.0109
+  ],
+  "C09.MENDEL_INHERITANCE|short": [
+   0.4712,
+   0.1116,
+   0.0081
+  ],
+  "C09.MENDEL_INHERITANCE|long": [
+   0.0478,
+   0.0032,
+   0.0009
+  ],
+  "C09.MENDEL_INHERITANCE|case": [
+   0.1907,
+   0.0159,
+   0.0046
+  ],
+  "C09.SEX_DETERMINATION|objective": [
+   0.3341,
+   0.0273,
+   0.0078
+  ],
+  "C09.SEX_DETERMINATION|short": [
+   0.2057,
+   0.0257,
+   0.0058
+  ],
+  "C09.SEX_DETERMINATION|long": [
+   0.0065,
+   0.0023,
+   0.0007
+  ],
+  "C09.SEX_DETERMINATION|case": [
+   0.2256,
+   0.0114,
+   0.0033
+  ],
+  "C10.MIRROR_IMAGES|objective": [
+   0.405,
+   0.0576,
+   0.0065
+  ],
+  "C10.MIRROR_IMAGES|short": [
+   0.3096,
+   0.0417,
+   0.0076
+  ],
+  "C10.MIRROR_IMAGES|long": [
+   0.0505,
+   0.006,
+   0.0017
+  ],
+  "C10.MIRROR_IMAGES|case": [
+   0.2601,
+   0.0163,
+   0.0047
+  ],
+  "C10.MIRROR_FORMULA|objective": [
+   0.0715,
+   0.0092,
+   0.0026
+  ],
+  "C10.MIRROR_FORMULA|short": [
+   0.2215,
+   0.0108,
+   0.0031
+  ],
+  "C10.MIRROR_FORMULA|long": [
+   0.009,
+   0.0024,
+   0.0007
+  ],
+  "C10.MIRROR_FORMULA|case": [
+   0.0471,
+   0.0066,
+   0.0019
+  ],
+  "C10.REFRACTION_LAWS|objective": [
+   0.2237,
+   0.0158,
+   0.0045
+  ],
+  "C10.REFRACTION_LAWS|short": [
+   0.2188,
+   0.0294,
+   0.0054
+  ],
+  "C10.REFRACTION_LAWS|long": [
+   0.0272,
+   0.0042,
+   0.0012
+  ],
+  "C10.REFRACTION_LAWS|case": [
+   0.1463,
+   0.0114,
+   0.0033
+  ],
+  "C10.LENS_IMAGES|objective": [
+   0.2333,
+   0.0337,
+   0.0061
+  ],
+  "C10.LENS_IMAGES|short": [
+   0.3127,
+   0.0837,
+   0.0158
+  ],
+  "C10.LENS_IMAGES|long": [
+   0.1496,
+   0.0179,
+   0.0016
+  ],
+  "C10.LENS_IMAGES|case": [
+   0.2066,
+   0.0343,
+   0.0044
+  ],
+  "C10.LENS_FORMULA_POWER|objective": [
+   0.0671,
+   0.0051,
+   0.0015
+  ],
+  "C10.LENS_FORMULA_POWER|short": [
+   0.0866,
+   0.006,
+   0.0017
+  ],
+  "C10.LENS_FORMULA_POWER|long": [
+   0.0233,
+   0.0014,
+   0.0004
+  ],
+  "C10.LENS_FORMULA_POWER|case": [
+   0.0105,
+   0.0037,
+   0.0011
+  ],
+  "C11.EYE_DEFECTS|objective": [
+   0.3502,
+   0.0504,
+   0.0074
+  ],
+  "C11.EYE_DEFECTS|short": [
+   0.385,
+   0.072,
+   0.0085
+  ],
+  "C11.EYE_DEFECTS|long": [
+   0.014,
+   0.0013,
+   0.0004
+  ],
+  "C11.EYE_DEFECTS|case": [
+   0.0767,
+   0.0067,
+   0.0019
+  ],
+  "C11.PRISM_DISPERSION|objective": [
+   0.307,
+   0.0534,
+   0.0079
+  ],
+  "C11.PRISM_DISPERSION|short": [
+   0.4783,
+   0.0976,
+   0.0091
+  ],
+  "C11.PRISM_DISPERSION|long": [
+   0.0214,
+   0.0014,
+   0.0004
+  ],
+  "C11.PRISM_DISPERSION|case": [
+   0.1356,
+   0.0072,
+   0.002
+  ],
+  "C11.ATMOSPHERIC_REFRACTION|objective": [
+   0.0019,
+   0.0006,
+   0.0002
+  ],
+  "C11.ATMOSPHERIC_REFRACTION|short": [
+   0.0163,
+   0.0007,
+   0.0002
+  ],
+  "C11.ATMOSPHERIC_REFRACTION|long": [
+   0.0001,
+   0.0,
+   0.0
+  ],
+  "C11.ATMOSPHERIC_REFRACTION|case": [
+   0.0005,
+   0.0002,
+   0.0
+  ],
+  "C11.SCATTERING|objective": [
+   0.2573,
+   0.0131,
+   0.0037
+  ],
+  "C11.SCATTERING|short": [
+   0.1301,
+   0.0151,
+   0.0043
+  ],
+  "C11.SCATTERING|long": [
+   0.0039,
+   0.0006,
+   0.0002
+  ],
+  "C11.SCATTERING|case": [
+   0.0097,
+   0.0034,
+   0.001
+  ],
+  "C12.CURRENT_PD|objective": [
+   0.2924,
+   0.0359,
+   0.0068
+  ],
+  "C12.CURRENT_PD|short": [
+   0.3298,
+   0.0273,
+   0.0076
+  ],
+  "C12.CURRENT_PD|long": [
+   0.0702,
+   0.0052,
+   0.0015
+  ],
+  "C12.CURRENT_PD|case": [
+   0.0615,
+   0.0061,
+   0.0017
+  ],
+  "C12.OHMS_RESISTIVITY|objective": [
+   0.3829,
+   0.0671,
+   0.0068
+  ],
+  "C12.OHMS_RESISTIVITY|short": [
+   0.2214,
+   0.0171,
+   0.0049
+  ],
+  "C12.OHMS_RESISTIVITY|long": [
+   0.0478,
+   0.0051,
+   0.0015
+  ],
+  "C12.OHMS_RESISTIVITY|case": [
+   0.0419,
+   0.0061,
+   0.0017
+  ],
+  "C12.SERIES_PARALLEL|objective": [
+   0.42,
+   0.132,
+   0.0105
+  ],
+  "C12.SERIES_PARALLEL|short": [
+   0.4142,
+   0.0859,
+   0.0076
+  ],
+  "C12.SERIES_PARALLEL|long": [
+   0.1322,
+   0.008,
+   0.0023
+  ],
+  "C12.SERIES_PARALLEL|case": [
+   0.2115,
+   0.0094,
+   0.0027
+  ],
+  "C12.HEATING_POWER|objective": [
+   0.2773,
+   0.0182,
+   0.0052
+  ],
+  "C12.HEATING_POWER|short": [
+   0.1528,
+   0.0132,
+   0.0038
+  ],
+  "C12.HEATING_POWER|long": [
+   0.0746,
+   0.004,
+   0.0011
+  ],
+  "C12.HEATING_POWER|case": [
+   0.0649,
+   0.0047,
+   0.0013
+  ],
+  "C13.FIELD_LINES|objective": [
+   0.3534,
+   0.1591,
+   0.017
+  ],
+  "C13.FIELD_LINES|short": [
+   0.3161,
+   0.0536,
+   0.0061
+  ],
+  "C13.FIELD_LINES|long": [
+   0.0853,
+   0.0049,
+   0.0014
+  ],
+  "C13.FIELD_LINES|case": [
+   0.226,
+   0.018,
+   0.0034
+  ],
+  "C13.CURRENT_FIELD|objective": [
+   0.4728,
+   0.0667,
+   0.0072
+  ],
+  "C13.CURRENT_FIELD|short": [
+   0.2836,
+   0.0183,
+   0.0052
+  ],
+  "C13.CURRENT_FIELD|long": [
+   0.0813,
+   0.0042,
+   0.0012
+  ],
+  "C13.CURRENT_FIELD|case": [
+   0.0703,
+   0.0102,
+   0.0029
+  ],
+  "C13.FORCE_MOTOR|objective": [
+   0.0159,
+   0.0056,
+   0.0016
+  ],
+  "C13.FORCE_MOTOR|short": [
+   0.0824,
+   0.0041,
+   0.0012
+  ],
+  "C13.FORCE_MOTOR|long": [
+   0.0169,
+   0.0009,
+   0.0003
+  ],
+  "C13.FORCE_MOTOR|case": [
+   0.0416,
+   0.0023,
+   0.0006
+  ],
+  "C13.DOMESTIC_CIRCUITS|objective": [
+   0.1841,
+   0.0162,
+   0.0046
+  ],
+  "C13.DOMESTIC_CIRCUITS|short": [
+   0.2103,
+   0.028,
+   0.0034
+  ],
+  "C13.DOMESTIC_CIRCUITS|long": [
+   0.0106,
+   0.0027,
+   0.0008
+  ],
+  "C13.DOMESTIC_CIRCUITS|case": [
+   0.1436,
+   0.0066,
+   0.0019
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|objective": [
+   0.7083,
+   0.3138,
+   0.0144
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|short": [
+   0.7782,
+   0.1177,
+   0.0101
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|long": [
+   0.0105,
+   0.0007,
+   0.0002
+  ],
+  "C15.ECOSYSTEM_FOODCHAIN|case": [
+   0.001,
+   0.0003,
+   0.0001
+  ],
+  "C15.OZONE_WASTE|objective": [
+   0.5018,
+   0.0702,
+   0.0096
+  ],
+  "C15.OZONE_WASTE|short": [
+   0.2806,
+   0.0369,
+   0.0067
+  ],
+  "C15.OZONE_WASTE|long": [
+   0.0013,
+   0.0005,
+   0.0001
+  ],
+  "C15.OZONE_WASTE|case": [
+   0.0006,
+   0.0002,
+   0.0001
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|objective",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7083,
+   "candidate_text": "Identify the food chain in which the organisms of the second trophic level are missing : (a) Grass, goat, lion (b) Zooplankton, Phytoplankton, small fish, large fish (c) Tiger, grass, snake, frog (d) Grasshopper, grass, snake, frog, eagle For Q. Nos. 17 to 20 , two statements are given – One labelled as Assertion (A) and the other labelled as Reason (R) . Select the correct answer to these questions from the codes (a), (b), (c) and (d) as given below : (a) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). (b) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A). (c) Assertion (A) is true, but Reason (R) is false. (d) Assertion (A) is false, but Reason (R) is true.",
+   "candidate_source": "2024_main_31-1-3_Q16",
+   "evidence_ids": [
+    "2024_main_31-1-3_Q16",
+    "2025_comptt_31-S-3_Q16",
+    "2024_main_31-3-3_Q16",
+    "2024_main_31-3-2_Q16",
+    "2025_main_31-1-2_Q16"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "C02.SALTS|objective",
+   "topic_id": "C02.SALTS",
+   "chapter_id": "C02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.6941,
+   "candidate_text": "Which among the following has minimum number of water of crystallisation ? (A) Washing soda (B) Gypsum (C) Ferrous sulphate (D) Copper sulphate",
+   "candidate_source": "2024_comptt_31-S-2_Q06",
+   "evidence_ids": [
+    "2024_comptt_31-S-2_Q06",
+    "2025_main_31-5-1_Q03",
+    "2025_main_31-1-2_Q03",
+    "2025_main_31-6-1_Q07",
+    "2025_main_31-6-3_Q06"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "C01.REACTION_TYPES|objective",
+   "topic_id": "C01.REACTION_TYPES",
+   "chapter_id": "C01",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.6658,
+   "candidate_text": "Which of the following reactions is an endothermic reaction ? 1 (A) Burning of coal (B) Decomposition of vegetable matter into compost (C) Process of respiration (D) Decomposition of calcium carbonate to form quick lime and carbon dioxide.",
+   "candidate_source": "2024_main_31-2-3_Q03",
+   "evidence_ids": [
+    "2024_main_31-2-3_Q03",
+    "2023_main_31-1-2_Q08",
+    "2025_main_31-1-1_Q17",
+    "2025_comptt_31-S-3_Q01",
+    "2025_main_31-1-2_Q19"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "C09.MENDEL_INHERITANCE|objective",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.592,
+   "candidate_text": "Select the correct statements regarding the cross between a pure tall pea plant and a pure short pea plant in Mendelian experiments : For the same trait, two copies of genes are present in individuals that reproduce sexually. II. The tall plants of F1 generation were exactly the same as the tall plants of the parent generation genetically. III. One-quarter of the plants of F2 generation were short. IV. Traits like tallness and shortness both were inherited in the plants of F1 generation. (A) I and II (B) (C) (D)",
+   "candidate_source": "2024_comptt_31-S-3_Q11",
+   "evidence_ids": [
+    "2024_comptt_31-S-3_Q11",
+    "2023_comptt_31-C-3_Q13",
+    "2023_comptt_31-C-1_Q11",
+    "2024_main_31-2-1_Q12",
+    "2024_main_31-2-3_Q12"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "C01.BALANCING|objective",
+   "topic_id": "C01.BALANCING",
+   "chapter_id": "C01",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5873,
+   "candidate_text": "Consider the following chemical equation : p Al + q H2O To balance this chemical equation, the values of ‘p’, ‘q’, ‘r’ and ‘s’ must be respectively : (A) 3, 2, 2, 1 (B) 2, 3, 3, 1 (C) 2, 3, 1, 3 (D) 3, 1, 2, 2",
+   "candidate_source": "2025_main_31-3-2_Q03",
+   "evidence_ids": [
+    "2025_main_31-3-2_Q03",
+    "2025_main_31-3-3_Q02",
+    "2025_main_31-3-1_Q01",
+    "2025_main_31-5-3_Q03",
+    "2025_main_31-5-1_Q05"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "C01.REACTION_TYPES|short",
+   "topic_id": "C01.REACTION_TYPES",
+   "chapter_id": "C01",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5793,
+   "candidate_text": "(a) Copper powder is taken in a china dish and heated over a burner. Name the product formed and state its colour. Write the chemical equation for the reaction involved. OR (b) Write chemical equation for the chemical reaction which occurs when the aqueous solutions of barium chloride and sodium sulphate react together. Write the symbols of the ions present in the compound precipitated in the reaction.",
+   "candidate_source": "2024_main_31-5-1_Q21",
+   "evidence_ids": [
+    "2024_main_31-5-1_Q21",
+    "2024_main_31-5-2_Q23",
+    "2024_main_31-5-3_Q23",
+    "2024_main_31-5-1_Q27",
+    "2024_main_31-5-2_Q29"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "C02.INDICATORS_PROPERTIES|objective",
+   "topic_id": "C02.INDICATORS_PROPERTIES",
+   "chapter_id": "C02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5397,
+   "candidate_text": "An aqueous solution of a salt turns blue litmus to red. The salt could be the one obtained by the reaction of : (A) (B) (C) (D)",
+   "candidate_source": "2024_main_31-4-2_Q06",
+   "evidence_ids": [
+    "2024_main_31-4-2_Q06",
+    "2024_main_31-4-1_Q02",
+    "2024_comptt_31-S-1_Q02",
+    "2024_comptt_31-S-3_Q02",
+    "2024_main_31-4-2_Q07"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "C08.ASEXUAL|objective",
+   "topic_id": "C08.ASEXUAL",
+   "chapter_id": "C08",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5216,
+   "candidate_text": "In which of the following organisms, multiple fission is a means of asexual reproduction ? 1 (a) Yeast (b) Leishmania (c) Paramoecium (d) Plasmodium",
+   "candidate_source": "2024_main_31-1-3_Q13",
+   "evidence_ids": [
+    "2024_main_31-1-3_Q13",
+    "2024_main_31-1-2_Q12",
+    "2024_main_31-1-1_Q16",
+    "2024_main_31-2-1_Q11",
+    "2024_comptt_31-S-2_Q09"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "C15.OZONE_WASTE|objective",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5018,
+   "candidate_text": "Which one of the following statements is incorrect about the effect on our environment as a result of our activities ? (A) Improvement in our lifestyle has resulted in greater amounts of waste. (B) Packaging of materials has resulted in lesser amount of non-biodegradable waste. (C) Use of disposable cups/kulhads results in loss of fertile topsoil. (D) Harmful wastes that are non-biodegradable persist in the environment for a long time. For Questions number 17 to 20, two statements are given — one labelled as Assertion (A) and the other labelled as Reason (R). Select the correct answer to these questions from the codes (A), (B), (C) and (D) as given below. (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A). (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A). (C) Assertion (A) is true, but Reason (R) is false. (D) Assertion (A) is false, but Reason (R) is true.",
+   "candidate_source": "2025_comptt_31-S-1_Q16",
+   "evidence_ids": [
+    "2025_comptt_31-S-1_Q16",
+    "2024_main_31-3-1_Q16",
+    "2024_main_31-3-2_Q15",
+    "2024_main_31-3-3_Q15",
+    "2025_main_31-6-2_Q15"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "C08.HUMAN_REPRODUCTION|objective",
+   "topic_id": "C08.HUMAN_REPRODUCTION",
+   "chapter_id": "C08",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4856,
+   "candidate_text": "Consider the following statements : (i) The sex of a child is determined by what it inherits from the mother. (ii) The sex of a child is determined by what it inherits from the father. (iii) The probability of having a male child is more than that of a female child. (iv) The sex of a child is determined at the time of fertilisation when male and female gametes fuse to form a zygote. The correct statements are : 1 (a) (i) and (iii) (b) (ii) and (iv) (c) (iii) and (iv) (d) (i), (iii) and (iv)",
+   "candidate_source": "2024_main_31-1-1_Q08",
+   "evidence_ids": [
+    "2024_main_31-1-1_Q08",
+    "2024_main_31-1-3_Q11",
+    "2025_main_31-3-3_Q08",
+    "2025_main_31-3-2_Q06",
+    "2025_main_31-3-1_Q06"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "C11.PRISM_DISPERSION|short",
+   "topic_id": "C11.PRISM_DISPERSION",
+   "chapter_id": "C11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4783,
+   "candidate_text": "(a) Study the diagram given below and answer the questions that follow : Name the defect of vision depicted in this diagram stating the part of the eye responsible for this condition. (ii) List two causes of this defect. (iii) Name the type of lens used to correct this defect and state its role in this case. OR (b) What is dispersion of white light ? State its cause. Draw a diagram to show dispersion of a beam of white light by a glass prism.",
+   "candidate_source": "2024_main_31-5-2_Q27",
+   "evidence_ids": [
+    "2024_main_31-5-2_Q27",
+    "2024_main_31-5-1_Q31",
+    "2024_main_31-5-3_Q33",
+    "2024_comptt_31-S-2_Q24",
+    "2024_comptt_31-S-1_Q25"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "C09.MENDEL_INHERITANCE|short",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4712,
+   "candidate_text": "Mendel crossed pure tall pea plants (TT) with pure short pea plants (tt) and obtained F1 progeny. When the plants of F1 progeny were self-pollinated, plants of F2 progeny were obtained. (a) What did the plants of F1 progeny look like ? Give their gene combination. (b) Why could the gene for shortness not be expressed in plants of F1 progeny ? (c) Write the ratio of the plants obtained in F2 progeny and state the conclusion that can be drawn from this experiment. 15-31/5/3",
+   "candidate_source": "2024_main_31-5-3_Q31",
+   "evidence_ids": [
+    "2024_main_31-5-3_Q31",
+    "2024_main_31-5-1_Q30",
+    "2023_main_31-2-3_Q24",
+    "2023_main_31-2-1_Q23",
+    "2023_main_31-2-2_Q24"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "C04.NOMENCLATURE_SERIES|objective",
+   "topic_id": "C04.NOMENCLATURE_SERIES",
+   "chapter_id": "C04",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4595,
+   "candidate_text": "Select from the following a hydrocarbon having one C–C bond and one C≡C bond : (a) Benzene (b) Cyclohexane (c) Butyne (d) Propyne",
+   "candidate_source": "2025_main_31-4-1_Q04",
+   "evidence_ids": [
+    "2025_main_31-4-1_Q04",
+    "2025_main_31-4-3_Q08",
+    "2025_main_31-4-2_Q07",
+    "2024_main_31-3-1_Q06",
+    "2025_main_31-6-3_Q05"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "C03.PROPERTIES|objective",
+   "topic_id": "C03.PROPERTIES",
+   "chapter_id": "C03",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4535,
+   "candidate_text": "Oxides of aluminium and zinc are : (A) Acidic (B) Amphoteric (C) Basic (D) Neutral",
+   "candidate_source": "2025_comptt_31-S-3_Q05",
+   "evidence_ids": [
+    "2025_comptt_31-S-3_Q05",
+    "2024_main_31-1-2_Q02",
+    "2024_main_31-1-1_Q06",
+    "2024_main_31-1-3_Q09",
+    "2024_main_31-3-2_Q17"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "C07.NERVOUS|objective",
+   "topic_id": "C07.NERVOUS",
+   "chapter_id": "C07",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4504,
+   "candidate_text": "Sensory nerve of a reflex arc carries information from the receptor cells to the : (a) spinal cord (b) brain (c) muscles of the effector organ (d) bones of the receptor organ",
+   "candidate_source": "2023_main_31-4-3_Q11",
+   "evidence_ids": [
+    "2023_main_31-4-3_Q11",
+    "2025_main_31-5-2_Q08",
+    "2025_main_31-5-3_Q11",
+    "2025_main_31-5-1_Q09",
+    "2024_main_31-1-3_Q05"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "C07.PLANT_COORDINATION|objective",
+   "topic_id": "C07.PLANT_COORDINATION",
+   "chapter_id": "C07",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4497,
+   "candidate_text": "The plant hormones promoting rapid cell division in seeds and wilting of leaves respectively are (A) Auxins and Abscisic acid (B) Cytokinins and Abscisic acid (C) Gibberellins and Auxins (D) Abscisic acid and Gibberellins",
+   "candidate_source": "2025_main_31-5-3_Q09",
+   "evidence_ids": [
+    "2025_main_31-5-3_Q09",
+    "2025_main_31-5-2_Q10",
+    "2025_main_31-5-1_Q11",
+    "2025_main_31-3-1_Q08",
+    "2025_main_31-3-3_Q09"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "C06.NUTRITION_HUMAN|objective",
+   "topic_id": "C06.NUTRITION_HUMAN",
+   "chapter_id": "C06",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.443,
+   "candidate_text": "In human alimentary canal, the digestive juice secreted by the gastric glands are 1 (A) Bile, Trypsin, Pepsin (B) Hydrochloric acid, Pepsin, Mucus (C) Lipase, Bile, Mucus (D) Salivary amylase, Pepsin, Bile",
+   "candidate_source": "2025_main_31-6-1_Q12",
+   "evidence_ids": [
+    "2025_main_31-6-1_Q12",
+    "2025_main_31-6-2_Q13",
+    "2025_main_31-6-3_Q12",
+    "2025_comptt_31-S-2_Q06",
+    "2025_main_31-3-1_Q10"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "C07.NERVOUS|short",
+   "topic_id": "C07.NERVOUS",
+   "chapter_id": "C07",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4339,
+   "candidate_text": "(a) In the diagram given below, name the labelled parts X and Y. Mention one function for each. OR (b) Name the parts of the nervous system which are involved in the following activities : Maintaining body posture (ii) Salivation (iii) Hunger (iv) Answering a question",
+   "candidate_source": "2024_comptt_31-S-1_Q23",
+   "evidence_ids": [
+    "2024_comptt_31-S-1_Q23",
+    "2024_comptt_31-S-3_Q24",
+    "2023_main_31-6-3_Q22",
+    "2024_comptt_31-S-2_Q26",
+    "2024_main_31-1-3_Q21"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "C03.METALLURGY|objective",
+   "topic_id": "C03.METALLURGY",
+   "chapter_id": "C03",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4288,
+   "candidate_text": "The metals obtained from their molten chlorides by the process of electrolytic reduction are : (A) Gold and silver (B) Calcium and magnesium (C) Aluminium and silver (D) Sodium and iron",
+   "candidate_source": "2025_main_31-1-2_Q02",
+   "evidence_ids": [
+    "2025_main_31-1-2_Q02",
+    "2025_main_31-1-1_Q06",
+    "2025_main_31-1-3_Q01",
+    "2025_main_31-5-1_Q06",
+    "2025_main_31-5-2_Q02"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "C12.SERIES_PARALLEL|short",
+   "topic_id": "C12.SERIES_PARALLEL",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4142,
+   "candidate_text": "(A) Show how you would connect three resistors each of resistance 6 Ω, so that the combination has a resistance of 9 Ω. Also justify your answer. 2 (B) 2 Ω ( ) : 2 drawing: circuit diagram with 1Ω and 2Ω resistors and a 6V battery",
+   "candidate_source": "2024_main_31-1-1_Q25",
+   "evidence_ids": [
+    "2024_main_31-1-1_Q25",
+    "2025_main_31-2-3_Q32",
+    "2025_main_31-2-1_Q32",
+    "2025_main_31-1-2_Q28",
+    "2025_main_31-1-1_Q32"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "C10.MIRROR_IMAGES|objective",
+   "topic_id": "C10.MIRROR_IMAGES",
+   "chapter_id": "C10",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.405,
+   "candidate_text": "An object is placed at a distance of 30 cm from the pole of a concave mirror. If its real and inverted image is formed at 60 cm in front of the mirror, the focal length of the mirror is : (A) – 15 cm (B) – 20 cm (C) + 20 cm (D) + 15 cm",
+   "candidate_source": "2025_main_31-2-2_Q15",
+   "evidence_ids": [
+    "2025_main_31-2-2_Q15",
+    "2025_main_31-2-3_Q15",
+    "2025_main_31-2-1_Q12",
+    "2025_comptt_31-S-3_Q15",
+    "2025_main_31-6-2_Q12"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "C11.EYE_DEFECTS|short",
+   "topic_id": "C11.EYE_DEFECTS",
+   "chapter_id": "C11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.385,
+   "candidate_text": "A person is suffering from an eye defect in which the far point of the eye is much nearer than infinity. Name the defect of vision the person is suffering from. List two main causes of this defect. Write the type of the corrective lens and draw a ray diagram to show the function of the corrective lens.",
+   "candidate_source": "2025_main_31-3-3_Q31",
+   "evidence_ids": [
+    "2025_main_31-3-3_Q31",
+    "2025_main_31-4-1_Q25",
+    "2025_main_31-4-3_Q24",
+    "2025_main_31-4-2_Q27",
+    "2024_main_31-2-3_Q25"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "C11.EYE_DEFECTS|objective",
+   "topic_id": "C11.EYE_DEFECTS",
+   "chapter_id": "C11",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3502,
+   "candidate_text": "Consider the following statements in the context of human eye : (a) The diameter of the eye ball is about 2.3 cm. (b) Iris is a dark muscular diaphragm that controls the size of the pupil. (c) Most of the refraction for the light rays entering the eye occurs at the crystalline lens. (d) While focusing on the objects at different distances the distance between the crystalline lens and the retina is adjusted by ciliary muscles. The correct statements are – (A) (a) and (b) (B) (a), (b) and (c) (C) (b), (c) and (d) (D) (a), (c) and (d)",
+   "candidate_source": "2024_main_31-2-1_Q13",
+   "evidence_ids": [
+    "2024_main_31-2-1_Q13",
+    "2025_main_31-2-3_Q13",
+    "2023_main_31-6-3_Q12",
+    "2025_main_31-2-2_Q13",
+    "2025_main_31-6-3_Q13"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "C04.BONDING_ALLOTROPES|objective",
+   "topic_id": "C04.BONDING_ALLOTROPES",
+   "chapter_id": "C04",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.3438,
+   "candidate_text": "The number of covalent bond(s) present in a nitrogen molecule is/are : (Atomic number of nitrogen is 7) (A) (B) (C) (D) ECNEICS",
+   "candidate_source": "2025_comptt_31-S-1_Q05",
+   "evidence_ids": [
+    "2025_comptt_31-S-1_Q05",
+    "2025_comptt_31-S-3_Q02",
+    "2025_comptt_31-S-2_Q04",
+    "2024_main_31-1-1_Q04",
+    "2024_main_31-1-3_Q08"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "C06.NUTRITION_HUMAN|short",
+   "topic_id": "C06.NUTRITION_HUMAN",
+   "chapter_id": "C06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.333,
+   "candidate_text": "The digestion of food in human alimentary canal is a complex process. State the enzyme/salt present in the following and mention their function in the process of digestion : (i) Saliva (ii) Bile Juice (iii) Pancreatic Juice",
+   "candidate_source": "2025_main_31-4-1_Q29",
+   "evidence_ids": [
+    "2025_main_31-4-1_Q29",
+    "2023_main_31-5-3_Q30",
+    "2023_main_31-5-2_Q31",
+    "2023_main_31-5-1_Q29",
+    "2023_comptt_31-C-3_Q29"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "C12.CURRENT_PD|short",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3298,
+   "candidate_text": "(a) Explain the statement “Potential difference between two points is 1 volt”. (b) What do the symbols given below represent in an electric circuit ? Write one function of each. drawing: circuit symbols (i) Ammeter and (ii) variable resistor",
+   "candidate_source": "2025_main_31-6-2_Q31",
+   "evidence_ids": [
+    "2025_main_31-6-2_Q31",
+    "2025_main_31-1-3_Q27",
+    "2025_main_31-6-3_Q33",
+    "2022_main_31-2-1_Q11",
+    "2020_main_31-1-2_Q23"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "C06.TRANSPORT_HUMAN|short",
+   "topic_id": "C06.TRANSPORT_HUMAN",
+   "chapter_id": "C06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3291,
+   "candidate_text": "(a) Besides minimising the loss of blood, why is it essential to plug any leak in a blood vessel ? Name the component of blood which helps in this process and state how this component perform this function. OR (b) The transport system in plants is relatively slower than in animals. Give reasons. (ii) State the role of phloem in the transport of materials in plants. ECNEICS",
+   "candidate_source": "2025_main_31-1-2_Q24",
+   "evidence_ids": [
+    "2025_main_31-1-2_Q24",
+    "2025_main_31-1-1_Q23",
+    "2025_main_31-1-3_Q24",
+    "2023_main_31-1-1_Q23",
+    "2023_main_31-6-2_Q30"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "C13.FIELD_LINES|short",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3161,
+   "candidate_text": "(a) Draw a labelled diagram to show the pattern of magnetic field lines produced due to a current carrying straight conductor. Mark on it the direction of current in the conductor and the direction of magnetic field lines. 2 OR",
+   "candidate_source": "2024_main_31-3-3_Q24",
+   "evidence_ids": [
+    "2024_main_31-3-3_Q24",
+    "2024_main_31-3-1_Q25",
+    "2024_main_31-3-2_Q23",
+    "2025_main_31-4-3_Q26",
+    "2024_main_31-1-3_Q25"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|objective",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.3138,
+   "candidate_text": "In an ecosystem, 10% of energy available for transfer from one trophic level to the next in a food chain is in the form of : (A) heat energy (B) chemical energy (C) mechanical energy (D) light energy For Questions number 17 to 20, two statements are given — one labelled as Assertion (A) and the other labelled as Reason (R). Select the correct answer to these questions from the codes (A), (B), (C) and (D) as given below. (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A). (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A). (C) Assertion (A) is true, but Reason (R) is false. (D) Assertion (A) is false, but Reason (R) is true.",
+   "candidate_source": "2025_comptt_31-S-3_Q16",
+   "evidence_ids": [
+    "2024_main_31-1-3_Q16",
+    "2025_comptt_31-S-3_Q16",
+    "2024_main_31-3-3_Q16",
+    "2024_main_31-3-2_Q16",
+    "2025_main_31-1-2_Q16"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "C06.RESPIRATION|short",
+   "topic_id": "C06.RESPIRATION",
+   "chapter_id": "C06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3073,
+   "candidate_text": "(a) Give reasons for the following : 3 (i) Alveoli in lungs are richly supplied with blood capillaries. (ii) Respiratory pigment in the blood takes up oxygen and not carbon dioxide. (iii) During anaerobic respiration, a 3-carbon molecule is formed as an end product instead of CO2 in human beings. OR",
+   "candidate_source": "2024_main_31-2-2_Q27",
+   "evidence_ids": [
+    "2024_main_31-2-2_Q27",
+    "2024_main_31-2-3_Q30",
+    "2024_main_31-2-1_Q29",
+    "2025_main_31-3-1_Q29",
+    "2023_main_31-2-1_Q29"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "C11.PRISM_DISPERSION|objective",
+   "topic_id": "C11.PRISM_DISPERSION",
+   "chapter_id": "C11",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.307,
+   "candidate_text": "The Phenomena of light involved in the formation of a rainbow in the sky are 1 (A) Refraction, dispersion and reflection (B) Refraction, dispersion and total internal reflection (C) Dispersion, scattering and reflection (D) Dispersion, refraction and internal reflection",
+   "candidate_source": "2024_main_31-3-1_Q13",
+   "evidence_ids": [
+    "2024_main_31-3-1_Q13",
+    "2024_main_31-3-2_Q14",
+    "2024_main_31-5-1_Q12",
+    "2024_main_31-5-2_Q15",
+    "2023_main_31-6-2_Q13"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "C13.CURRENT_FIELD|short",
+   "topic_id": "C13.CURRENT_FIELD",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2836,
+   "candidate_text": "State the rule to determine the direction of a (a) magnetic field produced around a straight conductor carrying current and (b) force experienced by a current carrying straight conductor placed in a magnetic field which is perpendicular to it. 2",
+   "candidate_source": "2023_main_31-6-2_Q23",
+   "evidence_ids": [
+    "2023_main_31-6-2_Q23",
+    "2023_comptt_31-C-2_Q30",
+    "2023_comptt_31-C-1_Q32",
+    "2023_main_31-6-1_Q26",
+    "2022_main_31-1-3_Q05"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "C10.MIRROR_IMAGES|case",
+   "topic_id": "C10.MIRROR_IMAGES",
+   "chapter_id": "C10",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.2601,
+   "candidate_text": "A highly polished surface such as a mirror reflects most of the light falling on it. In our daily life we use two types of mirrors plane and spherical. The reflecting surface of a spherical mirrors may be curved inwards or outwards. In concave mirrors, reflection takes place from the inner surface, while in convex mirrors reflection takes place from the outer surface. (a) Define the principal axis of a concave mirror. (b) A ray of light is incident on a concave mirror, parallel to its principal axis. If this ray after reflection from the mirror passes through the principal axis from a point at a distance of 10 cm from the pole of the mirror, find the radius of curvature of the mirror. (c) An object is placed at a distance of 10 cm from the pole of a convex mirror of focal length 15 cm. Find the position of the image. OR (c) (ii) A mirror forms a virtual, erect and diminished image of an object. Identify the type of this mirror. Draw a ray diagram to show the image formation in this case.",
+   "candidate_source": "2024_main_31-5-3_Q37",
+   "evidence_ids": [
+    "2024_main_31-5-3_Q37",
+    "2024_main_31-5-1_Q39",
+    "2024_main_31-5-2_Q37",
+    "2024_main_31-1-2_Q37",
+    "2024_main_31-1-1_Q39"
+   ]
+  },
+  {
+   "rank": 34,
+   "family_id": "C04.NOMENCLATURE_SERIES|long",
+   "topic_id": "C04.NOMENCLATURE_SERIES",
+   "chapter_id": "C04",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.2374,
+   "candidate_text": "(a) A saturated organic compound ‘A’ with two carbon atoms belongs to the homologous series of alcohols. On oxidation, it forms an organic acid ‘B’ with molecular mass 60 u. On heating ‘A’ with excess concentrated sulphuric acid at 443 K, an unsaturated hydrocarbon ‘C’ is formed. (ii) Calculate molecular mass of C. (iii) What happens when a pinch of sodium carbonate is added to compound B ? Write chemical equation for the reaction. (iv) Draw electron dot structure of compound B. OR (b) What is a homologous series of carbon compounds ? Write the name and formula of three successive members of the homologous series of compounds having functional group – COOH. (ii) Write the name of two carbon compounds in which carbon atoms are arranged in the form of a ring. Draw the structure of any one of the two.",
+   "candidate_source": "2025_main_31-1-2_Q35",
+   "evidence_ids": [
+    "2025_main_31-1-2_Q35",
+    "2025_main_31-5-1_Q34",
+    "2025_main_31-5-3_Q34",
+    "2024_main_31-1-3_Q35",
+    "2024_main_31-1-1_Q34"
+   ]
+  },
+  {
+   "rank": 35,
+   "family_id": "C09.SEX_DETERMINATION|case",
+   "topic_id": "C09.SEX_DETERMINATION",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.2256,
+   "candidate_text": "In human beings, there are 23 pairs of chromosomes. Out of these 23 pairs of chromosomes (i.e. 46 chromosomes), 22 pairs of chromosomes are called autosomes and one pair of chromosomes. i.e. two chromosomes are called sex chromosomes. The sex chromosomes are of two types – ‘X’ chromosomes and ‘Y’ chromosomes. The sex of a child (i.e. progeny), is decided at the time of fertilisation. In other words, at the time of zygote formation the sex chromosomes inherited from the parents of a child decide whether the new born will be a boy or a girl. (a) What are chromosomes ? (b) Why is the pair of sex chromosomes in human males called mismatched pair ? (c) (A) Show with the help of a flow chart that the statistical probability of getting a boy or a girl is 50 : 50. OR (c) (B) Mention two examples of animals where sex is not determined genetically like human beings. Describe in brief the method of sex determination in these animals. ----",
+   "candidate_source": "2025_main_31-5-3_Q39",
+   "evidence_ids": [
+    "2025_main_31-5-3_Q39",
+    "2025_main_31-5-1_Q38",
+    "2025_main_31-5-2_Q38",
+    "2022_main_31-1-2_Q15",
+    "2025_comptt_31-S-3_Q37"
+   ]
+  },
+  {
+   "rank": 36,
+   "family_id": "C12.OHMS_RESISTIVITY|short",
+   "topic_id": "C12.OHMS_RESISTIVITY",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.2214,
+   "candidate_text": "(a) Define one ampere. (b) The resistance of a wire of 0·01 cm radius is 14 . If the resistivity of the material of the wire is 44 10–8 m, find the length of the wire. (Given = 22",
+   "candidate_source": "2025_main_31-1-2_Q27",
+   "evidence_ids": [
+    "2025_main_31-1-2_Q27",
+    "2025_main_31-1-1_Q33",
+    "2023_main_31-2-3_Q21",
+    "2023_main_31-2-1_Q25",
+    "2025_main_31-5-2_Q28"
+   ]
+  },
+  {
+   "rank": 37,
+   "family_id": "C02.SALTS|case",
+   "topic_id": "C02.SALTS",
+   "chapter_id": "C02",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.2213,
+   "candidate_text": "Common salt is a very important chemical compound for our daily life. It’s chemical name is sodium chloride and it is used as a raw material in the manufacture of caustic soda, washing soda, baking soda etc. It is also used in the preservation of pickles, butter, meat etc. (i) Name the acid and the base from which common salt can be obtained. 1 (ii) State the nature (acidic/basic/neutral) of sodium chloride. Give reason for the justification for your answer. 1 (iii) (A) What happens when electric current is passed through an aqueous solution of sodium chloride (called brine)? Name the products obtained along with the corresponding places in the electrolytic cell where each of these products is obtained. 2 OR (iii) (B) How is washing soda obtained from sodium chloride? Give chemical equation of the reactions involved in the process. 2",
+   "candidate_source": "2025_main_31-4-1_Q37",
+   "evidence_ids": [
+    "2025_main_31-4-1_Q37",
+    "2025_main_31-4-3_Q38",
+    "2025_main_31-4-2_Q38",
+    "2025_main_31-1-2_Q39",
+    "2025_main_31-1-1_Q37"
+   ]
+  },
+  {
+   "rank": 38,
+   "family_id": "C08.ASEXUAL|long",
+   "topic_id": "C08.ASEXUAL",
+   "chapter_id": "C08",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.2133,
+   "candidate_text": "(a) Name the method by which Amoeba and Leishmania reproduce. Write a major difference in the way they divide to produce new individuals. (b) What is asexual reproduction ? Explain the process of budding in Hydra. (c) Give two methods used to grow rose and jasmine plants by vegetative propagation. 5 OR (a) Write one function each of the parts – (i) petals (ii) anther (iii) style and (iv) ovary of a bisexual flower. (b) Give one example each of a unisexual flower and a bisexual flower. Mention the changes which a flower undergoes after fertilization. 5",
+   "candidate_source": "2025_main_31-6-3_Q35",
+   "evidence_ids": [
+    "2025_main_31-6-3_Q35",
+    "2023_main_31-4-3_Q34",
+    "2023_main_31-4-1_Q35",
+    "2020_main_31-5-3_Q29",
+    "2023_main_31-4-2_Q35"
+   ]
+  },
+  {
+   "rank": 39,
+   "family_id": "C12.SERIES_PARALLEL|long",
+   "topic_id": "C12.SERIES_PARALLEL",
+   "chapter_id": "C12",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.1322,
+   "candidate_text": "(A) (i) State whether the currents and potential difference in all the bulbs will be same or different when in a circuit three bulbs of : (a) same wattage are connected in series. (b) same wattage are connected in parallel. (c) different wattage are connected in series. (d) different wattage are connected in parallel. (ii) Two identical resistors of 24 $\\Omega$ each are connected to a battery of 6 V. Calculate the ratio of the power consumed by the resulting combinations with (a) minimum resistance and (b) maximum resistance. OR (B) Draw a schematic diagram of a circuit consisting of a battery of six 2V cells, a 6 $\\Omega$ resistor, a 12 $\\Omega$ resistor and a 18 $\\Omega$ resistor and a plug key all connected in series. Calculate the following (when key is closed) : (i) Electric current flowing in the circuit.",
+   "candidate_source": "2024_main_31-1-3_Q34",
+   "evidence_ids": [
+    "2024_main_31-1-3_Q34",
+    "2019_main_31-1-2_Q19",
+    "2019_main_31-1-1_Q20",
+    "2023_main_31-5-2_Q34",
+    "2019_main_31-1-3_Q16"
+   ]
+  }
+ ],
+ "record_sha256": "4f0941dd3ab5ed58e01881b76320a7137b3753ad8b84e139cdbe34258d3de3a4"
+}

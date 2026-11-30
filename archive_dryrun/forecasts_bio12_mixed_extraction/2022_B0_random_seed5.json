@@ -1,0 +1,336 @@
+{
+ "target_exam": "CBSE bio12 2022 (main)",
+ "method": "B0_random_seed5",
+ "forecast_timestamp": "2026-11-30T01:37:14",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "9b9a3d3f879785e1",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 13,
+  "frozen_before": null,
+  "seed": 5,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 972,
+ "family_probabilities": {
+  "B08.DISEASES_IMMUNITY|short": [
+   0.404,
+   0.4025,
+   0.2577
+  ],
+  "B08.DISEASES_IMMUNITY|case": [
+   0.1917,
+   0.1429,
+   0.027
+  ],
+  "B10.MICROBES|short": [
+   0.2042,
+   0.0244,
+   0.0226
+  ],
+  "B10.MICROBES|case": [
+   0.4996,
+   0.3262,
+   0.1173
+  ],
+  "B11.BIOTECH_TOOLS|short": [
+   0.4871,
+   0.4488,
+   0.2175
+  ],
+  "B11.BIOTECH_TOOLS|case": [
+   0.4221,
+   0.2465,
+   0.1962
+  ],
+  "B12.BIOTECH_APPLICATIONS|short": [
+   0.3383,
+   0.2778,
+   0.0304
+  ],
+  "B12.BIOTECH_APPLICATIONS|case": [
+   0.4398,
+   0.1357,
+   0.0321
+  ],
+  "B13.POPULATIONS|short": [
+   0.435,
+   0.3396,
+   0.1137
+  ],
+  "B13.POPULATIONS|case": [
+   0.4477,
+   0.4361,
+   0.0093
+  ],
+  "B14.ECOSYSTEM|short": [
+   0.3537,
+   0.2517,
+   0.0006
+  ],
+  "B14.ECOSYSTEM|case": [
+   0.2183,
+   0.1625,
+   0.1016
+  ],
+  "B15.BIODIVERSITY|short": [
+   0.4031,
+   0.1582,
+   0.0745
+  ],
+  "B15.BIODIVERSITY|case": [
+   0.3995,
+   0.3493,
+   0.2243
+  ],
+  "B16.ENVIRONMENTAL_ISSUES|short": [
+   0.3999,
+   0.1599,
+   0.1178
+  ],
+  "B16.ENVIRONMENTAL_ISSUES|case": [
+   0.2535,
+   0.2532,
+   0.1181
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "B10.MICROBES|case",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4996,
+   "candidate_text": "Large quantities of sewage is generated everyday in cities and towns, which is treated in Sewage Treatment Plants (STPs) to make it less polluting. Given below is the flow diagram of one of the stages of STP. Observe the given flow diagram and answer the questions accordingly. (1+1+1) 6 a.) Why primary effluent is passed into large aeration tanks? b.) What is the scientific term used for the sediment formed? Mention its significance. c.) Explain the final step resulting in the formation of biogas in the large tank before the treated effluent is released into water bodies.",
+   "candidate_source": "2020_sqp_Q23",
+   "evidence_ids": [
+    "2020_sqp_Q23"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "B11.BIOTECH_TOOLS|short",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4871,
+   "candidate_text": "(a) Write the palindromic nucleotide sequence EcoRI recognises. (b) Draw the vector DNA and a foreign DNA showing the sites where EcoRI has acted to form the sticky ends. (c) Name the enzyme that helps in forming recombinant DNA.",
+   "candidate_source": "2020_main_57-5-3_Q13",
+   "evidence_ids": [
+    "2020_main_57-5-3_Q13",
+    "2020_main_57-1-1_Q19",
+    "2020_main_57-1-2_Q18",
+    "2020_comptt_57-C-3_Q12",
+    "2019_main_57-1_Q21"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "B11.BIOTECH_TOOLS|short",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.4488,
+   "candidate_text": "Explain the three steps carried out in the formation of recombinant DNA using the enzyme EcoRI.",
+   "candidate_source": "2020_main_57-1-1_Q19",
+   "evidence_ids": [
+    "2020_main_57-5-3_Q13",
+    "2020_main_57-1-1_Q19",
+    "2020_main_57-1-2_Q18",
+    "2020_comptt_57-C-3_Q12",
+    "2019_main_57-1_Q21"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "B13.POPULATIONS|case",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4477,
+   "candidate_text": "(a) (b) AWdm (a) How will you measure population density of fish in a lake ? (b) In a pond there are 100 frogs. 20 more were born in a year. Calculate the birth rate of this population. OR Draw a ‘‘stable’’ human age pyramid. Comment on the population growth rate that is depicted by it.",
+   "candidate_source": "2019_main_57-5-2_Q07",
+   "evidence_ids": [
+    "2019_main_57-5-2_Q07",
+    "2019_main_57-5-1_Q09",
+    "2019_main_57-5-3_Q10",
+    "2019_comptt_57-1-1_Q19",
+    "2020_comptt_57-C-1_Q24"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "B12.BIOTECH_APPLICATIONS|case",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4398,
+   "candidate_text": "(a) Name the insect that attacks cotton crops and causes lot of damage to the crop. How has Bt cotton plants overcome this problem and saved the crop ? Explain. (b) Write the role of gene Cry IAb. OR (a) Explain the different steps carried out in Polymerase Chain Reaction, and the specific roles of the enzymes used. (b) Mention application of PCR in the field of Biotechnology (ii) Diagnostics",
+   "candidate_source": "2020_main_57-5-3_Q25",
+   "evidence_ids": [
+    "2020_main_57-5-3_Q25",
+    "2020_main_57-5-2_Q26",
+    "2020_main_57-5-1_Q27",
+    "2020_main_57-2-2_Q01",
+    "2020_main_57-2-3_Q01"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "B13.POPULATIONS|case",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "case",
+   "instance": 2,
+   "prob": 0.4361,
+   "candidate_text": "Explain the logistic growth pattern of a population. Why do population growth patterns of all organisms ultimately follow it ? 57/1/1",
+   "candidate_source": "2019_comptt_57-1-1_Q19",
+   "evidence_ids": [
+    "2019_main_57-5-2_Q07",
+    "2019_main_57-5-1_Q09",
+    "2019_main_57-5-3_Q10",
+    "2019_comptt_57-1-1_Q19",
+    "2020_comptt_57-C-1_Q24"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "B13.POPULATIONS|short",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.435,
+   "candidate_text": "Study the graph given below showing the different types of growth curves of different species. Answer the questions : (a) Name the type of growth curve ‘a’ shown in the graph. (b) State one reason why the growth curve ‘b’ is said to be logistic. (c) What is ‘K’ representing in the equation dt dN = rN given along the logistic curve.",
+   "candidate_source": "2020_comptt_57-C-1_Q24",
+   "evidence_ids": [
+    "2019_main_57-5-3_Q10",
+    "2019_main_57-5-1_Q09",
+    "2019_main_57-5-2_Q07",
+    "2020_comptt_57-C-1_Q24",
+    "2020_comptt_57-C-2_Q24"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "B11.BIOTECH_TOOLS|case",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4221,
+   "candidate_text": "Explain the action of EcoRI on DNA in rDNA technology experiment. .57/B/3 IÊS> J",
+   "candidate_source": "2020_comptt_57-C-3_Q12",
+   "evidence_ids": [
+    "2020_main_57-5-3_Q13",
+    "2020_main_57-1-1_Q19",
+    "2020_main_57-1-2_Q18",
+    "2020_comptt_57-C-3_Q12",
+    "2019_main_57-1_Q21"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "B08.DISEASES_IMMUNITY|short",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.404,
+   "candidate_text": "Name the types of acquired immune responses, and the special types of lymphocytes involved in providing them. OR Name two organisms belonging to two different kingdoms, that are commonly used as biofertilizers, and how ?",
+   "candidate_source": "2020_main_57-4-1_Q08",
+   "evidence_ids": [
+    "2020_main_57-4-1_Q08",
+    "2020_main_57-4-2_Q11",
+    "2020_main_57-4-3_Q10",
+    "2020_main_57-3-2_Q18",
+    "2020_main_57-3-1_Q16"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "B15.BIODIVERSITY|short",
+   "topic_id": "B15.BIODIVERSITY",
+   "chapter_id": "B15",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4031,
+   "candidate_text": "Differentiate between “Pioneer-species”; “Climax-community” and “Seres”. OR Explain any three ways other than zoological parks, botanical gardens and wildlife safaries, by which threatened species of plants and animals are being conserved ‘ex situ’.",
+   "candidate_source": "2020_main_57-5-1_Q20",
+   "evidence_ids": [
+    "2020_main_57-5-1_Q20",
+    "2020_main_57-5-2_Q21",
+    "2020_main_57-5-3_Q14",
+    "2019_main_57-1_Q23",
+    "2019_main_57-3_Q17"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "B08.DISEASES_IMMUNITY|short",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.4025,
+   "candidate_text": "Mention the chemical nature of an antibody and name the type of cells they are produced by. Write the difference between active and passive immune responses on the basis of antibodies. OR Name the cells that act as HIV factory in humans when infected by HIV. Explain the events that occur in these infected cells.",
+   "candidate_source": "2020_main_57-3-2_Q18",
+   "evidence_ids": [
+    "2020_main_57-4-1_Q08",
+    "2020_main_57-4-2_Q11",
+    "2020_main_57-4-3_Q10",
+    "2020_main_57-3-2_Q18",
+    "2020_main_57-3-1_Q16"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "B16.ENVIRONMENTAL_ISSUES|short",
+   "topic_id": "B16.ENVIRONMENTAL_ISSUES",
+   "chapter_id": "B16",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3999,
+   "candidate_text": "AWdm Explain any three remedial measures to overcome the acute air pollution in our cities. OR Write any three ways by which noise pollution affects the human body adversely. List any three steps that should be followed in order to reduce noise pollution. 57/3/3 IÊS X",
+   "candidate_source": "2019_main_57-3-3_Q24",
+   "evidence_ids": [
+    "2019_main_57-3-3_Q24",
+    "2019_main_57-3-1_Q13",
+    "2019_main_57-3-2_Q22",
+    "2019_main_57-4-1_Q12",
+    "2019_main_57-4-3_Q07"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "B15.BIODIVERSITY|case",
+   "topic_id": "B15.BIODIVERSITY",
+   "chapter_id": "B15",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.3995,
+   "candidate_text": "(a) According to ecologists, tropical regions in the world account for greater biological diversity. Justify. (b) Why are habitat loss and alien species invasion considered as the causes of biodiversity loss ? Explain with the help of an example of each. OR .57/3/3 (a) (b) (c)",
+   "candidate_source": "2020_main_57-3-3_Q26",
+   "evidence_ids": [
+    "2020_main_57-3-3_Q26",
+    "2020_main_57-5-3_Q14",
+    "2020_main_57-5-1_Q20",
+    "2020_main_57-5-2_Q21",
+    "2020_main_57-3-1_Q25"
+   ]
+  }
+ ],
+ "record_sha256": "796e539aacc0da764d90a04bd02132ba65d8f7e0073a80a8b757d1e6804fc774"
+}

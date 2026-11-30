@@ -1,0 +1,582 @@
+{
+ "target_exam": "CBSE Class X Science 2023 (main)",
+ "method": "B4_retrieval",
+ "forecast_timestamp": "2026-11-30T00:23:41",
+ "information_cutoff": "papers with exam year < 2023 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "0db68f0641799efc",
+ "code_version": "56dafc266d1c",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 39,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1401,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "C12.CURRENT_PD|short",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Name the parts A, B and C of the diagram given below. Write a function of the part B.",
+   "candidate_source": "2022_comptt_31-6-3_Q03",
+   "evidence_ids": [
+    "2019_comptt_31-1-1_Q04",
+    "2022_comptt_31-6-1_Q04",
+    "2022_comptt_31-6-3_Q03"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "C09.MENDEL_INHERITANCE|case",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Mendel blended his knowledge of Science and mathematics to keep the count of the individuals exhibiting a particular trait in each generation. He observed a number of contrasting visible characters controlled in pea plants in a field. He conducted many experiments to arrive at the laws of inheritance. (a) What do the F1 progeny of tall plants with round seeds and short plants with wrinkled seeds look like ? (b) Name the recessive traits in above case. (c) Mention the type of the new combinations of plants obtained in F2 progeny along with their ratio, if F1 progeny was allowed to self pollinate. 1+1+2 = 4 OR (ii)",
+   "candidate_source": "2022_main_31-2-1_Q14",
+   "evidence_ids": [
+    "2020_main_31-2-2_Q21",
+    "2022_main_31-2-1_Q14",
+    "2022_main_31-2-2_Q15"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "C09.SEX_DETERMINATION|short",
+   "topic_id": "C09.SEX_DETERMINATION",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "What are Chromosomes ? Explain how stability of the DNA of the species is ensured in sexually reproducing organisms. 3",
+   "candidate_source": "2022_main_31-2-3_Q11",
+   "evidence_ids": [
+    "2020_main_31-2-1_Q21",
+    "2020_main_31-2-3_Q20",
+    "2022_main_31-2-3_Q11"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "C13.FIELD_LINES|short",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Draw the pattern of magnetic field lines produced by a current carrying circular loop showing the direction of current in the loop and the direction of the magnetic field lines. (b) State the rule which can be applied to know the direction of magnetic field lines in the above case.",
+   "candidate_source": "2022_main_31-3-3_Q12",
+   "evidence_ids": [
+    "2020_main_31-5-3_Q24",
+    "2022_main_31-3-3_Q12"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "C13.CURRENT_FIELD|short",
+   "topic_id": "C13.CURRENT_FIELD",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "What is a Solenoid ? Draw the pattern of the magnetic field lines around a current carrying solenoid. Mark on the pattern the region where the magnetic field is uniform.",
+   "candidate_source": "2022_main_31-3-1_Q11",
+   "evidence_ids": [
+    "2020_comptt_31-C-3_Q24",
+    "2022_main_31-3-1_Q11"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "C07.HORMONES_ANIMALS|short",
+   "topic_id": "C07.HORMONES_ANIMALS",
+   "chapter_id": "C07",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Write in tabular form the location and function of the hormones secreted by each of the following glands present in the human body : (a) Pituitary gland (b) Thyroid gland (c) Pancreas",
+   "candidate_source": "2020_main_31-4-2_Q18",
+   "evidence_ids": [
+    "2018_main_31-1_Q09",
+    "2018_main_31-2_Q09",
+    "2018_main_31-3_Q08",
+    "2020_main_31-4-2_Q18"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "C13.FIELD_LINES|short",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A student fixes a white sheet of paper on a drawing board. He places a bar magnet in the centre and sprinkles some iron filings uniformly around the bar magnet. Then he taps gently and observes that iron filings arrange themselves in a certain pattern. (a) Why do iron filings arrange themselves in a particular pattern? (b) Which physical quantity is indicated by the pattern of field lines around the bar magnet? (c) State any two properties of magnetic field lines. OR A compass needle is placed near a current carrying wire. State your observations for the following cases and give reasons for the same in each case- (a) Magnitude of electric current in wire is increased. (b) The compass needle is displaced away from the wire.",
+   "candidate_source": "2023_sqp_Q32",
+   "evidence_ids": [
+    "2023_sqp_Q32"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "C10.LENS_IMAGES|case",
+   "topic_id": "C10.LENS_IMAGES",
+   "chapter_id": "C10",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The above images are that of a specialized slide projector. Slides are small transparencies mounted in sturdy frames ideally suited to magnification and projection, since they have a very high resolution and a high image quality. There is a tray where the slides are to be put into a particular orientation so that the viewers can see the enlarged erect images of the transparent slides. This means that the slides will have to be inserted upside down in the projector tray. To show her students the images of insects that she investigated in the lab, Mrs. Iyer brought a slide projector. Her slide projector produced a 500 times enlarged and inverted image of a slide on a screen 10 m away. (a) Based on the text and data given in the above paragraph, what kind of lens must the slide projector have? (b) If v is the symbol used for image distance and u for object distance then with one reason state what will be the sign for 𝑣 𝑢 in the given case? (c) A slide projector has a convex lens with a focal length of 20 cm. The slide is placed upside down 21 cm from the lens. How far away should the screen be placed from the slide projector’s lens so that the slide is in focus? OR (c)When a slide is placed 15 cm behind the lens in the projector, an image is formed 3 m in front of the lens. If the focal length of the lens is 14 cm, draw a ray diagram to show image formation. (not to scale)",
+   "candidate_source": "2023_sqp_Q39",
+   "evidence_ids": [
+    "2023_sqp_Q39"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "C08.HUMAN_REPRODUCTION|long",
+   "topic_id": "C08.HUMAN_REPRODUCTION",
+   "chapter_id": "C08",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Why is it not possible to reconstruct the whole organism from a fragment in complex multicellular organisms? (b) Sexual maturation of reproductive tissues and organs are necessary link for reproduction. Elucidate. OR (a) How are variations useful for species if there is drastic alteration in the niches? (b) Explain how the uterus and placenta provide necessary conditions for proper growth and development of the embryo after implantation?",
+   "candidate_source": "2023_sqp_Q35",
+   "evidence_ids": [
+    "2023_sqp_Q35"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "C15.OZONE_WASTE|short",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Why is damage to the ozone layer a cause for concern? What are its causes and what steps are being taken to limit this damage?",
+   "candidate_source": "2023_sqp_Q33",
+   "evidence_ids": [
+    "2023_sqp_Q33"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "C10.MIRROR_FORMULA|short",
+   "topic_id": "C10.MIRROR_FORMULA",
+   "chapter_id": "C10",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Rohit wants to have an erect image of an object using a converging mirror of focal length 40 cm. (a) Specify the range of distance where the object can be placed in front of the mirror. Justify. (b) Draw a ray diagram to show image formation in this case. (c) State one use of the mirror based on the above kind of image formation.",
+   "candidate_source": "2023_sqp_Q30",
+   "evidence_ids": [
+    "2023_sqp_Q30"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "C06.TRANSPORT_HUMAN|short",
+   "topic_id": "C06.TRANSPORT_HUMAN",
+   "chapter_id": "C06",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The leaves of a plant were covered with aluminium foil, how would it affect the physiology of the plant? OR How is lymph an important fluid involved in transportation? If lymphatic vessels get blocked, how would it affect the human body? Elaborate.",
+   "candidate_source": "2023_sqp_Q29",
+   "evidence_ids": [
+    "2023_sqp_Q29"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "C11.EYE_DEFECTS|short",
+   "topic_id": "C11.EYE_DEFECTS",
+   "chapter_id": "C11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) A lens of focal length 5 cm is being used by Debashree in the laboratory as a magnifying glass. Her least distance of distinct vision is 25 cm. (i) What is the magnification obtained by using the glass? (ii) She keeps a book at a distance 10 cm from her eyes and tries to read. She is unable to read. What is the reason for this? (b) Ravi kept a book at a distance of 10 cm from the eyes of his friend Hari. Hari is not able to read anything written in the book. Give reasons for this?",
+   "candidate_source": "2023_sqp_Q31",
+   "evidence_ids": [
+    "2023_sqp_Q31"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "C12.SERIES_PARALLEL|long",
+   "topic_id": "C12.SERIES_PARALLEL",
+   "chapter_id": "C12",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The diagram above is a schematic diagram of a household circuit. The house shown in the above diagram has 5 usable spaces where electrical connections are made. For this house, the mains have a voltage of 220 V and the net current coming from the mains is 22A. (a) What is the mode of connection to all the spaces in the house from the mains? (b) The spaces 5 and 4 have the same resistance and spaces 3 and 2 have respective resistances of 20Ω and 30Ω. Space 1 has a resistance double that of space 5. What is the net resistance for space 5. (c) What is the current in space 3? (d) What should be placed between the main connection and the rest of the house’s electrical appliances to save them from accidental high electric current?",
+   "candidate_source": "2023_sqp_Q36",
+   "evidence_ids": [
+    "2023_sqp_Q36"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "C06.NUTRITION_HUMAN|short",
+   "topic_id": "C06.NUTRITION_HUMAN",
+   "chapter_id": "C06",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Patients whose gallbladder are removed are recommended to eat less oily food. Why?",
+   "candidate_source": "2023_sqp_Q23",
+   "evidence_ids": [
+    "2023_sqp_Q23"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "C07.NERVOUS|short",
+   "topic_id": "C07.NERVOUS",
+   "chapter_id": "C07",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "How is the mode of action in beating of the heart different from reflex actions? Give four examples.",
+   "candidate_source": "2023_sqp_Q22",
+   "evidence_ids": [
+    "2023_sqp_Q22"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "C11.PRISM_DISPERSION|short",
+   "topic_id": "C11.PRISM_DISPERSION",
+   "chapter_id": "C11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "State the phenomena observed in the above diagram. Explain with reference to the diagram, which of the two lights mentioned above will have the higher wavelength? OR How will you use two identical prisms so that a narrow beam of white lightincident on one prism emerges out of the second prism as white light? Draw the diagram.",
+   "candidate_source": "2023_sqp_Q25",
+   "evidence_ids": [
+    "2023_sqp_Q25"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "C15.OZONE_WASTE|short",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A lot of waste is generated in neighborhood. However, almost all of it is biodegradable. What impact will it have on the environment or human health?",
+   "candidate_source": "2023_sqp_Q26",
+   "evidence_ids": [
+    "2023_sqp_Q26"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "C01.BALANCING|short",
+   "topic_id": "C01.BALANCING",
+   "chapter_id": "C01",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "i) ii) Identify the types of reaction mentioned above in (i) and (ii). Give one example for each type in the form of a balanced chemical equation.",
+   "candidate_source": "2023_sqp_Q27",
+   "evidence_ids": [
+    "2023_sqp_Q27"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "C06.EXCRETION|short",
+   "topic_id": "C06.EXCRETION",
+   "chapter_id": "C06",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Name the substances other than water, that are reabsorbed during urine formation. What are the two parameters that decide the amount of water that is reabsorbed in the kidney?",
+   "candidate_source": "2023_sqp_Q24",
+   "evidence_ids": [
+    "2023_sqp_Q24"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "C01.REACTION_TYPES|objective",
+   "topic_id": "C01.REACTION_TYPES",
+   "chapter_id": "C01",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion: Silver bromide decomposition is used in black and white photography. Reason: Light provides energy for this exothermic reaction.",
+   "candidate_source": "2023_sqp_Q17",
+   "evidence_ids": [
+    "2023_sqp_Q17"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "C02.INDICATORS_PROPERTIES|objective",
+   "topic_id": "C02.INDICATORS_PROPERTIES",
+   "chapter_id": "C02",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The change in colour of the moist litmus paper in the given set up is due to i. presence of acid ii. presence of base iii. presence of H⁺(aq) in the solution iv. presence of Litmus which acts as an indicator (a) i and ii (b) Only ii (c) Only iii (d) Only iv.",
+   "candidate_source": "2023_sqp_Q01",
+   "evidence_ids": [
+    "2023_sqp_Q01"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "C11.SCATTERING|objective",
+   "topic_id": "C11.SCATTERING",
+   "chapter_id": "C11",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which of the following is the correct observation of the reaction shown in the above set up? (a) Brown powder of Magnesium oxide is formed. (b) Colourless gas which turns lime water milky is evolved. (c) Magnesium ribbon burns with brilliant white light. (d) Reddish brown gas with a smell of burning Sulphur has evolved.",
+   "candidate_source": "2023_sqp_Q03",
+   "evidence_ids": [
+    "2023_sqp_Q03"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "C01.REDOX|objective",
+   "topic_id": "C01.REDOX",
+   "chapter_id": "C01",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "In the redox reaction MnO2 + 4HCl → MnCl2 + 2H2O + Cl2 (a) MnO2 is reduced to MnCl2& HCl is oxidized to H2O (b) MnO2 is reduced to MnCl2& HCl is oxidized to Cl2 (c) MnO2 is oxidized to MnCl2 & HCl is reduced to Cl2 (d) MnO2 is oxidized to MnCl2 & HCl is reduced to H2O",
+   "candidate_source": "2023_sqp_Q02",
+   "evidence_ids": [
+    "2023_sqp_Q02"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "C04.CHEM_PROPERTIES|objective",
+   "topic_id": "C04.CHEM_PROPERTIES",
+   "chapter_id": "C04",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "With the reference to four gases CO2,CO, Cl2 and O2, which one of the options in the table is correct? Option Acidic oxide Used in treatment of water Product of respiration Product of incomplete combustion (a) CO Cl2 O2 CO (b) CO2 Cl2 CO2 CO (c) CO2 O2 O2 CO2 (d) CO O2 CO2 CO2",
+   "candidate_source": "2023_sqp_Q04",
+   "evidence_ids": [
+    "2023_sqp_Q04"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "C04.NOMENCLATURE_SERIES|objective",
+   "topic_id": "C04.NOMENCLATURE_SERIES",
+   "chapter_id": "C04",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The formulae of four organic compounds are shown below. Choose the correct option (a) A and B are unsaturated hydrocarbons (b) C and D are saturated hydrocarbons (c) Addition of hydrogen in presence of catalyst changes A to C (d) Addition of potassium permanganate changes B to D",
+   "candidate_source": "2023_sqp_Q07",
+   "evidence_ids": [
+    "2023_sqp_Q07"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "C02.PH|objective",
+   "topic_id": "C02.PH",
+   "chapter_id": "C02",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Anita added a drop each of diluted acetic acid and diluted hydrochloric acid on pH paper and compared the colors. Which of the following is the correct conclusion? (a) pH of acetic acid is more than that of hydrochloric acid. (b) pH of acetic acid is less than that of hydrochloric acid. (c) Acetic acid dissociates completely in aqueous solution. (d) Acetic acid is a strong acid",
+   "candidate_source": "2023_sqp_Q06",
+   "evidence_ids": [
+    "2023_sqp_Q06"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "C01.REACTION_TYPES|objective",
+   "topic_id": "C01.REACTION_TYPES",
+   "chapter_id": "C01",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "On placing a copper coin in a test tube containing green ferrous sulphate solution, it will be observed that the ferrous sulphate solution (a) turns blue, and a grey substance is deposited on the copper coin. (b) turns colourless and a grey substance is deposited on the copper coin. (c) turns colourless and a reddish–brown substance is deposited on the copper coin. (d) remains green with no change in the copper coin.",
+   "candidate_source": "2023_sqp_Q05",
+   "evidence_ids": [
+    "2023_sqp_Q05"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "C08.PLANT_SEXUAL|objective",
+   "topic_id": "C08.PLANT_SEXUAL",
+   "chapter_id": "C08",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The diagram shown below depicts pollination. Choose the options that will show a maximum variation in the offspring. (a) A, B and C (b) B and D (c) B, C and D (d) A and C",
+   "candidate_source": "2023_sqp_Q12",
+   "evidence_ids": [
+    "2023_sqp_Q12"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "C09.MENDEL_INHERITANCE|objective",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion: Height in pea plants is controlled by efficiency of enzymes and is thus genetically controlled. Reason: Cellular DNA is the information source for making proteins in the cell.",
+   "candidate_source": "2023_sqp_Q18",
+   "evidence_ids": [
+    "2023_sqp_Q18"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "C06.TRANSPORT_HUMAN|objective",
+   "topic_id": "C06.TRANSPORT_HUMAN",
+   "chapter_id": "C06",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion: Amphibians can tolerate mixing of oxygenated and deoxygenated blood. Reason: Amphibians are animals with two chambered heart",
+   "candidate_source": "2023_sqp_Q19",
+   "evidence_ids": [
+    "2023_sqp_Q19"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "C13.CURRENT_FIELD|objective",
+   "topic_id": "C13.CURRENT_FIELD",
+   "chapter_id": "C13",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which of the following pattern correctly describes the magnetic field around a long straight wire carrying current? (a) straight lines perpendicular to the wire. (b) straight lines parallel to the wire. (c) radial lines originating from the wire. (d) concentric circles centred around the wire. Q. no 17 to 20 are Assertion - Reasoning based questions. These consist of two statements – Assertion (A) and Reason (R). Answer these questions selecting the appropriate option given below: (a) Both A and R are true and R is the correct explanation of A (b) Both A and R are true and R is not the correct explanation of A (c) A is true but R is false (d) A is False but R is true",
+   "candidate_source": "2023_sqp_Q16",
+   "evidence_ids": [
+    "2023_sqp_Q16"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "C13.CURRENT_FIELD|objective",
+   "topic_id": "C13.CURRENT_FIELD",
+   "chapter_id": "C13",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion: On freely suspending a current – carrying solenoid, it comes to rest in Geographical N-S direction. Reason : One end of current carrying straight solenoid behaves as a North pole and the other end as a South pole, just like a bar magnet.",
+   "candidate_source": "2023_sqp_Q20",
+   "evidence_ids": [
+    "2023_sqp_Q20"
+   ]
+  },
+  {
+   "rank": 34,
+   "family_id": "C12.OHMS_RESISTIVITY|objective",
+   "topic_id": "C12.OHMS_RESISTIVITY",
+   "chapter_id": "C12",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Plastic insulation surrounds a wire having diameter d and length l as shown above. A decrease in the resistance of the wire would be produced by an increase in the (a) length l of the wire (b) diameter d of the wire (c) temperature of the wire (d) thickness of the plastic insulation",
+   "candidate_source": "2023_sqp_Q15",
+   "evidence_ids": [
+    "2023_sqp_Q15"
+   ]
+  },
+  {
+   "rank": 35,
+   "family_id": "C13.FIELD_LINES|objective",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A copper wire is held between the poles of a magnet. The current in the wire can be reversed. The pole of the magnet can also be changed over. In how many of the four directions shown can the force act on the wire? (a) 1 (b) 2 (c) 3 (d) 4",
+   "candidate_source": "2023_sqp_Q14",
+   "evidence_ids": [
+    "2023_sqp_Q14"
+   ]
+  },
+  {
+   "rank": 36,
+   "family_id": "C12.OHMS_RESISTIVITY|objective",
+   "topic_id": "C12.OHMS_RESISTIVITY",
+   "chapter_id": "C12",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A complete circuit is left on for several minutes, causing the connecting copper wire to become hot. As the temperature of the wire increases, the electrical resistance of the wire (a) decreases. (b) remains the same. (c) increases. (d) increases for some time and then decreases .",
+   "candidate_source": "2023_sqp_Q13",
+   "evidence_ids": [
+    "2023_sqp_Q13"
+   ]
+  },
+  {
+   "rank": 37,
+   "family_id": "C06.NUTRITION_PLANTS|objective",
+   "topic_id": "C06.NUTRITION_PLANTS",
+   "chapter_id": "C06",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "In the given transverse section of the leaf identify the layer of cells where maximum photosynthesis occurs. (a) I, II (b) II, III (c) III, IV (d) I, IV",
+   "candidate_source": "2023_sqp_Q08",
+   "evidence_ids": [
+    "2023_sqp_Q08"
+   ]
+  },
+  {
+   "rank": 38,
+   "family_id": "C11.SCATTERING|objective",
+   "topic_id": "C11.SCATTERING",
+   "chapter_id": "C11",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Observe the three figures given below. Which of the following depicts tropic movements appropriately? (a) B and C (b) A and C (c) B only (d) C only",
+   "candidate_source": "2023_sqp_Q11",
+   "evidence_ids": [
+    "2023_sqp_Q11"
+   ]
+  },
+  {
+   "rank": 39,
+   "family_id": "C09.MENDEL_INHERITANCE|objective",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "If a tall pea plant is crossed with a pure dwarf pea plant then, what percentage of F1 and F2 generation respectively will be tall? (a) 25%, 25% (b) 50%, 50% (c) 75%,100% (d) 100%, 75%",
+   "candidate_source": "2023_sqp_Q10",
+   "evidence_ids": [
+    "2023_sqp_Q10"
+   ]
+  }
+ ],
+ "record_sha256": "cd6bef224a45707fed3842aa972d5a0072c674f5ed7cea30605043409ca5c521"
+}

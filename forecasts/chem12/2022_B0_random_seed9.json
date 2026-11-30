@@ -1,0 +1,362 @@
+{
+ "target_exam": "CBSE chem12 2022 (main)",
+ "method": "B0_random_seed9",
+ "forecast_timestamp": "2026-11-30T12:02:38",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "087a6603c05f5283",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 12,
+  "frozen_before": null,
+  "seed": 9,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1234,
+ "family_probabilities": {
+  "H03.CELLS_NERNST|short": [
+   0.4351,
+   0.3016,
+   0.1434
+  ],
+  "H03.CELLS_NERNST|case": [
+   0.4577,
+   0.3888,
+   0.358
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|short": [
+   0.4591,
+   0.4302,
+   0.0133
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|case": [
+   0.2425,
+   0.2186,
+   0.0326
+  ],
+  "H04.RATE_LAW_ORDER|short": [
+   0.4917,
+   0.4153,
+   0.0028
+  ],
+  "H04.RATE_LAW_ORDER|case": [
+   0.3923,
+   0.3527,
+   0.1578
+  ],
+  "H04.ARRHENIUS|short": [
+   0.3704,
+   0.1496,
+   0.1399
+  ],
+  "H04.ARRHENIUS|case": [
+   0.4939,
+   0.4931,
+   0.3913
+  ],
+  "H05.SURFACE|short": [
+   0.4564,
+   0.4414,
+   0.3541
+  ],
+  "H05.SURFACE|case": [
+   0.4616,
+   0.2772,
+   0.0449
+  ],
+  "H08.D_BLOCK|short": [
+   0.303,
+   0.2389,
+   0.1851
+  ],
+  "H08.D_BLOCK|case": [
+   0.3964,
+   0.0975,
+   0.0311
+  ],
+  "H08.F_BLOCK|short": [
+   0.4814,
+   0.0664,
+   0.0633
+  ],
+  "H08.F_BLOCK|case": [
+   0.3117,
+   0.1885,
+   0.113
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|short": [
+   0.4656,
+   0.391,
+   0.0393
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|case": [
+   0.3814,
+   0.1605,
+   0.0947
+  ],
+  "H09.COORD_BONDING|short": [
+   0.298,
+   0.2973,
+   0.1337
+  ],
+  "H09.COORD_BONDING|case": [
+   0.3832,
+   0.3363,
+   0.0847
+  ],
+  "H12.ALDEHYDES_KETONES|short": [
+   0.4001,
+   0.3616,
+   0.1098
+  ],
+  "H12.ALDEHYDES_KETONES|case": [
+   0.0897,
+   0.0373,
+   0.0037
+  ],
+  "H12.CARBOXYLIC_ACIDS|short": [
+   0.391,
+   0.3084,
+   0.27
+  ],
+  "H12.CARBOXYLIC_ACIDS|case": [
+   0.3179,
+   0.2963,
+   0.1615
+  ],
+  "H13.AMINES|short": [
+   0.3603,
+   0.1886,
+   0.0073
+  ],
+  "H13.AMINES|case": [
+   0.4523,
+   0.0629,
+   0.0273
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "H04.ARRHENIUS|case",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4939,
+   "candidate_text": "Write the major product(s) of the following reactions :",
+   "candidate_source": "2020_main_56-3-2_Q30",
+   "evidence_ids": [
+    "2020_main_56-3-2_Q30",
+    "2020_main_56-3-3_Q29",
+    "2020_main_56-3-1_Q31",
+    "2018_main_56-3_Q12",
+    "2018_main_56-2_Q20"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "H04.ARRHENIUS|case",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "case",
+   "instance": 2,
+   "prob": 0.4931,
+   "candidate_text": "Write the major product(s) of the following reactions : .56/3/1",
+   "candidate_source": "2020_main_56-3-1_Q31",
+   "evidence_ids": [
+    "2020_main_56-3-2_Q30",
+    "2020_main_56-3-3_Q29",
+    "2020_main_56-3-1_Q31",
+    "2018_main_56-3_Q12",
+    "2018_main_56-2_Q20"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "H04.RATE_LAW_ORDER|short",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4917,
+   "candidate_text": "A first order reaction is 40% complete in 80 minutes. Calculate the value of rate constant (k). In what time will the reaction be 90% completed ? .56/3/2",
+   "candidate_source": "2020_main_56-3-2_Q28",
+   "evidence_ids": [
+    "2020_main_56-3-2_Q28",
+    "2019_main_56-2-3_Q13",
+    "2019_main_56-2-1_Q13",
+    "2020_main_56-3-1_Q29",
+    "2020_main_56-3-3_Q31"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "H08.F_BLOCK|short",
+   "topic_id": "H08.F_BLOCK",
+   "chapter_id": "H08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4814,
+   "candidate_text": "1 3=3 (a) (b) (c) AWdm 1 3=3 (a) (b) (c) Give reasons for the following : (a) The only oxidation state shown by Scandium is +3. (b) (c) MnO is basic while Mn2O7 is acidic. OR 56/5/1 Answer the following : (a) What is the general electronic configuration of lanthanoids ? (b) What are the common oxidation states of Cerium (At. no. 58) ? (c) Why do actinoids show a wide range of oxidation states ?",
+   "candidate_source": "2019_main_56-5-1_Q18",
+   "evidence_ids": [
+    "2019_main_56-5-1_Q18",
+    "2019_main_56-5-3_Q17",
+    "2019_main_56-5-2_Q17",
+    "2019_main_56-1-3_Q18",
+    "2019_main_56-1-1_Q18"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|short",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4656,
+   "candidate_text": "(a) (b) (c) 56/3 (a) Write the formula of the following coordination compound : Iron(III) hexacyanoferrate(II) (b) What type of isomerism is exhibited by the complex (c) Write the hybridisation and number of unpaired electrons in the",
+   "candidate_source": "2018_main_56-3_Q19",
+   "evidence_ids": [
+    "2018_main_56-3_Q19",
+    "2018_main_56-2_Q14",
+    "2018_main_56-1_Q22",
+    "2019_main_56-2-3_Q10",
+    "2019_main_56-2-2_Q10"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "H05.SURFACE|case",
+   "topic_id": "H05.SURFACE",
+   "chapter_id": "H05",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4616,
+   "candidate_text": "(a) (b) (c) (a) Write the dispersed phase and dispersion medium of butter. (b) Why does physisorption decrease with increase in temperature ? 56/2/3 (c) A colloidal sol is prepared by the method given in the figure. What is the charge on AgI colloidal particles formed in the test tube ? How is this sol represented ?",
+   "candidate_source": "2019_main_56-2-3_Q14",
+   "evidence_ids": [
+    "2019_main_56-2-3_Q14",
+    "2020_main_56-3-1_Q23",
+    "2020_main_56-3-2_Q24",
+    "2020_main_56-3-3_Q22",
+    "2020_main_56-5-1_Q34"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|short",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4591,
+   "candidate_text": "(a) Zn (s) + Ag2O (s) + H2O (l) ) Zn / Zn ( ) Ag / Ag ( (b) (a) Following reaction takes place in the cell : Zn (s) + Ag2O (s) + H2O (l) Calculate rGo of the reaction. ) Zn / Zn ( ) Ag / Ag ( (b) How can you determine limiting molar conductivity, ( o m ) for strong electrolyte and weak electrolyte ?",
+   "candidate_source": "2019_main_56-3-1_Q13",
+   "evidence_ids": [
+    "2019_main_56-3-1_Q13",
+    "2019_main_56-3-3_Q13",
+    "2019_main_56-3-2_Q14",
+    "2020_comptt_56-C-1_Q28",
+    "2020_comptt_56-C-3_Q30"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "H03.CELLS_NERNST|case",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4577,
+   "candidate_text": "For an electrochemical cell give the cell representation. Also write the Nernst equation for the above cell at 25 C.",
+   "candidate_source": "2020_main_56-2-3_Q22",
+   "evidence_ids": [
+    "2020_main_56-2-3_Q22",
+    "2020_main_56-2-2_Q26",
+    "2020_main_56-2-1_Q26",
+    "2020_main_56-5-1_Q29",
+    "2020_main_56-5-2_Q31"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "H05.SURFACE|short",
+   "topic_id": "H05.SURFACE",
+   "chapter_id": "H05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4564,
+   "candidate_text": "Write two differences between physisorption and chemisorption. OR Define the following terms with a suitable example of each : Associated colloids (ii) O/W emulsion .56/3/3",
+   "candidate_source": "2020_main_56-3-3_Q22",
+   "evidence_ids": [
+    "2020_main_56-3-3_Q22",
+    "2020_main_56-3-2_Q24",
+    "2020_main_56-3-1_Q23",
+    "2020_main_56-1-2_Q33",
+    "2020_main_56-1-3_Q34"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "H13.AMINES|case",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4523,
+   "candidate_text": "Account for the following : 1 3=3 (a) Aniline is a weaker base compared to ethanamine. (b) Aniline does not undergo Friedel-Crafts reaction. (c) Only aliphatic primary amines can be prepared by Gabriel Phthalimide synthesis.",
+   "candidate_source": "2020_main_56-2-3_Q32",
+   "evidence_ids": [
+    "2020_main_56-2-3_Q32",
+    "2020_main_56-2-1_Q29",
+    "2020_main_56-2-2_Q31",
+    "2018_main_56-1_Q26",
+    "2018_main_56-3_Q24"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "H05.SURFACE|short",
+   "topic_id": "H05.SURFACE",
+   "chapter_id": "H05",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.4414,
+   "candidate_text": "(a) Compare physisorption and chemisorption on the basis of specificity, and (ii) enthalpy of adsorption. (b) Differentiate between adsorption and absorption.",
+   "candidate_source": "2020_main_56-1-2_Q33",
+   "evidence_ids": [
+    "2020_main_56-3-3_Q22",
+    "2020_main_56-3-2_Q24",
+    "2020_main_56-3-1_Q23",
+    "2020_main_56-1-2_Q33",
+    "2020_main_56-1-3_Q34"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "H03.CELLS_NERNST|short",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4351,
+   "candidate_text": "For an electrochemical cell Cu2+ (aq) + Ni (s) Ni2+ (aq) + Cu (s), give the cell representation. Also write the Nernst equation for the above cell at 25 C.",
+   "candidate_source": "2020_main_56-2-2_Q26",
+   "evidence_ids": [
+    "2020_main_56-2-2_Q26",
+    "2020_main_56-2-3_Q22",
+    "2020_main_56-2-1_Q26",
+    "2020_main_56-5-1_Q29",
+    "2020_main_56-5-3_Q32"
+   ]
+  }
+ ],
+ "record_sha256": "d3dc299de5794b3c6111581e8e6779965f092093c75fd5ddfb4cc8025d177400"
+}

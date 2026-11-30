@@ -1,0 +1,641 @@
+{
+ "target_exam": "CBSE Class X Science 2023 (main)",
+ "method": "B4_retrieval",
+ "forecast_timestamp": "2026-11-30T00:15:13",
+ "information_cutoff": "papers with exam year < 2023 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "47280d08eddb622e",
+ "code_version": "729d4b0ebcbd",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 39,
+  "frozen_hist_before": null,
+  "seed": 0
+ },
+ "n_history_questions": 1332,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "C12.CURRENT_PD|short",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Name the parts A, B and C of the diagram given below. Write a function of the part B.",
+   "candidate_source": "2022_comptt_31-6-3_Q03",
+   "evidence_ids": [
+    "2019_comptt_31-1-1_Q04",
+    "2022_comptt_31-6-1_Q04",
+    "2022_comptt_31-6-3_Q03"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "C09.MENDEL_INHERITANCE|case",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Mendel blended his knowledge of Science and mathematics to keep the count of the individuals exhibiting a particular trait in each generation. He observed a number of contrasting visible characters controlled in pea plants in a field. He conducted many experiments to arrive at the laws of inheritance. (a) What do the F1 progeny of tall plants with round seeds and short plants with wrinkled seeds look like ? (b) Name the recessive traits in above case. (c) Mention the type of the new combinations of plants obtained in F2 progeny along with their ratio, if F1 progeny was allowed to self pollinate. 1+1+2 = 4 OR (ii)",
+   "candidate_source": "2022_main_31-2-1_Q14",
+   "evidence_ids": [
+    "2020_main_31-2-2_Q21",
+    "2022_main_31-2-1_Q14",
+    "2022_main_31-2-2_Q15"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "C09.SEX_DETERMINATION|short",
+   "topic_id": "C09.SEX_DETERMINATION",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "What are Chromosomes ? Explain how stability of the DNA of the species is ensured in sexually reproducing organisms. 3",
+   "candidate_source": "2022_main_31-2-3_Q11",
+   "evidence_ids": [
+    "2020_main_31-2-1_Q21",
+    "2020_main_31-2-3_Q20",
+    "2022_main_31-2-3_Q11"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "C13.FIELD_LINES|short",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Draw the pattern of magnetic field lines produced by a current carrying circular loop showing the direction of current in the loop and the direction of the magnetic field lines. (b) State the rule which can be applied to know the direction of magnetic field lines in the above case.",
+   "candidate_source": "2022_main_31-3-3_Q12",
+   "evidence_ids": [
+    "2020_main_31-5-3_Q24",
+    "2022_main_31-3-3_Q12"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "C13.CURRENT_FIELD|short",
+   "topic_id": "C13.CURRENT_FIELD",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "What is a Solenoid ? Draw the pattern of the magnetic field lines around a current carrying solenoid. Mark on the pattern the region where the magnetic field is uniform.",
+   "candidate_source": "2022_main_31-3-1_Q11",
+   "evidence_ids": [
+    "2020_comptt_31-C-3_Q24",
+    "2022_main_31-3-1_Q11"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "C07.HORMONES_ANIMALS|short",
+   "topic_id": "C07.HORMONES_ANIMALS",
+   "chapter_id": "C07",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Write in tabular form the location and function of the hormones secreted by each of the following glands present in the human body : (a) Pituitary gland (b) Thyroid gland (c) Pancreas",
+   "candidate_source": "2020_main_31-4-2_Q18",
+   "evidence_ids": [
+    "2018_main_31-1_Q09",
+    "2018_main_31-2_Q09",
+    "2018_main_31-3_Q08",
+    "2020_main_31-4-2_Q18"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "C08.HUMAN_REPRODUCTION|short",
+   "topic_id": "C08.HUMAN_REPRODUCTION",
+   "chapter_id": "C08",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Name the reproductive parts of an angiosperm. Where are these parts located ? Explain the structure of its male reproductive part. 2 OR What is puberty ? Mention any two changes that are common to both boys and girls in early teenage years.",
+   "candidate_source": "2022_main_31-2-2_Q03",
+   "evidence_ids": [
+    "2022_main_31-2-1_Q05",
+    "2022_main_31-2-2_Q03",
+    "2022_main_31-2-3_Q07"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "C08.ASEXUAL|short",
+   "topic_id": "C08.ASEXUAL",
+   "chapter_id": "C08",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Name the reproductive and non-reproductive parts of bread mould (Rhizopus). (b) List any two advantages of vegetative propagation. 2",
+   "candidate_source": "2022_main_31-2-1_Q04",
+   "evidence_ids": [
+    "2022_main_31-2-1_Q04",
+    "2022_main_31-2-2_Q04",
+    "2022_main_31-2-3_Q03"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "C04.NOMENCLATURE_SERIES|short",
+   "topic_id": "C04.NOMENCLATURE_SERIES",
+   "chapter_id": "C04",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) State the reason why carbon compounds have low melting and boiling points. (ii) carbon compounds do not conduct electricity. (iii) carbon can form only covalent compounds. OR (b) What is a homologous series ? Find the difference in molecular mass between the two consecutive members of a homologous series. State how in a homologous series of carbon compounds the following properties vary with increase in molecular mass : Melting and boiling points (ii) Chemical properties",
+   "candidate_source": "2022_main_31-3-1_Q09",
+   "evidence_ids": [
+    "2022_main_31-3-1_Q09",
+    "2022_main_31-3-2_Q12",
+    "2022_main_31-3-3_Q11"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "C08.REPRODUCTIVE_HEALTH|short",
+   "topic_id": "C08.REPRODUCTIVE_HEALTH",
+   "chapter_id": "C08",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Suggest any two contraceptive methods to control the size of human population and explain them.",
+   "candidate_source": "2022_main_31-3-3_Q06",
+   "evidence_ids": [
+    "2022_main_31-3-1_Q05",
+    "2022_main_31-3-2_Q03",
+    "2022_main_31-3-3_Q06"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "C04.NOMENCLATURE_SERIES|short",
+   "topic_id": "C04.NOMENCLATURE_SERIES",
+   "chapter_id": "C04",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) In the given below compound H H H H identify (I) the heteroatom, and (II) the functional group. (ii) Write the structural formula of butane (C4H10). (iii) Draw the complete structure of the molecule of (I) Cyclohexane, and (II) Benzene. Which of the two is unsaturated ? OR (b) A compound with molecular formula C3H6O has two isomers. Draw the structures of both the isomers. (II) Write their functional group. (ii) Why are the compounds of carbon exceptionally stable ?",
+   "candidate_source": "2022_comptt_31-6-3_Q08",
+   "evidence_ids": [
+    "2022_comptt_31-6-1_Q09",
+    "2022_comptt_31-6-2_Q12",
+    "2022_comptt_31-6-3_Q08"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "C13.CURRENT_FIELD|short",
+   "topic_id": "C13.CURRENT_FIELD",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) A magnetic compass shows a deflection when placed near a current carrying wire. How will the deflection of the compass get affected if the current in the wire is increased ? What does it indicate ? (ii) State Right hand thumb rule. OR (b) List two factors on which the strength of magnetic field at a point due to a current carrying straight conductor depends. State the rule that determines the direction of magnetic field produced in this case.",
+   "candidate_source": "2022_comptt_31-6-3_Q05",
+   "evidence_ids": [
+    "2022_comptt_31-6-1_Q06",
+    "2022_comptt_31-6-2_Q02",
+    "2022_comptt_31-6-3_Q05"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "C15.OZONE_WASTE|short",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Why are crop fields considered as artificial ecosystems ? (ii) Write a common food chain of four steps operating in a terrestrial ecosystem. OR (b) Why should biodegradable and non-biodegradable wastes be discarded separately ? (ii) What destructive effect do chlorofluorocarbons bring about in the atmosphere and to the mankind ?",
+   "candidate_source": "2022_comptt_31-6-3_Q06",
+   "evidence_ids": [
+    "2022_comptt_31-6-1_Q07",
+    "2022_comptt_31-6-2_Q01",
+    "2022_comptt_31-6-3_Q06"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "C04.NOMENCLATURE_SERIES|short",
+   "topic_id": "C04.NOMENCLATURE_SERIES",
+   "chapter_id": "C04",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Draw two different possible structures of a saturated hydrocarbon having four carbon atoms in its molecule. What are these two structures of the hydrocarbon having same molecular formula called ? Write the molecular formula and the common name of this compound. Also write the molecular formula of its alkyne. OR (b) Write the molecular formula of benzene and draw its structure. (ii) Write the number of single and double covalent bonds present in a molecule of benzene. (iii) Which compounds are called alkynes ?",
+   "candidate_source": "2022_main_31-1-3_Q08",
+   "evidence_ids": [
+    "2022_main_31-1-1_Q09",
+    "2022_main_31-1-2_Q12",
+    "2022_main_31-1-3_Q08"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "C13.CURRENT_FIELD|short",
+   "topic_id": "C13.CURRENT_FIELD",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Name and state the rule to determine the direction of force experienced by a current carrying straight conductor placed in a uniform magnetic field which is perpendicular to it. (ii) An alpha particle while passing through a magnetic field gets projected towards north. In which direction will an electron project when it passes through the same magnetic field ? OR (b) What is a solenoid ? (ii) Draw the pattern of magnetic field lines of the magnetic field produced by a solenoid through which a steady current flows.",
+   "candidate_source": "2022_main_31-1-3_Q05",
+   "evidence_ids": [
+    "2022_main_31-1-1_Q06",
+    "2022_main_31-1-2_Q02",
+    "2022_main_31-1-3_Q05"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "C15.OZONE_WASTE|short",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Kulhads (disposable cups made of clay) and disposable paper cups both are used as an alternative for disposable plastic cups. Which one of these two can be considered as a better alternative to plastic cups and why ? OR (b) Human beings are most adversely affected by the Biological Magnification. State the reason. Why can ordinary washing of the edibles (fruits and vegetables) not reduce the effect of biological magnification ?",
+   "candidate_source": "2022_main_31-3-2_Q06",
+   "evidence_ids": [
+    "2022_main_31-3-1_Q01",
+    "2022_main_31-3-2_Q06",
+    "2022_main_31-3-3_Q04"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "C08.PLANT_SEXUAL|short",
+   "topic_id": "C08.PLANT_SEXUAL",
+   "chapter_id": "C08",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "In flowering plants, the pollen grains are transferred to stigma by pollination but the female germ cells are present in the ovary. Explain with the help of a labelled diagram (only concerned parts), how the male germ cell reaches the ovary. 3",
+   "candidate_source": "2022_main_31-4-1_Q10",
+   "evidence_ids": [
+    "2022_main_31-4-1_Q10",
+    "2022_main_31-4-2_Q11",
+    "2022_main_31-4-3_Q12"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "C15.OZONE_WASTE|short",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "“The improvement in our lifestyle has led to the generation of large amount of waste material.” List two reasons to justify this statement. 2 OR “The change in packaging has resulted in waste becoming non-biodegradable.” Giving two examples from daily life, justify this statement.",
+   "candidate_source": "2022_main_31-4-1_Q05",
+   "evidence_ids": [
+    "2022_main_31-4-1_Q05",
+    "2022_main_31-4-2_Q04",
+    "2022_main_31-4-3_Q02"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "C09.MENDEL_INHERITANCE|short",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) What is variation ? List two main reasons that may lead to variation in a population. OR (b) In a cross between violet flowered plants and white flowered plants, state the characteristics of the plants obtained in the F1 progeny. (ii) If the plants of F1 progeny are self-pollinated, then what would be observed in the plants of F2 progeny ? (iii) If 100 plants are produced in F2 progeny, then how many plants will show the recessive trait ?",
+   "candidate_source": "2022_main_31-1-1_Q05",
+   "evidence_ids": [
+    "2022_main_31-1-1_Q05",
+    "2022_main_31-1-2_Q03",
+    "2022_main_31-1-3_Q07"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "C12.SERIES_PARALLEL|case",
+   "topic_id": "C12.SERIES_PARALLEL",
+   "chapter_id": "C12",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Study the following electric circuit in which the resistors are arranged in (a) Find the equivalent resistance of arm B. (b) Calculate the equivalent resistance of the parallel combination of the arms B and C. (c) Determine the current that flows through the ammeter. OR (ii) Determine the current that flows in the ammeter when the arm B is withdrawn from the circuit.",
+   "candidate_source": "2022_main_31-3-2_Q15",
+   "evidence_ids": [
+    "2022_main_31-3-1_Q14",
+    "2022_main_31-3-2_Q15",
+    "2022_main_31-3-3_Q14"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|short",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "In the following food chain, only 2J of energy was available to the peacocks. How much energy would have been present in Grass ? Justify your answer. OR (a) What is meant by garbage ? List two classes into which garbage is classified. (b) What do we actually mean when we say that the “enzymes are specific in their action” ?",
+   "candidate_source": "2022_main_31-2-3_Q06",
+   "evidence_ids": [
+    "2022_main_31-2-1_Q07",
+    "2022_main_31-2-2_Q01",
+    "2022_main_31-2-3_Q06"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "C12.HEATING_POWER|short",
+   "topic_id": "C12.HEATING_POWER",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Define the term electric power. An electric device of resistance R when connected across an electric source of voltage V draws a current I. Derive an expression for the power in terms of resistance R and voltage V. What is the power of a device of resistance 400 operating at 200 V ?",
+   "candidate_source": "2022_comptt_31-6-1_Q12",
+   "evidence_ids": [
+    "2022_comptt_31-6-1_Q12",
+    "2022_comptt_31-6-2_Q09",
+    "2022_comptt_31-6-3_Q13"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "C12.HEATING_POWER|short",
+   "topic_id": "C12.HEATING_POWER",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) List the factors on which the resistance of a uniform cylindrical conductor of a given material depends. 2+1 OR (a) What is the meaning of electric power of an electrical device? Write its SI unit. 1½ (b) An electric kettle of 2kW is used for 2h. Calculate the energy consumed in (i) kilowatt hour and (ii) joules. 1½",
+   "candidate_source": "2022_main_31-2-2_Q09",
+   "evidence_ids": [
+    "2022_main_31-2-1_Q12",
+    "2022_main_31-2-2_Q09",
+    "2022_main_31-2-3_Q13"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "C09.MENDEL_INHERITANCE|short",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Mendel crossed two pea plants with visible contrasting characteristics and found that there were no half-way characteristics in the plants of F1 progeny. Explain the reason for this observation of Mendel. OR (b)",
+   "candidate_source": "2022_main_31-3-3_Q07",
+   "evidence_ids": [
+    "2022_main_31-3-1_Q06",
+    "2022_main_31-3-2_Q02",
+    "2022_main_31-3-3_Q07"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "C15.OZONE_WASTE|short",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) We do not clean ponds or lakes, but an aquarium needs to be cleaned regularly. Why ? 1+2 (b) Why is ozone layer getting depleted at the higher levels of the atmosphere ? Mention one harmful effect caused by its depletion.",
+   "candidate_source": "2022_main_31-2-3_Q12",
+   "evidence_ids": [
+    "2022_main_31-2-1_Q13",
+    "2022_main_31-2-2_Q08",
+    "2022_main_31-2-3_Q12"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|short",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Name the group of organisms which form in the first trophic level of all food chains. Why are they called so ? (b) Why are the human beings most adversely affected by bio-magnification ? (c) State one ill-effect of the absence of decomposers from a natural ecosystem.",
+   "candidate_source": "2022_main_31-1-2_Q08",
+   "evidence_ids": [
+    "2022_main_31-1-1_Q13",
+    "2022_main_31-1-2_Q08",
+    "2022_main_31-1-3_Q12"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "C09.MENDEL_INHERITANCE|case",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A student crossed pea plants having round and yellow seeds with pea plants having wrinkled and green seeds. He found that only one type of seeds were produced in the F1 generation. When these F1 generation pea plants were self-pollinated with each other, then in addition to the seed type of F1 generation, some new types of seed combinations were also obtained in the F2 generation. (a) Which traits in the above mentioned cross are dominant traits ? (b) What are the new possible combinations of seeds likely to be observed in F2 generation ? AWdm (ii) ? ì`m»`m (c) Give reason why the traits which were not visible in the seeds of F1 generation reappeared in the seeds of F2 generation. Write the ratio of different types of seeds obtained in F2 generation in this case. OR (ii) What is meant by the terms (I) dominant, and (II) recessive traits ? Explain.",
+   "candidate_source": "2022_comptt_31-6-3_Q15",
+   "evidence_ids": [
+    "2022_comptt_31-6-1_Q14",
+    "2022_comptt_31-6-2_Q15",
+    "2022_comptt_31-6-3_Q15"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|short",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Give reasons for the following : (a) The existence of decomposers is essential in a biosphere. (b) Flow of energy is unidirectional in a food chain. (c) A food chain generally consists of only three or four trophic levels.",
+   "candidate_source": "2022_comptt_31-6-3_Q12",
+   "evidence_ids": [
+    "2022_comptt_31-6-1_Q13",
+    "2022_comptt_31-6-2_Q08",
+    "2022_comptt_31-6-3_Q12"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "C12.SERIES_PARALLEL|short",
+   "topic_id": "C12.SERIES_PARALLEL",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Define Electric Power and write its SI unit. 1 + 2 (ii) connected in parallel to an electric mains of 220 V. Find the current drawn by the bulbs from the mains. OR (b) an appliance of resistance R is connected to a source of voltage V and the current I flows through the appliance for a time t. (ii) A 5 resistor is connected across a battery of 6 volts. Calculate the energy that dissipates as heat in 10 s.",
+   "candidate_source": "2022_main_31-1-2_Q09",
+   "evidence_ids": [
+    "2022_main_31-1-1_Q12",
+    "2022_main_31-1-2_Q09",
+    "2022_main_31-1-3_Q13"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "C15.OZONE_WASTE|short",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) What is ozone ? How is it formed in the upper layers of the E atmosphere ? How does ozone affect our ecosystem ? OR (b) List two human-made ecosystems. (ii)",
+   "candidate_source": "2022_main_31-1-3_Q06",
+   "evidence_ids": [
+    "2022_main_31-1-1_Q07",
+    "2022_main_31-1-2_Q01",
+    "2022_main_31-1-3_Q06"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "C12.SERIES_PARALLEL|short",
+   "topic_id": "C12.SERIES_PARALLEL",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) An electric heater rated 1100 W operates at 220 V. Calculate (i) its resistance, and (ii) the current drawn by it. OR (b) Calculate the equivalent resistance of the following electric circuit :",
+   "candidate_source": "2022_main_31-3-3_Q01",
+   "evidence_ids": [
+    "2022_main_31-3-1_Q04",
+    "2022_main_31-3-2_Q07",
+    "2022_main_31-3-3_Q01"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "C13.FIELD_LINES|case",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A student was asked to perform an experiment to study the force on a current carrying conductor in a magnetic field. He took a small aluminum rod AB, a strong horse shoe magnet, some connecting wires, a battery and a switch and connected them as shown. He observed that on passing current, the rod gets displaced. On reversing the direction of current, the direction of displacement also gets reversed. On the basis of your understanding of this phenomenon, answer the following questions : 4 drawing: diagram of a current carrying conductor in a magnetic field with a battery and switch (a) (b) AB (ii) ? :",
+   "candidate_source": "2022_main_31-2-3_Q14",
+   "evidence_ids": [
+    "2022_main_31-2-1_Q15",
+    "2022_main_31-2-2_Q14",
+    "2022_main_31-2-3_Q14"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "C08.ASEXUAL|case",
+   "topic_id": "C08.ASEXUAL",
+   "chapter_id": "C08",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The modes by which various organisms reproduce depend on the body design of the organisms. In asexual reproduction, a single individual parent produces offsprings without the involvement of gametes. This method is a common means of increasing the offsprings rapidly under favourable conditions. Asexual reproduction occurs mostly in unicellular organisms, some plants and certain simple multicellular animals. (a) State the name of the organism in which binary fission takes place in a definite orientation. Also name the disease caused by this organism. (b) List any two advantages of producing plants through vegetative propagation. (c) Explain the process of budding in Hydra. OR (ii) What happens when a spirogyra filament matures and attains a considerable length, and (II) a sporangia in Rhizopus bursts on maturation ?",
+   "candidate_source": "2022_main_31-3-1_Q15",
+   "evidence_ids": [
+    "2022_main_31-3-1_Q15",
+    "2022_main_31-3-2_Q14",
+    "2022_main_31-3-3_Q15"
+   ]
+  },
+  {
+   "rank": 34,
+   "family_id": "C13.FIELD_LINES|short",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "drawing: Figure 'a' showing two magnets with poles P and Q Figure ‘a’ drawing: Figure 'b' showing two magnets with poles R and S Figure ‘b’ (b) State the inference drawn about the direction of the magnetic field lines on the basis of these diagrams. OR When is the force experienced by a current – carrying straight conductor placed in a uniform magnetic field. 1 + 1 = 2 (i) Maximum ; (ii) Minimum ?",
+   "candidate_source": "2022_main_31-2-1_Q06",
+   "evidence_ids": [
+    "2022_main_31-2-1_Q06",
+    "2022_main_31-2-2_Q02",
+    "2022_main_31-2-3_Q05"
+   ]
+  },
+  {
+   "rank": 35,
+   "family_id": "C13.FIELD_LINES|short",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "As shown in the diagram an aluminium rod ‘AB’ is suspended horizontally between the two poles of a strong horse shoe magent in such a way that the axis of rod is horizontal and the direction of the magnetic field is vertically upward. The rod is connected in series with a battery and a key. 2 drawing: diagram of a magnetic field experiment with a magnet, a rod, and a circuit : (b) ‘AB’ ?",
+   "candidate_source": "2022_main_31-4-1_Q02",
+   "evidence_ids": [
+    "2022_main_31-4-1_Q02",
+    "2022_main_31-4-2_Q06",
+    "2022_main_31-4-3_Q03"
+   ]
+  },
+  {
+   "rank": 36,
+   "family_id": "C09.SEX_DETERMINATION|case",
+   "topic_id": "C09.SEX_DETERMINATION",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The mechanism by which the sex of an individual is determined is called sex-determination. In human beings, sex of a newborn is genetically determined, whereas in some others it is not. There are 46 (23 pairs) chromosomes in human beings. Out of these, 44 (22 pairs) control the body characters and 2 (one pair) are known as sex chromosomes. The sex chromosomes are of two types X chromosome and Y chromosome. At the time of fertilisation, depending upon which type of male gamete fuses with the female gamete, the sex of the newborn child is decided. (a) Why is a pair of sex chromosomes in human beings called a mismatched pair in terms of type and size ? 1 + 2 (b) If the gametes always have half the number of chromosomes, then how is the original number of chromosomes restored in the organism ? (c) Name two animals whose sex is not genetically determined. Explain the process of their sex determination. 1+1 OR (ii) With the help of a flowchart only, show how sex is genetically determined in human beings. 1+1",
+   "candidate_source": "2022_main_31-1-2_Q15",
+   "evidence_ids": [
+    "2022_main_31-1-1_Q14",
+    "2022_main_31-1-2_Q15",
+    "2022_main_31-1-3_Q15"
+   ]
+  },
+  {
+   "rank": 37,
+   "family_id": "C13.FORCE_MOTOR|short",
+   "topic_id": "C13.FORCE_MOTOR",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(b) In the figure given below, a simple electric motor is shown : As shown in the figure, the current in the coil ABCD flows from A to B in the arm AB and C to D in the arm CD. State the directions in which the arms AB and CD will experience a force. (ii) Identify the part of the electric motor that reverses the flow of current in the coil ABCD and write its name. (iii) After the reversal of flow of current in the coil ABCD, state the directions in which the arms AB and CD will experience a force. (iv) Name the rule which is applied to determine the direction of force on a current carrying conductor placed in a magnetic field.",
+   "candidate_source": "2022_main_31-3-1_Q13",
+   "evidence_ids": [
+    "2022_main_31-3-1_Q13",
+    "2022_main_31-3-2_Q10"
+   ]
+  },
+  {
+   "rank": 38,
+   "family_id": "C04.NOMENCLATURE_SERIES|short",
+   "topic_id": "C04.NOMENCLATURE_SERIES",
+   "chapter_id": "C04",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Consider the carbon compounds having following molecular formula : 2 (i) C3H6 (ii) C3H8 (iii) C4H6 (iv) C6H6 (v) C6H12 (a) State the number of double covalent bonds present in C3H6. (b) Write the formula of first member of the homologous series to which the carbon compound C4H6 belongs. (c) Which one of the above compounds forms ring structure of carbon atoms ? (d) Identify, which of the above compounds, is a member of alkane series.",
+   "candidate_source": "2022_main_31-4-3_Q05",
+   "evidence_ids": [
+    "2022_main_31-4-1_Q07",
+    "2022_main_31-4-3_Q05"
+   ]
+  },
+  {
+   "rank": 39,
+   "family_id": "C04.NOMENCLATURE_SERIES|short",
+   "topic_id": "C04.NOMENCLATURE_SERIES",
+   "chapter_id": "C04",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Consider the following organic compounds : 3 drawing: chemical structures (i) and (ii) (a) Name the functional group present in their compounds. (b) Write the general formula for the compounds of this functional group. (c) State the relationship between these compounds and draw the structure of any other compound having similar functional group. OR (a) Draw the electron dot structure for ethyne. 1+2 = 3 (b) List two differences between the properties exhibited by covalent compounds and ionic compounds.",
+   "candidate_source": "2022_main_31-2-3_Q08",
+   "evidence_ids": [
+    "2022_main_31-2-1_Q09",
+    "2022_main_31-2-3_Q08"
+   ]
+  }
+ ],
+ "record_sha256": "dfdf9680c1d760fde1b16ba194d68108e1cd285f7ae0a84d3c2715f6098156bd"
+}

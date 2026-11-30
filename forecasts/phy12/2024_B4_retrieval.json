@@ -1,0 +1,573 @@
+{
+ "target_exam": "CBSE phy12 2024 (main)",
+ "method": "B4_retrieval",
+ "forecast_timestamp": "2026-11-30T12:02:52",
+ "information_cutoff": "papers with exam year < 2024 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "dab7b2ca029da71f",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 33,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 2216,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "P01.COULOMB_FIELD|objective",
+   "topic_id": "P01.COULOMB_FIELD",
+   "chapter_id": "P01",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "",
+   "candidate_source": "2023_main_55-2-2_Q10",
+   "evidence_ids": [
+    "2020_main_55-4-2_Q11",
+    "2020_main_55-4-3_Q11",
+    "2020_main_55-5-1_Q11",
+    "2020_main_55-5-2_Q14",
+    "2022_main_55-1-3_Q02"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Explain the formation of depletion layer and barrier potential in a p-n junction diode. 2",
+   "candidate_source": "2022_main_55-1-2_Q01",
+   "evidence_ids": [
+    "2020_main_55-1-1_Q27",
+    "2020_main_55-1-2_Q25",
+    "2020_main_55-1-3_Q21",
+    "2022_main_55-1-2_Q01",
+    "2023_main_55-3-1_Q24"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Briefly explain how a potential barrier is set up across a p-n junction as a result of diffusion and drift of the charge carriers.",
+   "candidate_source": "2020_main_55-4-1_Q25",
+   "evidence_ids": [
+    "2020_main_55-4-1_Q25",
+    "2020_main_55-4-2_Q26",
+    "2020_main_55-4-3_Q21",
+    "2022_main_55-3-1_Q03",
+    "2022_main_55-3-2_Q01"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "P09.PRISM|objective",
+   "topic_id": "P09.PRISM",
+   "chapter_id": "P09",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A ray of light on passing through an equilateral glass prism, suffers a minimum deviation equal to the angle of the prism. The value of refractive index of the material of the prism is ___________ .",
+   "candidate_source": "2020_main_55-1-3_Q13",
+   "evidence_ids": [
+    "2020_main_55-1-1_Q15",
+    "2020_main_55-1-2_Q11",
+    "2020_main_55-1-3_Q13",
+    "2022_main_55-4-1_Q10",
+    "2023_comptt_55-C-1_Q35"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "P11.DE_BROGLIE|short",
+   "topic_id": "P11.DE_BROGLIE",
+   "chapter_id": "P11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A photon and a proton have the same de-Broglie wavelength . Prove that the energy of the photon is (2m c/h) times the kinetic energy of the proton. 55/2/1",
+   "candidate_source": "2019_main_55-2-1_Q07",
+   "evidence_ids": [
+    "2019_main_55-2-1_Q07",
+    "2019_main_55-2-2_Q06",
+    "2020_main_55-3-2_Q26",
+    "2024_sqp_Q18"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "P13.NUCLEI|short",
+   "topic_id": "P13.NUCLEI",
+   "chapter_id": "P13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Draw a graph showing the variation of binding energy per nucleon with mass number of different nuclei. Write any two salient features of the curve. How does this curve explain the release of energy both in the processes of nuclear fission and fusion ? 55/4/1",
+   "candidate_source": "2019_main_55-4-1_Q21",
+   "evidence_ids": [
+    "2019_main_55-4-1_Q21",
+    "2020_main_55-5-2_Q33",
+    "2023_main_55-4-1_Q24"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "P03.CELLS_KIRCHHOFF|objective",
+   "topic_id": "P03.CELLS_KIRCHHOFF",
+   "chapter_id": "P03",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A cell of emf E is connected across an external resistance R. When current ‘I’ is drawn from the cell, the potential difference across the electrodes of the cell drops to V. The internal resistance ‘r’ of the cell is 1",
+   "candidate_source": "2023_main_55-2-3_Q13",
+   "evidence_ids": [
+    "2020_comptt_55-C-1_Q18",
+    "2020_comptt_55-C-2_Q19",
+    "2020_comptt_55-C-3_Q16",
+    "2020_main_55-4-1_Q01",
+    "2020_main_55-4-2_Q03"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "P03.CELLS_KIRCHHOFF|short",
+   "topic_id": "P03.CELLS_KIRCHHOFF",
+   "chapter_id": "P03",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A cell of emf E and internal resistance r is connected to a variable resistance R. Draw plots showing the variation of (a) terminal voltage V with R, and (b) V with current I, in the circuit.",
+   "candidate_source": "2023_main_55-4-3_Q22",
+   "evidence_ids": [
+    "2020_comptt_55-C-1_Q18",
+    "2020_comptt_55-C-2_Q19",
+    "2020_comptt_55-C-3_Q16",
+    "2020_main_55-4-1_Q01",
+    "2020_main_55-4-2_Q03"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "P12.ATOM_MODELS|objective",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The diagram shows four energy level of an electron in Bohr model of hydrogen atom. Identify the transition in which the emitted photon will have the highest energy. drawing: energy level diagram showing transitions I, II, III, and IV (A) I (B) II (C) III (D) IV",
+   "candidate_source": "2023_main_55-5-2_Q10",
+   "evidence_ids": [
+    "2020_comptt_55-C-1_Q09",
+    "2020_comptt_55-C-2_Q07",
+    "2020_comptt_55-C-3_Q02",
+    "2023_main_55-5-1_Q10",
+    "2023_main_55-5-2_Q10"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "P11.DE_BROGLIE|objective",
+   "topic_id": "P11.DE_BROGLIE",
+   "chapter_id": "P11",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A proton and an alpha particle have the same kinetic energy. The ratio of de Broglie wavelengths associated with the proton to that with the alpha particle is : (a) (b) 2 (c) 2 2 (d)",
+   "candidate_source": "2023_main_55-4-1_Q12",
+   "evidence_ids": [
+    "2020_main_55-4-1_Q05",
+    "2020_main_55-4-2_Q07",
+    "2020_main_55-4-3_Q09",
+    "2023_main_55-4-1_Q12",
+    "2023_main_55-4-2_Q14"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Explain how a depletion region is formed in a p-n junction.",
+   "candidate_source": "2023_comptt_55-C_Q25",
+   "evidence_ids": [
+    "2022_main_55-2-1_Q01",
+    "2022_main_55-2-2_Q03",
+    "2022_main_55-2-3_Q02",
+    "2023_comptt_55-C_Q25"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "P10.HUYGENS_INTERFERENCE|objective",
+   "topic_id": "P10.HUYGENS_INTERFERENCE",
+   "chapter_id": "P10",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "In a Young’s double-slit experiment, the screen is moved away from the plane of the slits. What will be its effect on the following ? 1 (i) Angular separation of the fringes. (ii) Fringe-width. (A) Both (i) and (ii) remain constant. (B) (i) remains constant, but (ii) decreases. (C) (i) remains constant, but (ii) increases. (D) Both (i) and (ii) increase.",
+   "candidate_source": "2023_main_55-5-1_Q06",
+   "evidence_ids": [
+    "2020_main_55-1-1_Q31",
+    "2023_main_55-5-1_Q06",
+    "2023_main_55-5-2_Q06",
+    "2023_main_55-5-3_Q06"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Draw energy band diagram for an n-type and p-type semiconductor at T > 0 K. 2",
+   "candidate_source": "2023_main_55-2-3_Q22",
+   "evidence_ids": [
+    "2022_comptt_55-6-3_Q11",
+    "2023_main_55-2-1_Q24",
+    "2023_main_55-2-2_Q20",
+    "2023_main_55-2-3_Q22"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "P13.NUCLEI|short",
+   "topic_id": "P13.NUCLEI",
+   "chapter_id": "P13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Draw a graph showing the variation of potential energy of a pair of nucleons as a function of their separation. Indicate the region in which the nuclear force is (a) attractive and (b) repulsive. 2",
+   "candidate_source": "2023_main_55-5-2_Q19",
+   "evidence_ids": [
+    "2019_main_55-4-2_Q18",
+    "2023_main_55-4-3_Q26",
+    "2023_main_55-5-1_Q19",
+    "2023_main_55-5-2_Q19"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "P04.FORCE_TORQUE|short",
+   "topic_id": "P04.FORCE_TORQUE",
+   "chapter_id": "P04",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Briefly describe how the current sensitivity of a moving coil galvanometer can be increased.",
+   "candidate_source": "2023_main_55-5-2_Q29",
+   "evidence_ids": [
+    "2020_main_55-5-1_Q16",
+    "2020_main_55-5-2_Q20",
+    "2023_main_55-5-2_Q29",
+    "2023_main_55-5-3_Q29"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "How is the width of depletion layer of a p-n junction diode affected when it is (i) forward biased, and (ii) reverse biased ? Justify your answers.",
+   "candidate_source": "2023_main_55-3-2_Q19",
+   "evidence_ids": [
+    "2020_main_55-1-1_Q27",
+    "2020_main_55-1-2_Q25",
+    "2020_main_55-1-3_Q21",
+    "2023_main_55-3-2_Q19"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "P03.CELLS_KIRCHHOFF|objective",
+   "topic_id": "P03.CELLS_KIRCHHOFF",
+   "chapter_id": "P03",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Two cells of emf E each and internal resistances r and 2r are connected in parallel as shown in the figure. The equivalent emf of the combination is : (a) zero (b) (c) (d)",
+   "candidate_source": "2023_main_55-3-3_Q14",
+   "evidence_ids": [
+    "2020_main_55-1-2_Q32",
+    "2023_comptt_55-C_Q04",
+    "2023_main_55-3-3_Q14"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "P01.GAUSS|objective",
+   "topic_id": "P01.GAUSS",
+   "chapter_id": "P01",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A charge $Q$ is placed at the centre of a cube. The electric flux through one if its face is",
+   "candidate_source": "2023_main_55-5-2_Q01",
+   "evidence_ids": [
+    "2023_main_55-5-2_Q01",
+    "2020_sqp_Q01"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "P03.CELLS_KIRCHHOFF|short",
+   "topic_id": "P03.CELLS_KIRCHHOFF",
+   "chapter_id": "P03",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Two cells of emf $E_1$ and $E_2$ and internal resistances $r_1$ and $r_2$ are connected in parallel, with their terminals of the same polarity connected together. Obtain an expression for the equivalent emf of the combination. 3",
+   "candidate_source": "2023_main_55-2-2_Q29",
+   "evidence_ids": [
+    "2020_main_55-1-2_Q32",
+    "2023_main_55-2-2_Q29"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "P03.OHM_DRIFT|short",
+   "topic_id": "P03.OHM_DRIFT",
+   "chapter_id": "P03",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The potential difference applied across a given conductor is doubled. How will this affect (i) the mobility of electrons and (ii) the current density in the conductor ? Justify your answers. 2",
+   "candidate_source": "2023_main_55-5-1_Q24",
+   "evidence_ids": [
+    "2020_comptt_55-C-1_Q01",
+    "2023_main_55-5-1_Q24"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "P01.COULOMB_FIELD|short",
+   "topic_id": "P01.COULOMB_FIELD",
+   "chapter_id": "P01",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "An electric dipole of dipole moment ($\\vec{p}$) is kept in a uniform electric field $\\vec{E}$. Show graphically the variation of torque acting on the dipole ($\\tau$) with its orientation ($\\theta$) in the field. Find the orientation in which torque is (i) zero and (ii) maximum. 2",
+   "candidate_source": "2023_main_55-5-2_Q22",
+   "evidence_ids": [
+    "2020_main_55-3-3_Q36",
+    "2023_main_55-5-2_Q22"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "With the help of a circuit diagram, explain the working of a p-n junction diode as a full-wave rectifier. Also draw its input and output waveforms.",
+   "candidate_source": "2022_main_55-2-1_Q11",
+   "evidence_ids": [
+    "2020_comptt_55-C-1_Q34",
+    "2020_comptt_55-C-2_Q29",
+    "2020_main_55-1-3_Q30",
+    "2022_main_55-2-1_Q11",
+    "2022_main_55-2-2_Q04"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "P12.ATOM_MODELS|short",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) How did de Broglie hy second postulate for quantisation of orbital angular momentum of the orbiting electron in hydrogen atom ? Discuss. (b) Identify the transition of electron in Bohr model which gives rise to (i) the maximum, and (ii) the minimum wavelength in Balmer series of hydrogen spectrum.",
+   "candidate_source": "2022_comptt_55-6-3_Q09",
+   "evidence_ids": [
+    "2019_main_55-3-1_Q10",
+    "2019_main_55-3-3_Q08",
+    "2022_comptt_55-6-1_Q08",
+    "2022_comptt_55-6-2_Q07",
+    "2022_comptt_55-6-3_Q09"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Draw V I characteristics of a p-n junction diode. Answer the following giving reasons : (a) Why is the reverse bias current almost independent of applied voltage up to breakdown voltage ? (b) Why does the reverse current show a sudden increase at breakdown voltage ?",
+   "candidate_source": "2022_comptt_55-6-1_Q10",
+   "evidence_ids": [
+    "2020_main_55-2-2_Q23",
+    "2020_main_55-2-3_Q23",
+    "2022_comptt_55-6-1_Q10",
+    "2022_comptt_55-6-2_Q09"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "P12.ATOM_MODELS|short",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "An electron is in the third excited state in a hydrogen atom. It undergoes transitions to the lower energy states. (a) What is the maximum number of spectral lines that can be emitted ? (b) Calculate the minimum wavelength of the spectral lines emitted.",
+   "candidate_source": "2022_main_55-2-3_Q11",
+   "evidence_ids": [
+    "2020_main_55-3-1_Q27",
+    "2020_main_55-3-2_Q24",
+    "2020_main_55-3-3_Q24",
+    "2022_main_55-2-3_Q11"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Define barrier potential. Why does the thickness of the depletion layer in a p-n junction diode vary with increase in reverse bias ?",
+   "candidate_source": "2022_main_55-4-3_Q03",
+   "evidence_ids": [
+    "2020_main_55-1-1_Q27",
+    "2020_main_55-1-2_Q25",
+    "2020_main_55-1-3_Q21",
+    "2022_main_55-4-3_Q03"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "P11.PHOTOELECTRIC|objective",
+   "topic_id": "P11.PHOTOELECTRIC",
+   "chapter_id": "P11",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Define the term ‘threshold frequency’ in photoelectric emission.",
+   "candidate_source": "2020_main_55-2-1_Q20",
+   "evidence_ids": [
+    "2019_main_55-1-1_Q03",
+    "2019_main_55-1-2_Q01",
+    "2019_main_55-1-3_Q02",
+    "2020_main_55-2-1_Q20",
+    "2020_main_55-2-2_Q16"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "P12.ATOM_MODELS|short",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Calculate the de-Broglie wavelength associated with the electron in the 2nd excited state of hydrogen atom. The ground state energy of the hydrogen atom is 13.6 eV. .55/5/3.",
+   "candidate_source": "2020_main_55-5-3_Q30",
+   "evidence_ids": [
+    "2019_main_55-1-3_Q11",
+    "2020_main_55-5-1_Q29",
+    "2020_main_55-5-2_Q31",
+    "2020_main_55-5-3_Q30"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "P02.POTENTIAL|objective",
+   "topic_id": "P02.POTENTIAL",
+   "chapter_id": "P02",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Depict equipotential surfaces due to an electric dipole.",
+   "candidate_source": "2020_main_55-4-2_Q19",
+   "evidence_ids": [
+    "2019_main_55-2-1_Q01",
+    "2020_main_55-4-2_Q19"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "P09.PRISM|short",
+   "topic_id": "P09.PRISM",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A ray of monochromatic light passes through an equilateral glass prism in such a way that the angle of incidence is equal to the angle of emergence and each of these angles is 3/4 times the angle of the prism. Determine the angle of deviation and the refractive index of the glass prism.",
+   "candidate_source": "2024_sqp_Q19",
+   "evidence_ids": [
+    "2024_sqp_Q19"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "P07.AC_CIRCUITS|short",
+   "topic_id": "P07.AC_CIRCUITS",
+   "chapter_id": "P07",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "a. b. c. Draw graphs showing the variations of inductive reactance and capacitive reactance with frequency of applied ac source. Draw the phasor diagram for a series LRC circuit connected to an AC source. When an alternating voltage of 220V is applied across a device X, a current of 0.25A flows which lags behind the applied voltage in phase by π/2 radian. If the same voltage is applied across another device Y, the same current flows but now it is in phase with the applied voltage. (i) Name the devices X and Y. (ii) Calculate the current flowing in the circuit when the same voltage is applied across the series combination of X and Y. OR a. b. A series LCR circuit is connected to an ac source. Using the phasor diagram, derive the expression for the impedance of the circuit. Plot a graph to show the variation of current with frequency of the ac source , explaining the nature of its variation for two different resistances R1 and R2 (R1< R2) at resonance.",
+   "candidate_source": "2024_sqp_Q33",
+   "evidence_ids": [
+    "2024_sqp_Q33"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "P13.NUCLEI|short",
+   "topic_id": "P13.NUCLEI",
+   "chapter_id": "P13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "An electron with angular momentum L moving around the nucleus has a magnetic moment given by (a) e L/ 2m (b) e L/3m (c) e L /4m (d) e L / m",
+   "candidate_source": "2024_sqp_Q08",
+   "evidence_ids": [
+    "2024_sqp_Q08"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "P07.TRANSFORMER|short",
+   "topic_id": "P07.TRANSFORMER",
+   "chapter_id": "P07",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The large scale transmission of electrical energy over long distances is done with the use of transformers. The voltage output of the generator is stepped-up because of (a) reduction of current (b) reduction of current and voltage both (c) power loss is cut down (d) (a ) and (c) both",
+   "candidate_source": "2024_sqp_Q09",
+   "evidence_ids": [
+    "2024_sqp_Q09"
+   ]
+  }
+ ],
+ "record_sha256": "436550050c82036cb4497a806b49f4089a19cc28885eb9558f8cd8cf596b1b98"
+}

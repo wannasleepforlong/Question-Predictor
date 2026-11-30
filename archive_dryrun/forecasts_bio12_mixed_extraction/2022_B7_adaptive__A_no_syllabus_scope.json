@@ -1,0 +1,480 @@
+{
+ "target_exam": "CBSE bio12 2022 (main)",
+ "method": "B7_adaptive__A_no_syllabus_scope",
+ "forecast_timestamp": "2026-11-30T01:37:15",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "9b9a3d3f879785e1",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.4,
+  "m": 1.0,
+  "K": 13,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": true,
+  "scoped": false
+ },
+ "n_history_questions": 972,
+ "family_probabilities": {
+  "B01.ORGANISM_REPRODUCTION|short": [
+   0.197,
+   0.0783,
+   0.0144
+  ],
+  "B01.ORGANISM_REPRODUCTION|case": [
+   0.0338,
+   0.0118,
+   0.0034
+  ],
+  "B02.FLOWER_GAMETOPHYTES|short": [
+   0.4747,
+   0.167,
+   0.0358
+  ],
+  "B02.FLOWER_GAMETOPHYTES|case": [
+   0.0171,
+   0.006,
+   0.0017
+  ],
+  "B02.POLLINATION|short": [
+   0.7416,
+   0.2132,
+   0.0522
+  ],
+  "B02.POLLINATION|case": [
+   0.025,
+   0.0088,
+   0.0025
+  ],
+  "B02.FERTILISATION_SEED|short": [
+   0.3842,
+   0.1054,
+   0.0365
+  ],
+  "B02.FERTILISATION_SEED|case": [
+   0.0121,
+   0.0043,
+   0.0012
+  ],
+  "B03.HUMAN_REPRODUCTION|short": [
+   0.6961,
+   0.2337,
+   0.0437
+  ],
+  "B03.HUMAN_REPRODUCTION|case": [
+   0.0696,
+   0.0191,
+   0.0055
+  ],
+  "B04.REPRODUCTIVE_HEALTH|short": [
+   0.4584,
+   0.1217,
+   0.0308
+  ],
+  "B04.REPRODUCTIVE_HEALTH|case": [
+   0.0597,
+   0.0209,
+   0.006
+  ],
+  "B05.MENDELIAN|short": [
+   0.9513,
+   0.4636,
+   0.1416
+  ],
+  "B05.MENDELIAN|case": [
+   0.0206,
+   0.0072,
+   0.0021
+  ],
+  "B05.CHROMOSOMAL_DISORDERS|short": [
+   0.6048,
+   0.2209,
+   0.0432
+  ],
+  "B05.CHROMOSOMAL_DISORDERS|case": [
+   0.0139,
+   0.0049,
+   0.0014
+  ],
+  "B06.DNA_STRUCTURE_REPLICATION|short": [
+   0.6011,
+   0.1684,
+   0.0417
+  ],
+  "B06.DNA_STRUCTURE_REPLICATION|case": [
+   0.0204,
+   0.0072,
+   0.002
+  ],
+  "B06.TRANSCRIPTION_TRANSLATION|short": [
+   0.4327,
+   0.1652,
+   0.0313
+  ],
+  "B06.TRANSCRIPTION_TRANSLATION|case": [
+   0.0153,
+   0.0054,
+   0.0015
+  ],
+  "B06.GENOME_FINGERPRINTING|short": [
+   0.4792,
+   0.1673,
+   0.0343
+  ],
+  "B06.GENOME_FINGERPRINTING|case": [
+   0.0168,
+   0.0059,
+   0.0017
+  ],
+  "B07.EVOLUTION|short": [
+   0.903,
+   0.3071,
+   0.073
+  ],
+  "B07.EVOLUTION|case": [
+   0.0418,
+   0.0146,
+   0.0042
+  ],
+  "B08.DISEASES_IMMUNITY|short": [
+   0.9485,
+   0.4413,
+   0.2223
+  ],
+  "B08.DISEASES_IMMUNITY|case": [
+   0.0225,
+   0.0079,
+   0.0023
+  ],
+  "B09.FOOD_PRODUCTION|short": [
+   0.6327,
+   0.2738,
+   0.0432
+  ],
+  "B09.FOOD_PRODUCTION|case": [
+   0.0364,
+   0.0127,
+   0.0036
+  ],
+  "B09.TISSUE_CULTURE|short": [
+   0.1938,
+   0.0435,
+   0.0124
+  ],
+  "B09.TISSUE_CULTURE|case": [
+   0.0104,
+   0.0037,
+   0.001
+  ],
+  "B10.MICROBES|short": [
+   0.7589,
+   0.2588,
+   0.0934
+  ],
+  "B10.MICROBES|case": [
+   0.0769,
+   0.0217,
+   0.0062
+  ],
+  "B11.BIOTECH_TOOLS|short": [
+   0.954,
+   0.4608,
+   0.0971
+  ],
+  "B11.BIOTECH_TOOLS|case": [
+   0.0344,
+   0.012,
+   0.0034
+  ],
+  "B12.BIOTECH_APPLICATIONS|short": [
+   0.9018,
+   0.2522,
+   0.0601
+  ],
+  "B12.BIOTECH_APPLICATIONS|case": [
+   0.0412,
+   0.0144,
+   0.0041
+  ],
+  "B13.POPULATIONS|short": [
+   0.8372,
+   0.391,
+   0.0815
+  ],
+  "B13.POPULATIONS|case": [
+   0.0368,
+   0.0129,
+   0.0037
+  ],
+  "B14.ECOSYSTEM|short": [
+   0.7959,
+   0.2922,
+   0.0557
+  ],
+  "B14.ECOSYSTEM|case": [
+   0.0451,
+   0.0158,
+   0.0045
+  ],
+  "B15.BIODIVERSITY|short": [
+   0.4773,
+   0.1311,
+   0.0383
+  ],
+  "B15.BIODIVERSITY|case": [
+   0.0413,
+   0.0145,
+   0.0041
+  ],
+  "B16.ENVIRONMENTAL_ISSUES|short": [
+   0.4006,
+   0.144,
+   0.0292
+  ],
+  "B16.ENVIRONMENTAL_ISSUES|case": [
+   0.0948,
+   0.0279,
+   0.008
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "B11.BIOTECH_TOOLS|short",
+   "topic_id": "B11.BIOTECH_TOOLS",
+   "chapter_id": "B11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.954,
+   "candidate_text": "(a) Write the palindromic nucleotide sequence EcoRI recognises. (b) Draw the vector DNA and a foreign DNA showing the sites where EcoRI has acted to form the sticky ends. (c) Name the enzyme that helps in forming recombinant DNA.",
+   "candidate_source": "2020_main_57-5-3_Q13",
+   "evidence_ids": [
+    "2020_main_57-5-3_Q13",
+    "2020_main_57-1-1_Q19",
+    "2020_main_57-1-2_Q18",
+    "2020_comptt_57-C-3_Q12",
+    "2019_main_57-1_Q21"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "B05.MENDELIAN|short",
+   "topic_id": "B05.MENDELIAN",
+   "chapter_id": "B05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.9513,
+   "candidate_text": "Explain polygenic inheritance with the help of an example.",
+   "candidate_source": "2019_main_57-4-2_Q06",
+   "evidence_ids": [
+    "2019_main_57-4-2_Q06",
+    "2020_comptt_57-C-3_Q07",
+    "2020_comptt_57-C-2_Q07",
+    "2020_comptt_57-C-1_Q07",
+    "2019_main_57-5-1_Q17"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "B08.DISEASES_IMMUNITY|short",
+   "topic_id": "B08.DISEASES_IMMUNITY",
+   "chapter_id": "B08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.9485,
+   "candidate_text": "Name the types of acquired immune responses, and the special types of lymphocytes involved in providing them. OR Name two organisms belonging to two different kingdoms, that are commonly used as biofertilizers, and how ?",
+   "candidate_source": "2020_main_57-4-1_Q08",
+   "evidence_ids": [
+    "2020_main_57-4-1_Q08",
+    "2020_main_57-4-2_Q11",
+    "2020_main_57-4-3_Q10",
+    "2020_main_57-3-2_Q18",
+    "2020_main_57-3-1_Q16"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "B07.EVOLUTION|short",
+   "topic_id": "B07.EVOLUTION",
+   "chapter_id": "B07",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.903,
+   "candidate_text": "Mention and explain the type of evolution the thorns of Bougainvillea and tendrils of Cucurbita are a result of. Write a similar example from animal kingdom.",
+   "candidate_source": "2020_main_57-4-3_Q18",
+   "evidence_ids": [
+    "2020_main_57-4-3_Q18",
+    "2019_main_57-5-3_Q15",
+    "2020_main_57-1-1_Q07",
+    "2020_main_57-1-2_Q08",
+    "2020_main_57-1-3_Q08"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "B12.BIOTECH_APPLICATIONS|short",
+   "topic_id": "B12.BIOTECH_APPLICATIONS",
+   "chapter_id": "B12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.9018,
+   "candidate_text": "(a) Write the difference between the pro insulin and mature insulin. (b) How did American company Eli Lilly produce human insulin using rDNA technique ?",
+   "candidate_source": "2020_main_57-4-2_Q16",
+   "evidence_ids": [
+    "2020_main_57-4-2_Q16",
+    "2020_main_57-4-1_Q18",
+    "2020_main_57-3-1_Q13",
+    "2020_comptt_57-C-2_Q19",
+    "2020_comptt_57-C-1_Q19"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "B13.POPULATIONS|short",
+   "topic_id": "B13.POPULATIONS",
+   "chapter_id": "B13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8372,
+   "candidate_text": "(a) (b) AWdm (a) How will you measure population density of fish in a lake ? (b) In a pond there are 100 frogs. 20 more were born in a year. Calculate the birth rate of this population. OR Draw a ‘‘stable’’ human age pyramid. Comment on the population growth rate that is depicted by it. 57/5/3",
+   "candidate_source": "2019_main_57-5-3_Q10",
+   "evidence_ids": [
+    "2019_main_57-5-3_Q10",
+    "2019_main_57-5-1_Q09",
+    "2019_main_57-5-2_Q07",
+    "2020_comptt_57-C-1_Q24",
+    "2020_comptt_57-C-2_Q24"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "B14.ECOSYSTEM|short",
+   "topic_id": "B14.ECOSYSTEM",
+   "chapter_id": "B14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7959,
+   "candidate_text": "(a) (b) AWdm (a) (b) (a) What is the primary productivity of an ecosystem and how is it expressed ? (b) Explain what does the equation given below show : OR (a) Name the type of detritus that decomposes faster. List any two factors that enhance the rate of decomposition. (b) Write the different steps taken in humification and mineralisation during the process of decomposition.",
+   "candidate_source": "2019_main_57-3-3_Q23",
+   "evidence_ids": [
+    "2019_main_57-3-3_Q23",
+    "2019_main_57-3-1_Q14",
+    "2019_main_57-3-2_Q23",
+    "2020_main_57-4-2_Q14",
+    "2020_main_57-4-3_Q13"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "B10.MICROBES|short",
+   "topic_id": "B10.MICROBES",
+   "chapter_id": "B10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7589,
+   "candidate_text": "(a) Write the scientific name of methanogen bacteria. Where are these bacteria generally found ? Explain their role in biogas production. (b) Name the components of biogas. .57/3/3",
+   "candidate_source": "2020_main_57-3-3_Q13",
+   "evidence_ids": [
+    "2020_main_57-3-3_Q13",
+    "2020_main_57-3-2_Q13",
+    "2020_main_57-4-1_Q23",
+    "2020_main_57-4-2_Q22",
+    "2020_main_57-1-1_Q12"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "B02.POLLINATION|short",
+   "topic_id": "B02.POLLINATION",
+   "chapter_id": "B02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7416,
+   "candidate_text": "Mention the advantages of emasculation and bagging in artificial hybridization in plants bearing unsexual, and bisexual flowers.",
+   "candidate_source": "2020_main_57-4-1_Q06",
+   "evidence_ids": [
+    "2020_main_57-4-1_Q06",
+    "2019_main_57-4-1_Q13",
+    "2019_main_57-4-3_Q16",
+    "2019_main_57-4-2_Q23",
+    "2020_comptt_57-C-1_Q10"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "B03.HUMAN_REPRODUCTION|short",
+   "topic_id": "B03.HUMAN_REPRODUCTION",
+   "chapter_id": "B03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6961,
+   "candidate_text": ", Draw a labelled diagram to show interrelationship of four accessory ducts in a human male reproductive system. OR Draw a sectional view of the human ovary showing the different stages of developing follicles, corpus luteum and ovulation.",
+   "candidate_source": "2019_main_57-3_Q20",
+   "evidence_ids": [
+    "2019_main_57-3_Q20",
+    "2020_main_57-2-3_Q18",
+    "2020_main_57-2-2_Q20",
+    "2019_main_57-1_Q14",
+    "2020_comptt_57-C-3_Q14"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "B09.FOOD_PRODUCTION|short",
+   "topic_id": "B09.FOOD_PRODUCTION",
+   "chapter_id": "B09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6327,
+   "candidate_text": "Explain the strategy used for herd improvement in cattle.",
+   "candidate_source": "2019_comptt_57-1-1_Q21",
+   "evidence_ids": [
+    "2019_comptt_57-1-1_Q21",
+    "2019_comptt_57-1-3_Q22",
+    "2019_comptt_57-1-2_Q24",
+    "2020_sqp_Q18",
+    "2020_comptt_57-C-1_Q17"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "B05.CHROMOSOMAL_DISORDERS|short",
+   "topic_id": "B05.CHROMOSOMAL_DISORDERS",
+   "chapter_id": "B05",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6048,
+   "candidate_text": "( ) (a) . . (b) Compare in any three ways the chromosomal theory of inheritance as proposed by Sutton and Bovery with that of experimental results on pea plant presented by Mendel. OR (a) Explain linkage and recombination as put forth by T.H. Morgan based on his observations with Drosophila melanogaster crossing experiment. (b) Write the basis on which Alfred Sturtevant explained gene mapping.",
+   "candidate_source": "2019_main_57-1_Q15",
+   "evidence_ids": [
+    "2019_main_57-1_Q15",
+    "2019_main_57-3_Q21",
+    "2019_main_57-3-3_Q07",
+    "2019_main_57-4-1_Q06",
+    "2020_main_57-3-2_Q16"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "B06.DNA_STRUCTURE_REPLICATION|short",
+   "topic_id": "B06.DNA_STRUCTURE_REPLICATION",
+   "chapter_id": "B06",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6011,
+   "candidate_text": "AWdm 57/2/3 ‘‘Use of heavy isotope of nitrogen by Meselson and Stahl demonstrated semi-conservative mode of replication of a DNA molecule.’’ Explain how did they arrive at this conclusion. OR Explain the mechanism of translation that occurs in the ribosomes in a prokaryote.",
+   "candidate_source": "2019_main_57-2-3_Q19",
+   "evidence_ids": [
+    "2019_main_57-2-3_Q19",
+    "2019_main_57-2-2_Q22",
+    "2019_main_57-2-1_Q17",
+    "2019_main_57-5-1_Q18",
+    "2019_main_57-5-2_Q14"
+   ]
+  }
+ ],
+ "record_sha256": "079bdc5ac46007569d1d52fd2b5a3414c344c17f92ff09750e9394410167f037"
+}

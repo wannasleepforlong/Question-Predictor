@@ -1,0 +1,650 @@
+{
+ "target_exam": "CBSE Class X Science 2024 (main)",
+ "method": "B4_retrieval",
+ "forecast_timestamp": "2026-11-30T00:15:14",
+ "information_cutoff": "papers with exam year < 2024 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "70f3ea99dee29955",
+ "code_version": "729d4b0ebcbd",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 39,
+  "frozen_hist_before": null,
+  "seed": 0
+ },
+ "n_history_questions": 2033,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "C13.CURRENT_FIELD|short",
+   "topic_id": "C13.CURRENT_FIELD",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "What is a Solenoid ? Draw the pattern of the magnetic field lines around a current carrying solenoid. Mark on the pattern the region where the magnetic field is uniform.",
+   "candidate_source": "2022_main_31-3-1_Q11",
+   "evidence_ids": [
+    "2020_comptt_31-C-3_Q24",
+    "2022_main_31-3-1_Q11",
+    "2023_main_31-2-2_Q32",
+    "2023_main_31-6-1_Q32",
+    "2023_main_31-6-2_Q27"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "C01.BALANCING|short",
+   "topic_id": "C01.BALANCING",
+   "chapter_id": "C01",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "H 13 H For questions number 17 to 20, two statements are given one labelled as Assertion (A) and the other labelled as Reason (R). Select the correct answer to these questions from the codes (a), (b), (c) and (d) as given below : (a) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). (b) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A). (c) Assertion (A) is true, but Reason (R) is false. (d) Assertion (A) is false, but Reason (R) is true.",
+   "candidate_source": "2023_main_31-5-2_Q21",
+   "evidence_ids": [
+    "2020_comptt_31-C-2_Q15",
+    "2020_comptt_31-C-3_Q15",
+    "2020_main_31-1-2_Q18",
+    "2020_main_31-2-3_Q05",
+    "2020_main_31-3-1_Q15"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "C10.LENS_FORMULA_POWER|short",
+   "topic_id": "C10.LENS_FORMULA_POWER",
+   "chapter_id": "C10",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) The image of an object formed by a lens is of same size but inverted. If the object distance is 30 cm, calculate 3 (i) The distance between the object and its image. (ii) Focal length of the lens. (b) Draw a ray diagram to show the image formed in above case.",
+   "candidate_source": "2023_main_31-1-2_Q30",
+   "evidence_ids": [
+    "2019_main_31-1-1_Q19",
+    "2019_main_31-1-2_Q18",
+    "2019_main_31-1-3_Q18",
+    "2023_main_31-1-2_Q30"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "C09.MENDEL_INHERITANCE|case",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "In order to trace the inheritance of traits Mendel crossed pea plants having one contrasting character or a pair of contrasting characters. When he crossed pea plants having round and yellow seeds with pea plants having wrinkled and green seeds, he observed that no plants with wrinkled and green seeds were obtained in the F1 generation. When the F1 generation pea plants were cross-bred by self-pollination, the F2 generation had seeds with different combinations of shape and colour also. (a) Write any two pairs of contrasting characteristics of pea plant used by Mendel other than those mentioned above. 1 (b) Differentiate between dominant and recessive traits. 1 (c) State the ratio of the combinations observed in the seeds of F2 generation (in the above case). What do you interpret from this result ? 2 OR (c) Given below is a cross between a pure violet flowered pea plant (V) and a pure white flowered pea plant (v). Diagrammatically explain what type of progeny is obtained in F1 generation and F2 generation : Pure violet flowered plant × Pure white flowered plant. 2 (V V) (v v)",
+   "candidate_source": "2023_main_31-1-1_Q38",
+   "evidence_ids": [
+    "2022_main_31-3-1_Q06",
+    "2023_main_31-1-1_Q38",
+    "2023_main_31-1-2_Q38"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "C01.REACTION_TYPES|short",
+   "topic_id": "C01.REACTION_TYPES",
+   "chapter_id": "C01",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "State the change in colour observed in each of the following cases mentioning the reason : (a) Silver chloride is exposed to sunlight. (b) A piece of zinc is dipped in ferrous sulphate solution. (c) Copper powder is strongly heated in air. 34 36 -",
+   "candidate_source": "2023_main_31-6-3_Q33",
+   "evidence_ids": [
+    "2020_main_31-3-2_Q16",
+    "2023_main_31-6-3_Q33"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "C08.HUMAN_REPRODUCTION|objective",
+   "topic_id": "C08.HUMAN_REPRODUCTION",
+   "chapter_id": "C08",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : Testes in human males are located outside the abdominal cavity in scrotum. 1 Reason (R) : Scrotum provides a lower temperature than the normal body temperature for sperm formation.",
+   "candidate_source": "2023_main_31-6-3_Q19",
+   "evidence_ids": [
+    "2020_comptt_31-C-3_Q14",
+    "2023_main_31-6-3_Q19"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|short",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "We do not clean ponds or lakes but an aquarium needs to be cleaned regularly. Why ? H 16 H IÊS> J",
+   "candidate_source": "2023_main_31-2-1_Q26",
+   "evidence_ids": [
+    "2019_main_31-3-3_Q02",
+    "2023_main_31-2-1_Q26"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "C12.CURRENT_PD|short",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Name the parts A, B and C of the diagram given below. Write a function of the part B.",
+   "candidate_source": "2022_comptt_31-6-3_Q03",
+   "evidence_ids": [
+    "2019_comptt_31-1-1_Q04",
+    "2022_comptt_31-6-1_Q04",
+    "2022_comptt_31-6-3_Q03"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "C09.MENDEL_INHERITANCE|case",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Mendel blended his knowledge of Science and mathematics to keep the count of the individuals exhibiting a particular trait in each generation. He observed a number of contrasting visible characters controlled in pea plants in a field. He conducted many experiments to arrive at the laws of inheritance. (a) What do the F1 progeny of tall plants with round seeds and short plants with wrinkled seeds look like ? (b) Name the recessive traits in above case. (c) Mention the type of the new combinations of plants obtained in F2 progeny along with their ratio, if F1 progeny was allowed to self pollinate. 1+1+2 = 4 OR (ii)",
+   "candidate_source": "2022_main_31-2-1_Q14",
+   "evidence_ids": [
+    "2020_main_31-2-2_Q21",
+    "2022_main_31-2-1_Q14",
+    "2022_main_31-2-2_Q15"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "C09.SEX_DETERMINATION|short",
+   "topic_id": "C09.SEX_DETERMINATION",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "What are Chromosomes ? Explain how stability of the DNA of the species is ensured in sexually reproducing organisms. 3",
+   "candidate_source": "2022_main_31-2-3_Q11",
+   "evidence_ids": [
+    "2020_main_31-2-1_Q21",
+    "2020_main_31-2-3_Q20",
+    "2022_main_31-2-3_Q11"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "C13.FIELD_LINES|short",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Draw the pattern of magnetic field lines produced by a current carrying circular loop showing the direction of current in the loop and the direction of the magnetic field lines. (b) State the rule which can be applied to know the direction of magnetic field lines in the above case.",
+   "candidate_source": "2022_main_31-3-3_Q12",
+   "evidence_ids": [
+    "2020_main_31-5-3_Q24",
+    "2022_main_31-3-3_Q12"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "C07.HORMONES_ANIMALS|short",
+   "topic_id": "C07.HORMONES_ANIMALS",
+   "chapter_id": "C07",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Write in tabular form the location and function of the hormones secreted by each of the following glands present in the human body : (a) Pituitary gland (b) Thyroid gland (c) Pancreas",
+   "candidate_source": "2020_main_31-4-2_Q18",
+   "evidence_ids": [
+    "2018_main_31-1_Q09",
+    "2018_main_31-2_Q09",
+    "2018_main_31-3_Q08",
+    "2020_main_31-4-2_Q18"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|short",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Explain how some harmful chemicals enter our bodies through the food chain. Why is the concentration of these harmful chemicals found to be maximum in human beings ?",
+   "candidate_source": "2023_main_31-2-1_Q33",
+   "evidence_ids": [
+    "2023_main_31-2-1_Q33",
+    "2023_main_31-2-2_Q28",
+    "2023_main_31-2-3_Q31",
+    "2023_main_31-5-2_Q27"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "C01.BALANCING|objective",
+   "topic_id": "C01.BALANCING",
+   "chapter_id": "C01",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "In order to balance the above chemical equation, the values of x, y and z respectively are : (a) 6, 2, 2 (b) 4, 1, 2 (c) 4, 2, 1 (d) 2, 2, 1",
+   "candidate_source": "2023_main_31-1-3_Q04",
+   "evidence_ids": [
+    "2023_main_31-1-1_Q03",
+    "2023_main_31-1-2_Q05",
+    "2023_main_31-1-3_Q04",
+    "2023_main_31-6-2_Q01"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "C02.SALTS|objective",
+   "topic_id": "C02.SALTS",
+   "chapter_id": "C02",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "In the experimental setup given below, it is observed that on passing the gas produced in the reaction in the solution ‘X’ the solution ‘X’ first turns milky and then colourless. drawing: experimental setup diagram The option that justifies the above stated observation is that ‘X’ is aqueous calcium hydroxide and (a) it turns milky due to carbon dioxide gas liberated in the reaction and after sometime it becomes colourless due to formation of calcium carbonate. (b) it turns milky due to formation of calcium carbonate and on passing excess of carbon dioxide it becomes colourless due to formation of calcium hydrogen carbonate which is soluble in water. (c) it turns milky due to passing of carbon dioxide through it. It turns colourless as on further passing carbon dioxide, sodium hydrogen carbonate is formed which is soluble in water. (d) the carbon dioxide liberated during the reaction turns lime water milky due to formation of calcium hydrogen carbonate and after some time it turns colourless due to formation of calcium carbonate which is soluble in water.",
+   "candidate_source": "2023_main_31-1-1_Q01",
+   "evidence_ids": [
+    "2023_main_31-1-1_Q01",
+    "2023_main_31-1-2_Q07",
+    "2023_main_31-1-2_Q10",
+    "2023_main_31-1-3_Q05"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "C13.FIELD_LINES|objective",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The correct pattern of magnetic field lines of the field produced by a current carrying circular loop is : (a) (b) (c) (d)",
+   "candidate_source": "2023_main_31-4-1_Q14",
+   "evidence_ids": [
+    "2023_main_31-4-1_Q14",
+    "2023_main_31-4-2_Q15",
+    "2023_main_31-4-3_Q13"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "C09.MENDEL_INHERITANCE|objective",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : In humans, if gene (B) is responsible for black eyes and gene (b) is responsible for brown eyes, then the colour of eyes of the progeny having gene combination Bb, bb or BB will be black only. Reason (R) : The black colour of the eyes is a dominant trait.",
+   "candidate_source": "2023_main_31-4-1_Q18",
+   "evidence_ids": [
+    "2023_main_31-4-1_Q18",
+    "2023_main_31-4-2_Q19",
+    "2023_main_31-4-3_Q17"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "C02.INDICATORS_PROPERTIES|objective",
+   "topic_id": "C02.INDICATORS_PROPERTIES",
+   "chapter_id": "C02",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Select from the following compounds which is not a base : (a) Sodium hydroxide (b) Calcium hydroxide (c) Sodium sulphate (d) Zinc oxide",
+   "candidate_source": "2023_comptt_31-C-2_Q06",
+   "evidence_ids": [
+    "2023_comptt_31-C-1_Q03",
+    "2023_comptt_31-C-2_Q06",
+    "2023_comptt_31-C-3_Q06"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "C09.MENDEL_INHERITANCE|short",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Mendel crossed a pure tall pea plant (TT) with a pure short pea plant (tt) and obtained all tall plants in F1 generation. (a) What is the gene combination present in the plants of F1 generation ? (b) Give reason why only tall plants are observed in F1 progeny. (c) What will be the ratio of the plants obtained in the F2 generation when F1 plants are self-pollinated ?",
+   "candidate_source": "2023_main_31-2-1_Q23",
+   "evidence_ids": [
+    "2023_main_31-2-1_Q23",
+    "2023_main_31-2-2_Q24",
+    "2023_main_31-2-3_Q24"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "C10.LENS_IMAGES|objective",
+   "topic_id": "C10.LENS_IMAGES",
+   "chapter_id": "C10",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "When an object is placed beyond 2F of a convex lens, the nature of the image formed is : (a) Real, inverted and diminished (b) Real, erect and magnified (c) Virtual, erect and magnified (d) Real, inverted and magnified",
+   "candidate_source": "2023_comptt_31-C-2_Q07",
+   "evidence_ids": [
+    "2023_comptt_31-C-1_Q12",
+    "2023_comptt_31-C-2_Q07",
+    "2023_comptt_31-C-3_Q15"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "C12.OHMS_RESISTIVITY|objective",
+   "topic_id": "C12.OHMS_RESISTIVITY",
+   "chapter_id": "C12",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The resistance of a wire does not depend on its : (a) Length (b) Area of cross-section (c) Shape (d) Material",
+   "candidate_source": "2023_comptt_31-C-2_Q10",
+   "evidence_ids": [
+    "2023_comptt_31-C-1_Q15",
+    "2023_comptt_31-C-2_Q10",
+    "2023_comptt_31-C-3_Q11"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "C02.INDICATORS_PROPERTIES|objective",
+   "topic_id": "C02.INDICATORS_PROPERTIES",
+   "chapter_id": "C02",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which of the following statements is true for an amphoteric oxide ? (a) It reacts only with acid and does not form water. (b) It reacts with acid as well as base to form salt and hydrogen gas. (c) It reacts with both acid as well as base to form salt and water. (d) It reacts only with base and does not form water.",
+   "candidate_source": "2023_main_31-5-1_Q05",
+   "evidence_ids": [
+    "2023_main_31-5-1_Q05",
+    "2023_main_31-5-2_Q03",
+    "2023_main_31-5-3_Q07"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "C07.NERVOUS|objective",
+   "topic_id": "C07.NERVOUS",
+   "chapter_id": "C07",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The part in which gustatory receptors are present in our body is : (a) inner ear (b) skin (c) tongue (d) inner lining of nose",
+   "candidate_source": "2023_main_31-5-1_Q11",
+   "evidence_ids": [
+    "2023_main_31-5-1_Q11",
+    "2023_main_31-5-2_Q09",
+    "2023_main_31-5-3_Q11"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "C02.SALTS|objective",
+   "topic_id": "C02.SALTS",
+   "chapter_id": "C02",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The name of the salt used to remove permanent hardness of water is : (a) Sodium hydrogen carbonate (NaHCO3) (b) Sodium chloride (NaCl) (c) Sodium carbonate decahydrate (Na2CO3.10H2O) (d) Calcium sulphate hemihydrate (CaSO4. 1 2 H2O)",
+   "candidate_source": "2023_main_31-4-1_Q06",
+   "evidence_ids": [
+    "2023_main_31-4-1_Q06",
+    "2023_main_31-4-2_Q02",
+    "2023_main_31-4-3_Q05"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "C01.REDOX|objective",
+   "topic_id": "C01.REDOX",
+   "chapter_id": "C01",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : In the following reaction ZnO + C Zn + CO ZnO undergoes reduction. Reason (R) : Carbon is a reducing agent that reduces ZnO to Zn.",
+   "candidate_source": "2023_main_31-5-3_Q18",
+   "evidence_ids": [
+    "2023_main_31-5-1_Q17",
+    "2023_main_31-5-2_Q20",
+    "2023_main_31-5-3_Q18"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "C13.CURRENT_FIELD|objective",
+   "topic_id": "C13.CURRENT_FIELD",
+   "chapter_id": "C13",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A constant current flows in a horizontal wire in the plane of the paper from east to west as shown in the figure. The direction of the magnetic field will be north to south at a point : (a) directly above the wire. (b) directly below the wire. (c) located in the plane of the paper on the north side of the wire. (d) located in the plane of the paper on the south side of the wire.",
+   "candidate_source": "2023_main_31-5-3_Q13",
+   "evidence_ids": [
+    "2023_main_31-5-1_Q14",
+    "2023_main_31-5-2_Q15",
+    "2023_main_31-5-3_Q13"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "C08.DNA_VARIATION|objective",
+   "topic_id": "C08.DNA_VARIATION",
+   "chapter_id": "C08",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : Human populations show a great deal of variations in traits. Reason (R) : All variations in a species have equal chances of surviving in the environment in which they live.",
+   "candidate_source": "2023_main_31-5-3_Q17",
+   "evidence_ids": [
+    "2023_main_31-5-1_Q18",
+    "2023_main_31-5-2_Q19",
+    "2023_main_31-5-3_Q17"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "C08.PLANT_SEXUAL|objective",
+   "topic_id": "C08.PLANT_SEXUAL",
+   "chapter_id": "C08",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Plants which bear unisexual flowers are : (a) Mustard and Papaya (b) Hibiscus and Watermelon (c) Mustard and Hibiscus (d) Watermelon and Papaya",
+   "candidate_source": "2023_main_31-2-1_Q11",
+   "evidence_ids": [
+    "2023_main_31-2-1_Q11",
+    "2023_main_31-2-2_Q15",
+    "2023_main_31-2-3_Q14"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "C10.MIRROR_FORMULA|case",
+   "topic_id": "C10.MIRROR_FORMULA",
+   "chapter_id": "C10",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) A student has focussed the image of an object of height 3 cm on a white screen using a concave mirror of focal length 12 cm. If the distance of the object from the mirror is 18 cm, find the values of the following : Distance of the image from the mirror (ii) Height of the image OR (b) Define power of a lens. The focal length of a lens is 10 cm. Write the nature of the lens and find its power. If an object is placed at a distance of 20 cm from the optical centre of this lens, according to the New Cartesian Sign Convention, what will be the sign of magnification in this case ?",
+   "candidate_source": "2023_main_31-2-1_Q31",
+   "evidence_ids": [
+    "2023_main_31-2-1_Q31",
+    "2023_main_31-2-2_Q29",
+    "2023_main_31-5-3_Q29"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "C11.EYE_DEFECTS|short",
+   "topic_id": "C11.EYE_DEFECTS",
+   "chapter_id": "C11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Observe the following diagram showing an image formation in an eye : (a) Identify the defect of vision shown in the figure. (b) List its two causes and suggest a suitable corrective lens to overcome this defect.",
+   "candidate_source": "2023_main_31-5-2_Q22",
+   "evidence_ids": [
+    "2023_main_31-5-1_Q25",
+    "2023_main_31-5-2_Q22",
+    "2023_main_31-5-3_Q26"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "C06.EXCRETION|short",
+   "topic_id": "C06.EXCRETION",
+   "chapter_id": "C06",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Name the part of the human excretory system where nephrons are found. Write the structure and function of nephrons. 2",
+   "candidate_source": "2023_main_31-1-2_Q23",
+   "evidence_ids": [
+    "2023_main_31-1-1_Q24",
+    "2023_main_31-1-2_Q23",
+    "2023_main_31-1-3_Q23"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "C13.DOMESTIC_CIRCUITS|objective",
+   "topic_id": "C13.DOMESTIC_CIRCUITS",
+   "chapter_id": "C13",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "In domestic electric circuits the wiring with 15 A current rating is for the electric devices which have 1 (a) higher power ratings such as geyser. (b) lower power ratings such as fan. (c) metallic bodies and low power ratings. (d) non-metallic bodies and low power ratings.",
+   "candidate_source": "2023_main_31-1-2_Q15",
+   "evidence_ids": [
+    "2023_main_31-1-1_Q14",
+    "2023_main_31-1-2_Q15",
+    "2023_main_31-1-3_Q13"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "C08.ASEXUAL|case",
+   "topic_id": "C08.ASEXUAL",
+   "chapter_id": "C08",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "All the reproductive methods of living organisms are broadly categorized into two types : 1. Asexual reproduction, and 2. Sexual reproduction. Asexual reproduction involves the participation of a single parent without the formation of gametes, fertilisation and transfer of genetic material. This method is a common means of rapidly increasing offsprings under favourable conditions. (a) Name the type of fission that occurs in Leishmania and Plasmodium. (b) Write one advantage of sexual mode of reproduction over asexual reproduction. (c) Give reasons why : Colonies of yeast fail to multiply in water but multiply in sugar solution. (ii) Rhizopus individuals do not grow on a dry slice of bread. OR (c) Name the filamentous structures a student could identify when he collected water from a pond that appeared dark green. How do these organisms multiply ? Explain. H 26 H",
+   "candidate_source": "2023_main_31-2-1_Q38",
+   "evidence_ids": [
+    "2023_main_31-2-1_Q38",
+    "2023_main_31-2-2_Q38",
+    "2023_main_31-2-3_Q38"
+   ]
+  },
+  {
+   "rank": 34,
+   "family_id": "C06.TRANSPORT_HUMAN|objective",
+   "topic_id": "C06.TRANSPORT_HUMAN",
+   "chapter_id": "C06",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : The walls of atria are thicker than those of the ventricles. Reason (R): Ventricles have to pump blood into various organs at high pressure.",
+   "candidate_source": "2023_main_31-5-2_Q18",
+   "evidence_ids": [
+    "2023_main_31-5-1_Q19",
+    "2023_main_31-5-2_Q18",
+    "2023_main_31-5-3_Q20"
+   ]
+  },
+  {
+   "rank": 35,
+   "family_id": "C12.CURRENT_PD|case",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Consider the following electrical circuit diagram in which nine identical resistors of 3 each are connected as shown. If the reading of the ammeter A1 is 1 ampere, answer the following questions : (a) What is the relationship between the readings of A1 and A3 ? Give reasons for your answer. (b) What is the relationship between the readings of A2 and A3 ? (c) Determine the reading of the voltmeter V1. OR (c) Find the total resistance of the circuit.",
+   "candidate_source": "2023_main_31-2-1_Q39",
+   "evidence_ids": [
+    "2023_main_31-2-1_Q39",
+    "2023_main_31-2-2_Q39",
+    "2023_main_31-2-3_Q39"
+   ]
+  },
+  {
+   "rank": 36,
+   "family_id": "C02.SALTS|objective",
+   "topic_id": "C02.SALTS",
+   "chapter_id": "C02",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Fresh milk has a pH of 6. To delay its curdling, a chemical substance is added to it, which is : (a) Sodium carbonate (b) Baking powder (c) Sodium hydroxide (Caustic soda) (d) Baking soda (Sodium hydrogen carbonate)",
+   "candidate_source": "2023_main_31-5-1_Q04",
+   "evidence_ids": [
+    "2023_main_31-5-1_Q04",
+    "2023_main_31-5-2_Q04",
+    "2023_main_31-5-3_Q03"
+   ]
+  },
+  {
+   "rank": 37,
+   "family_id": "C09.SEX_DETERMINATION|objective",
+   "topic_id": "C09.SEX_DETERMINATION",
+   "chapter_id": "C09",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : Genes inherited from the parents decide the sex of a child. 1 Reason (R) : X chromosome in a male child is inherited from his father.",
+   "candidate_source": "2023_main_31-1-2_Q19",
+   "evidence_ids": [
+    "2023_main_31-1-1_Q18",
+    "2023_main_31-1-2_Q19",
+    "2023_main_31-1-3_Q17"
+   ]
+  },
+  {
+   "rank": 38,
+   "family_id": "C07.PLANT_COORDINATION|objective",
+   "topic_id": "C07.PLANT_COORDINATION",
+   "chapter_id": "C07",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Select from the following the correct statement about tropic movement in plants : 1 (a) It is due to stimulus of touch and temperature. (b) It does not depend upon the direction of stimulus received. (c) It is observed only in roots and not in stems. (d) It is a growth related movement.",
+   "candidate_source": "2023_main_31-1-3_Q11",
+   "evidence_ids": [
+    "2023_main_31-1-1_Q11",
+    "2023_main_31-1-2_Q09",
+    "2023_main_31-1-3_Q11"
+   ]
+  },
+  {
+   "rank": 39,
+   "family_id": "C11.PRISM_DISPERSION|objective",
+   "topic_id": "C11.PRISM_DISPERSION",
+   "chapter_id": "C11",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : A rainbow is an artificial spectrum of white light appearing in the sky after a rain shower. Reason (R) : The water droplets act like small prisms.",
+   "candidate_source": "2023_comptt_31-C-1_Q20",
+   "evidence_ids": [
+    "2023_comptt_31-C-1_Q20",
+    "2023_comptt_31-C-2_Q19",
+    "2023_comptt_31-C-3_Q17"
+   ]
+  }
+ ],
+ "record_sha256": "9d4e3d68c8badc12e7d8a850b36041d61c5b10733433439c47282da610df2096"
+}

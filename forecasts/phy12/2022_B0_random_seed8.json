@@ -1,0 +1,405 @@
+{
+ "target_exam": "CBSE phy12 2022 (main)",
+ "method": "B0_random_seed8",
+ "forecast_timestamp": "2026-11-30T12:02:47",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "d83ed1557aa41d39",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 12,
+  "frozen_before": null,
+  "seed": 8,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1267,
+ "family_probabilities": {
+  "P08.EM_WAVES|short": [
+   0.4936,
+   0.1635,
+   0.1594
+  ],
+  "P08.EM_WAVES|case": [
+   0.4349,
+   0.3943,
+   0.1955
+  ],
+  "P08.EM_WAVES|long": [
+   0.2189,
+   0.1864,
+   0.0535
+  ],
+  "P09.REFLECTION_REFRACTION|short": [
+   0.2395,
+   0.1286,
+   0.1207
+  ],
+  "P09.REFLECTION_REFRACTION|case": [
+   0.4069,
+   0.0969,
+   0.0924
+  ],
+  "P09.REFLECTION_REFRACTION|long": [
+   0.2955,
+   0.2115,
+   0.128
+  ],
+  "P09.PRISM|short": [
+   0.4557,
+   0.3234,
+   0.3021
+  ],
+  "P09.PRISM|case": [
+   0.1857,
+   0.1423,
+   0.0751
+  ],
+  "P09.PRISM|long": [
+   0.1973,
+   0.0908,
+   0.0084
+  ],
+  "P09.INSTRUMENTS|short": [
+   0.3084,
+   0.2261,
+   0.1967
+  ],
+  "P09.INSTRUMENTS|case": [
+   0.3037,
+   0.1115,
+   0.067
+  ],
+  "P09.INSTRUMENTS|long": [
+   0.1829,
+   0.1646,
+   0.0481
+  ],
+  "P10.HUYGENS_INTERFERENCE|short": [
+   0.4335,
+   0.3595,
+   0.2301
+  ],
+  "P10.HUYGENS_INTERFERENCE|case": [
+   0.478,
+   0.3601,
+   0.0259
+  ],
+  "P10.HUYGENS_INTERFERENCE|long": [
+   0.4944,
+   0.1875,
+   0.0594
+  ],
+  "P10.DIFFRACTION_POLARISATION|short": [
+   0.3736,
+   0.2511,
+   0.1555
+  ],
+  "P10.DIFFRACTION_POLARISATION|case": [
+   0.225,
+   0.2246,
+   0.1381
+  ],
+  "P10.DIFFRACTION_POLARISATION|long": [
+   0.3521,
+   0.2825,
+   0.255
+  ],
+  "P11.PHOTOELECTRIC|short": [
+   0.3152,
+   0.1209,
+   0.0451
+  ],
+  "P11.PHOTOELECTRIC|case": [
+   0.3055,
+   0.2295,
+   0.0674
+  ],
+  "P11.PHOTOELECTRIC|long": [
+   0.1862,
+   0.1283,
+   0.0324
+  ],
+  "P11.DE_BROGLIE|short": [
+   0.2444,
+   0.2019,
+   0.0349
+  ],
+  "P11.DE_BROGLIE|case": [
+   0.3578,
+   0.1595,
+   0.1409
+  ],
+  "P11.DE_BROGLIE|long": [
+   0.4457,
+   0.3293,
+   0.3006
+  ],
+  "P12.ATOM_MODELS|short": [
+   0.2657,
+   0.1081,
+   0.0754
+  ],
+  "P12.ATOM_MODELS|case": [
+   0.1703,
+   0.0921,
+   0.085
+  ],
+  "P12.ATOM_MODELS|long": [
+   0.4837,
+   0.3698,
+   0.2389
+  ],
+  "P13.NUCLEI|short": [
+   0.3911,
+   0.1555,
+   0.1532
+  ],
+  "P13.NUCLEI|case": [
+   0.4872,
+   0.3072,
+   0.1283
+  ],
+  "P13.NUCLEI|long": [
+   0.2247,
+   0.2171,
+   0.0788
+  ],
+  "P14.SEMICONDUCTORS_DIODES|short": [
+   0.4452,
+   0.2209,
+   0.1013
+  ],
+  "P14.SEMICONDUCTORS_DIODES|case": [
+   0.4741,
+   0.3161,
+   0.3147
+  ],
+  "P14.SEMICONDUCTORS_DIODES|long": [
+   0.3267,
+   0.2215,
+   0.1473
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "P10.HUYGENS_INTERFERENCE|long",
+   "topic_id": "P10.HUYGENS_INTERFERENCE",
+   "chapter_id": "P10",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4944,
+   "candidate_text": "(a) (b) 55/1/2 (c) AWdm (a) (b) (c) (a) Can two independent monochromatic light sources be used to obtain a steady interference pattern ? Justify your answer. (b) In a Young’s double-slit experiment, explain the formation of interference fringes and obtain an expression for the fringe width. (c) In an interference experiment using monochromatic light of wavelength , the intensity of light of a point, where the path difference is , on the screen is K units. Find out the intensity of light at a point when path difference is . OR (a) Sketch the refracted wavefront for the incident plane wavefront of light from a distant object passing through a convex lens. (b) Using Huygens’ principle, verify the laws of refraction when light from a denser medium is incident on a rarer medium. (c) For yellow light of wavelength 590 nm incident on a glass slab, the refractive index of glass is 1·5. Estimate the speed and wavelength of yellow light inside the glass slab. 55/1/2",
+   "candidate_source": "2019_comptt_55-1-2_Q26",
+   "evidence_ids": [
+    "2019_comptt_55-1-2_Q26",
+    "2019_comptt_55-1-1_Q27",
+    "2019_comptt_55-1-3_Q25",
+    "2019_main_55-3-1_Q26",
+    "2019_main_55-3-2_Q25"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "P08.EM_WAVES|short",
+   "topic_id": "P08.EM_WAVES",
+   "chapter_id": "P08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4936,
+   "candidate_text": "How does an oscillating charge radiate an electromagnetic wave ? Give the relation between the frequency of radiated wave and the frequency of oscillating charge. OR (a) Explain briefly the fact that electromagnetic waves carry energy. (b) Why do we not feel the pressure due to sunshine ? .55/3/2 IÊS> J",
+   "candidate_source": "2020_main_55-3-2_Q27",
+   "evidence_ids": [
+    "2020_main_55-3-2_Q27",
+    "2020_main_55-3-1_Q24",
+    "2020_main_55-3-3_Q25",
+    "2020_main_55-1-1_Q32",
+    "2020_main_55-1-2_Q31"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "P13.NUCLEI|case",
+   "topic_id": "P13.NUCLEI",
+   "chapter_id": "P13",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4872,
+   "candidate_text": "(a) (b) (a) Explain the processes of nuclear fission and nuclear fusion by using the plot of binding energy per nucleon (BE/A) versus the mass number A. (b) A radioactive isotope has a half-life of 10 years. How long will it take for the activity to reduce to 3·125% ?",
+   "candidate_source": "2018_main_55-1_Q19",
+   "evidence_ids": [
+    "2018_main_55-1_Q19",
+    "2018_main_55-2_Q21",
+    "2018_main_55-3_Q13",
+    "2020_main_55-1-3_Q34",
+    "2020_main_55-1-1_Q33"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "P12.ATOM_MODELS|long",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4837,
+   "candidate_text": "(a) Derive the law of radioactive decay N = No e– t (b) The half life of 92U undergoing -decay is 4.5 × 109 years. Find its mean life. (c) What fraction of the initial mass of a radioactive substance will decay in five half – life periods ? OR (a) State the postulates of Bohr’s model of hydrogen atom and derive the expression for Bohr radius. (b) Find the ratio of the longest and the shortest wavelengths amongst the spectral lines of Balmer series in the spectrum of hydrogen atom. .55/4/2.",
+   "candidate_source": "2020_main_55-4-2_Q35",
+   "evidence_ids": [
+    "2020_main_55-4-2_Q35",
+    "2020_main_55-4-1_Q37",
+    "2020_main_55-4-3_Q36"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "P10.HUYGENS_INTERFERENCE|case",
+   "topic_id": "P10.HUYGENS_INTERFERENCE",
+   "chapter_id": "P10",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.478,
+   "candidate_text": "(a) (b) (c) AWdm (a) (b) (c) (a) Can two independent monochromatic light sources be used to obtain a steady interference pattern ? Justify your answer. (b) In a Young’s double-slit experiment, explain the formation of interference fringes and obtain an expression for the fringe width. 55/1/1 (c) In an interference experiment using monochromatic light of wavelength , the intensity of light of a point, where the path difference is , on the screen is K units. Find out the intensity of light at a point when path difference is . OR (a) Sketch the refracted wavefront for the incident plane wavefront of light from a distant object passing through a convex lens. (b) Using Huygens’ principle, verify the laws of refraction when light from a denser medium is incident on a rarer medium. (c) For yellow light of wavelength 590 nm incident on a glass slab, the refractive index of glass is 1·5. Estimate the speed and wavelength of yellow light inside the glass slab.",
+   "candidate_source": "2019_comptt_55-1-1_Q27",
+   "evidence_ids": [
+    "2019_comptt_55-1-2_Q26",
+    "2019_comptt_55-1-1_Q27",
+    "2019_comptt_55-1-3_Q25",
+    "2020_main_55-2-1_Q12",
+    "2019_main_55-4-1_Q11"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|case",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4741,
+   "candidate_text": "Explain the formation of potential barrier and depletion region in a p-n junction diode. What is effect of applying forward bias on the width of depletion region ? OR What is photo diode ? Briefly explain its working and draw its V-I characteristics.",
+   "candidate_source": "2020_main_55-5-3_Q29",
+   "evidence_ids": [
+    "2020_main_55-5-3_Q29",
+    "2020_main_55-1-1_Q27",
+    "2020_main_55-1-3_Q21",
+    "2020_main_55-1-2_Q25",
+    "2020_comptt_55-C-2_Q21"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "P09.PRISM|short",
+   "topic_id": "P09.PRISM",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4557,
+   "candidate_text": "AWdm (a) (b) 55/4/3 Draw a ray diagram to show the image formation of a distant object by a refracting telescope. Write the expression for its angular magnification in terms of the focal lengths of the lenses used. State the important considerations required to achieve large resolution and their consequent limitations. OR (a) Plot a graph for angle of deviation as a function of angle of incidence for a triangular prism. (b) Derive the relation for the refractive index of the prism in terms of the angle of minimum deviation and angle of prism.",
+   "candidate_source": "2019_main_55-4-3_Q20",
+   "evidence_ids": [
+    "2019_main_55-4-3_Q20",
+    "2019_main_55-4-1_Q18",
+    "2019_main_55-4-2_Q14",
+    "2019_main_55-2-1_Q22",
+    "2019_main_55-2-2_Q18"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "P11.DE_BROGLIE|long",
+   "topic_id": "P11.DE_BROGLIE",
+   "chapter_id": "P11",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4457,
+   "candidate_text": "The kinetic energy of a proton and that of an -particle are 4 eV and 1 eV, respectively. The ratio of the de-Broglie wavelengths associated with them, will be (a) 2:1 (b) 1:1 (c) 1:2 (d) 4:1",
+   "candidate_source": "2020_main_55-4-1_Q05",
+   "evidence_ids": [
+    "2020_main_55-4-1_Q05",
+    "2020_main_55-4-3_Q09",
+    "2020_main_55-4-2_Q07",
+    "2019_main_55-5-1_Q03",
+    "2020_main_55-3-2_Q26"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4452,
+   "candidate_text": "Give reasons for the following facts : (a) The zener diode is fabricated using heavily doped p-side and n-side of the junction. (b) A photodiode used as a detector of optical signals, is operated under reverse bias. OR With the help of the circuit diagram, explain the working of a silicon p-n junction diode in forward biasing and draw its I – V characteristics.",
+   "candidate_source": "2020_comptt_55-C-2_Q21",
+   "evidence_ids": [
+    "2020_main_55-5-3_Q29",
+    "2020_comptt_55-C-2_Q21",
+    "2020_comptt_55-C-1_Q27",
+    "2020_comptt_55-C-3_Q25",
+    "2019_main_55-5-1_Q23"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "P08.EM_WAVES|case",
+   "topic_id": "P08.EM_WAVES",
+   "chapter_id": "P08",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4349,
+   "candidate_text": "Electromagnetic waves used as a diagnostic tool in medicine are (A) X-rays. (B) ultraviolet rays. (C) infrared radiation. (D) ultrasonic waves.",
+   "candidate_source": "2020_main_55-2-2_Q08",
+   "evidence_ids": [
+    "2020_main_55-2-2_Q08",
+    "2020_main_55-2-3_Q03",
+    "2020_main_55-2-1_Q06",
+    "2020_main_55-1-1_Q32",
+    "2020_main_55-1-3_Q28"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "P10.HUYGENS_INTERFERENCE|short",
+   "topic_id": "P10.HUYGENS_INTERFERENCE",
+   "chapter_id": "P10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4335,
+   "candidate_text": "(a) (b) 55/4/1 The figure shows a modified Young’s double slit experimental set-up. (a) Write the condition for constructive interference. (b) Obtain an expression for the fringe width.",
+   "candidate_source": "2019_main_55-4-1_Q11",
+   "evidence_ids": [
+    "2019_main_55-4-1_Q11",
+    "2019_main_55-4-2_Q12",
+    "2019_main_55-4-3_Q12",
+    "2020_main_55-4-3_Q28",
+    "2020_main_55-4-1_Q33"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "P09.REFLECTION_REFRACTION|case",
+   "topic_id": "P09.REFLECTION_REFRACTION",
+   "chapter_id": "P09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4069,
+   "candidate_text": "(a) Derive lens maker’s formula for a biconvex lens. (b) A point object is placed at a distance of 12 cm on the principal axis of a convex lens of focal length 10 cm. A convex mirror is placed coaxially on the other side of the lens at a distance of 10 cm. If the final image coincides with the object, sketch the ray diagram and find the focal length of the convex mirror. OR (a) What is a wavefront ? How does it propagate ? Using Huygens’ principle, explain reflection of a plane wavefront from a surface and verify the laws of reflection. (b) A parallel beam of light of wavelength 500 nm falls on a narrow slit and the resulting diffraction pattern is obtained on a screen 1 m away. If the first minimum is formed at a distance of 2·5 mm from the centre of the screen, find the (i) width of the slit, and (ii) distance of first secondary maximum from the centre of the screen.",
+   "candidate_source": "2020_main_55-2-3_Q35",
+   "evidence_ids": [
+    "2020_main_55-2-3_Q35",
+    "2020_main_55-2-1_Q37",
+    "2020_main_55-2-2_Q36",
+    "2020_comptt_55-C-3_Q36",
+    "2020_comptt_55-C-1_Q37"
+   ]
+  }
+ ],
+ "record_sha256": "919dc3306781a823de527464eb58c948d5c419253dee15cd3f8c3c4591464446"
+}

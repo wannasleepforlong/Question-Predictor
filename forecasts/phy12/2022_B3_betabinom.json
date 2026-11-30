@@ -1,0 +1,407 @@
+{
+ "target_exam": "CBSE phy12 2022 (main)",
+ "method": "B3_betabinom",
+ "forecast_timestamp": "2026-11-30T12:02:47",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "d83ed1557aa41d39",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 12,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1267,
+ "family_probabilities": {
+  "P08.EM_WAVES|short": [
+   0.6249,
+   0.141,
+   0.0353
+  ],
+  "P08.EM_WAVES|case": [
+   0.2517,
+   0.0881,
+   0.0252
+  ],
+  "P08.EM_WAVES|long": [
+   0.0106,
+   0.0037,
+   0.0011
+  ],
+  "P09.REFLECTION_REFRACTION|short": [
+   0.7552,
+   0.205,
+   0.0435
+  ],
+  "P09.REFLECTION_REFRACTION|case": [
+   0.2585,
+   0.0905,
+   0.0259
+  ],
+  "P09.REFLECTION_REFRACTION|long": [
+   0.3049,
+   0.0706,
+   0.0166
+  ],
+  "P09.PRISM|short": [
+   0.3894,
+   0.1117,
+   0.0382
+  ],
+  "P09.PRISM|case": [
+   0.1747,
+   0.0611,
+   0.0175
+  ],
+  "P09.PRISM|long": [
+   0.1497,
+   0.0392,
+   0.0112
+  ],
+  "P09.INSTRUMENTS|short": [
+   0.6603,
+   0.1434,
+   0.041
+  ],
+  "P09.INSTRUMENTS|case": [
+   0.2433,
+   0.0852,
+   0.0243
+  ],
+  "P09.INSTRUMENTS|long": [
+   0.2417,
+   0.0546,
+   0.0156
+  ],
+  "P10.HUYGENS_INTERFERENCE|short": [
+   0.4408,
+   0.109,
+   0.0311
+  ],
+  "P10.HUYGENS_INTERFERENCE|case": [
+   0.2481,
+   0.0868,
+   0.0248
+  ],
+  "P10.HUYGENS_INTERFERENCE|long": [
+   0.1945,
+   0.0365,
+   0.0104
+  ],
+  "P10.DIFFRACTION_POLARISATION|short": [
+   0.5176,
+   0.1967,
+   0.0354
+  ],
+  "P10.DIFFRACTION_POLARISATION|case": [
+   0.2823,
+   0.0988,
+   0.0282
+  ],
+  "P10.DIFFRACTION_POLARISATION|long": [
+   0.145,
+   0.0416,
+   0.0119
+  ],
+  "P11.PHOTOELECTRIC|short": [
+   0.7153,
+   0.1679,
+   0.0408
+  ],
+  "P11.PHOTOELECTRIC|case": [
+   0.285,
+   0.0998,
+   0.0285
+  ],
+  "P11.PHOTOELECTRIC|long": [
+   0.0079,
+   0.0028,
+   0.0008
+  ],
+  "P11.DE_BROGLIE|short": [
+   0.3493,
+   0.114,
+   0.0254
+  ],
+  "P11.DE_BROGLIE|case": [
+   0.1775,
+   0.0621,
+   0.0178
+  ],
+  "P11.DE_BROGLIE|long": [
+   0.0049,
+   0.0017,
+   0.0005
+  ],
+  "P12.ATOM_MODELS|short": [
+   0.8237,
+   0.3056,
+   0.0732
+  ],
+  "P12.ATOM_MODELS|case": [
+   0.3431,
+   0.1201,
+   0.0343
+  ],
+  "P12.ATOM_MODELS|long": [
+   0.0902,
+   0.0184,
+   0.0053
+  ],
+  "P13.NUCLEI|short": [
+   0.8961,
+   0.3489,
+   0.0689
+  ],
+  "P13.NUCLEI|case": [
+   0.276,
+   0.0966,
+   0.0276
+  ],
+  "P13.NUCLEI|long": [
+   0.0103,
+   0.0036,
+   0.001
+  ],
+  "P14.SEMICONDUCTORS_DIODES|short": [
+   0.8801,
+   0.4054,
+   0.0886
+  ],
+  "P14.SEMICONDUCTORS_DIODES|case": [
+   0.2658,
+   0.093,
+   0.0266
+  ],
+  "P14.SEMICONDUCTORS_DIODES|long": [
+   0.0483,
+   0.0077,
+   0.0022
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "P13.NUCLEI|short",
+   "topic_id": "P13.NUCLEI",
+   "chapter_id": "P13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8961,
+   "candidate_text": "(a) (b) (a) Explain the processes of nuclear fission and nuclear fusion by using the plot of binding energy per nucleon (BE/A) versus the mass number A. (b) A radioactive isotope has a half-life of 10 years. How long will it take for the activity to reduce to 3·125% ?",
+   "candidate_source": "2018_main_55-1_Q19",
+   "evidence_ids": [
+    "2018_main_55-1_Q19",
+    "2018_main_55-2_Q21",
+    "2018_main_55-3_Q13",
+    "2019_main_55-4-3_Q15",
+    "2020_main_55-2-2_Q26"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8801,
+   "candidate_text": "Explain the formation of potential barrier and depletion region in a p-n junction diode. What is effect of applying forward bias on the width of depletion region ? OR What is photo diode ? Briefly explain its working and draw its V-I characteristics.",
+   "candidate_source": "2020_main_55-5-3_Q29",
+   "evidence_ids": [
+    "2020_main_55-5-3_Q29",
+    "2020_comptt_55-C-2_Q21",
+    "2020_comptt_55-C-1_Q27",
+    "2020_comptt_55-C-3_Q25",
+    "2019_main_55-5-1_Q23"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "P12.ATOM_MODELS|short",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8237,
+   "candidate_text": "Calculate the de-Broglie wavelength associated with the electron revolving in the first excited state of hydrogen atom. The ground state energy of the hydrogen atom is –13.6 eV.",
+   "candidate_source": "2020_main_55-5-2_Q31",
+   "evidence_ids": [
+    "2020_main_55-5-2_Q31",
+    "2020_main_55-5-1_Q29",
+    "2019_comptt_55-1-2_Q08",
+    "2019_comptt_55-1-3_Q07",
+    "2019_comptt_55-1-1_Q09"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "P09.REFLECTION_REFRACTION|short",
+   "topic_id": "P09.REFLECTION_REFRACTION",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7552,
+   "candidate_text": "An object is placed in front of a concave mirror of focal length of 12 cm. There are two possible positions of the object for which the image formed is three times the size of the object. (a) Draw the ray diagram for the each case, and (b) Find the distance between the two positions of the object.",
+   "candidate_source": "2020_main_55-4-2_Q33",
+   "evidence_ids": [
+    "2020_main_55-4-2_Q33",
+    "2020_comptt_55-C-3_Q30",
+    "2020_main_55-2-3_Q25",
+    "2019_main_55-4-2_Q06",
+    "2019_main_55-4-1_Q09"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "P11.PHOTOELECTRIC|short",
+   "topic_id": "P11.PHOTOELECTRIC",
+   "chapter_id": "P11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7153,
+   "candidate_text": "(a) (b) AWdm 55/3/2 (a) (b) (c) (a) Plot a graph to show the variation of stopping potential with frequency of incident radiation in relation to photoelectric effect. (b) Use Einstein’s photoelectric equation to show how from this graph, (i) Threshold frequency, and (ii) Planck’s constant can be determined. OR (a) How does one explain the emission of electrons from a photosensitive surface with the help of Einstein’s photoelectric equation ? (b) Work function of aluminium is 4·2 eV. If two photons each of energy 2·5 eV are incident on its surface, will the emission of electrons take place ? Justify your answer. (c) The stopping potential in an experiment on photoelectric effect is 1·5 V. What is the maximum kinetic energy of the photoelectrons emitted ? Calculate in Joules.",
+   "candidate_source": "2019_main_55-3-2_Q19",
+   "evidence_ids": [
+    "2019_main_55-3-2_Q19",
+    "2019_main_55-3-1_Q22",
+    "2019_main_55-3-3_Q15",
+    "2020_comptt_55-C-3_Q34",
+    "2020_comptt_55-C-1_Q33"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "P09.INSTRUMENTS|short",
+   "topic_id": "P09.INSTRUMENTS",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6603,
+   "candidate_text": "An optical instrument uses a lens of power 100 D for objective lens and 50 D for its eyepiece. When the tube length is kept at 25 cm. the final image is formed at infinity. (a) Identify the optical instrument (b) Calculate the magnification produced by the instrument.",
+   "candidate_source": "2020_main_55-5-1_Q32",
+   "evidence_ids": [
+    "2020_main_55-5-1_Q32",
+    "2020_main_55-5-3_Q33",
+    "2020_main_55-5-2_Q34",
+    "2020_comptt_55-C-1_Q32",
+    "2020_comptt_55-C-2_Q34"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "P08.EM_WAVES|short",
+   "topic_id": "P08.EM_WAVES",
+   "chapter_id": "P08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6249,
+   "candidate_text": "How does an oscillating charge radiate an electromagnetic wave ? Give the relation between the frequency of radiated wave and the frequency of oscillating charge. OR (a) Explain briefly the fact that electromagnetic waves carry energy. (b) Why do we not feel the pressure due to sunshine ? .55/3/2 IÊS> J",
+   "candidate_source": "2020_main_55-3-2_Q27",
+   "evidence_ids": [
+    "2020_main_55-3-2_Q27",
+    "2020_main_55-3-1_Q24",
+    "2020_main_55-3-3_Q25",
+    "2020_main_55-1-1_Q32",
+    "2020_main_55-1-2_Q31"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "P10.DIFFRACTION_POLARISATION|short",
+   "topic_id": "P10.DIFFRACTION_POLARISATION",
+   "chapter_id": "P10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5176,
+   "candidate_text": "Light from a sodium lamp (S) passes through two polaroid sheets P1 and P2 as shown in fig. What will be the effect on the intensity of the light transmitted (i) by P1 and (ii) by P2 on rotating polaroid P1 about the direction of propagation of light ? Justify your answer in both cases. OR Define the term ‘wave front of light’. A plane wave front AB propagating from denser medium (1) into a rarer medium (2) is incident on the surface P1P2 separating the two media as shown in fig. Using Huygen’s principle, draw the secondary wavelets and obtain the refracted wave front in the diagram. .55/5/3.",
+   "candidate_source": "2020_main_55-5-3_Q23",
+   "evidence_ids": [
+    "2020_main_55-5-3_Q23",
+    "2019_main_55-3-3_Q16",
+    "2019_main_55-3-1_Q21",
+    "2019_main_55-3-2_Q24",
+    "2020_main_55-5-1_Q23"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "P10.HUYGENS_INTERFERENCE|short",
+   "topic_id": "P10.HUYGENS_INTERFERENCE",
+   "chapter_id": "P10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4408,
+   "candidate_text": "(a) (b) 55/4/1 The figure shows a modified Young’s double slit experimental set-up. (a) Write the condition for constructive interference. (b) Obtain an expression for the fringe width.",
+   "candidate_source": "2019_main_55-4-1_Q11",
+   "evidence_ids": [
+    "2019_main_55-4-1_Q11",
+    "2019_main_55-4-2_Q12",
+    "2019_main_55-4-3_Q12",
+    "2020_main_55-4-3_Q28",
+    "2020_main_55-4-1_Q33"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.4054,
+   "candidate_text": "Give reasons for the following facts : (a) The zener diode is fabricated using heavily doped p-side and n-side of the junction. (b) A photodiode used as a detector of optical signals, is operated under reverse bias. OR With the help of the circuit diagram, explain the working of a silicon p-n junction diode in forward biasing and draw its I – V characteristics.",
+   "candidate_source": "2020_comptt_55-C-2_Q21",
+   "evidence_ids": [
+    "2020_main_55-5-3_Q29",
+    "2020_comptt_55-C-2_Q21",
+    "2020_comptt_55-C-1_Q27",
+    "2020_comptt_55-C-3_Q25",
+    "2019_main_55-5-1_Q23"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "P09.PRISM|short",
+   "topic_id": "P09.PRISM",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3894,
+   "candidate_text": "AWdm (a) (b) 55/4/3 Draw a ray diagram to show the image formation of a distant object by a refracting telescope. Write the expression for its angular magnification in terms of the focal lengths of the lenses used. State the important considerations required to achieve large resolution and their consequent limitations. OR (a) Plot a graph for angle of deviation as a function of angle of incidence for a triangular prism. (b) Derive the relation for the refractive index of the prism in terms of the angle of minimum deviation and angle of prism.",
+   "candidate_source": "2019_main_55-4-3_Q20",
+   "evidence_ids": [
+    "2019_main_55-4-3_Q20",
+    "2019_main_55-4-1_Q18",
+    "2019_main_55-4-2_Q14",
+    "2019_main_55-2-1_Q22",
+    "2019_main_55-2-2_Q18"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "P11.DE_BROGLIE|short",
+   "topic_id": "P11.DE_BROGLIE",
+   "chapter_id": "P11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3493,
+   "candidate_text": "(a) (b) AWdm (a) (ii) (b) 55/4/3 (a) State briefly, with what purpose was Davisson and Germer experiment performed and what inference was drawn from this. (b) Obtain an expression for the ratio of the accelerating potentials required to accelerate a proton and an -particle to have the same de-Broglie wavelength associated with them. OR (a) An electron and a proton are accelerated through the same potential. Which one of the two has greater value of de-Broglie wavelength associated with it, and (ii) lesser momentum ? Justify your answer in each case. (b) How is the momentum of a particle related with its de-Broglie wavelength ? Show the variation on a graph.",
+   "candidate_source": "2019_main_55-4-3_Q22",
+   "evidence_ids": [
+    "2019_main_55-4-3_Q22",
+    "2019_main_55-4-1_Q19",
+    "2020_main_55-3-2_Q26",
+    "2019_main_55-4-2_Q22",
+    "2019_main_55-2-1_Q07"
+   ]
+  }
+ ],
+ "record_sha256": "82d35bab615105b64c5822932764a688600ff25734603a8824a57143d3b94fad"
+}

@@ -1,0 +1,14 @@
+# secrets
+.env
+
+# downloaded source PDFs / zips (1.4 GB, re-downloadable from CBSE; too large for GitHub)
+data/raw/
+data/raw12/
+data/papers/
+data/papers12/
+*.zip
+*.pdf
+
+# python
+__pycache__/
+*.pyc

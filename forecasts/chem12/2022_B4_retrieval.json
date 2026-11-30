@@ -1,0 +1,221 @@
+{
+ "target_exam": "CBSE chem12 2022 (main)",
+ "method": "B4_retrieval",
+ "forecast_timestamp": "2026-11-30T12:02:38",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "087a6603c05f5283",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 12,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1234,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "H08.D_BLOCK|short",
+   "topic_id": "H08.D_BLOCK",
+   "chapter_id": "H08",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Complete and balance the following chemical equations : (a) Fe MnO (b) Mn MnO",
+   "candidate_source": "2020_main_56-2-3_Q23",
+   "evidence_ids": [
+    "2018_main_56-1_Q10",
+    "2018_main_56-2_Q06",
+    "2018_main_56-3_Q09",
+    "2020_main_56-2-1_Q23",
+    "2020_main_56-2-2_Q23"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "H05.SURFACE|short",
+   "topic_id": "H05.SURFACE",
+   "chapter_id": "H05",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Give three points of difference between physisorption and chemisorption.",
+   "candidate_source": "2020_main_56-1-1_Q32",
+   "evidence_ids": [
+    "2019_main_56-5-2_Q15",
+    "2020_main_56-1-1_Q32"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "H13.AMINES|short",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Account for the following : 1 3=3 (a) Aniline is a weaker base compared to ethanamine. (b) Aniline does not undergo Friedel-Crafts reaction. (c) Only aliphatic primary amines can be prepared by Gabriel Phthalimide synthesis.",
+   "candidate_source": "2020_main_56-2-3_Q32",
+   "evidence_ids": [
+    "2020_main_56-2-1_Q29",
+    "2020_main_56-2-2_Q31",
+    "2020_main_56-2-3_Q32",
+    "2020_main_56-5-1_Q33",
+    "2020_main_56-5-2_Q34"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|short",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Conductivity of 0·002 M acetic acid is 8 10–5 S cm–1. Calculate its molar conductivity and degree of dissociation ( ) if for acetic acid is",
+   "candidate_source": "2020_comptt_56-C-3_Q30",
+   "evidence_ids": [
+    "2020_comptt_56-C-1_Q28",
+    "2020_comptt_56-C-2_Q30",
+    "2020_comptt_56-C-3_Q30",
+    "2020_main_56-2-1_Q33"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|short",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Predict the products of electrolysis in each of the following : 1 2=2 (a) An aqueous solution of CuSO4 with Pt electrode (b) An aqueous solution of AgNO3 with Pt electrode OR How many seconds does it require to reduce 3 moles of Fe3+ to Fe2+ with",
+   "candidate_source": "2020_comptt_56-C-1_Q21",
+   "evidence_ids": [
+    "2020_comptt_56-C-1_Q21",
+    "2020_comptt_56-C-2_Q24",
+    "2020_comptt_56-C-3_Q24"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "H03.CELLS_NERNST|short",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "When a steady current of 2A was passed through two electrolytic cells A and B containing electrolytes ZnSO4 and CuSO4 connected in series, 2 g of Cu were deposited at the cathode of cell B. How long did the current flow ? What mass of Zn was deposited at cathode of cell A ?",
+   "candidate_source": "2020_main_56-5-2_Q31",
+   "evidence_ids": [
+    "2020_main_56-5-1_Q29",
+    "2020_main_56-5-2_Q31",
+    "2020_main_56-5-3_Q32"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "H13.AMINES|short",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Arrange the following compounds as directed : In increasing order of solubility in water : (ii) In decreasing order of basic strength in aqueous solution : (iii) In increasing order of boiling point : 1 + 1 + 1 = 3",
+   "candidate_source": "2020_main_56-4-3_Q34",
+   "evidence_ids": [
+    "2020_main_56-4-1_Q33",
+    "2020_main_56-4-2_Q32",
+    "2020_main_56-4-3_Q34"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "H04.RATE_LAW_ORDER|short",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Define rate constant and give the mathematical relation between rate constant and half-life period for a first order reaction.",
+   "candidate_source": "2020_comptt_56-C-1_Q25",
+   "evidence_ids": [
+    "2020_comptt_56-C-1_Q25",
+    "2020_comptt_56-C-2_Q26",
+    "2020_comptt_56-C-3_Q23"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "H04.RATE_LAW_ORDER|short",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The rate constant for the first order decomposition of N2O5 is given by the following equation : Calculate Ea for this reaction and rate constant if its half-life period be 300 minutes.",
+   "candidate_source": "2020_main_56-4-3_Q30",
+   "evidence_ids": [
+    "2020_main_56-4-1_Q29",
+    "2020_main_56-4-2_Q28",
+    "2020_main_56-4-3_Q30"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|short",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Following ions are given : Identify the ion which is a strong reducing agent. (ii) unstable in aqueous solution. (iii) a strong oxiding agent. Give suitable reason in each. 1 + 1 + 1 = 3",
+   "candidate_source": "2020_main_56-4-3_Q28",
+   "evidence_ids": [
+    "2020_main_56-4-1_Q31",
+    "2020_main_56-4-2_Q29",
+    "2020_main_56-4-3_Q28"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "H08.D_BLOCK|short",
+   "topic_id": "H08.D_BLOCK",
+   "chapter_id": "H08",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Write the balanced chemical equations involved in the preparation of KMnO4 from pyrolusite ore (MnO2). OR Write the balanced ionic equations showing the oxidising action of acidified dichromate (Cr2O",
+   "candidate_source": "2020_main_56-4-3_Q24",
+   "evidence_ids": [
+    "2020_main_56-4-1_Q23",
+    "2020_main_56-4-2_Q21",
+    "2020_main_56-4-3_Q24"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "H12.ALDEHYDES_KETONES|short",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Write the products formed when (CH3)3 C – CHO reacts with the following reagents : CH3COCH3 in the presence of dilute NaOH (ii) HCN (iii) Conc. NaOH",
+   "candidate_source": "2020_main_56-3-3_Q34",
+   "evidence_ids": [
+    "2020_main_56-3-1_Q33",
+    "2020_main_56-3-2_Q34",
+    "2020_main_56-3-3_Q34"
+   ]
+  }
+ ],
+ "record_sha256": "98562d3e737791d50f3a1a77630fc1ee95e16dbf55fafa1d77232c950923c530"
+}

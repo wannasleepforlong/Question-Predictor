@@ -1,0 +1,645 @@
+{
+ "target_exam": "CBSE phy12 2022 (main)",
+ "method": "B7_adaptive__A_no_syllabus_scope",
+ "forecast_timestamp": "2026-11-30T12:02:48",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "d83ed1557aa41d39",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 1.0,
+  "m": 0.5,
+  "K": 12,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": true,
+  "scoped": false
+ },
+ "n_history_questions": 1267,
+ "family_probabilities": {
+  "P01.COULOMB_FIELD|short": [
+   0.3444,
+   0.0259,
+   0.0074
+  ],
+  "P01.COULOMB_FIELD|case": [
+   0.0635,
+   0.0222,
+   0.0063
+  ],
+  "P01.COULOMB_FIELD|long": [
+   0.047,
+   0.0089,
+   0.0025
+  ],
+  "P01.GAUSS|short": [
+   0.4742,
+   0.0513,
+   0.0085
+  ],
+  "P01.GAUSS|case": [
+   0.0727,
+   0.0255,
+   0.0073
+  ],
+  "P01.GAUSS|long": [
+   0.2347,
+   0.0102,
+   0.0029
+  ],
+  "P02.POTENTIAL|short": [
+   0.2331,
+   0.021,
+   0.006
+  ],
+  "P02.POTENTIAL|case": [
+   0.1177,
+   0.0412,
+   0.0118
+  ],
+  "P02.POTENTIAL|long": [
+   0.0854,
+   0.0072,
+   0.002
+  ],
+  "P02.CAPACITORS|short": [
+   0.6499,
+   0.2405,
+   0.0347
+  ],
+  "P02.CAPACITORS|case": [
+   0.2563,
+   0.0897,
+   0.0256
+  ],
+  "P02.CAPACITORS|long": [
+   0.2826,
+   0.0156,
+   0.0045
+  ],
+  "P03.OHM_DRIFT|short": [
+   0.5023,
+   0.0356,
+   0.0102
+  ],
+  "P03.OHM_DRIFT|case": [
+   0.0459,
+   0.0161,
+   0.0046
+  ],
+  "P03.OHM_DRIFT|long": [
+   0.0154,
+   0.0054,
+   0.0015
+  ],
+  "P03.CELLS_KIRCHHOFF|short": [
+   0.761,
+   0.2452,
+   0.0144
+  ],
+  "P03.CELLS_KIRCHHOFF|case": [
+   0.0649,
+   0.0227,
+   0.0065
+  ],
+  "P03.CELLS_KIRCHHOFF|long": [
+   0.195,
+   0.0076,
+   0.0022
+  ],
+  "P03.COMBINATION_POWER|short": [
+   0.5162,
+   0.0329,
+   0.0094
+  ],
+  "P03.COMBINATION_POWER|case": [
+   0.0424,
+   0.0148,
+   0.0042
+  ],
+  "P03.COMBINATION_POWER|long": [
+   0.0792,
+   0.005,
+   0.0014
+  ],
+  "P04.BIOT_AMPERE|short": [
+   0.4588,
+   0.0534,
+   0.0091
+  ],
+  "P04.BIOT_AMPERE|case": [
+   0.0935,
+   0.0327,
+   0.0094
+  ],
+  "P04.BIOT_AMPERE|long": [
+   0.0892,
+   0.0085,
+   0.0024
+  ],
+  "P04.FORCE_TORQUE|short": [
+   0.5023,
+   0.3425,
+   0.0113
+  ],
+  "P04.FORCE_TORQUE|case": [
+   0.116,
+   0.0406,
+   0.0116
+  ],
+  "P04.FORCE_TORQUE|long": [
+   0.2466,
+   0.0105,
+   0.003
+  ],
+  "P05.MAGNETISM|short": [
+   0.1905,
+   0.0499,
+   0.005
+  ],
+  "P05.MAGNETISM|case": [
+   0.0635,
+   0.0222,
+   0.0063
+  ],
+  "P05.MAGNETISM|long": [
+   0.0854,
+   0.0072,
+   0.0021
+  ],
+  "P06.FARADAY_LENZ|short": [
+   0.1776,
+   0.0167,
+   0.0048
+  ],
+  "P06.FARADAY_LENZ|case": [
+   0.1247,
+   0.0436,
+   0.0125
+  ],
+  "P06.FARADAY_LENZ|long": [
+   0.1591,
+   0.0102,
+   0.0029
+  ],
+  "P06.INDUCTANCE|short": [
+   0.1913,
+   0.0572,
+   0.004
+  ],
+  "P06.INDUCTANCE|case": [
+   0.1039,
+   0.0364,
+   0.0104
+  ],
+  "P06.INDUCTANCE|long": [
+   0.0893,
+   0.0085,
+   0.0024
+  ],
+  "P07.AC_CIRCUITS|short": [
+   0.6063,
+   0.1462,
+   0.0109
+  ],
+  "P07.AC_CIRCUITS|case": [
+   0.8094,
+   0.1083,
+   0.0309
+  ],
+  "P07.AC_CIRCUITS|long": [
+   0.2707,
+   0.0152,
+   0.0043
+  ],
+  "P07.TRANSFORMER|short": [
+   0.1093,
+   0.0079,
+   0.0023
+  ],
+  "P07.TRANSFORMER|case": [
+   0.0646,
+   0.0226,
+   0.0065
+  ],
+  "P07.TRANSFORMER|long": [
+   0.0524,
+   0.0032,
+   0.0009
+  ],
+  "P08.EM_WAVES|short": [
+   0.6559,
+   0.0797,
+   0.0104
+  ],
+  "P08.EM_WAVES|case": [
+   0.0773,
+   0.0271,
+   0.0077
+  ],
+  "P08.EM_WAVES|long": [
+   0.0019,
+   0.0006,
+   0.0002
+  ],
+  "P09.REFLECTION_REFRACTION|short": [
+   0.7911,
+   0.1757,
+   0.0131
+  ],
+  "P09.REFLECTION_REFRACTION|case": [
+   0.0758,
+   0.0265,
+   0.0076
+  ],
+  "P09.REFLECTION_REFRACTION|long": [
+   0.3052,
+   0.0376,
+   0.0045
+  ],
+  "P09.PRISM|short": [
+   0.3026,
+   0.0518,
+   0.0303
+  ],
+  "P09.PRISM|case": [
+   0.0499,
+   0.0175,
+   0.005
+  ],
+  "P09.PRISM|long": [
+   0.0948,
+   0.0105,
+   0.003
+  ],
+  "P09.INSTRUMENTS|short": [
+   0.618,
+   0.0421,
+   0.012
+  ],
+  "P09.INSTRUMENTS|case": [
+   0.0696,
+   0.0244,
+   0.007
+  ],
+  "P09.INSTRUMENTS|long": [
+   0.2257,
+   0.0146,
+   0.0042
+  ],
+  "P10.HUYGENS_INTERFERENCE|short": [
+   0.3865,
+   0.033,
+   0.0094
+  ],
+  "P10.HUYGENS_INTERFERENCE|case": [
+   0.075,
+   0.0263,
+   0.0075
+  ],
+  "P10.HUYGENS_INTERFERENCE|long": [
+   0.2262,
+   0.011,
+   0.0031
+  ],
+  "P10.DIFFRACTION_POLARISATION|short": [
+   0.466,
+   0.1896,
+   0.0109
+  ],
+  "P10.DIFFRACTION_POLARISATION|case": [
+   0.0866,
+   0.0303,
+   0.0087
+  ],
+  "P10.DIFFRACTION_POLARISATION|long": [
+   0.1012,
+   0.0127,
+   0.0036
+  ],
+  "P11.PHOTOELECTRIC|short": [
+   0.7582,
+   0.0852,
+   0.012
+  ],
+  "P11.PHOTOELECTRIC|case": [
+   0.0866,
+   0.0303,
+   0.0087
+  ],
+  "P11.PHOTOELECTRIC|long": [
+   0.0014,
+   0.0005,
+   0.0001
+  ],
+  "P11.DE_BROGLIE|short": [
+   0.2898,
+   0.069,
+   0.0073
+  ],
+  "P11.DE_BROGLIE|case": [
+   0.0531,
+   0.0186,
+   0.0053
+  ],
+  "P11.DE_BROGLIE|long": [
+   0.0008,
+   0.0003,
+   0.0001
+  ],
+  "P12.ATOM_MODELS|short": [
+   0.8182,
+   0.315,
+   0.0591
+  ],
+  "P12.ATOM_MODELS|case": [
+   0.1264,
+   0.0442,
+   0.0126
+  ],
+  "P12.ATOM_MODELS|long": [
+   0.0774,
+   0.0044,
+   0.0012
+  ],
+  "P13.NUCLEI|short": [
+   0.8398,
+   0.3367,
+   0.0374
+  ],
+  "P13.NUCLEI|case": [
+   0.0843,
+   0.0295,
+   0.0084
+  ],
+  "P13.NUCLEI|long": [
+   0.0018,
+   0.0006,
+   0.0002
+  ],
+  "P14.SEMICONDUCTORS_DIODES|short": [
+   0.8802,
+   0.4618,
+   0.0794
+  ],
+  "P14.SEMICONDUCTORS_DIODES|case": [
+   0.0785,
+   0.0275,
+   0.0078
+  ],
+  "P14.SEMICONDUCTORS_DIODES|long": [
+   0.0715,
+   0.0023,
+   0.0007
+  ],
+  "P14.TRANSISTOR_LOGIC|short": [
+   0.4272,
+   0.1219,
+   0.007
+  ],
+  "P14.TRANSISTOR_LOGIC|case": [
+   0.0381,
+   0.0133,
+   0.0038
+  ],
+  "P14.TRANSISTOR_LOGIC|long": [
+   0.0032,
+   0.0011,
+   0.0003
+  ],
+  "P15.COMMUNICATION|short": [
+   0.5065,
+   0.3218,
+   0.0084
+  ],
+  "P15.COMMUNICATION|case": [
+   0.0368,
+   0.0129,
+   0.0037
+  ],
+  "P15.COMMUNICATION|long": [
+   0.0014,
+   0.0005,
+   0.0001
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8802,
+   "candidate_text": "Explain the formation of potential barrier and depletion region in a p-n junction diode. What is effect of applying forward bias on the width of depletion region ? OR What is photo diode ? Briefly explain its working and draw its V-I characteristics.",
+   "candidate_source": "2020_main_55-5-3_Q29",
+   "evidence_ids": [
+    "2020_main_55-5-3_Q29",
+    "2020_comptt_55-C-2_Q21",
+    "2020_comptt_55-C-1_Q27",
+    "2020_comptt_55-C-3_Q25",
+    "2019_main_55-5-1_Q23"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "P13.NUCLEI|short",
+   "topic_id": "P13.NUCLEI",
+   "chapter_id": "P13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8398,
+   "candidate_text": "(a) (b) (a) Explain the processes of nuclear fission and nuclear fusion by using the plot of binding energy per nucleon (BE/A) versus the mass number A. (b) A radioactive isotope has a half-life of 10 years. How long will it take for the activity to reduce to 3·125% ?",
+   "candidate_source": "2018_main_55-1_Q19",
+   "evidence_ids": [
+    "2018_main_55-1_Q19",
+    "2018_main_55-2_Q21",
+    "2018_main_55-3_Q13",
+    "2019_main_55-4-3_Q15",
+    "2020_main_55-2-2_Q26"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "P12.ATOM_MODELS|short",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.8182,
+   "candidate_text": "Calculate the de-Broglie wavelength associated with the electron revolving in the first excited state of hydrogen atom. The ground state energy of the hydrogen atom is –13.6 eV.",
+   "candidate_source": "2020_main_55-5-2_Q31",
+   "evidence_ids": [
+    "2020_main_55-5-2_Q31",
+    "2020_main_55-5-1_Q29",
+    "2019_comptt_55-1-2_Q08",
+    "2019_comptt_55-1-3_Q07",
+    "2019_comptt_55-1-1_Q09"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "P07.AC_CIRCUITS|case",
+   "topic_id": "P07.AC_CIRCUITS",
+   "chapter_id": "P07",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.8094,
+   "candidate_text": "(a) (b) (c) The teachers of Geeta’s school took the students on a study trip to a power generating station, located nearly 200 km away from the city. The teacher explained that electrical energy is transmitted over such a long distance to their city, in the form of alternating current (ac) raised to a high voltage. At the receiving end in the city, the voltage is reduced to operate the devices. As a result, the power loss is reduced. Geeta listened to the teacher and asked questions about how the ac is converted to a higher or lower voltage. (a) Name the device used to change the alternating voltage to a higher or lower value. State one cause for power dissipation in this device. (b) Explain with an example, how power loss is reduced if the energy is transmitted over long distances as an alternating current rather than a direct current. (c) Write two values each shown by the teachers and Geeta. 55/2 IÊS> `",
+   "candidate_source": "2018_main_55-2_Q23",
+   "evidence_ids": [
+    "2018_main_55-2_Q23",
+    "2018_main_55-1_Q23",
+    "2018_main_55-3_Q23"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "P09.REFLECTION_REFRACTION|short",
+   "topic_id": "P09.REFLECTION_REFRACTION",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7911,
+   "candidate_text": "An object is placed in front of a concave mirror of focal length of 12 cm. There are two possible positions of the object for which the image formed is three times the size of the object. (a) Draw the ray diagram for the each case, and (b) Find the distance between the two positions of the object.",
+   "candidate_source": "2020_main_55-4-2_Q33",
+   "evidence_ids": [
+    "2020_main_55-4-2_Q33",
+    "2020_comptt_55-C-3_Q30",
+    "2020_main_55-2-3_Q25",
+    "2019_main_55-4-2_Q06",
+    "2019_main_55-4-1_Q09"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "P03.CELLS_KIRCHHOFF|short",
+   "topic_id": "P03.CELLS_KIRCHHOFF",
+   "chapter_id": "P03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.761,
+   "candidate_text": "(a) Explain the principle of working of a potentiometer. (b) In a potentiometer, a standard source of emf 5V and negligible internal resistance maintains a steady current through the potentiometer wire of length 10m. Two primary cells of emf E1 and E2 are joined together in a series with (i) same polarity and (ii) opposite polarity. The combination is connected to the potentiometer circuit in each case. The balancing length of the wire in the two cases are found to be 700 cm and 100 cm, respectively. Find the values of emf of the two cells. .55/4/1.",
+   "candidate_source": "2020_main_55-4-1_Q29",
+   "evidence_ids": [
+    "2020_main_55-4-1_Q29",
+    "2020_main_55-4-2_Q28",
+    "2020_main_55-4-3_Q34",
+    "2020_main_55-1-2_Q24",
+    "2020_main_55-1-1_Q21"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "P11.PHOTOELECTRIC|short",
+   "topic_id": "P11.PHOTOELECTRIC",
+   "chapter_id": "P11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7582,
+   "candidate_text": "(a) (b) AWdm 55/3/2 (a) (b) (c) (a) Plot a graph to show the variation of stopping potential with frequency of incident radiation in relation to photoelectric effect. (b) Use Einstein’s photoelectric equation to show how from this graph, (i) Threshold frequency, and (ii) Planck’s constant can be determined. OR (a) How does one explain the emission of electrons from a photosensitive surface with the help of Einstein’s photoelectric equation ? (b) Work function of aluminium is 4·2 eV. If two photons each of energy 2·5 eV are incident on its surface, will the emission of electrons take place ? Justify your answer. (c) The stopping potential in an experiment on photoelectric effect is 1·5 V. What is the maximum kinetic energy of the photoelectrons emitted ? Calculate in Joules.",
+   "candidate_source": "2019_main_55-3-2_Q19",
+   "evidence_ids": [
+    "2019_main_55-3-2_Q19",
+    "2019_main_55-3-1_Q22",
+    "2019_main_55-3-3_Q15",
+    "2020_comptt_55-C-3_Q34",
+    "2020_comptt_55-C-1_Q33"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "P08.EM_WAVES|short",
+   "topic_id": "P08.EM_WAVES",
+   "chapter_id": "P08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6559,
+   "candidate_text": "How does an oscillating charge radiate an electromagnetic wave ? Give the relation between the frequency of radiated wave and the frequency of oscillating charge. OR (a) Explain briefly the fact that electromagnetic waves carry energy. (b) Why do we not feel the pressure due to sunshine ? .55/3/2 IÊS> J",
+   "candidate_source": "2020_main_55-3-2_Q27",
+   "evidence_ids": [
+    "2020_main_55-3-2_Q27",
+    "2020_main_55-3-1_Q24",
+    "2020_main_55-3-3_Q25",
+    "2020_main_55-1-1_Q32",
+    "2020_main_55-1-2_Q31"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "P02.CAPACITORS|short",
+   "topic_id": "P02.CAPACITORS",
+   "chapter_id": "P02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6499,
+   "candidate_text": "(a) (b) In a network, four capacitors C1, C2, C3 and C4 are connected as shown in the figure. (a) Calculate the net capacitance in the circuit. (b) If the charge on the capacitor C1 is 6 C, (i) calculate the charge on the capacitors C3 and C4, and (ii) net energy stored in the capacitors C3 and C4 connected in series. 55/2/3",
+   "candidate_source": "2019_main_55-2-3_Q15",
+   "evidence_ids": [
+    "2019_main_55-2-3_Q15",
+    "2020_main_55-2-3_Q28",
+    "2020_main_55-4-2_Q23",
+    "2020_main_55-2-2_Q28",
+    "2019_main_55-4-2_Q11"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "P09.INSTRUMENTS|short",
+   "topic_id": "P09.INSTRUMENTS",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.618,
+   "candidate_text": "An optical instrument uses a lens of power 100 D for objective lens and 50 D for its eyepiece. When the tube length is kept at 25 cm. the final image is formed at infinity. (a) Identify the optical instrument (b) Calculate the magnification produced by the instrument.",
+   "candidate_source": "2020_main_55-5-1_Q32",
+   "evidence_ids": [
+    "2020_main_55-5-1_Q32",
+    "2020_main_55-5-3_Q33",
+    "2020_main_55-5-2_Q34",
+    "2020_comptt_55-C-1_Q32",
+    "2020_comptt_55-C-2_Q34"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "P07.AC_CIRCUITS|short",
+   "topic_id": "P07.AC_CIRCUITS",
+   "chapter_id": "P07",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6063,
+   "candidate_text": "AWdm (a) (b) (c) A capacitor (C) and resistor (R) are connected in series with an ac source of voltage of frequency 50 Hz. The potential difference across C and R are respectively 120 V, 90 V, and the current in the circuit is 3 A. Calculate (i) the impedance of the circuit (ii) the value of the inductance, which when connected in series with C and R will make the power factor of the circuit unity. OR 55/2/1 The figure shows a series LCR circuit connected to a variable frequency 230 V source. (a) Determine the source frequency which drives the circuit in resonance. (b) Calculate the impedance of the circuit and amplitude of current at resonance. (c) Show that potential drop across LC combination is zero at resonating frequency.",
+   "candidate_source": "2019_main_55-2-1_Q13",
+   "evidence_ids": [
+    "2019_main_55-2-1_Q13",
+    "2019_main_55-2-2_Q15",
+    "2019_main_55-2-3_Q14",
+    "2020_main_55-2-1_Q23",
+    "2020_main_55-2-2_Q27"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "P03.COMBINATION_POWER|short",
+   "topic_id": "P03.COMBINATION_POWER",
+   "chapter_id": "P03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5162,
+   "candidate_text": "Two electric bulbs P and Q have their resistances in the ratio of 1 : 2. They are connected in series across a battery. Find the ratio of the power dissipation in these bulbs. 55/3 IÊS> g",
+   "candidate_source": "2018_main_55-3_Q10",
+   "evidence_ids": [
+    "2018_main_55-3_Q10",
+    "2018_main_55-1_Q06",
+    "2018_main_55-2_Q07",
+    "2020_main_55-4-1_Q22",
+    "2020_main_55-4-2_Q21"
+   ]
+  }
+ ],
+ "record_sha256": "b9f3594460227977b92a90e2be26c3f631ee6c50f6e936a82addfa7cbe6bf6ee"
+}

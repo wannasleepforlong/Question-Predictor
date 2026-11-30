@@ -1,0 +1,558 @@
+{
+ "target_exam": "CBSE phy12 2023 (main)",
+ "method": "B4_retrieval",
+ "forecast_timestamp": "2026-11-30T12:02:49",
+ "information_cutoff": "papers with exam year < 2023 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "5949ddfb106bd8a2",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 35,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1518,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "With the help of a circuit diagram, explain the working of a p-n junction diode as a full-wave rectifier. Also draw its input and output waveforms.",
+   "candidate_source": "2022_main_55-2-3_Q05",
+   "evidence_ids": [
+    "2020_comptt_55-C-1_Q34",
+    "2020_comptt_55-C-2_Q29",
+    "2020_main_55-1-3_Q30",
+    "2022_main_55-2-1_Q11",
+    "2022_main_55-2-2_Q04"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Explain the formation of the barrier potential in a p-n junction. 2",
+   "candidate_source": "2022_main_55-3-3_Q02",
+   "evidence_ids": [
+    "2020_main_55-4-1_Q25",
+    "2020_main_55-4-2_Q26",
+    "2020_main_55-4-3_Q21",
+    "2022_comptt_55-6-2_Q11",
+    "2022_main_55-3-1_Q03"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "P09.PRISM|short",
+   "topic_id": "P09.PRISM",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A ray of light is incident on a prism at an angle of 45 and passes symmetrically as shown in the figure. Calculate : (a) the angle of minimum deviation, (b) the refractive index of the material of the prism, and (c) the angle of refraction at the point P.",
+   "candidate_source": "2022_main_55-4-1_Q10",
+   "evidence_ids": [
+    "2020_main_55-1-1_Q15",
+    "2020_main_55-1-2_Q11",
+    "2020_main_55-1-3_Q13",
+    "2022_main_55-4-1_Q10",
+    "2022_main_55-5-1_Q10"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "P09.REFLECTION_REFRACTION|short",
+   "topic_id": "P09.REFLECTION_REFRACTION",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "",
+   "candidate_source": "2022_main_55-1-3_Q02",
+   "evidence_ids": [
+    "2020_main_55-4-2_Q11",
+    "2020_main_55-4-3_Q11",
+    "2020_main_55-5-1_Q11",
+    "2020_main_55-5-2_Q14",
+    "2022_main_55-1-3_Q02"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "P12.ATOM_MODELS|short",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) How did de Broglie hy second postulate for quantisation of orbital angular momentum of the orbiting electron in hydrogen atom ? Discuss. (b) Identify the transition of electron in Bohr model which gives rise to (i) the maximum, and (ii) the minimum wavelength in Balmer series of hydrogen spectrum.",
+   "candidate_source": "2022_comptt_55-6-3_Q09",
+   "evidence_ids": [
+    "2019_main_55-3-1_Q10",
+    "2019_main_55-3-3_Q08",
+    "2022_comptt_55-6-1_Q08",
+    "2022_comptt_55-6-2_Q07",
+    "2022_comptt_55-6-3_Q09"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Draw V I characteristics of a p-n junction diode. Answer the following giving reasons : (a) Why is the reverse bias current almost independent of applied voltage up to breakdown voltage ? (b) Why does the reverse current show a sudden increase at breakdown voltage ?",
+   "candidate_source": "2022_comptt_55-6-2_Q09",
+   "evidence_ids": [
+    "2020_main_55-2-2_Q23",
+    "2020_main_55-2-3_Q23",
+    "2022_comptt_55-6-1_Q10",
+    "2022_comptt_55-6-2_Q09"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Explain the formation of depletion layer and barrier potential in a p-n junction diode. 2",
+   "candidate_source": "2022_main_55-1-2_Q01",
+   "evidence_ids": [
+    "2020_main_55-1-1_Q27",
+    "2020_main_55-1-2_Q25",
+    "2020_main_55-1-3_Q21",
+    "2022_main_55-1-2_Q01"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "P12.ATOM_MODELS|short",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "An electron is in the third excited state in a hydrogen atom. It undergoes transitions to the lower energy states. (a) What is the maximum number of spectral lines that can be emitted ? (b) Calculate the minimum wavelength of the spectral lines emitted.",
+   "candidate_source": "2022_main_55-2-3_Q11",
+   "evidence_ids": [
+    "2020_main_55-3-1_Q27",
+    "2020_main_55-3-2_Q24",
+    "2020_main_55-3-3_Q24",
+    "2022_main_55-2-3_Q11"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Define barrier potential. Why does the thickness of the depletion layer in a p-n junction diode vary with increase in reverse bias ?",
+   "candidate_source": "2022_main_55-4-3_Q03",
+   "evidence_ids": [
+    "2020_main_55-1-1_Q27",
+    "2020_main_55-1-2_Q25",
+    "2020_main_55-1-3_Q21",
+    "2022_main_55-4-3_Q03"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "P11.PHOTOELECTRIC|objective",
+   "topic_id": "P11.PHOTOELECTRIC",
+   "chapter_id": "P11",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Define the term ‘threshold frequency’ in photoelectric emission.",
+   "candidate_source": "2020_main_55-2-1_Q20",
+   "evidence_ids": [
+    "2019_main_55-1-1_Q03",
+    "2019_main_55-1-2_Q01",
+    "2019_main_55-1-3_Q02",
+    "2020_main_55-2-1_Q20",
+    "2020_main_55-2-2_Q16"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "P12.ATOM_MODELS|short",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Calculate the de-Broglie wavelength associated with the electron in the 2nd excited state of hydrogen atom. The ground state energy of the hydrogen atom is 13.6 eV. .55/5/3.",
+   "candidate_source": "2020_main_55-5-3_Q30",
+   "evidence_ids": [
+    "2019_main_55-1-3_Q11",
+    "2020_main_55-5-1_Q29",
+    "2020_main_55-5-2_Q31",
+    "2020_main_55-5-3_Q30"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "P11.DE_BROGLIE|short",
+   "topic_id": "P11.DE_BROGLIE",
+   "chapter_id": "P11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The de Broglie wavelengths associated with an electron and a proton are equal. Prove that the kinetic energy of the electron is greater than that of the proton.",
+   "candidate_source": "2020_main_55-3-2_Q26",
+   "evidence_ids": [
+    "2019_main_55-2-1_Q07",
+    "2019_main_55-2-2_Q06",
+    "2020_main_55-3-2_Q26"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "P02.POTENTIAL|objective",
+   "topic_id": "P02.POTENTIAL",
+   "chapter_id": "P02",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Depict equipotential surfaces due to an electric dipole.",
+   "candidate_source": "2020_main_55-4-2_Q19",
+   "evidence_ids": [
+    "2019_main_55-2-1_Q01",
+    "2020_main_55-4-2_Q19"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "P13.NUCLEI|short",
+   "topic_id": "P13.NUCLEI",
+   "chapter_id": "P13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Draw the curve showing the variation of binding energy per nucleon with the mass number of nuclei. Using it explain the fusion of nuclei lying on ascending part and fission of nuclei lying on descending part of this curve.",
+   "candidate_source": "2020_main_55-5-2_Q33",
+   "evidence_ids": [
+    "2019_main_55-4-1_Q21",
+    "2020_main_55-5-2_Q33"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "P11.PHOTOELECTRIC|short",
+   "topic_id": "P11.PHOTOELECTRIC",
+   "chapter_id": "P11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The ground state energy of hydrogen atom is -13.6 eV. The photon emitted during the transition of electron from n=3 to n=1 state, is incident on a photosensitive material of unknown work function .The photoelectrons are emitted from the material with the maximum kinetic energy of 9eV.Calculate the threshold wavelength of the material used.",
+   "candidate_source": "2023_sqp_Q30",
+   "evidence_ids": [
+    "2023_sqp_Q30"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "P02.CAPACITORS|long",
+   "topic_id": "P02.CAPACITORS",
+   "chapter_id": "P02",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a)Draw equipotential surfaces for (i)an electric dipole and (ii) two identical positive charges placed near each other. (b) In a parallel plate capacitor with air between the plates, each plate has an area of 6 x 10-3m2 and the separation between the plates is 3 mm. (i) Calculate the capacitance of the capacitor. (ii) If the capacitor is connected to 100V supply, what would be the the charge on each plate? (iii) How would charge on the plate be affected if a 3 mm thick mica sheet of k=6 is inserted between the plates while the voltage supply remains connected ?. OR (a)Three charges –q, Q and –q are placed at equal distances on a straight line. If the potential energy of the system of these charges is zero, then what is the ratio Q:q? (b)(i) Obtain the expression for the electric field intensity due to a uniformly charged spherical shell of radius R at a point distant r from the centre of the shell outside it. (ii) Draw a graph showing the variation of electric field intensity E with r, for r > R and r < R.",
+   "candidate_source": "2023_sqp_Q31",
+   "evidence_ids": [
+    "2023_sqp_Q31"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "P04.FORCE_TORQUE|short",
+   "topic_id": "P04.FORCE_TORQUE",
+   "chapter_id": "P04",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Two long straight parallel conductors carrying currents I1 and I2 are separated by a distance d. If the currents are flowing in the same direction, show how the magnetic field produced by one exerts an attractive force on the other. Obtain the expression for this force and hence define 1 ampere.",
+   "candidate_source": "2023_sqp_Q26",
+   "evidence_ids": [
+    "2023_sqp_Q26"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "P06.FARADAY_LENZ|short",
+   "topic_id": "P06.FARADAY_LENZ",
+   "chapter_id": "P06",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The magnetic field through a circular loop of wire, 12cm in radius and 8.5Ω resistance, changes with time as shown in the figure. The magnetic field is perpendicular to the plane of the loop. Calculate the current induced in the loop and plot a graph showing induced current as a function of time.",
+   "candidate_source": "2023_sqp_Q27",
+   "evidence_ids": [
+    "2023_sqp_Q27"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Case study: Light emitting diode. Read the following paragraph and answer the questions LED is a heavily doped P-N junction which under forward bias emits spontaneous radiation. When it is forward biased, due to recombination of holes and electrons at the junction, energy is released in the form of photons. In the case of Si and Ge diode, the energy released in recombination lies in the infrared region. LEDs that can emit red, yellow, orange, green and blue light are commercially available. The semiconductor used for fabrication of visible LEDs must at least have a band gap of 1.8 eV. The compound semiconductor Gallium Arsenide – Phosphide is used for making LEDs of different colours. LEDs of different kinds (i). Why are LEDs made of compound semiconductor and not of elemental semiconductors? (ii) What should be the order of bandgap of an LED, if it is required to emit light in the visible range? (iii) A student connects the blue coloured LED as shown in the figure. The LED did not glow when switch S is closed. Explain why ? OR (iii) Draw V-I characteristic of a p-n junction diode in (i) forward bias and (ii) reverse bias",
+   "candidate_source": "2023_sqp_Q35",
+   "evidence_ids": [
+    "2023_sqp_Q35"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "P09.PRISM|long",
+   "topic_id": "P09.PRISM",
+   "chapter_id": "P09",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "a) Draw the graph showing intensity distribution of fringes with phase angle due to diffraction through a single slit. What is the width of the central maximum in comparison to that of a secondary maximum? b) A ray PQ is incident normally on the face AB of a triangular prism of refracting angle 600 as shown in figure. The prism is made of a transparent material of refractive index ଶ √ଷ . Trace the path of the ray as it passes through the prism. Calculate the angle of emergence and the angle of deviation. OR a) Write two points of difference between an interference pattern and a diffraction pattern. b) (i) A ray of light incident on face AB of an equilateral glass prism, shows minimum deviation of 30°. Calculate the speed of light through the prism. (ii) Find the angle of incidence at face AB so that the emergent ray grazes along the face AC.",
+   "candidate_source": "2023_sqp_Q33",
+   "evidence_ids": [
+    "2023_sqp_Q33"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "P09.INSTRUMENTS|short",
+   "topic_id": "P09.INSTRUMENTS",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Case Study : Read the following paragraph and answer the questions. A number of optical devices and instruments have been designed and developed such as periscope, binoculars, microscopes and telescopes utilising the reflecting and refracting properties of mirrors, lenses and prisms. Most of them are in common use. Our knowledge about the formation of images by the mirrors and lenses is the basic requirement for understanding the working of these devices. (i) Why the image formed at infinity is often considered most suitable for viewing. Explain (ii) In modern microscopes multicomponent lenses are used for both the objective and the eyepiece. Why? (iii) Write two points of difference between a compound microscope and an astronomical telescope OR (iii) Write two distinct advantages of a reflecting type telescope over a refracting type telescope.",
+   "candidate_source": "2023_sqp_Q34",
+   "evidence_ids": [
+    "2023_sqp_Q34"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "P11.PHOTOELECTRIC|short",
+   "topic_id": "P11.PHOTOELECTRIC",
+   "chapter_id": "P11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Radiation of frequency 1015 Hz is incident on three photosensitive surfaces A, B and C. Following observations are recorded: Surface A: no photoemission occurs Surface B: photoemission occurs but the photoelectrons have zero kinetic energy. Surface C: photo emission occurs and photoelectrons have some kinetic energy. Using Einstein’s photo-electric equation, explain the three observations. OR The graph shows the variation of photocurrent for a photosensitive metal (a)What does X and A on the horizontal axis represent? (b)Draw this graph for three different values of frequencies of incident radiation ʋ1, ʋ 2 and ʋ 3 (ʋ 3>ʋ 2>ʋ1) for the same intensity. (c) Draw this graph for three different values of intensities of incident radiation I1, I2 and I3 (I3> I2>I1) having the same frequency.",
+   "candidate_source": "2023_sqp_Q29",
+   "evidence_ids": [
+    "2023_sqp_Q29"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "P03.CELLS_KIRCHHOFF|long",
+   "topic_id": "P03.CELLS_KIRCHHOFF",
+   "chapter_id": "P03",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Explain the term drift velocity of electrons in a conductor .Hence obtain the expression for the current through a conductor in terms of drift velocity. (b) Two cells of emfs E1 and E2 and internal resistances 𝑟ଵand 𝑟ଶ respectively are connected in parallel as shown in the figure. Deduce the expression for the (i) equivalent emf of the combination (ii) equivalent internal resistance of the combination (iii) potential difference between the points A and B. OR (a) State the two Kirchhoff’s rules used in the analysis of electric circuits and explain them. (b) Derive the equation of the balanced state in a Wheatstone bridge using Kirchhoff’s laws.",
+   "candidate_source": "2023_sqp_Q32",
+   "evidence_ids": [
+    "2023_sqp_Q32"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "P01.COULOMB_FIELD|short",
+   "topic_id": "P01.COULOMB_FIELD",
+   "chapter_id": "P01",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Two large, thin metal plates are parallel and close to each other. On their inner faces, the plates have surface charge densities of opposite signs and of magnitude 17.7 × 10-22 C/m2. What is electric field intensity E: (a) in the outer region of the first plate, and (b) between the plates?",
+   "candidate_source": "2023_sqp_Q25",
+   "evidence_ids": [
+    "2023_sqp_Q25"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "P02.CAPACITORS|short",
+   "topic_id": "P02.CAPACITORS",
+   "chapter_id": "P02",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "An a.c. source generating a voltage ε = ε0 sin ωt is connected to a capacitor of capacitance C. Find the expression for the current I flowing through it. Plot a graph of ε and I versus t to show that the current is ahead of the voltage by π/2. OR An ac voltage V = V0 sin t is applied across a pure inductor of inductance L. Find an expression for the current i, flowing in the circuit and show mathematically that the current flowing through it lags behind the applied voltage by a phase angle of . Also draw graphs of V and i versus t for the circuit.",
+   "candidate_source": "2023_sqp_Q28",
+   "evidence_ids": [
+    "2023_sqp_Q28"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "P11.PHOTOELECTRIC|short",
+   "topic_id": "P11.PHOTOELECTRIC",
+   "chapter_id": "P11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The work function for a metal surface is 4.14 eV. The threshold wavelength for this metal surface is: (i) 4125 Å (ii) 2062.5 Å (iii) 3000 Å (iv) 6000 Å",
+   "candidate_source": "2023_sqp_Q11",
+   "evidence_ids": [
+    "2023_sqp_Q11"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "P01.COULOMB_FIELD|short",
+   "topic_id": "P01.COULOMB_FIELD",
+   "chapter_id": "P01",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "According to Coulomb's law, which is the correct relation for the following figure? (i) q1 q2> 0 (ii) q1 q2<0 (iii) q1 q2 =0 (iv) 1> q1/ q2 > 0",
+   "candidate_source": "2023_sqp_Q01",
+   "evidence_ids": [
+    "2023_sqp_Q01"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "P03.OHM_DRIFT|short",
+   "topic_id": "P03.OHM_DRIFT",
+   "chapter_id": "P03",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The temperature (T) dependence of resistivity of materials A and material B is represented by fig (i) and fig (ii) respectively. Identify material A and material B. (i) material A is copper and material B is germanium (ii) material A is germanium and material B is copper (iii) material A is nichrome and material B is germanium (iv) material A is copper and material B is nichrome",
+   "candidate_source": "2023_sqp_Q03",
+   "evidence_ids": [
+    "2023_sqp_Q03"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "P02.POTENTIAL|short",
+   "topic_id": "P02.POTENTIAL",
+   "chapter_id": "P02",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The electric potential on the axis of an electric dipole at a distance ‘r from it’s centre is V. Then the potential at a point at the same distance on its equatorial line will be (i) 2V (ii) -V (iii) V/2 (iv) Zero",
+   "candidate_source": "2023_sqp_Q02",
+   "evidence_ids": [
+    "2023_sqp_Q02"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "P02.POTENTIAL|long",
+   "topic_id": "P02.POTENTIAL",
+   "chapter_id": "P02",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The electric potential V as a function of distance X is shown in the figure. The graph of the magnitude of electric field intensity E as a function of X is (i) (ii) (iii) (iv)",
+   "candidate_source": "2023_sqp_Q15",
+   "evidence_ids": [
+    "2023_sqp_Q15"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "P03.CELLS_KIRCHHOFF|long",
+   "topic_id": "P03.CELLS_KIRCHHOFF",
+   "chapter_id": "P03",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "If the reading of the voltmeter V1 is 40 V, then the reading of voltmeter V2 is (i) 30 V (ii) 58 V (iii) 29 V (iv) 15 V",
+   "candidate_source": "2023_sqp_Q14",
+   "evidence_ids": [
+    "2023_sqp_Q14"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "P13.NUCLEI|long",
+   "topic_id": "P13.NUCLEI",
+   "chapter_id": "P13",
+   "band": "long",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which of the following statements about nuclear forces is not true? (i) The nuclear force between two nucleons falls rapidly to zero as their distance is more than a few femtometres. (ii) The nuclear force is much weaker than the Coulomb force. (iii) The force is attractive for distances larger than 0.8 fm and repulsive if they are separated by distances less than 0.8 fm. (iv) The nuclear force between neutron-neutron, proton-neutron and proton-proton is approximately the same.",
+   "candidate_source": "2023_sqp_Q13",
+   "evidence_ids": [
+    "2023_sqp_Q13"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "P12.ATOM_MODELS|short",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The radius of the innermost electron orbit of a hydrogen atom is 5.3×10–11 m. The radius of the n =3 orbit is (i) 1.01 x 10-10m (ii) 1.59 X 10-10m (iii) 2.12 x 10-10m (iv) 4.77 X 10-10m",
+   "candidate_source": "2023_sqp_Q12",
+   "evidence_ids": [
+    "2023_sqp_Q12"
+   ]
+  },
+  {
+   "rank": 34,
+   "family_id": "P07.AC_CIRCUITS|short",
+   "topic_id": "P07.AC_CIRCUITS",
+   "chapter_id": "P07",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "An iron cored coil is connected in series with an electric bulb with an AC source as shown in figure. When iron piece is taken out of the coil, the brightness of the bulb will (i) decrease (ii) increase (iii) remain unaffected (iv) fluctuate",
+   "candidate_source": "2023_sqp_Q07",
+   "evidence_ids": [
+    "2023_sqp_Q07"
+   ]
+  },
+  {
+   "rank": 35,
+   "family_id": "P10.HUYGENS_INTERFERENCE|short",
+   "topic_id": "P10.HUYGENS_INTERFERENCE",
+   "chapter_id": "P10",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "In a Young’s double slit experiment, the path difference at a certain point on the screen between two interfering waves is 𝟏 𝟖th of the wavelength. The ratio of intensity at this point to that at the centre of a bright fringe is close to (i) 0.80 (ii) 0.74 (iii) 0.94 (iv) 0.85",
+   "candidate_source": "2023_sqp_Q10",
+   "evidence_ids": [
+    "2023_sqp_Q10"
+   ]
+  }
+ ],
+ "record_sha256": "cdd3345d5e405066f15f835397efa7bbdb22b1d7191e5279212ec4b4a948099b"
+}

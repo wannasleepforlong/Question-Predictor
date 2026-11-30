@@ -1,0 +1,999 @@
+{
+ "target_exam": "CBSE chem12 2024 (main)",
+ "method": "B7_adaptive__A_no_comptt",
+ "forecast_timestamp": "2026-11-30T12:02:46",
+ "information_cutoff": "papers with exam year < 2024 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "3efb26dea4c3291d",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.85,
+  "m": 0.5,
+  "K": 33,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": false,
+  "constrained": true,
+  "scoped": true
+ },
+ "n_history_questions": 1815,
+ "family_probabilities": {
+  "H02.CONCENTRATION_RAOULT|objective": [
+   0.38,
+   0.1666,
+   0.0572
+  ],
+  "H02.CONCENTRATION_RAOULT|short": [
+   0.5765,
+   0.0841,
+   0.0102
+  ],
+  "H02.CONCENTRATION_RAOULT|case": [
+   0.1178,
+   0.0412,
+   0.0118
+  ],
+  "H02.CONCENTRATION_RAOULT|long": [
+   0.041,
+   0.0059,
+   0.0017
+  ],
+  "H02.COLLIGATIVE|objective": [
+   0.5169,
+   0.1324,
+   0.0102
+  ],
+  "H02.COLLIGATIVE|short": [
+   0.6342,
+   0.1509,
+   0.0118
+  ],
+  "H02.COLLIGATIVE|case": [
+   0.1363,
+   0.0477,
+   0.0136
+  ],
+  "H02.COLLIGATIVE|long": [
+   0.1745,
+   0.0068,
+   0.0019
+  ],
+  "H03.CELLS_NERNST|objective": [
+   0.2456,
+   0.026,
+   0.0074
+  ],
+  "H03.CELLS_NERNST|short": [
+   0.4835,
+   0.0656,
+   0.0053
+  ],
+  "H03.CELLS_NERNST|case": [
+   0.0331,
+   0.0116,
+   0.0033
+  ],
+  "H03.CELLS_NERNST|long": [
+   0.0517,
+   0.0096,
+   0.0027
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|objective": [
+   0.5698,
+   0.3685,
+   0.0888
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|short": [
+   0.486,
+   0.0586,
+   0.0076
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|case": [
+   0.1813,
+   0.0166,
+   0.0048
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|long": [
+   0.4034,
+   0.0138,
+   0.0039
+  ],
+  "H04.RATE_LAW_ORDER|objective": [
+   0.729,
+   0.4492,
+   0.0845
+  ],
+  "H04.RATE_LAW_ORDER|short": [
+   0.72,
+   0.4264,
+   0.0473
+  ],
+  "H04.RATE_LAW_ORDER|case": [
+   0.3618,
+   0.033,
+   0.0094
+  ],
+  "H04.RATE_LAW_ORDER|long": [
+   0.2068,
+   0.0062,
+   0.0018
+  ],
+  "H04.ARRHENIUS|objective": [
+   0.3074,
+   0.0171,
+   0.0049
+  ],
+  "H04.ARRHENIUS|short": [
+   0.288,
+   0.0453,
+   0.0042
+  ],
+  "H04.ARRHENIUS|case": [
+   0.0388,
+   0.0136,
+   0.0039
+  ],
+  "H04.ARRHENIUS|long": [
+   0.0072,
+   0.0025,
+   0.0007
+  ],
+  "H08.D_BLOCK|objective": [
+   0.7181,
+   0.3938,
+   0.1792
+  ],
+  "H08.D_BLOCK|short": [
+   0.566,
+   0.2969,
+   0.0652
+  ],
+  "H08.D_BLOCK|case": [
+   0.008,
+   0.0028,
+   0.0008
+  ],
+  "H08.D_BLOCK|long": [
+   0.4168,
+   0.0415,
+   0.0049
+  ],
+  "H08.F_BLOCK|objective": [
+   0.1881,
+   0.0392,
+   0.0043
+  ],
+  "H08.F_BLOCK|short": [
+   0.1201,
+   0.0088,
+   0.0025
+  ],
+  "H08.F_BLOCK|case": [
+   0.0025,
+   0.0009,
+   0.0003
+  ],
+  "H08.F_BLOCK|long": [
+   0.0899,
+   0.0054,
+   0.0016
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|objective": [
+   0.829,
+   0.4785,
+   0.0845
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|short": [
+   0.7105,
+   0.2594,
+   0.0281
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|case": [
+   0.0123,
+   0.0043,
+   0.0012
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|long": [
+   0.0532,
+   0.0017,
+   0.0005
+  ],
+  "H09.COORD_BONDING|objective": [
+   0.3474,
+   0.0309,
+   0.0088
+  ],
+  "H09.COORD_BONDING|short": [
+   0.4093,
+   0.0387,
+   0.0066
+  ],
+  "H09.COORD_BONDING|case": [
+   0.0179,
+   0.0032,
+   0.0009
+  ],
+  "H09.COORD_BONDING|long": [
+   0.0036,
+   0.0013,
+   0.0004
+  ],
+  "H10.HALOALKANES|objective": [
+   0.7556,
+   0.2624,
+   0.0513
+  ],
+  "H10.HALOALKANES|short": [
+   0.6939,
+   0.1818,
+   0.0105
+  ],
+  "H10.HALOALKANES|case": [
+   0.1163,
+   0.0407,
+   0.0116
+  ],
+  "H10.HALOALKANES|long": [
+   0.0286,
+   0.0015,
+   0.0004
+  ],
+  "H10.HALOARENES|objective": [
+   0.1499,
+   0.0118,
+   0.0034
+  ],
+  "H10.HALOARENES|short": [
+   0.1296,
+   0.0343,
+   0.0029
+  ],
+  "H10.HALOARENES|case": [
+   0.0319,
+   0.0112,
+   0.0032
+  ],
+  "H10.HALOARENES|long": [
+   0.0012,
+   0.0004,
+   0.0001
+  ],
+  "H11.ALCOHOLS|objective": [
+   0.4689,
+   0.1574,
+   0.0062
+  ],
+  "H11.ALCOHOLS|short": [
+   0.3237,
+   0.031,
+   0.0089
+  ],
+  "H11.ALCOHOLS|case": [
+   0.092,
+   0.0322,
+   0.0092
+  ],
+  "H11.ALCOHOLS|long": [
+   0.0259,
+   0.0038,
+   0.0011
+  ],
+  "H11.PHENOLS_ETHERS|objective": [
+   0.3657,
+   0.0332,
+   0.0095
+  ],
+  "H11.PHENOLS_ETHERS|short": [
+   0.749,
+   0.3686,
+   0.0177
+  ],
+  "H11.PHENOLS_ETHERS|case": [
+   0.1418,
+   0.0496,
+   0.0142
+  ],
+  "H11.PHENOLS_ETHERS|long": [
+   0.1373,
+   0.0059,
+   0.0017
+  ],
+  "H12.ALDEHYDES_KETONES|objective": [
+   0.4794,
+   0.1071,
+   0.0098
+  ],
+  "H12.ALDEHYDES_KETONES|short": [
+   0.605,
+   0.2366,
+   0.1379
+  ],
+  "H12.ALDEHYDES_KETONES|case": [
+   0.1703,
+   0.0128,
+   0.0037
+  ],
+  "H12.ALDEHYDES_KETONES|long": [
+   0.5585,
+   0.0483,
+   0.0069
+  ],
+  "H12.CARBOXYLIC_ACIDS|objective": [
+   0.2688,
+   0.0596,
+   0.0032
+  ],
+  "H12.CARBOXYLIC_ACIDS|short": [
+   0.1635,
+   0.0107,
+   0.0031
+  ],
+  "H12.CARBOXYLIC_ACIDS|case": [
+   0.0118,
+   0.0041,
+   0.0012
+  ],
+  "H12.CARBOXYLIC_ACIDS|long": [
+   0.0223,
+   0.0078,
+   0.0022
+  ],
+  "H13.AMINES|objective": [
+   0.5774,
+   0.2081,
+   0.0594
+  ],
+  "H13.AMINES|short": [
+   0.7449,
+   0.246,
+   0.0105
+  ],
+  "H13.AMINES|case": [
+   0.1873,
+   0.0187,
+   0.0054
+  ],
+  "H13.AMINES|long": [
+   0.164,
+   0.0592,
+   0.0031
+  ],
+  "H14.CARBOHYDRATES|objective": [
+   0.7042,
+   0.1609,
+   0.0141
+  ],
+  "H14.CARBOHYDRATES|short": [
+   0.6443,
+   0.1826,
+   0.0101
+  ],
+  "H14.CARBOHYDRATES|case": [
+   0.1106,
+   0.0387,
+   0.0111
+  ],
+  "H14.CARBOHYDRATES|long": [
+   0.0034,
+   0.0012,
+   0.0003
+  ],
+  "H14.PROTEINS_NUCLEIC|objective": [
+   0.6031,
+   0.1715,
+   0.0559
+  ],
+  "H14.PROTEINS_NUCLEIC|short": [
+   0.4402,
+   0.0323,
+   0.0081
+  ],
+  "H14.PROTEINS_NUCLEIC|case": [
+   0.0886,
+   0.031,
+   0.0089
+  ],
+  "H14.PROTEINS_NUCLEIC|long": [
+   0.027,
+   0.001,
+   0.0003
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "H11.PHENOLS_ETHERS|short",
+   "topic_id": "H11.PHENOLS_ETHERS",
+   "chapter_id": "H11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.749,
+   "candidate_text": "Write the name of the reaction, structure and IUPAC name of the product formed when (any 2): (a) phenol reacts with CHCl3 in the presence of NaOH followed by hydrolysis. (b) CH 3CH2CH(CH 3)CH(CH 3)ONa reacts with C2H 5Br (c) CH 3CH2CN reacts with stannous chloride in the presence of hydrochloric acid followed by hydrolysis",
+   "candidate_source": "2024_sqp_Q24",
+   "evidence_ids": [
+    "2024_sqp_Q24",
+    "2023_main_56-4-1_Q26",
+    "2023_main_56-4-2_Q30",
+    "2023_main_56-4-3_Q29",
+    "2023_main_56-1-2_Q23"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "H13.AMINES|short",
+   "topic_id": "H13.AMINES",
+   "chapter_id": "H13",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7449,
+   "candidate_text": "(a) Write equations involved in the following reactions : 3 1=3 Ethanamine reacts with acetyl chloride. (ii) Aniline reacts with bromine water at room temperature. (iii) Aniline reacts with chloroform and ethanolic potassium hydroxide. OR (b) Write the IUPAC name for the following organic compound : (CH3CH2)2NCH3 (ii) Write the equations for the following : Gabriel phthalimide synthesis (II) Hoffmann bromamide degradation 1+2=3",
+   "candidate_source": "2022_main_56-4-2_Q06",
+   "evidence_ids": [
+    "2022_main_56-4-2_Q06",
+    "2022_main_56-4-3_Q06",
+    "2022_main_56-4-1_Q09",
+    "2020_main_56-2-3_Q32",
+    "2020_main_56-2-2_Q31"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "H04.RATE_LAW_ORDER|short",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.72,
+   "candidate_text": "(a) For the reaction 1 + 2 = 3 calculate the rate of reaction if rate of disappearance of N2O5(g) is 1.4 10–3 m s–1. (b) For a first order reaction derive the relationship t99% = 2t90%",
+   "candidate_source": "2023_main_56-5-1_Q26",
+   "evidence_ids": [
+    "2023_main_56-5-1_Q26",
+    "2023_main_56-5-2_Q29",
+    "2023_main_56-5-3_Q30",
+    "2024_sqp_Q10",
+    "2022_main_56-5-1_Q01"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|short",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.7105,
+   "candidate_text": "(a) Write the IUPAC names of the following : 2 1 OR (b) What is a chelate complex ? Give one example. (ii) What are heteroleptic complexes ? Give one example. 2 1",
+   "candidate_source": "2023_main_56-2-3_Q25",
+   "evidence_ids": [
+    "2023_main_56-2-3_Q25",
+    "2023_main_56-2-1_Q22",
+    "2023_main_56-2-2_Q21",
+    "2018_main_56-3_Q19",
+    "2023_main_56-5-3_Q20"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "H14.CARBOHYDRATES|objective",
+   "topic_id": "H14.CARBOHYDRATES",
+   "chapter_id": "H14",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.7042,
+   "candidate_text": "On hydrolysis, which of the following carbohydrates gives only glucose ? (a) Maltose (b) Sucrose (c) Lactose (d) Galactose",
+   "candidate_source": "2023_main_56-4-1_Q11",
+   "evidence_ids": [
+    "2023_main_56-4-1_Q11",
+    "2023_main_56-3-1_Q05",
+    "2023_main_56-4-3_Q11",
+    "2023_main_56-4-2_Q11",
+    "2023_main_56-4-2_Q06"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "H10.HALOALKANES|short",
+   "topic_id": "H10.HALOALKANES",
+   "chapter_id": "H10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6939,
+   "candidate_text": "Answer any 3 of the following : 3 1 (a) Which isomer of C5H10 gives a single monochloro compound C5H9Cl in bright sunlight ? (b) Arrange the following compounds in increasing order of reactivity towards SN2 reaction : 56/2/2 (d) A B : Mg A H2O B",
+   "candidate_source": "2023_main_56-2-2_Q28",
+   "evidence_ids": [
+    "2023_main_56-2-2_Q28",
+    "2023_main_56-2-3_Q26",
+    "2023_sqp_Q30",
+    "2023_main_56-2-1_Q27",
+    "2019_main_56-4-1_Q20"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "H14.CARBOHYDRATES|short",
+   "topic_id": "H14.CARBOHYDRATES",
+   "chapter_id": "H14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6443,
+   "candidate_text": "Write the structure of product when D-Glucose reacts with the following : (any three) 3 1=3 (a) HI (b) Conc. HNO3 (c) Br2 water (d) HCN 56/3/2",
+   "candidate_source": "2023_main_56-3-2_Q27",
+   "evidence_ids": [
+    "2023_main_56-3-2_Q27",
+    "2023_main_56-3-1_Q30",
+    "2023_main_56-1-3_Q19",
+    "2023_main_56-1-1_Q25",
+    "2023_main_56-3-3_Q27"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "H02.COLLIGATIVE|short",
+   "topic_id": "H02.COLLIGATIVE",
+   "chapter_id": "H02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.6342,
+   "candidate_text": "(a) What is the effect of temperature on the solubility of glucose in water? (b) Ibrahim collected a 10mL each of fresh water and ocean water. He observed that one sample labeled “P” froze at 0 oC while the other “Q” at -1.3oC. Ibrahim forgot which of the two, “P” or “Q” was ocean water. Help him identify which container contains ocean water, giving rationalization for your answer. (c) Calculate Van't Hoff factor for an aqueous solution of K3 [Fe(CN)6] if the degree of dissociation (α) is 0.852. What will be boiling point of this solution if its concentration is 1 molal? (Kb=0.52 K kg/mol) OR (a) What type of deviation from Roult’s Law is expected when phenol and aniline are mixed with each other? What change in the net volume of the mixture is expected? Graphically represent the deviation. (b) The vapour pressure of pure water at a certain temperature is 23.80 mm Hg. If 1 mole of a non- volatile non- electrolytic solute is dissolved in 100g water, Calculate the resultant vapour pressure of the solution.",
+   "candidate_source": "2024_sqp_Q32",
+   "evidence_ids": [
+    "2024_sqp_Q32",
+    "2023_main_56-3-1_Q28",
+    "2023_main_56-3-2_Q29",
+    "2023_main_56-3-3_Q29",
+    "2023_main_56-2-3_Q30"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "H12.ALDEHYDES_KETONES|short",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.605,
+   "candidate_text": "(a) Write the products of the following reactions : 2 1=2 NaOH Conc. (ii) OR (b) Do the following conversions in not more than two steps : 2 1=2 Toluene to Benzoic acid (ii) Benzaldehyde to 1-Phenylethanol 56/4/3",
+   "candidate_source": "2023_main_56-4-3_Q22",
+   "evidence_ids": [
+    "2023_main_56-4-3_Q22",
+    "2023_main_56-4-1_Q24",
+    "2023_main_56-4-2_Q25",
+    "2022_main_56-3-2_Q08",
+    "2022_main_56-3-3_Q05"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "H14.PROTEINS_NUCLEIC|objective",
+   "topic_id": "H14.PROTEINS_NUCLEIC",
+   "chapter_id": "H14",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.6031,
+   "candidate_text": "Proteins are polymers of (a) Nucleic acids (b) Amino acids (c) Monosaccharides (d) Amines",
+   "candidate_source": "2023_main_56-2-2_Q05",
+   "evidence_ids": [
+    "2023_main_56-2-2_Q05",
+    "2020_main_56-2-1_Q01",
+    "2020_main_56-2-3_Q03",
+    "2023_main_56-1-1_Q14",
+    "2023_sqp_Q16"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "H02.CONCENTRATION_RAOULT|short",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.5765,
+   "candidate_text": "(a) Differentiate between Ideal solution and Non-ideal solution. (b) 30 g of urea is dissolved in 846 g of water. Calculate the vapour pressure of water for this solution if vapour pressure of pure water at 298 K is 23 8 mm Hg.",
+   "candidate_source": "2023_main_56-1-3_Q28",
+   "evidence_ids": [
+    "2023_main_56-1-3_Q28",
+    "2023_main_56-1-1_Q26",
+    "2023_main_56-1-2_Q19",
+    "2023_main_56-2-3_Q23",
+    "2023_main_56-2-1_Q19"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|objective",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.5698,
+   "candidate_text": "Assertion (A) : Conductivity decreases with decrease in concentration of electrolyte. Reason (R) : Number of ions per unit volume that carry the current in a solution decreases on dilution.",
+   "candidate_source": "2023_main_56-2-2_Q17",
+   "evidence_ids": [
+    "2023_main_56-2-2_Q17",
+    "2023_main_56-2-1_Q16",
+    "2020_main_56-3-2_Q17",
+    "2020_main_56-3-1_Q16",
+    "2020_main_56-3-3_Q18"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "H08.D_BLOCK|short",
+   "topic_id": "H08.D_BLOCK",
+   "chapter_id": "H08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.566,
+   "candidate_text": "Match the properties with the elements of 3d series: (i) lowest enthalpy of atomisation (p) Sc (ii) shows maximum number of oxidation states (q) Mn (iii) transition metal that does not form coloured compounds (r) Zn (s) Ti (a) (i) (r), (ii) (q), (iii) (p) (b) (i) (r), (ii) (s), (iii) (p) (c) (i) (p), (ii) (q), (iii) (r) (d) (i) (s), (ii) (r), (iii) (p)",
+   "candidate_source": "2024_sqp_Q06",
+   "evidence_ids": [
+    "2024_sqp_Q06",
+    "2024_sqp_Q31",
+    "2022_main_56-5-3_Q08",
+    "2019_main_56-2-2_Q16",
+    "2022_main_56-2-1_Q11"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|short",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.486,
+   "candidate_text": "(a) On diluting two el 5 times. Which of the two electrolytes is strong ? Justify your answer graphically. OR (b) The electrical resistance of a column of 0 05 mol L 1 NaOH solution of diameter 1 cm and length 50 cm is 5 55 103 ohm. Calculate the conductivity.",
+   "candidate_source": "2023_main_56-1-1_Q20",
+   "evidence_ids": [
+    "2023_main_56-1-1_Q20",
+    "2023_main_56-1-2_Q22",
+    "2023_main_56-1-3_Q20",
+    "2024_sqp_Q01",
+    "2022_main_56-3-2_Q03"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "H03.CELLS_NERNST|short",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4835,
+   "candidate_text": "Write the Nernst equation and calculate the emf of the following cell at Given : Zn Zn /",
+   "candidate_source": "2022_main_56-4-2_Q10",
+   "evidence_ids": [
+    "2022_main_56-4-2_Q10",
+    "2023_main_56-5-2_Q24",
+    "2023_main_56-5-1_Q19",
+    "2023_main_56-5-3_Q23",
+    "2022_main_56-2-3_Q06"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "H12.ALDEHYDES_KETONES|objective",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4794,
+   "candidate_text": "Which of the following does not give Cannizaro reaction ? (a) (b) (c) (d) HCHO",
+   "candidate_source": "2023_main_56-2-2_Q09",
+   "evidence_ids": [
+    "2023_main_56-2-2_Q09",
+    "2023_main_56-2-1_Q11",
+    "2023_main_56-2-1_Q10",
+    "2023_sqp_Q11",
+    "2023_main_56-3-1_Q03"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "H11.ALCOHOLS|objective",
+   "topic_id": "H11.ALCOHOLS",
+   "chapter_id": "H11",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4689,
+   "candidate_text": "CH3CONH2 on reaction with NaOH and Br2 in alcoholic medium gives : (a) CH3COONa (b) CH3NH2 (c) CH3CH2Br (d) CH3CH2NH2",
+   "candidate_source": "2023_main_56-1-1_Q11",
+   "evidence_ids": [
+    "2023_main_56-1-1_Q11",
+    "2023_main_56-1-2_Q06",
+    "2023_main_56-1-3_Q03",
+    "2023_main_56-5-3_Q05",
+    "2023_main_56-5-1_Q02"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "H14.PROTEINS_NUCLEIC|short",
+   "topic_id": "H14.PROTEINS_NUCLEIC",
+   "chapter_id": "H14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4402,
+   "candidate_text": "(a) Write the product when D-glucose reacts with conc. HNO3. (b) Amino acids show amphoteric behaviour. Why ? (c) Write one difference between -helix and -pleated structure of protein. 3 1=3 56/1/3 IÊS> K",
+   "candidate_source": "2023_main_56-1-3_Q30",
+   "evidence_ids": [
+    "2023_main_56-1-3_Q30",
+    "2018_main_56-2_Q19",
+    "2019_main_56-2-1_Q24",
+    "2019_main_56-2-2_Q22",
+    "2018_main_56-1_Q21"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "H04.RATE_LAW_ORDER|short",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.4264,
+   "candidate_text": "If the initial concentration of substance A is 1.5 M and after 120 seconds the concentration of substance A is 0.75 M, the rate constant for the reaction if it follows zero - order kinetics is: (a) 0.00625 molL-1s-1 (b) 0.00625 s-1 (c) 0.00578 molL-1s-1 (d) 0.00578 s-1",
+   "candidate_source": "2024_sqp_Q10",
+   "evidence_ids": [
+    "2023_main_56-5-1_Q26",
+    "2023_main_56-5-2_Q29",
+    "2023_main_56-5-3_Q30",
+    "2024_sqp_Q10",
+    "2022_main_56-5-1_Q01"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|long",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4034,
+   "candidate_text": "(a) Calculate the emf of the following cell at 298 K : Al / Al Ni / Ni (ii) With the help of a graph explain why it is not possible to determine m for a weak electrolyte by extrapolating the molar conductivity ( m ) versus C1/2 curve as for strong electrolyte. 3+2=5 OR (b) The molar conductivities of + NH and Cl ion are its molar conductivity and degree of dissociation. (ii) Calculate the half-cell potential at 298 K for the reaction Zn2+ + 2e Zn Zn / Zn 3+2=5 56/4/2",
+   "candidate_source": "2023_main_56-4-2_Q34",
+   "evidence_ids": [
+    "2023_main_56-4-2_Q34",
+    "2023_main_56-4-1_Q33",
+    "2023_main_56-4-3_Q35",
+    "2023_main_56-1-1_Q33",
+    "2023_main_56-1-3_Q35"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "H11.PHENOLS_ETHERS|short",
+   "topic_id": "H11.PHENOLS_ETHERS",
+   "chapter_id": "H11",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.3686,
+   "candidate_text": "(a) Write hydroboration-oxidation reaction with an example. (ii) Write the products of the following reaction : (iii) Why is p-nitrophenol more acidic than phenol ? 3 1=3 OR (b) What happens when phenol reacts with (1) Conc. HNO3, and (2) CHCl3 in presence of aqueous NaOH followed by acidification ? Write equations only. (ii) Why does the reaction of CH3ONa with (CH3)3C Br give 2+1=3 56/4/1",
+   "candidate_source": "2023_main_56-4-1_Q26",
+   "evidence_ids": [
+    "2024_sqp_Q24",
+    "2023_main_56-4-1_Q26",
+    "2023_main_56-4-2_Q30",
+    "2023_main_56-4-3_Q29",
+    "2023_main_56-1-2_Q23"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "H11.ALCOHOLS|short",
+   "topic_id": "H11.ALCOHOLS",
+   "chapter_id": "H11",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.3237,
+   "candidate_text": "(a) PCl AgCN OH (b) CH3CH2CH2Cl + KOH ethanol HBr 1+1=2",
+   "candidate_source": "2023_main_56-1-2_Q24",
+   "evidence_ids": [
+    "2023_main_56-1-2_Q24",
+    "2023_main_56-1-1_Q22",
+    "2019_main_56-4-2_Q21",
+    "2020_main_56-5-1_Q32",
+    "2023_main_56-1-3_Q21"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "H08.D_BLOCK|short",
+   "topic_id": "H08.D_BLOCK",
+   "chapter_id": "H08",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.2969,
+   "candidate_text": "Attempt any five of the following: (a) Which of the following ions will have a magnetic moment value of 1.73 BM. Sc3+, Ti3+, Ti2+, Cu2+, Zn2+ (b) In order to protect iron from corrosion, which one will you prefer as a sacrificial electrode, Ni or Zn? Why? (Given standard electrode potentials of Ni, Fe and Zn are -0.25 V, -0.44 V and -0.76 V respectively.) (c) The second ionization enthalpies of chromium and manganese are 1592 and 1509 kJ/mol respectively. Explain the lower value of Mn. (d) Give two similarities in the properties of Sc and Zn. (e) What is actinoid contraction? What causes actinoid contraction? (f) What is the oxidation state of chromium in chromate ion and dichromate ion? (g) Write the ionic equation for reaction of KI with acidified KMnO 4.",
+   "candidate_source": "2024_sqp_Q31",
+   "evidence_ids": [
+    "2024_sqp_Q06",
+    "2024_sqp_Q31",
+    "2022_main_56-5-3_Q08",
+    "2019_main_56-2-2_Q16",
+    "2022_main_56-2-1_Q11"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "H04.ARRHENIUS|short",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.288,
+   "candidate_text": "A first order reaction is 50% complete in 30 minutes at 300 K and in 10 minutes at 320 K. Calculate activation energy (Ea) for the reaction. 56/2/1",
+   "candidate_source": "2023_main_56-2-1_Q28",
+   "evidence_ids": [
+    "2023_main_56-2-1_Q28",
+    "2023_main_56-2-2_Q29",
+    "2023_main_56-2-3_Q29",
+    "2023_main_56-3-1_Q29",
+    "2023_main_56-3-3_Q26"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "H12.ALDEHYDES_KETONES|short",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.2366,
+   "candidate_text": "(a) (i) Which acid of the following pair would you expect to be stronger ? (ii) Arrange the following compounds in increasing order of their boiling points : (iii) Give simple chemical test to distinguish between Benzaldehyde and Acetophenone. 1 × 3 = 3 OR (b) (i) Which will undergo faster nucleophilic addition reaction ? Acetaldehyde or Propanone (ii) What is the composition of Fehling’s reagent ? (iii) Draw structure of the semicarbazone of Ethanal. 1 × 3 = 3",
+   "candidate_source": "2022_main_56-3-2_Q08",
+   "evidence_ids": [
+    "2023_main_56-4-3_Q22",
+    "2023_main_56-4-1_Q24",
+    "2023_main_56-4-2_Q25",
+    "2022_main_56-3-2_Q08",
+    "2022_main_56-3-3_Q05"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "H10.HALOALKANES|short",
+   "topic_id": "H10.HALOALKANES",
+   "chapter_id": "H10",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.1818,
+   "candidate_text": "a. Identify the major product formed when 2-cyclohexylchloroethane undergoes a dehydrohalogenation reaction. Name the reagent which is used to carry out the reaction. b. Why are haloalkanes more reactive towards nucleophilic substitution reactions than haloarenes and vinylic halides? OR a. Name the possible alkenes which will yield 1-chloro-1-methylcyclohexane on their reaction with HCl. Write the reactions involved. b. Allyl chloride is hydrolysed more readily than n-propyl chloride. Why? 8",
+   "candidate_source": "2023_sqp_Q30",
+   "evidence_ids": [
+    "2023_main_56-2-2_Q28",
+    "2023_main_56-2-3_Q26",
+    "2023_sqp_Q30",
+    "2023_main_56-2-1_Q27",
+    "2019_main_56-4-1_Q20"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "H12.CARBOXYLIC_ACIDS|short",
+   "topic_id": "H12.CARBOXYLIC_ACIDS",
+   "chapter_id": "H12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.1635,
+   "candidate_text": "(a) Explain why : 3 1=3 Carboxyl group in benzoic acid is meta directing. (ii) Sodium bisulphite is used for the purification of aldehydes and ketones. (iii) Carboxylic acids do not give characteristic reactions of carbonyl group. OR (b) 3H8O on I2 / NaOH. Deduce the structures of A, B and C. 56/1/2 IÊS> K",
+   "candidate_source": "2023_main_56-1-2_Q30",
+   "evidence_ids": [
+    "2023_main_56-1-2_Q30",
+    "2023_main_56-1-1_Q29",
+    "2018_main_56-1_Q09",
+    "2018_main_56-2_Q07",
+    "2018_main_56-3_Q08"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "H12.ALDEHYDES_KETONES|short",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "short",
+   "instance": 3,
+   "prob": 0.1379,
+   "candidate_text": "(a) Complete the following : 1×3=3 (ii) Write IUPAC name of the following compound: drawing: chemical structure of 4-bromo-2-oxo-1,3-benzene (iii) Write chemical test to distinguish between the following compounds : Phenol and Benzoic acid OR (b) Convert the following : 1×3=3 (i) Benzoic acid to Benzaldehyde (ii) Propan-1-ol to 2-Bromopropanoic acid (iii) Acetaldehyde to But-2-enal",
+   "candidate_source": "2022_main_56-5-3_Q11",
+   "evidence_ids": [
+    "2023_main_56-4-3_Q22",
+    "2023_main_56-4-1_Q24",
+    "2023_main_56-4-2_Q25",
+    "2022_main_56-3-2_Q08",
+    "2022_main_56-3-3_Q05"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "H08.F_BLOCK|short",
+   "topic_id": "H08.F_BLOCK",
+   "chapter_id": "H08",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.1201,
+   "candidate_text": "1 3=3 (a) (b) (c) AWdm 1 3=3 (a) (b) (c) Give reasons for the following : (a) The only oxidation state shown by Scandium is +3. (b) (c) MnO is basic while Mn2O7 is acidic. OR Answer the following : (a) What is the general electronic configuration of lanthanoids ? (b) What are the common oxidation states of Cerium (At. no. 58) ? (c) Why do actinoids show a wide range of oxidation states ?",
+   "candidate_source": "2019_main_56-5-2_Q17",
+   "evidence_ids": [
+    "2019_main_56-5-2_Q17",
+    "2019_main_56-5-3_Q17",
+    "2019_main_56-5-1_Q18",
+    "2022_main_56-5-2_Q06",
+    "2022_main_56-1-2_Q11"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "H04.RATE_LAW_ORDER|short",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 3,
+   "prob": 0.0473,
+   "candidate_text": "(a) Identify the order of reaction from the following unit for its rate constant : (b) The conversion of molecules A to B follow second order kinetics. If concentration of A is increased to three times, how will it affect the rate of formation of B? (c) Write the expression of integrated rate equation for zero order reaction.",
+   "candidate_source": "2022_main_56-5-1_Q01",
+   "evidence_ids": [
+    "2023_main_56-5-1_Q26",
+    "2023_main_56-5-2_Q29",
+    "2023_main_56-5-3_Q30",
+    "2024_sqp_Q10",
+    "2022_main_56-5-1_Q01"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "H11.ALCOHOLS|short",
+   "topic_id": "H11.ALCOHOLS",
+   "chapter_id": "H11",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.031,
+   "candidate_text": "(a) PCl AgCN OH (b) CH3CH2CH2Cl + KOH ethanol HBr n the above reactions. 1+1=2 56/1/1",
+   "candidate_source": "2023_main_56-1-1_Q22",
+   "evidence_ids": [
+    "2023_main_56-1-2_Q24",
+    "2023_main_56-1-1_Q22",
+    "2019_main_56-4-2_Q21",
+    "2020_main_56-5-1_Q32",
+    "2023_main_56-1-3_Q21"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "H09.COORD_BONDING|case",
+   "topic_id": "H09.COORD_BONDING",
+   "chapter_id": "H09",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.0179,
+   "candidate_text": "Coordination compounds are widely present in the minerals, plant and animal worlds and are known to play many important functions in the area of analytical chemistry, metallurgy, biological systems and medicine. (primary and secondary), by a metal atom/ion in a coordination compound. He predicted the geometrical shapes of a large number of coordination entities using the property of isomerism. The Valence Bond Theory (VBT) explains the formation, magnetic behaviour and geometrical shapes of coordination compounds. It, however, fails to describe the optical properties of these compounds. The Crystal Field Theory (CFT) explains the effect of different crystal fields (provided by the ligands taken as point charges) on the degeneracy of d-orbital energies of the central metal atom/ion. 56/3/3 (ii) (1) (2) 2×1=2 AWdm 2×1=2 (2) IÊS> L>",
+   "candidate_source": "2023_main_56-3-3_Q32",
+   "evidence_ids": [
+    "2023_main_56-3-3_Q32",
+    "2023_main_56-3-1_Q32",
+    "2023_main_56-3-2_Q31",
+    "2024_sqp_Q29"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "H11.PHENOLS_ETHERS|short",
+   "topic_id": "H11.PHENOLS_ETHERS",
+   "chapter_id": "H11",
+   "band": "short",
+   "instance": 3,
+   "prob": 0.0177,
+   "candidate_text": "(a) Predict the products of the following reactions : 2 1=2 CH3CH2OH Cu (ii) C6H5OH aq Br OR (b) Give reasons for the following : 2 1=2 p-nitrophenol is more acidic than p-methylphenol. (ii) (CH3)3C Br on reaction with NaOCH3 gives alkene as the main product and not an ether.",
+   "candidate_source": "2023_main_56-1-2_Q23",
+   "evidence_ids": [
+    "2024_sqp_Q24",
+    "2023_main_56-4-1_Q26",
+    "2023_main_56-4-2_Q30",
+    "2023_main_56-4-3_Q29",
+    "2023_main_56-1-2_Q23"
+   ]
+  }
+ ],
+ "record_sha256": "c9c3b2a71987fd0073fb2424ea5a59aaf46d29628024c403abc4d3ac2cddfa3b"
+}

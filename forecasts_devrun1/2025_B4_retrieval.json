@@ -1,0 +1,671 @@
+{
+ "target_exam": "CBSE Class X Science 2025 (main)",
+ "method": "B4_retrieval",
+ "forecast_timestamp": "2026-11-30T00:15:16",
+ "information_cutoff": "papers with exam year < 2025 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "3aca2b0e8a4d2938",
+ "code_version": "729d4b0ebcbd",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 39,
+  "frozen_hist_before": null,
+  "seed": 0
+ },
+ "n_history_questions": 2735,
+ "family_probabilities": {},
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "C09.MENDEL_INHERITANCE|case",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Mendel worked out the rules of heredity by working on garden pea using a number of visible contrasting characters. He conducted several experiments by making a cross with one or two pairs of contrasting characters of pea plant. On the basis of his observations he gave some interpretations which helped to study the mechanism of inheritance. (i) When Mendel crossed pea plants with pure tall and pure short characteristics to produce F1 progeny, which two observations were made by him in F1 plants ? 1 (ii) Write one difference between dominant and recessive trait. 1 (iii) (A) In a cross with two pairs of contrasting characters RRYY × rryy (Round Yellow) (Wrinkled Green) Mendel observed 4 types of combinations in F2 generation. By which method did he obtain F2 generation ? Write the ratio of the parental combinations obtained and what conclusions were drawn from this experiment. 2 (iii) (B) :",
+   "candidate_source": "2024_main_31-1-2_Q38",
+   "evidence_ids": [
+    "2020_main_31-2-2_Q21",
+    "2022_main_31-2-1_Q14",
+    "2022_main_31-3-1_Q06",
+    "2023_main_31-1-1_Q38",
+    "2023_main_31-1-2_Q38"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "C12.CURRENT_PD|objective",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "For Questions number 17 to 20, two statements are given — one labelled as Assertion (A) and the other labelled as Reason (R). Select the correct answer to these questions from the codes (A), (B), (C) and (D) as given below. (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A). (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A). (C) Assertion (A) is true, but Reason (R) is false. (D) Assertion (A) is false, but Reason (R) is true.",
+   "candidate_source": "2024_comptt_31-S-1_Q20",
+   "evidence_ids": [
+    "2020_comptt_31-C-2_Q15",
+    "2020_comptt_31-C-3_Q15",
+    "2020_main_31-1-2_Q18",
+    "2020_main_31-2-3_Q05",
+    "2020_main_31-3-1_Q15"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "C09.MENDEL_INHERITANCE|short",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Mendel crossed pure tall pea plants (TT) with pure short pea plants (tt) and obtained F1 progeny. When the plants of F1 progeny were self-pollinated, plants of F2 progeny were obtained. (a) What did the plants of F1 progeny look like ? Give their gene combination. (b) Why could the gene for shortness not be expressed in plants of F1 progeny ? (c) Write the ratio of the plants obtained in F2 progeny and state the conclusion that can be drawn from this experiment. 15-31/5/3",
+   "candidate_source": "2024_main_31-5-3_Q31",
+   "evidence_ids": [
+    "2020_main_31-5-1_Q20",
+    "2020_main_31-5-3_Q21",
+    "2023_main_31-2-1_Q23",
+    "2023_main_31-2-2_Q24",
+    "2023_main_31-2-3_Q24"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "C13.CURRENT_FIELD|short",
+   "topic_id": "C13.CURRENT_FIELD",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "What is a Solenoid ? Draw the pattern of the magnetic field lines around a current carrying solenoid. Mark on the pattern the region where the magnetic field is uniform.",
+   "candidate_source": "2022_main_31-3-1_Q11",
+   "evidence_ids": [
+    "2020_comptt_31-C-3_Q24",
+    "2022_main_31-3-1_Q11",
+    "2023_main_31-2-2_Q32",
+    "2023_main_31-6-1_Q32",
+    "2023_main_31-6-2_Q27"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "C11.PRISM_DISPERSION|objective",
+   "topic_id": "C11.PRISM_DISPERSION",
+   "chapter_id": "C11",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The phenomena of light involved in the formation of rainbow are : (A) Refraction, reflection and dispersion (B) Refraction, dispersion and internal reflection (C) Reflection, dispersion and internal reflection (D) Refraction, dispersion, scattering and total internal reflection",
+   "candidate_source": "2024_main_31-5-2_Q15",
+   "evidence_ids": [
+    "2023_main_31-6-2_Q13",
+    "2024_main_31-3-1_Q13",
+    "2024_main_31-3-2_Q14",
+    "2024_main_31-5-1_Q12",
+    "2024_main_31-5-2_Q15"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "C06.RESPIRATION|objective",
+   "topic_id": "C06.RESPIRATION",
+   "chapter_id": "C06",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : The rate of breathing in aquatic organisms is much faster than in terrestrial organisms. Reason (R) : The amount of oxygen dissolved in water is very high as compared to the amount of oxygen in air. 1",
+   "candidate_source": "2024_main_31-1-3_Q20",
+   "evidence_ids": [
+    "2023_main_31-5-1_Q09",
+    "2023_main_31-5-2_Q11",
+    "2023_main_31-5-3_Q08",
+    "2024_main_31-1-1_Q19",
+    "2024_main_31-1-2_Q17"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "C11.PRISM_DISPERSION|objective",
+   "topic_id": "C11.PRISM_DISPERSION",
+   "chapter_id": "C11",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : The rainbow is a natural spectrum of sunlight in the sky. Reason (R) : Rainbow is formed in the sky when the sun is overhead and water droplets are also present in air. 1",
+   "candidate_source": "2024_main_31-1-3_Q17",
+   "evidence_ids": [
+    "2023_comptt_31-C-1_Q20",
+    "2023_comptt_31-C-2_Q19",
+    "2023_comptt_31-C-3_Q17",
+    "2024_main_31-1-1_Q20",
+    "2024_main_31-1-2_Q18"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "C06.TRANSPORT_HUMAN|objective",
+   "topic_id": "C06.TRANSPORT_HUMAN",
+   "chapter_id": "C06",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : In the human heart ventricles have thicker muscular walls than atria. Reason (R) : Ventricles have to pump the blood into various organs.",
+   "candidate_source": "2024_main_31-4-1_Q18",
+   "evidence_ids": [
+    "2023_main_31-5-1_Q19",
+    "2023_main_31-5-2_Q18",
+    "2023_main_31-5-3_Q20",
+    "2024_main_31-4-1_Q18",
+    "2024_main_31-4-3_Q20"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "C13.FIELD_LINES|short",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Draw a labelled diagram to show the pattern of magnetic field lines produced due to a current carrying straight conductor. Mark on it the direction of current in the conductor and the direction of magnetic field lines. 2 OR",
+   "candidate_source": "2024_main_31-3-3_Q24",
+   "evidence_ids": [
+    "2019_comptt_31-1-2_Q17",
+    "2024_main_31-1-3_Q25",
+    "2024_main_31-3-1_Q25",
+    "2024_main_31-3-2_Q23",
+    "2024_main_31-3-3_Q24"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "C09.SEX_DETERMINATION|objective",
+   "topic_id": "C09.SEX_DETERMINATION",
+   "chapter_id": "C09",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : Sex of the children will be determined by what they inherit from their mother. Reason (R) : Women have XX sex chromosomes.",
+   "candidate_source": "2024_main_31-5-2_Q19",
+   "evidence_ids": [
+    "2020_main_31-4-1_Q14",
+    "2020_main_31-4-3_Q13",
+    "2024_main_31-5-1_Q18",
+    "2024_main_31-5-2_Q19",
+    "2024_main_31-5-3_Q19"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "C11.EYE_DEFECTS|short",
+   "topic_id": "C11.EYE_DEFECTS",
+   "chapter_id": "C11",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "When do we say that a particular person is suffering from hypermetropia ? List two causes of this defect. Name the type of lens used to correct this defect. 2",
+   "candidate_source": "2024_main_31-3-3_Q25",
+   "evidence_ids": [
+    "2020_main_31-4-1_Q23",
+    "2020_main_31-4-2_Q24",
+    "2024_main_31-3-1_Q24",
+    "2024_main_31-3-2_Q22",
+    "2024_main_31-3-3_Q25"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "C10.LENS_IMAGES|case",
+   "topic_id": "C10.LENS_IMAGES",
+   "chapter_id": "C10",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "In our laboratories we use compound microscopes to see the magnified image of a microscopic object. A compound microscope is made up of two lenses. The lens nearest to the object to be viewed, called objective lens, forms real, inverted and magnified image of the object. This image serves as an object for the second lens called eyepiece. The eyepiece forms virtual, erect and magnified image of its object. Thus, the resultant image formed by a microscope is virtual, inverted and magnified with respect to the microscopic object viewed. (a) The image of an object formed by a convex lens of focal length 2 cm is real, inverted and magnified. What is the range of object distance in this case ? (b) The image of an object formed by a convex lens of focal length 6 cm is virtual, erect and magnified. What is the range of object distance in this case ? (c) An object is placed at a distance of 12 cm from the optical centre of a convex lens of focal length 18 cm. Draw a labelled ray diagram to show the formation of image in this case. OR (c) (ii) The image formed by a convex lens is real, inverted and of the same size as the object. If the distance between the objects and the image is 60 cm, determine the focal length of the lens. Give justification for your answer.",
+   "candidate_source": "2024_comptt_31-S-2_Q39",
+   "evidence_ids": [
+    "2023_main_31-5-1_Q30",
+    "2023_main_31-5-2_Q30",
+    "2024_comptt_31-S-1_Q39",
+    "2024_comptt_31-S-2_Q39",
+    "2024_comptt_31-S-3_Q39"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "C01.BALANCING|objective",
+   "topic_id": "C01.BALANCING",
+   "chapter_id": "C01",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "To balance the following chemical equation, the values of the coefficients x, y and z must be respectively : x Zn(NO3)2 (A) 4, 2, 2 (B) 4, 4, 2 (C) 2, 2, 4 (D) 2, 4, 2",
+   "candidate_source": "2024_main_31-5-3_Q05",
+   "evidence_ids": [
+    "2023_main_31-1-1_Q03",
+    "2023_main_31-1-2_Q05",
+    "2023_main_31-1-3_Q04",
+    "2024_main_31-5-1_Q01",
+    "2024_main_31-5-3_Q05"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "C13.FIELD_LINES|objective",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : Magnetic field lines never intersect each other. Reason (R) : If they intersect, then at the point of intersection, the compass needle would point towards two directions, which is not possible.",
+   "candidate_source": "2024_main_31-4-1_Q19",
+   "evidence_ids": [
+    "2023_main_31-2-1_Q20",
+    "2023_main_31-2-2_Q18",
+    "2023_main_31-2-3_Q17",
+    "2024_main_31-4-1_Q19",
+    "2024_main_31-4-3_Q18"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "C01.BALANCING|objective",
+   "topic_id": "C01.BALANCING",
+   "chapter_id": "C01",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "",
+   "candidate_source": "2024_main_31-2-3_Q15",
+   "evidence_ids": [
+    "2023_comptt_31-C-1_Q23",
+    "2023_comptt_31-C-3_Q21",
+    "2023_main_31-5-3_Q32",
+    "2024_main_31-2-3_Q15"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "C08.ASEXUAL|case",
+   "topic_id": "C08.ASEXUAL",
+   "chapter_id": "C08",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Asexual reproduction involves a single parent to produce offspring without the formation of gametes. It occurs by the following ways : Fission, Budding, Fragmentation, Spore formation and Regeneration. In one of the methods like regeneration, Planaria A is cut horizontally into three pieces – L, M and N and Planaria B is cut vertically into two equal halves – O and P. 4 drawing: Diagram showing Planaria A cut into L, M, and N, and Planaria B cut into O and P (a) Which of the cut pieces of the two Planaria could regenerate to form a complete organism ? 1 (b) Give an example of another organism which follows the same mode of reproduction as Planaria. 1 (c) What is the meaning of ‘development’ in regeneration ? 2 OR (c) Differentiate between regeneration and fragmentation. 2",
+   "candidate_source": "2024_main_31-2-3_Q37",
+   "evidence_ids": [
+    "2019_main_31-2-3_Q15",
+    "2024_main_31-2-1_Q38",
+    "2024_main_31-2-2_Q39",
+    "2024_main_31-2-3_Q37"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "C11.EYE_DEFECTS|objective",
+   "topic_id": "C11.EYE_DEFECTS",
+   "chapter_id": "C11",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : Myopic eye cannot see distant objects distinctly. 1 Reason (R) : For the correction of myopia converging lenses of appropriate power are prescribed by eye-surgeons.",
+   "candidate_source": "2024_main_31-2-1_Q19",
+   "evidence_ids": [
+    "2023_main_31-2-1_Q19",
+    "2023_main_31-2-2_Q20",
+    "2024_main_31-2-1_Q19",
+    "2024_main_31-2-2_Q19"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "C09.MENDEL_INHERITANCE|short",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Name any two pairs of contrasting characters other than height used by Mendel in his experiments. (b) On crossing a tall and a short pea plant, Mendel obtained F1 generation in which all pea plants were tall. Are these plants exactly the same as tall plants of the parent generation ? Write their gene combination. (ii) Give the percentage of short plants obtained in F2 generation when F1 plants are self-pollinated. (iii) In what ratio would you find TT and Tt in F2 generation ?",
+   "candidate_source": "2024_main_31-4-3_Q30",
+   "evidence_ids": [
+    "2023_main_31-2-1_Q23",
+    "2023_main_31-2-2_Q24",
+    "2023_main_31-2-3_Q24",
+    "2024_main_31-4-3_Q30"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "C01.BALANCING|objective",
+   "topic_id": "C01.BALANCING",
+   "chapter_id": "C01",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Consider the following Chemical equation : In order to balance this chemical equation, the values of a, b, c and d must be (A) 1, 6, 2 and 3 (B) 1, 6, 3 and 2 (C) 2, 6, 2 and 3 (D) 2, 6, 3 and 2",
+   "candidate_source": "2024_main_31-3-1_Q05",
+   "evidence_ids": [
+    "2023_main_31-1-1_Q03",
+    "2023_main_31-1-2_Q05",
+    "2023_main_31-1-3_Q04",
+    "2024_main_31-3-1_Q05"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "C08.REPRODUCTIVE_HEALTH|objective",
+   "topic_id": "C08.REPRODUCTIVE_HEALTH",
+   "chapter_id": "C08",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(A) (B) (C) (D) Select and write one most appropriate option out of the four options given for each of the questions 1 to 20 :",
+   "candidate_source": "2024_main_31-2-2_Q05",
+   "evidence_ids": [
+    "2023_main_31-6-2_Q04",
+    "2024_main_31-2-1_Q05",
+    "2024_main_31-2-2_Q05"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "C10.LENS_IMAGES|short",
+   "topic_id": "C10.LENS_IMAGES",
+   "chapter_id": "C10",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Study the diagram given below and answer the questions that follow : 3 drawing: diagram of light rays passing through a lens system (i) Name the defect of vision represented in the diagram. Give reason for your answer. (ii) List two causes of this defect. (iii) With the help of a diagram show how this defect of vision is corrected.",
+   "candidate_source": "2024_main_31-1-3_Q29",
+   "evidence_ids": [
+    "2023_main_31-4-2_Q22",
+    "2024_main_31-1-1_Q31",
+    "2024_main_31-1-3_Q29"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "C13.CURRENT_FIELD|short",
+   "topic_id": "C13.CURRENT_FIELD",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) How is a solenoid prepared ? Differentiate between a circular coil and a solenoid. (b) Draw the pattern of the magnetic field lines inside a current carrying solenoid. What does this pattern indicate ?",
+   "candidate_source": "2024_main_31-4-2_Q32",
+   "evidence_ids": [
+    "2023_comptt_31-C-1_Q32",
+    "2023_comptt_31-C-2_Q30",
+    "2024_main_31-4-2_Q32"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "C03.PROPERTIES|short",
+   "topic_id": "C03.PROPERTIES",
+   "chapter_id": "C03",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The survival of a species is promoted through creation of variations. Illustrate with an example.",
+   "candidate_source": "2024_main_31-4-1_Q24",
+   "evidence_ids": [
+    "2019_main_31-5-2_Q13",
+    "2024_main_31-4-1_Q24"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "C01.REACTION_TYPES|objective",
+   "topic_id": "C01.REACTION_TYPES",
+   "chapter_id": "C01",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which of the following reactions is an endothermic reaction ? 1 (A) Burning of coal (B) Decomposition of vegetable matter into compost (C) Process of respiration (D) Decomposition of calcium carbonate to form quick lime and carbon dioxide.",
+   "candidate_source": "2024_main_31-2-3_Q03",
+   "evidence_ids": [
+    "2023_main_31-1-2_Q08",
+    "2024_main_31-2-3_Q03"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "C15.OZONE_WASTE|objective",
+   "topic_id": "C15.OZONE_WASTE",
+   "chapter_id": "C15",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Consider the following statements about ozone : (a) Ozone is poisonous gas. (b) Ozone shields the earth’s surface from the infrared radiation from the sun. (c) Ozone is a product of UV radiations acting on oxygen molecule. (d) At the lower level of the earth’s atmosphere, ozone performs most essential function. The correct statements are (A) (a) and (b) (B) (a) and (c) (C) (b) and (c) (D) (b) and (d) Q. Nos. 17 to 20 consists of two statements – Assertion (A) and Reason (R), answer these questions selecting the appropriate option given below : (A) Both (A) and (R) are true and (R) is the correct explanation of (A). (B) Both (A) and (R) are true and (R) is not correct explanation of (A). (C) (A) is true, but (R) is false. (D) (A) is false, but (R) is true.",
+   "candidate_source": "2024_main_31-3-1_Q16",
+   "evidence_ids": [
+    "2020_main_31-4-2_Q12",
+    "2024_main_31-3-1_Q16"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "C13.CURRENT_FIELD|objective",
+   "topic_id": "C13.CURRENT_FIELD",
+   "chapter_id": "C13",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "The current carrying device which produces a magnetic field similar to that of a bar magnet is : (A) A straight conductor (B) A circular loop (C) A solenoid (D) A circular coil For Questions number 17 to 20, two statements are given one labelled as Assertion (A) and the other labelled as Reason (R). Select the correct answer to these questions from the codes (A), (B), (C) and (D) as given below. (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A). (C) Assertion (A) is true, but Reason (R) is false. (D) Assertion (A) is false, but Reason (R) is true.",
+   "candidate_source": "2024_main_31-5-3_Q16",
+   "evidence_ids": [
+    "2023_comptt_31-C-1_Q16",
+    "2024_main_31-5-3_Q16"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "C13.FIELD_LINES|short",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Draw a diagram to show the pattern of magnetic field lines on a horizontal sheet of paper due to a straight conductor passing through its centre and carrying current vertically upwards. Mark on it (i) the direction of current in the conductor and (ii) the corresponding magnetic field lines. State right hand thumb rule and check whether the directions marked by you are in accordance with this rule or not. 3",
+   "candidate_source": "2024_main_31-2-1_Q32",
+   "evidence_ids": [
+    "2019_main_31-5-2_Q07",
+    "2024_main_31-2-1_Q32"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "C09.MENDEL_INHERITANCE|objective",
+   "topic_id": "C09.MENDEL_INHERITANCE",
+   "chapter_id": "C09",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which one of the following statements is NOT true ? 1 (a) DNA carries the information for inheritance of features from parents to the next generation. (b) DNA is the information source for making proteins. (c) Change in the information leads to different proteins. (d) Features will remain the same even if the protein changes.",
+   "candidate_source": "2024_main_31-1-2_Q08",
+   "evidence_ids": [
+    "2023_main_31-4-3_Q10",
+    "2024_main_31-1-2_Q08"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|short",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "What are decomposers ? List two consequences of their absence in an ecosystem. 2 27 33 3",
+   "candidate_source": "2024_main_31-3-1_Q26",
+   "evidence_ids": [
+    "2023_main_31-1-2_Q21",
+    "2024_main_31-3-1_Q26"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "C10.LENS_FORMULA_POWER|short",
+   "topic_id": "C10.LENS_FORMULA_POWER",
+   "chapter_id": "C10",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) The image of an object formed by a lens is of same size but inverted. If the object distance is 30 cm, calculate 3 (i) The distance between the object and its image. (ii) Focal length of the lens. (b) Draw a ray diagram to show the image formed in above case.",
+   "candidate_source": "2023_main_31-1-2_Q30",
+   "evidence_ids": [
+    "2019_main_31-1-1_Q19",
+    "2019_main_31-1-2_Q18",
+    "2019_main_31-1-3_Q18",
+    "2023_main_31-1-2_Q30"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "C01.REACTION_TYPES|short",
+   "topic_id": "C01.REACTION_TYPES",
+   "chapter_id": "C01",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "State the change in colour observed in each of the following cases mentioning the reason : (a) Silver chloride is exposed to sunlight. (b) A piece of zinc is dipped in ferrous sulphate solution. (c) Copper powder is strongly heated in air. 34 36 -",
+   "candidate_source": "2023_main_31-6-3_Q33",
+   "evidence_ids": [
+    "2020_main_31-3-2_Q16",
+    "2023_main_31-6-3_Q33"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "C08.HUMAN_REPRODUCTION|objective",
+   "topic_id": "C08.HUMAN_REPRODUCTION",
+   "chapter_id": "C08",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Assertion (A) : Testes in human males are located outside the abdominal cavity in scrotum. 1 Reason (R) : Scrotum provides a lower temperature than the normal body temperature for sperm formation.",
+   "candidate_source": "2023_main_31-6-3_Q19",
+   "evidence_ids": [
+    "2020_comptt_31-C-3_Q14",
+    "2023_main_31-6-3_Q19"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "C15.ECOSYSTEM_FOODCHAIN|short",
+   "topic_id": "C15.ECOSYSTEM_FOODCHAIN",
+   "chapter_id": "C15",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "We do not clean ponds or lakes but an aquarium needs to be cleaned regularly. Why ? H 16 H IÊS> J",
+   "candidate_source": "2023_main_31-2-1_Q26",
+   "evidence_ids": [
+    "2019_main_31-3-3_Q02",
+    "2023_main_31-2-1_Q26"
+   ]
+  },
+  {
+   "rank": 34,
+   "family_id": "C12.CURRENT_PD|short",
+   "topic_id": "C12.CURRENT_PD",
+   "chapter_id": "C12",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Name the parts A, B and C of the diagram given below. Write a function of the part B.",
+   "candidate_source": "2022_comptt_31-6-3_Q03",
+   "evidence_ids": [
+    "2019_comptt_31-1-1_Q04",
+    "2022_comptt_31-6-1_Q04",
+    "2022_comptt_31-6-3_Q03"
+   ]
+  },
+  {
+   "rank": 35,
+   "family_id": "C09.SEX_DETERMINATION|short",
+   "topic_id": "C09.SEX_DETERMINATION",
+   "chapter_id": "C09",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "What are Chromosomes ? Explain how stability of the DNA of the species is ensured in sexually reproducing organisms. 3",
+   "candidate_source": "2022_main_31-2-3_Q11",
+   "evidence_ids": [
+    "2020_main_31-2-1_Q21",
+    "2020_main_31-2-3_Q20",
+    "2022_main_31-2-3_Q11"
+   ]
+  },
+  {
+   "rank": 36,
+   "family_id": "C13.FIELD_LINES|short",
+   "topic_id": "C13.FIELD_LINES",
+   "chapter_id": "C13",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "(a) Draw the pattern of magnetic field lines produced by a current carrying circular loop showing the direction of current in the loop and the direction of the magnetic field lines. (b) State the rule which can be applied to know the direction of magnetic field lines in the above case.",
+   "candidate_source": "2022_main_31-3-3_Q12",
+   "evidence_ids": [
+    "2020_main_31-5-3_Q24",
+    "2022_main_31-3-3_Q12"
+   ]
+  },
+  {
+   "rank": 37,
+   "family_id": "C07.HORMONES_ANIMALS|short",
+   "topic_id": "C07.HORMONES_ANIMALS",
+   "chapter_id": "C07",
+   "band": "short",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Write in tabular form the location and function of the hormones secreted by each of the following glands present in the human body : (a) Pituitary gland (b) Thyroid gland (c) Pancreas",
+   "candidate_source": "2020_main_31-4-2_Q18",
+   "evidence_ids": [
+    "2018_main_31-1_Q09",
+    "2018_main_31-2_Q09",
+    "2018_main_31-3_Q08",
+    "2020_main_31-4-2_Q18"
+   ]
+  },
+  {
+   "rank": 38,
+   "family_id": "C06.TRANSPORT_HUMAN|objective",
+   "topic_id": "C06.TRANSPORT_HUMAN",
+   "chapter_id": "C06",
+   "band": "objective",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "Which of the following statement (s) is (are) true about human heart ? 1 (a) Right atrium receives oxygenated blood from lungs through pulmonary artery. (b) Left atrium transfers oxygenated blood to left ventricle which sends it to various parts of the body. (c) Right atrium receives deoxygenated blood from different parts of the body through vena cava. (d) Left atrium transfers oxygenated blood to aorta which sends it to different parts of the body. (A) (b) only (B) (a) and (d) (C) (b) and (c) (D) (b) and (d)",
+   "candidate_source": "2024_main_31-3-2_Q12",
+   "evidence_ids": [
+    "2024_main_31-2-1_Q08",
+    "2024_main_31-2-2_Q10",
+    "2024_main_31-2-3_Q11",
+    "2024_main_31-3-1_Q11",
+    "2024_main_31-3-2_Q12"
+   ]
+  },
+  {
+   "rank": 39,
+   "family_id": "C10.MIRROR_IMAGES|case",
+   "topic_id": "C10.MIRROR_IMAGES",
+   "chapter_id": "C10",
+   "band": "case",
+   "instance": 1,
+   "prob": null,
+   "candidate_text": "A highly polished surface such as a mirror reflects most of the light falling on it. In our daily life we use two types of mirrors plane and spherical. The reflecting surface of a spherical mirrors may be curved inwards or outwards. In concave mirrors, reflection takes place from the inner surface, while in convex mirrors reflection takes place from the outer surface. (a) Define the principal axis of a concave mirror. (b) A ray of light is incident on a concave mirror, parallel to its principal axis. If this ray after reflection from the mirror passes through the principal axis from a point at a distance of 10 cm from the pole of the mirror, find the radius of curvature of the mirror. (c) An object is placed at a distance of 10 cm from the pole of a convex mirror of focal length 15 cm. Find the position of the image. OR (c) (ii) A mirror forms a virtual, erect and diminished image of an object. Identify the type of this mirror. Draw a ray diagram to show the image formation in this case. 15-31/5/2",
+   "candidate_source": "2024_main_31-5-2_Q37",
+   "evidence_ids": [
+    "2024_main_31-5-1_Q39",
+    "2024_main_31-5-2_Q37",
+    "2024_main_31-5-3_Q37"
+   ]
+  }
+ ],
+ "record_sha256": "4829293b4daa8f0927a9a92262aec8d1ce1f65ee49e53c10783e635fb30a7294"
+}

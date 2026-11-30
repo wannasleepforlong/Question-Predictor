@@ -1,0 +1,988 @@
+{
+ "target_exam": "CBSE chem12 2026 (main)",
+ "method": "B0_random_seed4",
+ "forecast_timestamp": "2026-11-30T12:02:49",
+ "information_cutoff": "papers with exam year < 2026 (main + compartment)",
+ "syllabus_version": "rationalised-2023",
+ "data_snapshot_hash": "8f6572080efb7629",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 33,
+  "frozen_before": null,
+  "seed": 4,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 3536,
+ "family_probabilities": {
+  "H02.CONCENTRATION_RAOULT|objective": [
+   0.4881,
+   0.4715,
+   0.2557
+  ],
+  "H02.CONCENTRATION_RAOULT|short": [
+   0.3037,
+   0.1882,
+   0.0404
+  ],
+  "H02.CONCENTRATION_RAOULT|case": [
+   0.4358,
+   0.401,
+   0.0873
+  ],
+  "H02.CONCENTRATION_RAOULT|long": [
+   0.4511,
+   0.272,
+   0.2386
+  ],
+  "H02.COLLIGATIVE|objective": [
+   0.4921,
+   0.3945,
+   0.2152
+  ],
+  "H02.COLLIGATIVE|short": [
+   0.4845,
+   0.4645,
+   0.1849
+  ],
+  "H02.COLLIGATIVE|case": [
+   0.3524,
+   0.3044,
+   0.0888
+  ],
+  "H02.COLLIGATIVE|long": [
+   0.4714,
+   0.3328,
+   0.0667
+  ],
+  "H03.CELLS_NERNST|objective": [
+   0.2501,
+   0.2489,
+   0.2468
+  ],
+  "H03.CELLS_NERNST|short": [
+   0.4793,
+   0.175,
+   0.1119
+  ],
+  "H03.CELLS_NERNST|case": [
+   0.4696,
+   0.3206,
+   0.261
+  ],
+  "H03.CELLS_NERNST|long": [
+   0.4649,
+   0.291,
+   0.1339
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|objective": [
+   0.3379,
+   0.2459,
+   0.238
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|short": [
+   0.3853,
+   0.3463,
+   0.1085
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|case": [
+   0.23,
+   0.1809,
+   0.0954
+  ],
+  "H03.CONDUCTANCE_ELECTROLYSIS|long": [
+   0.4813,
+   0.1107,
+   0.0854
+  ],
+  "H04.RATE_LAW_ORDER|objective": [
+   0.4421,
+   0.3697,
+   0.1911
+  ],
+  "H04.RATE_LAW_ORDER|short": [
+   0.4575,
+   0.2686,
+   0.021
+  ],
+  "H04.RATE_LAW_ORDER|case": [
+   0.4101,
+   0.1881,
+   0.138
+  ],
+  "H04.RATE_LAW_ORDER|long": [
+   0.4862,
+   0.2147,
+   0.174
+  ],
+  "H04.ARRHENIUS|objective": [
+   0.478,
+   0.4516,
+   0.2498
+  ],
+  "H04.ARRHENIUS|short": [
+   0.4035,
+   0.1975,
+   0.1537
+  ],
+  "H04.ARRHENIUS|case": [
+   0.4382,
+   0.1961,
+   0.0537
+  ],
+  "H04.ARRHENIUS|long": [
+   0.4588,
+   0.1167,
+   0.0394
+  ],
+  "H08.D_BLOCK|objective": [
+   0.3939,
+   0.3109,
+   0.1188
+  ],
+  "H08.D_BLOCK|short": [
+   0.35,
+   0.2529,
+   0.0357
+  ],
+  "H08.D_BLOCK|case": [
+   0.3523,
+   0.2634,
+   0.0441
+  ],
+  "H08.D_BLOCK|long": [
+   0.3224,
+   0.2497,
+   0.1852
+  ],
+  "H08.F_BLOCK|objective": [
+   0.317,
+   0.2841,
+   0.1677
+  ],
+  "H08.F_BLOCK|short": [
+   0.3086,
+   0.1126,
+   0.0317
+  ],
+  "H08.F_BLOCK|case": [
+   0.2405,
+   0.1916,
+   0.036
+  ],
+  "H08.F_BLOCK|long": [
+   0.3338,
+   0.2437,
+   0.0562
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|objective": [
+   0.4674,
+   0.2987,
+   0.2502
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|short": [
+   0.2944,
+   0.0732,
+   0.0467
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|case": [
+   0.3776,
+   0.3469,
+   0.1613
+  ],
+  "H09.COORD_NOMENCLATURE_ISOMERISM|long": [
+   0.3697,
+   0.2553,
+   0.1898
+  ],
+  "H09.COORD_BONDING|objective": [
+   0.146,
+   0.1424,
+   0.0915
+  ],
+  "H09.COORD_BONDING|short": [
+   0.4536,
+   0.4063,
+   0.2077
+  ],
+  "H09.COORD_BONDING|case": [
+   0.4108,
+   0.3156,
+   0.0041
+  ],
+  "H09.COORD_BONDING|long": [
+   0.4492,
+   0.2509,
+   0.1431
+  ],
+  "H10.HALOALKANES|objective": [
+   0.4243,
+   0.2753,
+   0.1819
+  ],
+  "H10.HALOALKANES|short": [
+   0.374,
+   0.2975,
+   0.1707
+  ],
+  "H10.HALOALKANES|case": [
+   0.3149,
+   0.2627,
+   0.2424
+  ],
+  "H10.HALOALKANES|long": [
+   0.4849,
+   0.4485,
+   0.0565
+  ],
+  "H10.HALOARENES|objective": [
+   0.4166,
+   0.317,
+   0.1769
+  ],
+  "H10.HALOARENES|short": [
+   0.3947,
+   0.3854,
+   0.0311
+  ],
+  "H10.HALOARENES|case": [
+   0.4699,
+   0.1207,
+   0.0424
+  ],
+  "H10.HALOARENES|long": [
+   0.4816,
+   0.2677,
+   0.116
+  ],
+  "H11.ALCOHOLS|objective": [
+   0.4938,
+   0.4157,
+   0.3528
+  ],
+  "H11.ALCOHOLS|short": [
+   0.4174,
+   0.3754,
+   0.1959
+  ],
+  "H11.ALCOHOLS|case": [
+   0.4649,
+   0.3868,
+   0.1923
+  ],
+  "H11.ALCOHOLS|long": [
+   0.3921,
+   0.1897,
+   0.0333
+  ],
+  "H11.PHENOLS_ETHERS|objective": [
+   0.4625,
+   0.3466,
+   0.1636
+  ],
+  "H11.PHENOLS_ETHERS|short": [
+   0.3921,
+   0.3235,
+   0.3142
+  ],
+  "H11.PHENOLS_ETHERS|case": [
+   0.4433,
+   0.2077,
+   0.16
+  ],
+  "H11.PHENOLS_ETHERS|long": [
+   0.2395,
+   0.1855,
+   0.1409
+  ],
+  "H12.ALDEHYDES_KETONES|objective": [
+   0.4373,
+   0.3787,
+   0.3164
+  ],
+  "H12.ALDEHYDES_KETONES|short": [
+   0.485,
+   0.3929,
+   0.3299
+  ],
+  "H12.ALDEHYDES_KETONES|case": [
+   0.3128,
+   0.0423,
+   0.0099
+  ],
+  "H12.ALDEHYDES_KETONES|long": [
+   0.4992,
+   0.3388,
+   0.2443
+  ],
+  "H12.CARBOXYLIC_ACIDS|objective": [
+   0.4826,
+   0.4665,
+   0.0098
+  ],
+  "H12.CARBOXYLIC_ACIDS|short": [
+   0.4198,
+   0.1491,
+   0.0842
+  ],
+  "H12.CARBOXYLIC_ACIDS|case": [
+   0.1966,
+   0.0663,
+   0.0187
+  ],
+  "H12.CARBOXYLIC_ACIDS|long": [
+   0.3761,
+   0.3731,
+   0.0618
+  ],
+  "H13.AMINES|objective": [
+   0.4484,
+   0.3113,
+   0.1288
+  ],
+  "H13.AMINES|short": [
+   0.4449,
+   0.2939,
+   0.0671
+  ],
+  "H13.AMINES|case": [
+   0.4052,
+   0.3354,
+   0.2692
+  ],
+  "H13.AMINES|long": [
+   0.4125,
+   0.3535,
+   0.1119
+  ],
+  "H14.CARBOHYDRATES|objective": [
+   0.4578,
+   0.4551,
+   0.2519
+  ],
+  "H14.CARBOHYDRATES|short": [
+   0.4755,
+   0.367,
+   0.3493
+  ],
+  "H14.CARBOHYDRATES|case": [
+   0.4352,
+   0.1462,
+   0.0529
+  ],
+  "H14.CARBOHYDRATES|long": [
+   0.4106,
+   0.2343,
+   0.112
+  ],
+  "H14.PROTEINS_NUCLEIC|objective": [
+   0.4027,
+   0.1463,
+   0.0696
+  ],
+  "H14.PROTEINS_NUCLEIC|short": [
+   0.3977,
+   0.2366,
+   0.1857
+  ],
+  "H14.PROTEINS_NUCLEIC|case": [
+   0.4716,
+   0.4427,
+   0.2553
+  ],
+  "H14.PROTEINS_NUCLEIC|long": [
+   0.4968,
+   0.3857,
+   0.3563
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "H12.ALDEHYDES_KETONES|long",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4992,
+   "candidate_text": "(a) Complete the following reactions by writing the structure of the main products : (II) (CH3)2Cd + 2CH3COCl (III) (ii) Give simple chemical test to distinguish between the following pairs of compounds : Ethyl benzoate and benzoic acid (II) Propanal and propanone OR (b) Complete each synthesis by giving missing starting material, reagent or products : (II) (III) (ii) Carry out the following conversions : Benzaldehyde to Benzophenone (II) Benzaldehyde to 3-phenyl propanol 56/4/1",
+   "candidate_source": "2025_main_56-4-1_Q31",
+   "evidence_ids": [
+    "2025_main_56-4-1_Q31",
+    "2025_main_56-4-2_Q32",
+    "2025_main_56-4-3_Q33",
+    "2025_main_56-1-2_Q31",
+    "2025_main_56-1-3_Q31"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "H14.PROTEINS_NUCLEIC|long",
+   "topic_id": "H14.PROTEINS_NUCLEIC",
+   "chapter_id": "H14",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4968,
+   "candidate_text": "Strengthening the Foundation: Chargaff Formulates His \"Rules\" Many people believe that James Watson and Francis Crick discovered DNA in the 1950s. In reality, this is not the case. Rather, DNA was first identified in the late 1860s by Swiss chemist Friedrich Miescher. Then, in the decades following Miescher's discovery, other scientists--notably, Phoebus Levene and Erwin Chargaff--carried out a series of research efforts that revealed additional details about the DNA molecule, including its primary chemical components and the ways in which they joined with one another. Without the scientific foundation provided by these pioneers, Watson and Crick may never have reached their groundbreaking conclusion of 1953: that the DNA molecule exists in the form of a three-dimensional double helix. Chargaff, an Austrian biochemist, as his first step in this DNA research, set out to see whether there were any differences in DNA among different species. After developing a new paper chromatography method for separating and identifying small amounts of organic material, Chargaff reached two major conclusions: (i) the nucleotide composition of DNA varies among species. (ii) Almost all DNA, no matter what organism or tissue type it comes from maintains certain properties, even as its composition varies. In particular, the amount of adenine (A) is similar to the amount of thymine (T), and the amount of guanine (G) approximates the amount of cytosine (C). In other words, the total amount of purines (A + G) and the total amount of pyrimidines (C + T) are usually nearly equal. This conclusion is now known as \"Chargaff's rule.\" Chargaff’s rule is not obeyed in some viruses. These either have single- stranded DNA or RNA as their genetic material. Answer the following questions: a. A segment of DNA has 100 adenine and 150 cytosine bases. What is the total number of nucleotides present in this segment of DNA? b. A sample of hair and blood was found at two sites. Scientists claim that the samples belong to same species. How did the scientists arrive at this conclusion? c. The sample of a virus was tested and it was found to contain 20% adenine, 20% thymine, 20 % guanine and the rest cytosine. Is the genetic material of this virus (a) DNA- double helix (b) DNA-single helix (c) RNA? What do you infer from this data? 9 OR How can Chargaff’s rule be used to infer that the genetic material of an organism is double- helix or single- helix?",
+   "candidate_source": "2023_sqp_Q31",
+   "evidence_ids": [
+    "2023_sqp_Q31"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "H11.ALCOHOLS|objective",
+   "topic_id": "H11.ALCOHOLS",
+   "chapter_id": "H11",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4938,
+   "candidate_text": "Consider the reaction and identify B and C CH3CH2CH2CH2Cl NaOH +Ethanol. A A B and A C A. B=C= Butanol B. B= Butanol, C=Butene C. B= Butan-2-ol, C= Butanol D. B= Butene, C=Butan-2-ol",
+   "candidate_source": "2026_sqp_Q02",
+   "evidence_ids": [
+    "2026_sqp_Q02",
+    "2023_main_56-1-1_Q11",
+    "2023_main_56-1-3_Q03",
+    "2023_main_56-1-2_Q06",
+    "2025_comptt_56-S-3_Q04"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "H02.COLLIGATIVE|objective",
+   "topic_id": "H02.COLLIGATIVE",
+   "chapter_id": "H02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4921,
+   "candidate_text": "Which of the following aqueous solutions will have the highest osmotic pressure ? (A) 1% KCl (B) 1% glucose (C) 1% urea (D) 1% CaCl2",
+   "candidate_source": "2025_main_56-7-3_Q02",
+   "evidence_ids": [
+    "2025_main_56-7-3_Q02",
+    "2023_main_56-3-1_Q10",
+    "2023_main_56-3-2_Q10",
+    "2023_comptt_56-C_Q11",
+    "2024_main_56-1-2_Q16"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "H02.CONCENTRATION_RAOULT|objective",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4881,
+   "candidate_text": "The relative lowering of vapour pressure of an aqueous solution containing non-volatile solute is 0·0225. The mole fraction of the non-volatile solute is : (A) (B) (C) (D) For Questions number 13 to 16, two statements are given one labelled as Assertion (A) and the other labelled as Reason (R). Select the correct answer to these questions from the codes (A), (B), (C) and (D) as given below. (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A). (C) Assertion (A) is true, but Reason (R) is false. (D) Assertion (A) is false, but Reason (R) is true. 56/2/3-12",
+   "candidate_source": "2024_main_56-2-3_Q12",
+   "evidence_ids": [
+    "2024_main_56-2-3_Q12",
+    "2024_main_56-2-2_Q08",
+    "2024_main_56-2-1_Q08",
+    "2023_main_56-1-2_Q15",
+    "2023_main_56-3-1_Q09"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "H04.RATE_LAW_ORDER|long",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4862,
+   "candidate_text": "(a) A first order reaction is 25% complete in 40 minutes. Calculate the value of rate constant. In what time will the reaction be 80% completed ? (b) Define order of reaction. Write the condition under which a bimolecular reaction follows first order kinetics. 3 + 2 = 5 OR (a) A first order reaction is 50% complete in 30 minutes at 300 K and in 10 minutes at 320 K. Calculate activation energy (Ea) for the reaction. (b) Write the two conditions for collisions to be effective collisions. (c) How order of reaction and molecularity differ towards a complex reaction ? 3 + 1 + 1 = 5 .56/5/1.",
+   "candidate_source": "2020_main_56-5-1_Q37",
+   "evidence_ids": [
+    "2020_main_56-5-1_Q37",
+    "2020_main_56-5-2_Q35",
+    "2020_main_56-5-3_Q36",
+    "2025_main_56-4-1_Q33",
+    "2025_main_56-4-3_Q32"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "H12.ALDEHYDES_KETONES|short",
+   "topic_id": "H12.ALDEHYDES_KETONES",
+   "chapter_id": "H12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.485,
+   "candidate_text": "(a) Account for the following : 1+1=2 CH3CHO is more reactive than CH3COCH3 towards reaction with HCN. (ii) Carboxylic acids are higher boiling liquids than aldehydes and ketones. OR (b) Give chemical tests to distinguish between the following pair of compounds : 1+1=2 Propanal and Propanone (ii) Benzaldehyde and Benzoic acid",
+   "candidate_source": "2024_comptt_56-S-3_Q17",
+   "evidence_ids": [
+    "2024_comptt_56-S-3_Q17",
+    "2024_comptt_56-S-2_Q18",
+    "2025_main_56-6-2_Q23",
+    "2025_main_56-6-3_Q26",
+    "2025_main_56-6-1_Q27"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "H10.HALOALKANES|long",
+   "topic_id": "H10.HALOALKANES",
+   "chapter_id": "H10",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4849,
+   "candidate_text": "/ / 3+2=5 56/3/2 Answer the following questions : What happens when bromobenzene is treated with Mg in the presence of dry ether ? (ii) Which compound in each of the following pairs will react faster in SN1 reaction with OH ? (1) (2) (CH3)3C Cl or CH3Cl (iii) Write the equations for the preparation of 1-iodobutane from (1) 1-chlorobutane (2) but-1-ene. 1=2 OR (iii) Write the structure of the major products in each of the following reactions : 1=2 (1) CH3 Br CH CH3 + KOH heat Ethanol (2) + CH3COCl lCl A Anhyd.",
+   "candidate_source": "2023_main_56-3-2_Q33",
+   "evidence_ids": [
+    "2023_main_56-3-2_Q33"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "H02.COLLIGATIVE|short",
+   "topic_id": "H02.COLLIGATIVE",
+   "chapter_id": "H02",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4845,
+   "candidate_text": "A solution containing 60 g of a non-volatile solute in 250 g of water freezes at 270.67 K. Calculate the molar mass of the solute. (Kf of water = 1.86 K kg mol^-1).",
+   "candidate_source": "2024_main_56-4-3_Q18",
+   "evidence_ids": [
+    "2024_main_56-4-3_Q18",
+    "2024_sqp_Q32",
+    "2025_main_56-7-1_Q22",
+    "2025_main_56-7-2_Q28",
+    "2025_main_56-7-3_Q23"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "H12.CARBOXYLIC_ACIDS|objective",
+   "topic_id": "H12.CARBOXYLIC_ACIDS",
+   "chapter_id": "H12",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4826,
+   "candidate_text": "When C6H5COOCOCH3 is treated with H2O , the product obtained is : a. Benzoic acid and ethanol b. Benzoic acid and ethanoic acid c. Acetic Acid and phenol d. Benzoic anhydride and methanol",
+   "candidate_source": "2025_sqp_Q06",
+   "evidence_ids": [
+    "2025_sqp_Q06",
+    "2024_main_56-1-3_Q02",
+    "2024_main_56-1-2_Q02",
+    "2023_main_56-5-2_Q01",
+    "2023_main_56-5-1_Q11"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "H10.HALOARENES|long",
+   "topic_id": "H10.HALOARENES",
+   "chapter_id": "H10",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4816,
+   "candidate_text": "(a) Which of the following is an allylic halide ? (ii) Br (b) Out of chlorobenzene and 2,4,6-trinitrochlorobenzene, which is more reactive towards nucleophilic substitution and why ? (c) Which isomer of C4H9Cl has the lowest boiling point ? 3 1=3 56/1/3-11",
+   "candidate_source": "2024_main_56-1-3_Q24",
+   "evidence_ids": [
+    "2024_main_56-1-3_Q24",
+    "2025_main_56-1-1_Q26",
+    "2025_main_56-1-3_Q25",
+    "2024_main_56-1-2_Q26",
+    "2025_main_56-6-3_Q02"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "H03.CONDUCTANCE_ELECTROLYSIS|long",
+   "topic_id": "H03.CONDUCTANCE_ELECTROLYSIS",
+   "chapter_id": "H03",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4813,
+   "candidate_text": "(a) Calculate Ecell of a galvanic cell in which the following reaction takes place at 25 C : 2+ Zn /Zn 2+ Pb /Pb (ii) State Faraday’s first law of electrolysis. How much electricity, in terms of Faraday, is required to reduce one mol of MnO to Mn2+ ion ? 3+2=5 OR (b) The resistance of a conductivity cell containing 0·001 M KCl solution at 298 K is 1000 ohm. What is the cell constant if conductivity of 0·001 M KCl solution at 298 K is 0·125 10–3 S cm–1 ? (ii) Calculate the 2+ Mg /Mg potential for the following half cell at 25 C : Mg/Mg2+ (1 10– 4 M); 2+ Mg /Mg (iii) What is the effect of temperature on the electrical conductance of metallic conductor ? 2+2+1=5",
+   "candidate_source": "2025_main_56-6-3_Q33",
+   "evidence_ids": [
+    "2025_main_56-6-3_Q33",
+    "2025_main_56-6-2_Q32",
+    "2025_main_56-6-1_Q31",
+    "2025_main_56-7-1_Q33",
+    "2024_main_56-3-2_Q32"
+   ]
+  },
+  {
+   "rank": 13,
+   "family_id": "H03.CELLS_NERNST|short",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4793,
+   "candidate_text": "Calculate emf of the following cell at 298 K : Given : Eo",
+   "candidate_source": "2025_comptt_56-S-3_Q23",
+   "evidence_ids": [
+    "2025_comptt_56-S-3_Q23",
+    "2025_comptt_56-S-1_Q24",
+    "2025_comptt_56-S-2_Q23",
+    "2024_main_56-2-2_Q23",
+    "2024_main_56-2-3_Q26"
+   ]
+  },
+  {
+   "rank": 14,
+   "family_id": "H04.ARRHENIUS|objective",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.478,
+   "candidate_text": "The addition of catalyst during a chemical reaction alters which of the following quantities of the reaction ? (A) Enthalpy (B) Activation energy (C) Entropy (D) Internal energy",
+   "candidate_source": "2024_main_56-2-1_Q11",
+   "evidence_ids": [
+    "2024_main_56-2-1_Q11",
+    "2025_main_56-7-3_Q05",
+    "2025_main_56-7-2_Q05",
+    "2025_main_56-7-1_Q05",
+    "2023_main_56-1-1_Q05"
+   ]
+  },
+  {
+   "rank": 15,
+   "family_id": "H14.CARBOHYDRATES|short",
+   "topic_id": "H14.CARBOHYDRATES",
+   "chapter_id": "H14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4755,
+   "candidate_text": "Write the reaction of D-Glucose with the following : 3 1=3 (a) HCN (b) Br2 water (c) (CH3CO)2O",
+   "candidate_source": "2025_main_56-7-3_Q26",
+   "evidence_ids": [
+    "2025_main_56-7-3_Q26",
+    "2025_main_56-7-1_Q28",
+    "2023_main_56-3-2_Q27",
+    "2023_main_56-3-3_Q27",
+    "2023_main_56-3-1_Q30"
+   ]
+  },
+  {
+   "rank": 16,
+   "family_id": "H14.PROTEINS_NUCLEIC|case",
+   "topic_id": "H14.PROTEINS_NUCLEIC",
+   "chapter_id": "H14",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4716,
+   "candidate_text": "The -amino acids are the building blocks of proteins. All -amino acids exist as zwitter ion due to which they show amphoteric behaviour. All amino acids are joined through peptide bond. Proteins are broadly classified as globular proteins and fibrous proteins. Globular proteins are water soluble, whereas fibrous proteins are not. The complete structure of protein is discussed at four different levels i.e. primary, secondary, tertiary and quaternary structures. Protein loses its biological activity in denatured form. (a) Define the following : Peptide linkage (ii) Denatured protein (b) Why do amino acids show amphoteric behaviour ? (c) How can you differentiate between Fibrous protein and Globular protein ? OR (c) (ii) Write the names of two different secondary structures of proteins.",
+   "candidate_source": "2025_main_56-6-2_Q29",
+   "evidence_ids": [
+    "2025_main_56-6-2_Q29",
+    "2025_main_56-6-1_Q30",
+    "2024_main_56-3-1_Q30",
+    "2024_main_56-3-2_Q29",
+    "2023_main_56-4-2_Q32"
+   ]
+  },
+  {
+   "rank": 17,
+   "family_id": "H02.CONCENTRATION_RAOULT|objective",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.4715,
+   "candidate_text": "An azeotropic solution of two liquids has boiling point higher than either of them when it : (A) is saturated (B) (C) (D)",
+   "candidate_source": "2024_main_56-2-2_Q08",
+   "evidence_ids": [
+    "2024_main_56-2-3_Q12",
+    "2024_main_56-2-2_Q08",
+    "2024_main_56-2-1_Q08",
+    "2023_main_56-1-2_Q15",
+    "2023_main_56-3-1_Q09"
+   ]
+  },
+  {
+   "rank": 18,
+   "family_id": "H02.COLLIGATIVE|long",
+   "topic_id": "H02.COLLIGATIVE",
+   "chapter_id": "H02",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4714,
+   "candidate_text": "(a) (i) Define reverse osmosis. (ii) Why are aquatic species more comfortable in cold water in comparison to warm water ? (iii) A solution containing 2 g of glucose (M = 180 g mol^-1) in 100 g of water is prepared at 303 K. If the vapour pressure of pure water at 303 K is 32.8 mm Hg, what would be the vapour pressure of the solution ? 1 + 1 + 3 OR (b) (i) Predict whether Van’t Hoff factor will be less or greater than one, when Ethanoic acid is dissolved in benzene. (ii) Define ideal solution. (iii) Calculate the mass of CaCl2 (molar mass = 111 g mol^-1) to be dissolved in 500 g of water to lower its freezing point by 2K, assuming that CaCl2 undergoes complete dissociation. 1 + 1 + 3 (Kf for water = 1.86 K kg mol^-1)",
+   "candidate_source": "2024_main_56-4-1_Q32",
+   "evidence_ids": [
+    "2024_main_56-4-1_Q32",
+    "2024_main_56-4-2_Q31",
+    "2024_main_56-4-3_Q33",
+    "2023_main_56-5-1_Q33",
+    "2023_main_56-5-2_Q34"
+   ]
+  },
+  {
+   "rank": 19,
+   "family_id": "H10.HALOARENES|case",
+   "topic_id": "H10.HALOARENES",
+   "chapter_id": "H10",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4699,
+   "candidate_text": "(A) Draw the structure of the major monohalo product for each of the following reaction : (1 + 1 + 1 = 3) (a) (b) (c) OR (a) Chlorobenzene to biphenyl (b) Propene to 1-Iodopropane (c) 2-bromobutane to but-2-ene. ----",
+   "candidate_source": "2025_main_56-1-1_Q26",
+   "evidence_ids": [
+    "2024_main_56-1-3_Q24",
+    "2025_main_56-1-1_Q26",
+    "2025_main_56-1-3_Q25",
+    "2024_main_56-1-2_Q26",
+    "2025_main_56-6-3_Q02"
+   ]
+  },
+  {
+   "rank": 20,
+   "family_id": "H03.CELLS_NERNST|case",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4696,
+   "candidate_text": "In a galvanic cell, chemical energy of a redox reaction is converted into electrical energy, whereas in an electrolytic cell the redox reaction occurs on passing electricity. The simplest galvanic cell is in which Zn rod is placed in a solution of ZnSO4 and Cu rod is placed in a solution of CuSO4. The two rods are connected by a metallic wire through a voltmeter. The two solutions are joined by a salt bridge. The difference between the two electrode potentials of the two electrodes is known as electromotive force. In the process of electrolysis, the decomposition of a substance takes place by passing an electric current. One mole of electric charge when passed through a cell will discharge half a mole of a divalent metal ion such as Cu^2+. This was first formulated by Faraday in the form of laws of electrolysis. Answer the following questions : (a) What is the function of a salt bridge in a galvanic cell ? 1 (b) When does galvanic cell behave like an electrolytic cell ? 1 (c) Can copper sulphate solution be stored in a pot made of zinc ? Explain with the help of the value of E° cell. OR (c) How much charge in terms of Faraday is required for the following : (ii) 1 mol of H2O to O2 2",
+   "candidate_source": "2024_main_56-4-1_Q30",
+   "evidence_ids": [
+    "2024_main_56-4-1_Q30",
+    "2024_main_56-4-2_Q29",
+    "2024_main_56-4-3_Q29"
+   ]
+  },
+  {
+   "rank": 21,
+   "family_id": "H09.COORD_NOMENCLATURE_ISOMERISM|objective",
+   "topic_id": "H09.COORD_NOMENCLATURE_ISOMERISM",
+   "chapter_id": "H09",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4674,
+   "candidate_text": "Which of the following ligand forms chelate complex ? (A) C O (B) Cl (C) NO (D) NH3",
+   "candidate_source": "2024_main_56-2-1_Q03",
+   "evidence_ids": [
+    "2024_main_56-2-1_Q03",
+    "2023_main_56-4-2_Q05",
+    "2026_sqp_Q03",
+    "2023_comptt_56-C-3_Q08",
+    "2025_main_56-6-3_Q03"
+   ]
+  },
+  {
+   "rank": 22,
+   "family_id": "H12.CARBOXYLIC_ACIDS|objective",
+   "topic_id": "H12.CARBOXYLIC_ACIDS",
+   "chapter_id": "H12",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.4665,
+   "candidate_text": "Which of the following is the strongest acid ? (A) p-Cl C6H4COOH (B) p-OH C6H4COOH (C) C6H5COOH 56/1/3-11",
+   "candidate_source": "2024_main_56-1-3_Q02",
+   "evidence_ids": [
+    "2025_sqp_Q06",
+    "2024_main_56-1-3_Q02",
+    "2024_main_56-1-2_Q02",
+    "2023_main_56-5-2_Q01",
+    "2023_main_56-5-1_Q11"
+   ]
+  },
+  {
+   "rank": 23,
+   "family_id": "H11.ALCOHOLS|case",
+   "topic_id": "H11.ALCOHOLS",
+   "chapter_id": "H11",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4649,
+   "candidate_text": "Alcohols undergo a number of reactions involving the cleavage of C – OH bond. However, phenols do not undergo reactions involving the cleavage of C – OH bond. Alcohols are weaker acids than water. Alcohols react with halogen acids to form the corresponding haloalkanes. Phenols are stronger acids than alcohols. A characteristic feature of phenols is that they undergo electrophilic substitution reactions such as halogenation, nitration, etc. Since – OH group is a strong activating group, phenol gives trisubstituted products during halogenation, nitration, etc. (a) What happens when phenol is treated with the following ? Br2 water (ii) Conc. HNO3 (b) Write the mechanism of alcohol reacting as nucleophile in a reaction with CH . OR (b) (ii) Why do phenols not undergo reactions involving cleavage of (c) How can you distinguish between Butan-1-ol and 2-Methylpropan-2-ol by using HCl in the presence of anhydrous ZnCl2 ? 56/6/1",
+   "candidate_source": "2025_main_56-6-1_Q29",
+   "evidence_ids": [
+    "2025_main_56-6-1_Q29",
+    "2025_main_56-6-3_Q29",
+    "2023_comptt_56-C_Q31"
+   ]
+  },
+  {
+   "rank": 24,
+   "family_id": "H03.CELLS_NERNST|long",
+   "topic_id": "H03.CELLS_NERNST",
+   "chapter_id": "H03",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4649,
+   "candidate_text": "(B) (a) Write the anode and cathode reactions and the overall cell reaction occurring in a lead storage battery during its use. (2 + 3 = 5) The half cell reaction is and the standard electrode potential is given as E° = 1.33 V.",
+   "candidate_source": "2025_main_56-1-1_Q31",
+   "evidence_ids": [
+    "2025_main_56-1-1_Q31",
+    "2025_main_56-1-2_Q33",
+    "2025_main_56-1-3_Q33",
+    "2025_main_56-2-3_Q31",
+    "2025_main_56-2-2_Q33"
+   ]
+  },
+  {
+   "rank": 25,
+   "family_id": "H02.COLLIGATIVE|short",
+   "topic_id": "H02.COLLIGATIVE",
+   "chapter_id": "H02",
+   "band": "short",
+   "instance": 2,
+   "prob": 0.4645,
+   "candidate_text": "(a) What is the effect of temperature on the solubility of glucose in water? (b) Ibrahim collected a 10mL each of fresh water and ocean water. He observed that one sample labeled “P” froze at 0 oC while the other “Q” at -1.3oC. Ibrahim forgot which of the two, “P” or “Q” was ocean water. Help him identify which container contains ocean water, giving rationalization for your answer. (c) Calculate Van't Hoff factor for an aqueous solution of K3 [Fe(CN)6] if the degree of dissociation (α) is 0.852. What will be boiling point of this solution if its concentration is 1 molal? (Kb=0.52 K kg/mol) OR (a) What type of deviation from Roult’s Law is expected when phenol and aniline are mixed with each other? What change in the net volume of the mixture is expected? Graphically represent the deviation. (b) The vapour pressure of pure water at a certain temperature is 23.80 mm Hg. If 1 mole of a non- volatile non- electrolytic solute is dissolved in 100g water, Calculate the resultant vapour pressure of the solution.",
+   "candidate_source": "2024_sqp_Q32",
+   "evidence_ids": [
+    "2024_main_56-4-3_Q18",
+    "2024_sqp_Q32",
+    "2025_main_56-7-1_Q22",
+    "2025_main_56-7-2_Q28",
+    "2025_main_56-7-3_Q23"
+   ]
+  },
+  {
+   "rank": 26,
+   "family_id": "H11.PHENOLS_ETHERS|objective",
+   "topic_id": "H11.PHENOLS_ETHERS",
+   "chapter_id": "H11",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4625,
+   "candidate_text": "Choose the compound which is more acidic than phenol : (a) o-nitrophenol (b) ethanol (c) o-methylphenol (d) o-methoxyphenol",
+   "candidate_source": "2023_comptt_56-C-2_Q10",
+   "evidence_ids": [
+    "2023_comptt_56-C-2_Q10",
+    "2023_comptt_56-C-3_Q06",
+    "2024_main_56-2-2_Q05",
+    "2025_main_56-6-2_Q16",
+    "2025_main_56-6-1_Q16"
+   ]
+  },
+  {
+   "rank": 27,
+   "family_id": "H04.ARRHENIUS|long",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4588,
+   "candidate_text": "The rate of a reaction quadruples when the temperature changes from 293 K to 313 K. Calculate the energy of activation of the reaction assuming that it does not change with temperature. 3 <hr/>",
+   "candidate_source": "2025_main_56-1-3_Q24",
+   "evidence_ids": [
+    "2025_main_56-1-3_Q24",
+    "2024_main_56-2-1_Q11",
+    "2023_main_56-5-1_Q20",
+    "2025_main_56-1-1_Q24",
+    "2025_main_56-1-2_Q27"
+   ]
+  },
+  {
+   "rank": 28,
+   "family_id": "H14.CARBOHYDRATES|objective",
+   "topic_id": "H14.CARBOHYDRATES",
+   "chapter_id": "H14",
+   "band": "objective",
+   "instance": 1,
+   "prob": 0.4578,
+   "candidate_text": "On hydrolysis, which of the following carbohydrates gives only glucose ? (a) Maltose (b) Sucrose (c) Lactose (d) Galactose",
+   "candidate_source": "2023_main_56-4-1_Q11",
+   "evidence_ids": [
+    "2023_main_56-4-1_Q11",
+    "2025_sqp_Q08",
+    "2023_main_56-3-1_Q05",
+    "2023_main_56-4-3_Q11",
+    "2023_main_56-4-2_Q11"
+   ]
+  },
+  {
+   "rank": 29,
+   "family_id": "H04.RATE_LAW_ORDER|short",
+   "topic_id": "H04.RATE_LAW_ORDER",
+   "chapter_id": "H04",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4575,
+   "candidate_text": "The following data were obtained during the kinetic studies of the reaction : A+2B C+2D Experiment (mol/L) (mol/L) Initial rate of formation of 0 10 0 10 0 30 0 30 0 10 0 30 0 20 0 40 Determine the order of reaction with respect to each reactant and the overall order of the reaction. Write the rate law expression for the reaction.",
+   "candidate_source": "2025_comptt_56-S-2_Q22",
+   "evidence_ids": [
+    "2025_comptt_56-S-2_Q22",
+    "2025_comptt_56-S-1_Q27",
+    "2025_main_56-5-2_Q19",
+    "2024_main_56-5-3_Q21",
+    "2025_comptt_56-S-3_Q28"
+   ]
+  },
+  {
+   "rank": 30,
+   "family_id": "H14.CARBOHYDRATES|objective",
+   "topic_id": "H14.CARBOHYDRATES",
+   "chapter_id": "H14",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.4551,
+   "candidate_text": "Which of the following contains only β-D- glucose as its monosaccharide unit: a. Sucrose b. Cellulose c. Starch d. Maltose",
+   "candidate_source": "2025_sqp_Q08",
+   "evidence_ids": [
+    "2023_main_56-4-1_Q11",
+    "2025_sqp_Q08",
+    "2023_main_56-3-1_Q05",
+    "2023_main_56-4-3_Q11",
+    "2023_main_56-4-2_Q11"
+   ]
+  },
+  {
+   "rank": 31,
+   "family_id": "H09.COORD_BONDING|short",
+   "topic_id": "H09.COORD_BONDING",
+   "chapter_id": "H09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4536,
+   "candidate_text": "(a) Answer the following about the complexes 3 1=3 Write the hybridization involved in each case. (ii) Which of them is the outer orbital complex and which one is the inner orbital complex ? (iii) Compare their magnetic behaviour. OR (b) What happens to the colour of complex [Ti(H2O)6]3+ when heated gradually ? (ii) Write the electronic configuration for d5 ion if o P. (iii) Write the hybridization and magnetic behaviour of the 3 1=3",
+   "candidate_source": "2025_main_56-6-2_Q26",
+   "evidence_ids": [
+    "2025_main_56-6-2_Q26",
+    "2025_main_56-6-3_Q27",
+    "2025_main_56-6-1_Q25",
+    "2023_comptt_56-C_Q28",
+    "2022_main_56-3-1_Q06"
+   ]
+  },
+  {
+   "rank": 32,
+   "family_id": "H04.ARRHENIUS|objective",
+   "topic_id": "H04.ARRHENIUS",
+   "chapter_id": "H04",
+   "band": "objective",
+   "instance": 2,
+   "prob": 0.4516,
+   "candidate_text": "Which of the following represents the fraction of molecules with energies equal to or greater than Ea ? (A) a RT (B) – Ea/R (C) + Ea/R (D) a RT",
+   "candidate_source": "2025_main_56-7-3_Q05",
+   "evidence_ids": [
+    "2024_main_56-2-1_Q11",
+    "2025_main_56-7-3_Q05",
+    "2025_main_56-7-2_Q05",
+    "2025_main_56-7-1_Q05",
+    "2023_main_56-1-1_Q05"
+   ]
+  },
+  {
+   "rank": 33,
+   "family_id": "H02.CONCENTRATION_RAOULT|long",
+   "topic_id": "H02.CONCENTRATION_RAOULT",
+   "chapter_id": "H02",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4511,
+   "candidate_text": "(a) State Henry’s law and mention its two applications. (b) 5% aqueous solution of a non-volatile solute was made and its vapour pressure at 373 K was found to be 745 mm. Vapour pressure of pure water at this temperature was 760 mm. Calculate the molar mass of solute. OR (a) Give two differences between ideal and non-ideal solutions. (b) Calculate the amount of NaCl (M = 58·5 g mol–1) that must be added to 100 g of water so that freezing point is depressed by 2 K. Kf for water is 1·86 K/m.",
+   "candidate_source": "2020_comptt_56-C-1_Q37",
+   "evidence_ids": [
+    "2020_comptt_56-C-1_Q37",
+    "2020_comptt_56-C-2_Q36",
+    "2020_comptt_56-C-3_Q35",
+    "2019_comptt_56-1-1_Q25",
+    "2019_comptt_56-1-2_Q26"
+   ]
+  }
+ ],
+ "record_sha256": "121543a6844265e3918bd31a0ff771f59286bb35a69d50033800a0493e4bb25e"
+}

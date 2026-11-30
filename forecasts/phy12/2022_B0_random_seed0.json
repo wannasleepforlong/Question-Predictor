@@ -1,0 +1,401 @@
+{
+ "target_exam": "CBSE phy12 2022 (main)",
+ "method": "B0_random_seed0",
+ "forecast_timestamp": "2026-11-30T12:02:46",
+ "information_cutoff": "papers with exam year < 2022 (main + compartment)",
+ "syllabus_version": "term2-2022",
+ "data_snapshot_hash": "d83ed1557aa41d39",
+ "code_version": "4d91f9a53f7e",
+ "configuration": {
+  "lam": 0.7,
+  "m": 2.0,
+  "K": 12,
+  "frozen_before": null,
+  "seed": 0,
+  "use_sqp": true,
+  "use_comptt": true,
+  "constrained": false,
+  "scoped": true
+ },
+ "n_history_questions": 1267,
+ "family_probabilities": {
+  "P08.EM_WAVES|short": [
+   0.3185,
+   0.1349,
+   0.0205
+  ],
+  "P08.EM_WAVES|case": [
+   0.4564,
+   0.4066,
+   0.0083
+  ],
+  "P08.EM_WAVES|long": [
+   0.3647,
+   0.3033,
+   0.2718
+  ],
+  "P09.REFLECTION_REFRACTION|short": [
+   0.4675,
+   0.4079,
+   0.0014
+  ],
+  "P09.REFLECTION_REFRACTION|case": [
+   0.4287,
+   0.3648,
+   0.0168
+  ],
+  "P09.REFLECTION_REFRACTION|long": [
+   0.4316,
+   0.2707,
+   0.0878
+  ],
+  "P09.PRISM|short": [
+   0.2113,
+   0.1499,
+   0.0142
+  ],
+  "P09.PRISM|case": [
+   0.3353,
+   0.3236,
+   0.0621
+  ],
+  "P09.PRISM|long": [
+   0.4986,
+   0.3077,
+   0.1918
+  ],
+  "P09.INSTRUMENTS|short": [
+   0.4904,
+   0.3428,
+   0.3252
+  ],
+  "P09.INSTRUMENTS|case": [
+   0.3442,
+   0.1945,
+   0.0675
+  ],
+  "P09.INSTRUMENTS|long": [
+   0.3607,
+   0.2627,
+   0.1551
+  ],
+  "P10.HUYGENS_INTERFERENCE|short": [
+   0.467,
+   0.4447,
+   0.2429
+  ],
+  "P10.HUYGENS_INTERFERENCE|case": [
+   0.2858,
+   0.1789,
+   0.1609
+  ],
+  "P10.HUYGENS_INTERFERENCE|long": [
+   0.2972,
+   0.1958,
+   0.169
+  ],
+  "P10.DIFFRACTION_POLARISATION|short": [
+   0.4451,
+   0.3116,
+   0.1136
+  ],
+  "P10.DIFFRACTION_POLARISATION|case": [
+   0.4163,
+   0.3935,
+   0.042
+  ],
+  "P10.DIFFRACTION_POLARISATION|long": [
+   0.4382,
+   0.1197,
+   0.0293
+  ],
+  "P11.PHOTOELECTRIC|short": [
+   0.2252,
+   0.1681,
+   0.0751
+  ],
+  "P11.PHOTOELECTRIC|case": [
+   0.3982,
+   0.1153,
+   0.026
+  ],
+  "P11.PHOTOELECTRIC|long": [
+   0.2023,
+   0.0993,
+   0.0454
+  ],
+  "P11.DE_BROGLIE|short": [
+   0.336,
+   0.2902,
+   0.1493
+  ],
+  "P11.DE_BROGLIE|case": [
+   0.4711,
+   0.1826,
+   0.0998
+  ],
+  "P11.DE_BROGLIE|long": [
+   0.4636,
+   0.3146,
+   0.0527
+  ],
+  "P12.ATOM_MODELS|short": [
+   0.4773,
+   0.2499,
+   0.2202
+  ],
+  "P12.ATOM_MODELS|case": [
+   0.4975,
+   0.3101,
+   0.2126
+  ],
+  "P12.ATOM_MODELS|long": [
+   0.4745,
+   0.3789,
+   0.23
+  ],
+  "P13.NUCLEI|short": [
+   0.3929,
+   0.2647,
+   0.2487
+  ],
+  "P13.NUCLEI|case": [
+   0.3672,
+   0.3556,
+   0.2073
+  ],
+  "P13.NUCLEI|long": [
+   0.466,
+   0.3645,
+   0.0575
+  ],
+  "P14.SEMICONDUCTORS_DIODES|short": [
+   0.484,
+   0.4637,
+   0.0074
+  ],
+  "P14.SEMICONDUCTORS_DIODES|case": [
+   0.4906,
+   0.4786,
+   0.4318
+  ],
+  "P14.SEMICONDUCTORS_DIODES|long": [
+   0.4863,
+   0.445,
+   0.0744
+  ]
+ },
+ "bank": [
+  {
+   "rank": 1,
+   "family_id": "P09.PRISM|long",
+   "topic_id": "P09.PRISM",
+   "chapter_id": "P09",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4986,
+   "candidate_text": "(a) Draw the ray diagram showing refraction of ray of light through a glass prism. Derive the expression for the refractive index of the material of prism in terms of the angle of prism A and angle of minimum deviation m. (b) A ray of light PQ enters an isosceles right angled prism ABC of refractive index 1.5 as shown in figure. Trace the path of the ray through the prism. (ii) What will be the effect on the path of the ray if the refractive index of the prism is 1.4 ? OR (a) Two thin lenses are placed coaxially in contact. Obtain the expression for the focal length of this combination in terms of the focal lengths of the two lenses. (b) A converging lens of refractive index 1.5 has a power of 10 D. When it is completely immersed in a liquid, it behaves as a diverging lens of focal length 50 cm. Find the refractive index of the liquid. .55/4/2.",
+   "candidate_source": "2020_main_55-4-2_Q37",
+   "evidence_ids": [
+    "2020_main_55-4-2_Q37",
+    "2020_main_55-4-1_Q36",
+    "2020_main_55-4-3_Q35"
+   ]
+  },
+  {
+   "rank": 2,
+   "family_id": "P12.ATOM_MODELS|case",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4975,
+   "candidate_text": "(a) (b) (a) Using Bohr’s postulates, derive the expression for the orbital period of the electron moving in the nth orbit of hydrogen atom. (b) Write Rydberg’s formula for wavelengths of the spectral lines of hydrogen atom spectrum. Mention to which series in the emission spectrum of hydrogen, H line belongs.",
+   "candidate_source": "2019_main_55-4-1_Q20",
+   "evidence_ids": [
+    "2019_main_55-4-1_Q20",
+    "2019_comptt_55-1-2_Q08",
+    "2019_comptt_55-1-1_Q09",
+    "2019_comptt_55-1-3_Q07",
+    "2020_main_55-5-1_Q29"
+   ]
+  },
+  {
+   "rank": 3,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|case",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4906,
+   "candidate_text": "Explain the formation of potential barrier and depletion region in a p-n junction diode. What is effect of applying forward bias on the width of depletion region ? OR What is photo diode ? Briefly explain its working and draw its V-I characteristics.",
+   "candidate_source": "2020_main_55-5-3_Q29",
+   "evidence_ids": [
+    "2020_main_55-5-3_Q29",
+    "2020_main_55-1-1_Q27",
+    "2020_main_55-1-3_Q21",
+    "2020_main_55-1-2_Q25",
+    "2020_comptt_55-C-2_Q21"
+   ]
+  },
+  {
+   "rank": 4,
+   "family_id": "P09.INSTRUMENTS|short",
+   "topic_id": "P09.INSTRUMENTS",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4904,
+   "candidate_text": "An optical instrument uses a lens of power 100 D for objective lens and 50 D for its eyepiece. When the tube length is kept at 25 cm. the final image is formed at infinity. (a) Identify the optical instrument (b) Calculate the magnification produced by the instrument.",
+   "candidate_source": "2020_main_55-5-1_Q32",
+   "evidence_ids": [
+    "2020_main_55-5-1_Q32",
+    "2020_main_55-5-3_Q33",
+    "2020_main_55-5-2_Q34",
+    "2020_comptt_55-C-1_Q32",
+    "2020_comptt_55-C-2_Q34"
+   ]
+  },
+  {
+   "rank": 5,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|long",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4863,
+   "candidate_text": "(a) (b) AWdm (a) (b) (a) Draw a circuit diagram of an n-p-n transistor with its emitter-base junction forward biased and base-collector junction reverse biased. Briefly describe its working. Explain how a transistor in its active state exhibits a low resistance at its emitter-base junction and high resistance at its base-collector junction. (b) Derive the expression for the voltage gain of a transistor amplifier in CE configuration in terms of the load resistance RL, current gain a and input resistance. Explain why input and output voltages are in opposite phase. OR 55/3/2 (a) Write the important considerations which are to be taken into account while fabricating a p-n junction diode to be used as a Light Emitting Diode (LED). What should be the order of band gap of an LED, if it is required to emit light in the visible range ? Draw a circuit diagram and explain its action. (b) Draw the V-I characteristics of an LED. State two advantages of LED lamps over conventional incandescent lamps.",
+   "candidate_source": "2019_main_55-3-2_Q26",
+   "evidence_ids": [
+    "2019_main_55-3-2_Q26",
+    "2019_main_55-3-3_Q25",
+    "2019_main_55-3-1_Q27"
+   ]
+  },
+  {
+   "rank": 6,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|short",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.484,
+   "candidate_text": "Give reasons for the following facts : (a) The zener diode is fabricated using heavily doped p-side and n-side of the junction. (b) A photodiode used as a detector of optical signals, is operated under reverse bias. OR With the help of the circuit diagram, explain the working of a silicon p-n junction diode in forward biasing and draw its I – V characteristics.",
+   "candidate_source": "2020_comptt_55-C-2_Q21",
+   "evidence_ids": [
+    "2020_main_55-5-3_Q29",
+    "2020_comptt_55-C-2_Q21",
+    "2020_comptt_55-C-1_Q27",
+    "2020_comptt_55-C-3_Q25",
+    "2019_main_55-5-1_Q23"
+   ]
+  },
+  {
+   "rank": 7,
+   "family_id": "P14.SEMICONDUCTORS_DIODES|case",
+   "topic_id": "P14.SEMICONDUCTORS_DIODES",
+   "chapter_id": "P14",
+   "band": "case",
+   "instance": 2,
+   "prob": 0.4786,
+   "candidate_text": "Explain the terms ‘depletion layer’ and ‘potential barrier’ in a p-n junction diode. How are the (a) width of depletion layer, and (b) value of potential barrier affected when the p-n junction is forward biased ? .55/1/1 IÊS> J",
+   "candidate_source": "2020_main_55-1-1_Q27",
+   "evidence_ids": [
+    "2020_main_55-5-3_Q29",
+    "2020_main_55-1-1_Q27",
+    "2020_main_55-1-3_Q21",
+    "2020_main_55-1-2_Q25",
+    "2020_comptt_55-C-2_Q21"
+   ]
+  },
+  {
+   "rank": 8,
+   "family_id": "P12.ATOM_MODELS|short",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4773,
+   "candidate_text": "Calculate the de-Broglie wavelength associated with the electron revolving in the first excited state of hydrogen atom. The ground state energy of the hydrogen atom is –13.6 eV.",
+   "candidate_source": "2020_main_55-5-2_Q31",
+   "evidence_ids": [
+    "2020_main_55-5-2_Q31",
+    "2020_main_55-5-1_Q29",
+    "2019_comptt_55-1-2_Q08",
+    "2019_comptt_55-1-3_Q07",
+    "2019_comptt_55-1-1_Q09"
+   ]
+  },
+  {
+   "rank": 9,
+   "family_id": "P12.ATOM_MODELS|long",
+   "topic_id": "P12.ATOM_MODELS",
+   "chapter_id": "P12",
+   "band": "long",
+   "instance": 1,
+   "prob": 0.4745,
+   "candidate_text": "(a) Derive the law of radioactive decay N = No e– t (b) The half life of 92U undergoing -decay is 4.5 × 109 years. Find its mean life. (c) What fraction of the initial mass of a radioactive substance will decay in five half – life periods ? OR (a) State the postulates of Bohr’s model of hydrogen atom and derive the expression for Bohr radius. (b) Find the ratio of the longest and the shortest wavelengths amongst the spectral lines of Balmer series in the spectrum of hydrogen atom. .55/4/2.",
+   "candidate_source": "2020_main_55-4-2_Q35",
+   "evidence_ids": [
+    "2020_main_55-4-2_Q35",
+    "2020_main_55-4-1_Q37",
+    "2020_main_55-4-3_Q36"
+   ]
+  },
+  {
+   "rank": 10,
+   "family_id": "P11.DE_BROGLIE|case",
+   "topic_id": "P11.DE_BROGLIE",
+   "chapter_id": "P11",
+   "band": "case",
+   "instance": 1,
+   "prob": 0.4711,
+   "candidate_text": "The kinetic energy of a proton and that of an -particle are 4 eV and 1 eV, respectively. The ratio of the de-Broglie wavelengths associated with them, will be (a) 2:1 (b) 1:1 (c) 1:2 (d) 4:1",
+   "candidate_source": "2020_main_55-4-1_Q05",
+   "evidence_ids": [
+    "2020_main_55-4-1_Q05",
+    "2020_main_55-4-3_Q09",
+    "2020_main_55-4-2_Q07",
+    "2019_main_55-5-1_Q03",
+    "2020_main_55-3-2_Q26"
+   ]
+  },
+  {
+   "rank": 11,
+   "family_id": "P09.REFLECTION_REFRACTION|short",
+   "topic_id": "P09.REFLECTION_REFRACTION",
+   "chapter_id": "P09",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.4675,
+   "candidate_text": "An object is placed in front of a concave mirror of focal length of 12 cm. There are two possible positions of the object for which the image formed is three times the size of the object. (a) Draw the ray diagram for the each case, and (b) Find the distance between the two positions of the object.",
+   "candidate_source": "2020_main_55-4-2_Q33",
+   "evidence_ids": [
+    "2020_main_55-4-2_Q33",
+    "2020_comptt_55-C-3_Q30",
+    "2020_main_55-2-3_Q25",
+    "2019_main_55-4-2_Q06",
+    "2019_main_55-4-1_Q09"
+   ]
+  },
+  {
+   "rank": 12,
+   "family_id": "P10.HUYGENS_INTERFERENCE|short",
+   "topic_id": "P10.HUYGENS_INTERFERENCE",
+   "chapter_id": "P10",
+   "band": "short",
+   "instance": 1,
+   "prob": 0.467,
+   "candidate_text": "(a) (b) 55/4/1 The figure shows a modified Young’s double slit experimental set-up. (a) Write the condition for constructive interference. (b) Obtain an expression for the fringe width.",
+   "candidate_source": "2019_main_55-4-1_Q11",
+   "evidence_ids": [
+    "2019_main_55-4-1_Q11",
+    "2019_main_55-4-2_Q12",
+    "2019_main_55-4-3_Q12",
+    "2020_main_55-4-3_Q28",
+    "2020_main_55-4-1_Q33"
+   ]
+  }
+ ],
+ "record_sha256": "56988e2d8ca3eefd10e76fd12369e012159c3593c80ea3b30f8b6b0be2fdfd0a"
+}
