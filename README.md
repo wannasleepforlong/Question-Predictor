@@ -2,6 +2,26 @@
 
 An implementation of `adaptive_temporal_exam_question_forecasting.md`. Results are in **[results/REPORT.md](results/REPORT.md)**.
 
+## How it works
+
+```mermaid
+flowchart TD
+    A["1. Collect official papers<br/><small>CBSE 2018–2026, ~500 papers</small>"] --> B["2. Split into questions<br/><small>~16,000 questions with marks</small>"]
+    B --> C["3. Tag each question<br/><small>syllabus topic + question type</small>"]
+    C --> D["4. Forecast the next paper<br/><small>uses only earlier years, then frozen</small>"]
+    D --> E["5. Compare with the real paper<br/><small>share of questions we predicted</small>"]
+    E -. "repeat for each year 2020–2026" .-> D
+    classDef prep fill:#F1EFE8,stroke:#5F5E5A,color:#2C2C2A
+    classDef pred fill:#EEEDFE,stroke:#534AB7,color:#26215C
+    classDef check fill:#E1F5EE,stroke:#0F6E56,color:#04342C
+    class A,B,C prep
+    class D pred
+    class E check
+```
+
+Example: to test 2026, the model sees only papers up to 2025 (plus the official 2025-26 sample paper), writes down its prediction,
+and only then is the prediction compared with the real 2026 papers.
+
 ## Setup (fresh clone)
 
 The source PDFs (~865 MB, official CBSE files) are not stored in git. One command downloads them all
