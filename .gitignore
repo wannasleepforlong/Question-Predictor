@@ -1,7 +1,8 @@
 # secrets
 .env
 
-# downloaded source PDFs / zips (1.4 GB, re-downloadable from CBSE; too large for GitHub)
+# downloaded source PDFs / zips (~1.7 GB with unzipped copies). Not stored in git:
+# run `python -P src/setup_data.py` to download them from CBSE (URLs + checksums in data/sources.json)
 data/raw/
 data/raw12/
 data/papers/

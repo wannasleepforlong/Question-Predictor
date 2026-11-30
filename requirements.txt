@@ -1,0 +1,6 @@
+numpy
+scipy
+pymupdf
+python-dotenv
+sentence-transformers
+llama-cloud-services

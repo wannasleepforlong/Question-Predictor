@@ -2,6 +2,23 @@
 
 An implementation of `adaptive_temporal_exam_question_forecasting.md`. Results are in **[results/REPORT.md](results/REPORT.md)**.
 
+## Setup (fresh clone)
+
+The source PDFs (~865 MB, official CBSE files) are not stored in git. One command downloads them all
+from cbse.gov.in / cbseacademic.nic.in, checks each against the SHA-256 of the exact file we used, and unzips them:
+
+```powershell
+pip install -r requirements.txt
+python -P src/setup_data.py          # add --check to only verify, --only raw12 for Class 12 only
+```
+
+The list of files, URLs and checksums is in `data/sources.json`. Extracted text, question files, labels,
+forecasts and results are already in the repo, so the download is needed only to re-run extraction.
+For LlamaParse, put `LLAMAPARSE_API_KEY=...` in a `.env` file. It is git-ignored.
+
+Class 12 (Physics/Chemistry/Biology): `src/extract12.py`, `src/segment12.py`, `python -P src/label.py <phy12|chem12|bio12>`,
+then `python -P src/run_subject.py <sci10|phy12|chem12|bio12>`. All-subject results: `results/RESULTS_ALL_SUBJECTS.md`.
+
 ## Pipeline (run from the repo root)
 
 ```powershell

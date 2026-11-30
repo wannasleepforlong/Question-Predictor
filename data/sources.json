@@ -1,0 +1,534 @@
+[
+ {
+  "path": "data/raw/2018_X_Science.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2018/X/Science.zip",
+  "size": 6667704,
+  "sha256": "4032171af80d44cfa15799b92cd8960b5d5bd854970741b44db1dc22fb76627e",
+  "unzip_to": "data/papers/2018_X_Science"
+ },
+ {
+  "path": "data/raw/2019-COMPTT_X_Science.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2019-COMPTT/X/Science.zip",
+  "size": 979977,
+  "sha256": "604a491c97ccb8110b6987b6fc9721ea692bd46fc6da13713b68ef516c3cbf62",
+  "unzip_to": "data/papers/2019-COMPTT_X_Science"
+ },
+ {
+  "path": "data/raw/2019_X_Science.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2019/X/Science.zip",
+  "size": 25464710,
+  "sha256": "121d8dd0270afccd133c1b3b07ada24c581e9f008f3d3eddb597a454f2183f19",
+  "unzip_to": "data/papers/2019_X_Science"
+ },
+ {
+  "path": "data/raw/2020-COMPTT_X_Science.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2020-COMPTT/X/Science.zip",
+  "size": 1536690,
+  "sha256": "61387398717ee4caee4cd00e88fd01c0ce5c0c2e3bdf4af2819223636d489f1b",
+  "unzip_to": "data/papers/2020-COMPTT_X_Science"
+ },
+ {
+  "path": "data/raw/2020_X_Science.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2020/X/Science.zip",
+  "size": 43526778,
+  "sha256": "49e79931aaa313da79faa1d66c73e8f6cea720a35be77be95ab7e6c721d741cf",
+  "unzip_to": "data/papers/2020_X_Science"
+ },
+ {
+  "path": "data/raw/2022-COMPTT_X_SCIENCE.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2022-COMPTT/X/SCIENCE.zip",
+  "size": 11724082,
+  "sha256": "c9ab305a41aacd58f921d91c437eb185302eb808b34baf09443e01279daa11db",
+  "unzip_to": "data/papers/2022-COMPTT_X_SCIENCE"
+ },
+ {
+  "path": "data/raw/2022_X_Scince.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2022/X/Scince.zip",
+  "size": 25225655,
+  "sha256": "9afec2f6804fe26c3288ea4a8eda061355a093bdbbcf2644210a0ae3da6d194f",
+  "unzip_to": "data/papers/2022_X_Scince"
+ },
+ {
+  "path": "data/raw/2023-COMPTT_X_Science.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2023-COMPTT/X/Science.zip",
+  "size": 17316239,
+  "sha256": "272dd6e0e2d3c26e8d1b56c4778620cd3c71f190c6865dc7330c72a8d1be62fd",
+  "unzip_to": "data/papers/2023-COMPTT_X_Science"
+ },
+ {
+  "path": "data/raw/2023_X_SCIENCE.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2023/X/SCIENCE.zip",
+  "size": 50410934,
+  "sha256": "e1b0053ea7c128fe4bc3af834951df8cbf9f1664288f0afb4c586e79476e4e55",
+  "unzip_to": "data/papers/2023_X_SCIENCE"
+ },
+ {
+  "path": "data/raw/2024-COMPTT_X_SCIENCE.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2024-COMPTT/X/SCIENCE.zip",
+  "size": 2092411,
+  "sha256": "43dc9159ef302f4c7d6eea428e8a5ff533824540880ce1f3930a0fb661ebcd06",
+  "unzip_to": "data/papers/2024-COMPTT_X_SCIENCE"
+ },
+ {
+  "path": "data/raw/2024_X_SCIENCE.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2024/X/SCIENCE.zip",
+  "size": 43196021,
+  "sha256": "9223cdcf7ae29d03d482cb1f3851d61aaee815012d900cb65e7c622936842861",
+  "unzip_to": "data/papers/2024_X_SCIENCE"
+ },
+ {
+  "path": "data/raw/2025-COMPTT_X_Science.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2025-COMPTT/X/Science.zip",
+  "size": 2014458,
+  "sha256": "34a8c44f804d726a7d7f967ece44a093f3a9485947d4768e6baa7ea96fa4b0c9",
+  "unzip_to": "data/papers/2025-COMPTT_X_Science"
+ },
+ {
+  "path": "data/raw/2025_X_086_Science.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2025/X/086_Science.zip",
+  "size": 43732463,
+  "sha256": "5e288459ad2558db9b6ee2fa652c123e1842047daaa0452133d6d365d2dc426d",
+  "unzip_to": "data/papers/2025_X_086_Science"
+ },
+ {
+  "path": "data/raw/2026-COMPTT_Second_Board_X_Science.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2026-COMPTT/Second_Board_X/Science.zip",
+  "size": 17355070,
+  "sha256": "3a56d21ba52adffb96278a4ca9d0ae7ecb48e8223c48eb1083f34ccce9e37df4",
+  "unzip_to": "data/papers/2026-COMPTT_Second_Board_X_Science"
+ },
+ {
+  "path": "data/raw/2026_X_Science.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2026/X/Science.zip",
+  "size": 29564466,
+  "sha256": "be55f4196a20444a35948d9b3324ad097001438844afc521df42879bbbb258db",
+  "unzip_to": "data/papers/2026_X_Science"
+ },
+ {
+  "path": "data/raw/sqp/sqp_2019_20.pdf",
+  "url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2019_20/Science_SQP.pdf",
+  "size": 887668,
+  "sha256": "4f627aa1ad5077856e8dfb89ed9444d502e619f1ee7f49d000b693ace069603c",
+  "unzip_to": null
+ },
+ {
+  "path": "data/raw/sqp/sqp_2021_22.pdf",
+  "url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2021_22/Science-SQP.pdf",
+  "size": 852903,
+  "sha256": "3f874bbbbaa0dc68b1e3654c0557b33d870002ef988a80dc63745007397526b7",
+  "unzip_to": null
+ },
+ {
+  "path": "data/raw/sqp/sqp_2022_23.pdf",
+  "url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2022_23/Science-SQP.pdf",
+  "size": 725316,
+  "sha256": "6834135042a4c9866d8e889c22fec135588ac458a5f1ae58bce5f110d9511952",
+  "unzip_to": null
+ },
+ {
+  "path": "data/raw/sqp/sqp_2023_24.pdf",
+  "url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2023_24/Science-SQP.pdf",
+  "size": 453760,
+  "sha256": "ebba888ab63fb8276778cc1ac1796f29725b2f5b499782c3a72ee2653b43aee9",
+  "unzip_to": null
+ },
+ {
+  "path": "data/raw/sqp/sqp_2024_25.pdf",
+  "url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2024_25/Science-SQP.pdf",
+  "size": 918043,
+  "sha256": "a1c02b5217abe859ea2f7440539d11f7d2578616b0144b6c9d6d5ff8a3690b21",
+  "unzip_to": null
+ },
+ {
+  "path": "data/raw/sqp/sqp_2025_26.pdf",
+  "url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Science-SQP.pdf",
+  "size": 960352,
+  "sha256": "ec9f01d34a0fcf3ae0354bb811bda1ca6b8c345db80699959aa46b1c16d5b445",
+  "unzip_to": null
+ },
+ {
+  "path": "data/raw12/2018_XII_Chemistry.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2018/XII/Chemistry.zip",
+  "size": 1150017,
+  "sha256": "d842384d17f2e5231d4fd081c30bd2106cdab679cd8b2ae41c6285c82289bd42",
+  "unzip_to": "data/papers12/2018_XII_Chemistry"
+ },
+ {
+  "path": "data/raw12/2018_XII_Physics.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2018/XII/Physics.zip",
+  "size": 1303320,
+  "sha256": "f1f9152cda36f694e8f236eea82147396f1f83a2da5e69fa449a97ef8268dcc2",
+  "unzip_to": "data/papers12/2018_XII_Physics"
+ },
+ {
+  "path": "data/raw12/2019-COMPTT_XII_Biology.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2019-COMPTT/XII/Biology.zip",
+  "size": 653720,
+  "sha256": "1e7d7b0063104dbb9723344b94aa39b3bb21e2d44ea0b43ea980b695629e754e",
+  "unzip_to": "data/papers12/2019-COMPTT_XII_Biology"
+ },
+ {
+  "path": "data/raw12/2019-COMPTT_XII_Chemistry.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2019-COMPTT/XII/Chemistry.zip",
+  "size": 1128279,
+  "sha256": "69fc577a0455c8b8042a04ce479afecb0572f0a660de7c7aabe75da5d412871d",
+  "unzip_to": "data/papers12/2019-COMPTT_XII_Chemistry"
+ },
+ {
+  "path": "data/raw12/2019-COMPTT_XII_Physics.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2019-COMPTT/XII/Physics.zip",
+  "size": 796406,
+  "sha256": "bc0dc7904311a5c6ea4b14033eef75f1c5ba565169aecbac87c868b0167044de",
+  "unzip_to": "data/papers12/2019-COMPTT_XII_Physics"
+ },
+ {
+  "path": "data/raw12/2019_XII_Biology.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2019/XII/Biology.zip",
+  "size": 4338944,
+  "sha256": "01abf31f8129a9158114ecdbb06aae2644334d4c21885311082ec3fcf7ab958a",
+  "unzip_to": "data/papers12/2019_XII_Biology"
+ },
+ {
+  "path": "data/raw12/2019_XII_Chemistry.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2019/XII/Chemistry.zip",
+  "size": 6244684,
+  "sha256": "9b60ead450fd461b75941790ca77c697cf2bc13e078c7420b0f39b4e5a25b7a0",
+  "unzip_to": "data/papers12/2019_XII_Chemistry"
+ },
+ {
+  "path": "data/raw12/2019_XII_Physics.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2019/XII/Physics.zip",
+  "size": 6063108,
+  "sha256": "dc10de1804609c12fef6c0b43eec44b814367e004cc86555b2e174e813b23a07",
+  "unzip_to": "data/papers12/2019_XII_Physics"
+ },
+ {
+  "path": "data/raw12/2020-COMPTT_XII_Biology.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2020-COMPTT/XII/Biology.zip",
+  "size": 1902911,
+  "sha256": "c622df6c3021c2f3f0a3e902611f77172215d6a3524ff98c2a4947db7280c079",
+  "unzip_to": "data/papers12/2020-COMPTT_XII_Biology"
+ },
+ {
+  "path": "data/raw12/2020-COMPTT_XII_Chemistry.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2020-COMPTT/XII/Chemistry.zip",
+  "size": 1652624,
+  "sha256": "98d87c3566e55d5f586ab60c794343c0b5970a6af62684df3a50732372875673",
+  "unzip_to": "data/papers12/2020-COMPTT_XII_Chemistry"
+ },
+ {
+  "path": "data/raw12/2020-COMPTT_XII_Physics.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2020-COMPTT/XII/Physics.zip",
+  "size": 2408752,
+  "sha256": "d0d8693aeeb4ba87d250abb9cf8972a66591edc8982c46569adbb9feae83cde7",
+  "unzip_to": "data/papers12/2020-COMPTT_XII_Physics"
+ },
+ {
+  "path": "data/raw12/2020_XII_Biology.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2020/XII/Biology.zip",
+  "size": 9697028,
+  "sha256": "ef1af90cfd9e1dd04159b89b5500df87a620ffae83d3d1ee411a7c14f46f51bf",
+  "unzip_to": "data/papers12/2020_XII_Biology"
+ },
+ {
+  "path": "data/raw12/2020_XII_Chemistry.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2020/XII/Chemistry.zip",
+  "size": 7520522,
+  "sha256": "2388ffaa02e9dbd0626d6f62829870db3471277b0ea82436b12552ae05a6bd1d",
+  "unzip_to": "data/papers12/2020_XII_Chemistry"
+ },
+ {
+  "path": "data/raw12/2020_XII_Physics.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2020/XII/Physics.zip",
+  "size": 9351734,
+  "sha256": "61ee2f607d290c46eee1dee813131696f2bd865e9d078aafcb9619626e8cebc3",
+  "unzip_to": "data/papers12/2020_XII_Physics"
+ },
+ {
+  "path": "data/raw12/2022-COMPTT_XII_Biology.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2022-COMPTT/XII/BIOLOGY.zip",
+  "size": 5270285,
+  "sha256": "3533ee98551af4f0c5f0273e3861b05b8085f162bc81ae773a17aeb59c13bc4d",
+  "unzip_to": "data/papers12/2022-COMPTT_XII_Biology"
+ },
+ {
+  "path": "data/raw12/2022-COMPTT_XII_Chemistry.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2022-COMPTT/XII/CHEMISTRY.zip",
+  "size": 4440167,
+  "sha256": "ca7060251e78e0e69bf3bb0b279ebd89f4805c66a367db550f71fa253b1c3d20",
+  "unzip_to": "data/papers12/2022-COMPTT_XII_Chemistry"
+ },
+ {
+  "path": "data/raw12/2022-COMPTT_XII_Physics.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2022-COMPTT/XII/PHYSICS.zip",
+  "size": 3808935,
+  "sha256": "a02920b9c9630ac4afbab5b4b7b464d798c0ed8593191ac957d9c2bfda898846",
+  "unzip_to": "data/papers12/2022-COMPTT_XII_Physics"
+ },
+ {
+  "path": "data/raw12/2022_XII_Biology.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2022/XII/Biology.zip",
+  "size": 20348353,
+  "sha256": "f7dc8fb2834908ec60fe83be1fa4a3a06b5390835e05287e3fcd5becefc937c9",
+  "unzip_to": "data/papers12/2022_XII_Biology"
+ },
+ {
+  "path": "data/raw12/2022_XII_Chemistry.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2022/XII/Chemistry.zip",
+  "size": 19022199,
+  "sha256": "04900667beb4695d20de5fb79636de63083626d05e3bf753fd5aa81c6e12d52f",
+  "unzip_to": "data/papers12/2022_XII_Chemistry"
+ },
+ {
+  "path": "data/raw12/2022_XII_Physics.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2022/XII/Physics.zip",
+  "size": 25271948,
+  "sha256": "7f312d3d4d298bd40bf2f00bb3ae0ef13ab6817134d3dbddb44f16f798f8a77d",
+  "unzip_to": "data/papers12/2022_XII_Physics"
+ },
+ {
+  "path": "data/raw12/2023-COMPTT_XII_Chemistry.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2023-COMPTT/XII/Chemistry.zip",
+  "size": 10510680,
+  "sha256": "73468c99615d8b1317104d2c45bd82adf38cfd75c651b7b084b6006a7dbddfc3",
+  "unzip_to": "data/papers12/2023-COMPTT_XII_Chemistry"
+ },
+ {
+  "path": "data/raw12/2023-COMPTT_XII_Physics.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2023-COMPTT/XII/Physics.zip",
+  "size": 5339303,
+  "sha256": "86a26902b64fe6ae8f21db932e66fa4ef04817d113a967c2e5a8682a38d53182",
+  "unzip_to": "data/papers12/2023-COMPTT_XII_Physics"
+ },
+ {
+  "path": "data/raw12/2023_XII_Biology.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2023/XII/BIOLOGY.zip",
+  "size": 24150073,
+  "sha256": "41164655c6611a1cd1ce54a5033585de2be6db65de7153a3324d077b4315b9aa",
+  "unzip_to": "data/papers12/2023_XII_Biology"
+ },
+ {
+  "path": "data/raw12/2023_XII_Chemistry.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2023/XII/CHEMISTRY.zip",
+  "size": 20339970,
+  "sha256": "9e51571ba53bb24cd3cb65faa5c12aec7082cd8438667bf0404261c627e16d97",
+  "unzip_to": "data/papers12/2023_XII_Chemistry"
+ },
+ {
+  "path": "data/raw12/2023_XII_Physics.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2023/XII/PHYSICS.zip",
+  "size": 35908440,
+  "sha256": "627a9dd44ebaab1acd7add4566eef2a52c0ddc5afcf14d6b4c7190ebccaad41c",
+  "unzip_to": "data/papers12/2023_XII_Physics"
+ },
+ {
+  "path": "data/raw12/2024-COMPTT_XII_Biology.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2024-COMPTT/XII/Biology.zip",
+  "size": 1504387,
+  "sha256": "8167a7cc1916ba8b3d185acce87754eab87a8eb1d852e6cb96e48abdb5601951",
+  "unzip_to": "data/papers12/2024-COMPTT_XII_Biology"
+ },
+ {
+  "path": "data/raw12/2024-COMPTT_XII_Chemistry.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2024-COMPTT/XII/Chemistry.zip",
+  "size": 1628225,
+  "sha256": "1714715c64cb3c9849b9481c7f29f707134630b0b447f627c4edeb597513b6c6",
+  "unzip_to": "data/papers12/2024-COMPTT_XII_Chemistry"
+ },
+ {
+  "path": "data/raw12/2024-COMPTT_XII_Physics.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2024-COMPTT/XII/Physics.zip",
+  "size": 1897089,
+  "sha256": "acdde4ea6d10142f83750a47f4e7c8832c0cffea218b517ed0da4156a1c82bfd",
+  "unzip_to": "data/papers12/2024-COMPTT_XII_Physics"
+ },
+ {
+  "path": "data/raw12/2024_XII_Biology.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2024/XII/BIOLOGY.zip",
+  "size": 46057523,
+  "sha256": "64df7602f16e165cf2b12ae4e1c41b3406197d49cbf1a6aaf6c3648cb96f4dc4",
+  "unzip_to": "data/papers12/2024_XII_Biology"
+ },
+ {
+  "path": "data/raw12/2024_XII_Chemistry.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2024/XII/CHEMISTRY.zip",
+  "size": 28981569,
+  "sha256": "8c4c93161eca6b3285193f40fe3f01adb610f5b828309f0638362259a02805ba",
+  "unzip_to": "data/papers12/2024_XII_Chemistry"
+ },
+ {
+  "path": "data/raw12/2024_XII_Physics.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2024/XII/PHYSICS.zip",
+  "size": 36222731,
+  "sha256": "ab0e83f3630f3fab108a067100e4b9ce6e2df52b53578be0d6067196ed8322e6",
+  "unzip_to": "data/papers12/2024_XII_Physics"
+ },
+ {
+  "path": "data/raw12/2025-COMPTT_XII_Biology.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2025-COMPTT/XII/Biology.zip",
+  "size": 2928542,
+  "sha256": "bcc08bead1345d1814022c50925a69f37d4e97b2ed306edaf23ab3a9a5fd4f30",
+  "unzip_to": "data/papers12/2025-COMPTT_XII_Biology"
+ },
+ {
+  "path": "data/raw12/2025-COMPTT_XII_Chemistry.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2025-COMPTT/XII/Chemistry.zip",
+  "size": 1872845,
+  "sha256": "06530f39a34b087b37a81e01b132b73141c8cfafb79a1a3ead1a4aa60d3ea8cf",
+  "unzip_to": "data/papers12/2025-COMPTT_XII_Chemistry"
+ },
+ {
+  "path": "data/raw12/2025-COMPTT_XII_Physics.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2025-COMPTT/XII/Physics.zip",
+  "size": 1993308,
+  "sha256": "cf08ee43ffa8ba006dfe467e6d187b294b64229f7d7edd40b7e201f3f12489d5",
+  "unzip_to": "data/papers12/2025-COMPTT_XII_Physics"
+ },
+ {
+  "path": "data/raw12/2025_XII_Biology.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2025/XII/BIOLOGY.zip",
+  "size": 49540711,
+  "sha256": "e2542858776db5dccf972005bebd218e9e91e75a50c8f2838c44603859deb490",
+  "unzip_to": "data/papers12/2025_XII_Biology"
+ },
+ {
+  "path": "data/raw12/2025_XII_Chemistry.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2025/XII/CHEMISTRY.zip",
+  "size": 25539043,
+  "sha256": "44719a2cfb61f698cb6341221cf5a3e78b0388e0a76ea2585e42896450d66267",
+  "unzip_to": "data/papers12/2025_XII_Chemistry"
+ },
+ {
+  "path": "data/raw12/2025_XII_Physics.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2025/XII/PHYSICS.zip",
+  "size": 53530194,
+  "sha256": "264cb5f31e96ebf7c872b1086d02f6062043b3eba264318b828fa2881e4c1be6",
+  "unzip_to": "data/papers12/2025_XII_Physics"
+ },
+ {
+  "path": "data/raw12/2026_XII_Biology.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2026/XII/Biology.zip",
+  "size": 17236008,
+  "sha256": "b272aa776169d0e563ac0e275b34f0986d763b78ad534deec132c088fb81583d",
+  "unzip_to": "data/papers12/2026_XII_Biology"
+ },
+ {
+  "path": "data/raw12/2026_XII_Chemistry.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2026/XII/Chemistry.zip",
+  "size": 20891409,
+  "sha256": "d139667e554f8190423c72ddc15af9cb79c7b9e9d5790bdf4295cf007bee1c53",
+  "unzip_to": "data/papers12/2026_XII_Chemistry"
+ },
+ {
+  "path": "data/raw12/2026_XII_Physics.zip",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper/2026/XII/Physics.zip",
+  "size": 12491401,
+  "sha256": "23c665ad414c4fb752e6d9003838e7f33e89154e78a9f41f761cfd57138a14aa",
+  "unzip_to": "data/papers12/2026_XII_Physics"
+ },
+ {
+  "path": "data/raw12/sqp/sqp_Biology_2019_20.pdf",
+  "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2019_20/Biology_SQP.pdf",
+  "size": 369650,
+  "sha256": "42958f54047a6fec4b15c38f589b53eed6500379b335ac979b6da92cf7f8eb46",
+  "unzip_to": null
+ },
+ {
+  "path": "data/raw12/sqp/sqp_Biology_2022_23.pdf",
+  "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2022_23/Biology-SQP.pdf",
+  "size": 529824,
+  "sha256": "aaa6bb71d2c56dd49d9cd4ff7151570315dfcc7999c4f165475afef77c315ec8",
+  "unzip_to": null
+ },
+ {
+  "path": "data/raw12/sqp/sqp_Biology_2023_24.pdf",
+  "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2023_24/Biology-SQP.pdf",
+  "size": 429292,
+  "sha256": "2df6cab6d129b188b6c72ff7c49dccb3bbd7df9153dfadd095dca0891488be9f",
+  "unzip_to": null
+ },
+ {
+  "path": "data/raw12/sqp/sqp_Biology_2024_25.pdf",
+  "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2024_25/Biology-SQP.pdf",
+  "size": 629379,
+  "sha256": "7565e36c04fdffc9d4bfb576efa5a7d3dbc031af56672712ae4ffdbaf35c5642",
+  "unzip_to": null
+ },
+ {
+  "path": "data/raw12/sqp/sqp_Biology_2025_26.pdf",
+  "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/Biology-SQP.pdf",
+  "size": 740744,
+  "sha256": "df59f48bc0ba106e06b20f58e96f6bfdefea57cd4cbb7de9718b8bd42c8d89b2",
+  "unzip_to": null
+ },
+ {
+  "path": "data/raw12/sqp/sqp_Chemistry_2019_20.pdf",
+  "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2019_20/Chemistry_SQP.pdf",
+  "size": 396399,
+  "sha256": "1b65ae88019133fd88fb4ee0f09709aa70d09ed53794f5007b1ef2f9d5fe84db",
+  "unzip_to": null
+ },
+ {
+  "path": "data/raw12/sqp/sqp_Chemistry_2022_23.pdf",
+  "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2022_23/Chemistry-SQP.pdf",
+  "size": 219468,
+  "sha256": "a0845b01cf3cbb1e95cf332cb0c32fbc89040027c2741c8568d81789acc282e5",
+  "unzip_to": null
+ },
+ {
+  "path": "data/raw12/sqp/sqp_Chemistry_2023_24.pdf",
+  "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2023_24/Chemistry-SQP.pdf",
+  "size": 251867,
+  "sha256": "5e6eaabada32c4833856830b98948247a058c00a452a251e8e2fea9b43e5b3e1",
+  "unzip_to": null
+ },
+ {
+  "path": "data/raw12/sqp/sqp_Chemistry_2024_25.pdf",
+  "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2024_25/Chemistry-SQP.pdf",
+  "size": 392581,
+  "sha256": "dd214ba2371b49ce67f095889d45040726d23edfdced61b90fd10dd925305195",
+  "unzip_to": null
+ },
+ {
+  "path": "data/raw12/sqp/sqp_Chemistry_2025_26.pdf",
+  "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/Chemistry-SQP.pdf",
+  "size": 693168,
+  "sha256": "6ce3076301d2fcd95a7fedc40efbf08c46f840b1c4d088a303d54a13dc738478",
+  "unzip_to": null
+ },
+ {
+  "path": "data/raw12/sqp/sqp_Physics_2019_20.pdf",
+  "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2019_20/Physics_SQP.pdf",
+  "size": 857984,
+  "sha256": "fe5b4e13fd122ca98310415d11c0ff776201c76f3a254a4ab8a12ca0191d4f78",
+  "unzip_to": null
+ },
+ {
+  "path": "data/raw12/sqp/sqp_Physics_2022_23.pdf",
+  "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2022_23/Physics-SQP.pdf",
+  "size": 1152608,
+  "sha256": "05e9df214d6b383c0c455d709ace4c314e440b1bb9f37ebb5fb3666d9ca5618c",
+  "unzip_to": null
+ },
+ {
+  "path": "data/raw12/sqp/sqp_Physics_2023_24.pdf",
+  "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2023_24/Physics-SQP.pdf",
+  "size": 399773,
+  "sha256": "2a095ebb9d8e7762f28c06690f8b3360a6c1ae191d6ab009d72ec5d816a2f889",
+  "unzip_to": null
+ },
+ {
+  "path": "data/raw12/sqp/sqp_Physics_2024_25.pdf",
+  "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2024_25/Physics-SQP.pdf",
+  "size": 487865,
+  "sha256": "1234670d72844c76dcce0f3128ad15fe7031ca74afc569d2b946a25294452374",
+  "unzip_to": null
+ },
+ {
+  "path": "data/raw12/sqp/sqp_Physics_2025_26.pdf",
+  "url": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/Physics-SQP.pdf",
+  "size": 1100176,
+  "sha256": "765c647b22665b4f33ecafcd5ebed53421ae6844fbbc534e12362e1c01c069e9",
+  "unzip_to": null
+ }
+]
